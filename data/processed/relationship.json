@@ -1,0 +1,42 @@
+[
+  {
+    "relationship_id": "edge-7dc5390be61cd063",
+    "source_dataset_id": "d-389c11dd39785c23",
+    "target_dataset_id": "d-c80fbb9cf8f1f258",
+    "relationship_type": "extracted_from",
+    "evidence_url": "https://arxiv.org/abs/2012.12453",
+    "evidence_description": "Hong et al. describe 8,080 annotated frames extracted from 17 Cholec80 clips.",
+    "verification_status": "verified",
+    "newly_added_information": "Frame-level semantic segmentation"
+  },
+  {
+    "relationship_id": "edge-abdf827e30789f90",
+    "source_dataset_id": "d-0ffc8bc4205ed516",
+    "target_dataset_id": "d-c80fbb9cf8f1f258",
+    "relationship_type": "overlaps_with",
+    "evidence_url": "https://github.com/CAMMA-public/cholect50",
+    "evidence_description": "The authors identify 45 of the 50 videos as Cholec80 videos.",
+    "verification_status": "verified",
+    "newly_added_information": "Instrument, verb and target triplets"
+  },
+  {
+    "relationship_id": "edge-aa022c1cdd41b10c",
+    "source_dataset_id": "d-a90b4a623eea8052",
+    "target_dataset_id": "d-a4461dbde16a5a42",
+    "relationship_type": "reannotated_from",
+    "evidence_url": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/",
+    "evidence_description": "TCIA documents corrected segmentation labels and radiomics for preoperative TCGA-GBM scans.",
+    "verification_status": "verified",
+    "newly_added_information": "Corrected segmentations and radiomic features"
+  },
+  {
+    "relationship_id": "edge-8dcf3f7a98d34ac5",
+    "source_dataset_id": "d-8e4d5f608789f9eb",
+    "target_dataset_id": "d-93e184661ed6d2cc",
+    "relationship_type": "reannotated_from",
+    "evidence_url": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/",
+    "evidence_description": "TCIA documents corrected segmentation labels and radiomics for preoperative TCGA-LGG scans.",
+    "verification_status": "verified",
+    "newly_added_information": "Corrected segmentations and radiomic features"
+  }
+]

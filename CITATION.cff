@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite this inventory, Project Imaging-X and the relevant original dataset papers."
+title: "MedDataEvo: The Evolution of Medical AI Through the Lens of Datasets"
+authors:
+  - name: MedDataEvo contributors
+repository-code: https://github.com/Erin668/MedDataEvo
+license: MIT
+version: 0.1.0
+type: dataset

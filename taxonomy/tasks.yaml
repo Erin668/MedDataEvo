@@ -1,0 +1,9 @@
+{
+  "cls": "C1",
+  "det": "C2",
+  "loc": "C2",
+  "seg": "C3",
+  "recon": "C4",
+  "tracking": "C5",
+  "vqa": "C10"
+}

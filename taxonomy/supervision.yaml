@@ -1,0 +1,20 @@
+{
+  "B1": "Unlabelled data",
+  "B2": "Image-level or sample-level labels",
+  "B3": "Bounding boxes",
+  "B4": "Pixel-level or voxel-level masks",
+  "B5": "Keypoints and landmarks",
+  "B6": "Spatial relationships and scene graphs",
+  "B7": "Temporal boundaries and event annotations",
+  "B8": "Clinical reports",
+  "B9": "Captions and descriptions",
+  "B10": "Question-answer pairs",
+  "B11": "Instruction-response pairs",
+  "B12": "Reasoning annotations",
+  "B13": "Spatial and temporal evidence",
+  "B14": "Clinical knowledge graphs",
+  "B15": "Actions and interventions",
+  "B16": "Clinical outcomes and future observations",
+  "B17": "Human preference and feedback",
+  "B18": "Other or unknown supervision"
+}

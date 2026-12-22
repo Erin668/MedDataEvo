@@ -1,0 +1,14 @@
+{
+  "MR": "MRI",
+  "MRI": "MRI",
+  "CT": "CT",
+  "US": "Ultrasound",
+  "PET": "PET",
+  "OCT": "OCT",
+  "WSI": "Whole-slide imaging",
+  "X-ray": "X-ray",
+  "Endoscopy": "Endoscopy",
+  "Dermoscopy": "Dermoscopy",
+  "Histopathology": "Histopathology",
+  "Fundus Photography": "Fundus photography"
+}

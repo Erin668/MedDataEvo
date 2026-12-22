@@ -1,0 +1,58 @@
+# [APOLLO-5-ESCA](../dataset-cards/r-5ce83a3acc2cb9ff.md) [↗](https://doi.org/10.7937/n69a-7a26)
+
+[Home](../README.md) · [Interpretation](../docs/methodology.md) · [Inventory](../browse/by-year/README.md)
+
+Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do not imply absence.
+
+| Field | Value | Status |
+|---|---|---|
+| Release id | r-5ce83a3acc2cb9ff | inferred |
+| Dataset family id | f-d5dc9b1312a5bf1d | inferred |
+| Release year | 2021 | inferred |
+| Version | Unknown | unknown |
+| Institution | Unknown | unknown |
+| Country | Unknown | unknown |
+| Medical specialty | Unknown | unknown |
+| Reported anatomy | Esophagus | reported |
+| Organ | Unknown | unknown |
+| Reported condition | Esophageal squamous cell carcinoma | reported |
+| Clinical procedure | Unknown | unknown |
+| Reported modality | CT | reported |
+| Reported scale | 4 | reported |
+| Number of patients | Unknown | unknown |
+| Number of images | Unknown | unknown |
+| Number of volumes | Unknown | unknown |
+| Number of frames | Unknown | unknown |
+| Number of videos | Unknown | unknown |
+| Number of qa pairs | Unknown | unknown |
+| Input structure | Unknown | unknown |
+| Output structure | Unknown | unknown |
+| Sample representation | Unknown | unknown |
+| Annotation type | Unknown | unknown |
+| Annotation granularity | Unknown | unknown |
+| Reported label | True | reported |
+| Reported task | Seg | reported |
+| Original tasks | Unknown | unknown |
+| Subsequent tasks | Unknown | unknown |
+| Potential applications | Unknown | unknown |
+| Newly added information | Unknown | unknown |
+| Access type | Unknown | unknown |
+| Licence | Unknown | unknown |
+| Paper url | Unknown | unknown |
+| Verification status | unverified | inferred |
+| Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
+
+## Research axes
+
+- Three-dimensional medical volumes (inferred)
+- Other or unknown supervision (inferred)
+- Segmentation (inferred)
+
+## Lineage
+
+No verified edge recorded.
+
+## Evidence
+
+- [src-88245c0e4b5858ec](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L11074)
+- [src-763e65d5c323cd4e](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1018)

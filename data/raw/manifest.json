@@ -1,0 +1,19 @@
+{
+  "repository": "https://github.com/uni-medical/Project-Imaging-X",
+  "commit": "4931716290fa965e1a73dbfdf265d9c79676e248",
+  "retrieved": "2026-12-22",
+  "files": {
+    "datasets.json": {
+      "path": "skills/project-imaging-x-discovery/datasets.json",
+      "sha256": "685bd82f456b4e31008b40eabccc57b11ce9977bc20eb06773699fafcd91a0d7"
+    },
+    "LICENSE": {
+      "path": "LICENSE",
+      "sha256": "b89418277611e70c2983b358954fce10a6c27ee8bbd4f385f8923dd78dde2e34"
+    },
+    "README.md": {
+      "path": "README.md",
+      "sha256": "cf762f06ee18c63497a5453af1a2b5a87bb383d5f6652975bf7408cf70764677"
+    }
+  }
+}

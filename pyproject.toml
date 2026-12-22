@@ -1,0 +1,9 @@
+[project]
+name = "meddataevo"
+version = "0.1.0"
+requires-python = ">=3.9,<3.13"
+description = "Evidence-aware historical medical dataset inventory"
+dependencies = ["matplotlib==3.7.1", "numpy>=1.23,<2", "jsonschema==4.23.0"]
+
+[tool.setuptools]
+packages = []

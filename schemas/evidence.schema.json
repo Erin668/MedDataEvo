@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "upstream_record_id": {
+      "type": "string"
+    },
+    "upstream_url": {
+      "type": "string"
+    },
+    "original_metadata": {
+      "type": [
+        "object",
+        "string"
+      ]
+    },
+    "location": {
+      "type": "string"
+    },
+    "release_id": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "upstream_record_id",
+    "upstream_url",
+    "original_metadata",
+    "location",
+    "release_id"
+  ]
+}

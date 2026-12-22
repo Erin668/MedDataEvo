@@ -1,0 +1,3323 @@
+{
+  "exact": {
+    "r-7f07cbbfb3b510e5": [
+      "src-49d3670f14b83812",
+      "src-d70279f6b1ef5bb7",
+      "src-55f596b016ebf156",
+      "src-739911e77da57048",
+      "src-c132e2c7e4131393",
+      "src-7e9b74f50b84d839",
+      "src-cde31d950a6dc632",
+      "src-6df05a2b2e411f17",
+      "src-bcfcac24ff7dfb1b",
+      "src-77848824d0e96b4c"
+    ],
+    "r-5b581482ff4244e1": [
+      "src-ae7707732ae81cea",
+      "src-66a649c1fb1c761a",
+      "src-579f1d229f99e608",
+      "src-5bf3b414a45fabe6"
+    ],
+    "r-840eaf05fefececd": [
+      "src-b189521463ee84f7",
+      "src-3eca223e22770ccb",
+      "src-a3e7d3584c0d7426",
+      "src-8ce20a424bae3e3e"
+    ],
+    "r-4bd021462dd58f28": [
+      "src-3a4bf04b22b00496",
+      "src-0f4f4052ff4a817c",
+      "src-a2160dc22847b3e5",
+      "src-403d7e2866e4bc71"
+    ],
+    "r-167cb56dc94cf9e4": [
+      "src-140742442b09170b",
+      "src-2fd99607b9659537",
+      "src-04b786735501a319",
+      "src-024e164e747a7092"
+    ],
+    "r-730708513544dd78": [
+      "src-49db5a252d430e47",
+      "src-4757d3821c450120",
+      "src-f0fa36323a54efc6",
+      "src-81310737cbe3ee57",
+      "src-c2f0f868cb9809e6",
+      "src-89291c73d3ea4e44",
+      "src-50a4f32191f746f7",
+      "src-fff0f86fe120d0a6",
+      "src-a8de759cd294fd3d",
+      "src-ca658f86c19030d0"
+    ],
+    "r-15aa74b94a2a0db9": [
+      "src-596c78433342eeec",
+      "src-5e05019b95b7d76b",
+      "src-fbb7988d85f9a1ac",
+      "src-a8b033d2a907a812",
+      "src-79ab8acfc79d0f5c",
+      "src-9c21415c7cb609e8"
+    ],
+    "r-0c81dabfb1e4b733": [
+      "src-9f894dc5f267a9b7",
+      "src-2a3248cf6cfcfae9",
+      "src-2466956313b02cfb",
+      "src-69b3c7203b007087"
+    ],
+    "r-a8a4010dc5e48328": [
+      "src-f4032a32026b0bb6",
+      "src-bc7024d656901803",
+      "src-06c6840bf3fd2ae5",
+      "src-94754da06e8ab469"
+    ],
+    "r-195938c1d3c3e000": [
+      "src-3bb14397342e4fb6",
+      "src-aa2f4ce086fa9fdd",
+      "src-7acf452feee0b132",
+      "src-7f147dfa34e971bf"
+    ],
+    "r-349e13f8c8cdc005": [
+      "src-5d00eaa6c3aa0bbe",
+      "src-281bf02cd5653be2",
+      "src-09a8add6ce4f84da",
+      "src-f2ab8684abf81bdb"
+    ],
+    "r-dd23ac8ba8f561e5": [
+      "src-a9db461caeef5e1f",
+      "src-001cc14ca94bf60d",
+      "src-dd929cb619fbd0f4",
+      "src-b8652e4712052042"
+    ],
+    "r-57157a76a16122eb": [
+      "src-f18b27e4c6654a8c",
+      "src-db30a22b0d092ce2",
+      "src-9cb966271071b2be",
+      "src-f219363a0d2a6b60"
+    ],
+    "r-2615d0a3415fedf1": [
+      "src-0013317f10cf40a1",
+      "src-ac684e5a3b24512d",
+      "src-0ff7fd085e9ba5ac",
+      "src-87d63eba38fa33da"
+    ],
+    "r-1c11c51bb44eb5d8": [
+      "src-c9964b070d357321",
+      "src-43624fcf79f6a7d4",
+      "src-2d104fec53813fc9",
+      "src-677b02de5e4435d7",
+      "src-96f480c68c3675d4",
+      "src-d541c8558d7b1541"
+    ],
+    "r-198c5fda736ec9e0": [
+      "src-2c0a3522e334d1fb",
+      "src-a6cbdcd4ae4c7103",
+      "src-f94e7628fa1b79ef",
+      "src-3bd8be991bcd2e45"
+    ],
+    "r-39745bf928fb82fb": [
+      "src-f4c387973f12ed18",
+      "src-e594783d3a4b5a1d",
+      "src-d54a99d69be301cd",
+      "src-087fbc8e892988fb",
+      "src-536cf106d618fb89",
+      "src-6093e5dc6a545db0"
+    ],
+    "r-2d4bba301c0b4930": [
+      "src-b378fe9905a81d36",
+      "src-54b5d09f768db0ed",
+      "src-7fd645795ff644bf",
+      "src-09d6a841a0c25b08"
+    ],
+    "r-80db79fc9a5cabbb": [
+      "src-fd21b4d177c628ac",
+      "src-10dcbef6d6ea1873",
+      "src-ae5776529382a697",
+      "src-f822c920cd065d5c"
+    ]
+  },
+  "candidates": [
+    {
+      "match": "name",
+      "key": "imageclef 2016",
+      "members": [
+        "r-7f07cbbfb3b510e5",
+        "r-5c13abbf631884c7",
+        "r-8199174b7886c34a",
+        "r-1c11c51bb44eb5d8",
+        "r-56e284a2d3cb76bb",
+        "r-1bf989677a87e175",
+        "r-ce3e446857e69adf"
+      ],
+      "variation": [
+        "url",
+        "year",
+        "samples",
+        "diseases"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "eye oct datasets",
+      "members": [
+        "r-359c53fd984fef3c",
+        "r-0daf3337885015a9"
+      ],
+      "variation": [
+        "dim",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "medmnist",
+      "members": [
+        "r-5b581482ff4244e1",
+        "r-840eaf05fefececd",
+        "r-2dcad31f54d1e268"
+      ],
+      "variation": [
+        "diseases"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "aren0534",
+      "members": [
+        "r-d20aaa8a77c846fb",
+        "r-2615d0a3415fedf1",
+        "r-a255d44a07358af5",
+        "r-95f54161830a7920",
+        "r-a1b4de780e456816",
+        "r-507ddf0dc86c739f"
+      ],
+      "variation": [
+        "url",
+        "dim",
+        "modality",
+        "structure",
+        "label",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "the visible human project",
+      "members": [
+        "r-2c9f7a9b14af0301",
+        "r-cdc7ee8d1cc0340a",
+        "r-85a57a0b4b7f6f5e"
+      ],
+      "variation": [
+        "dim",
+        "modality",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "cmb-crc",
+      "members": [
+        "r-4bd021462dd58f28",
+        "r-163b5e01970b507f",
+        "r-198c5fda736ec9e0",
+        "r-fbbf9511b177fe6a",
+        "r-5b5dadb3f0165dd4",
+        "r-905f9c59450109bf",
+        "r-fbb7d88e92c2f7c5"
+      ],
+      "variation": [
+        "url",
+        "dim",
+        "modality",
+        "samples",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "cmb-gec",
+      "members": [
+        "r-af79519cc860fb3b",
+        "r-db9ce831e9a2e83a",
+        "r-3117e097c4b58380",
+        "r-79901dc929ab8554",
+        "r-52092998783fa4c8"
+      ],
+      "variation": [
+        "url",
+        "dim",
+        "modality",
+        "structure",
+        "samples",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "cmb-mel",
+      "members": [
+        "r-167cb56dc94cf9e4",
+        "r-c12cfe1615bd875c",
+        "r-67bae33f394536a3",
+        "r-3864d07a1bcfb66d",
+        "r-2dcffee0e51e10a0",
+        "r-8c9ebddcff5f9693"
+      ],
+      "variation": [
+        "url",
+        "dim",
+        "modality",
+        "structure",
+        "samples",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "cmb-mml",
+      "members": [
+        "r-b4a7eed192755573",
+        "r-39745bf928fb82fb",
+        "r-8c0fc47a4848b9d3",
+        "r-76f525c170609a04"
+      ],
+      "variation": [
+        "url",
+        "year",
+        "dim",
+        "modality",
+        "structure",
+        "samples",
+        "task"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "cmb-pca",
+      "members": [
+        "r-e3d4ba085a4bda58",
+        "r-4e3843dfe6bbdb81",
+        "r-fd0b544813ae6dc4",
+        "r-a19f0806c5ae12f7",
+        "r-38e8863f5ed9e587"
+      ],
+      "variation": [
+        "url",
+        "dim",
+        "modality",
+        "samples",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "cptac-lscc_ct_pet",
+      "members": [
+        "r-fcf818872593857b",
+        "r-b1616aba1ad04993"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "finding and measuring lungs in ct data",
+      "members": [
+        "r-dabdc1ebc081c34c",
+        "r-69f5221a9804907a"
+      ],
+      "variation": [
+        "url",
+        "dim",
+        "structure",
+        "samples",
+        "diseases"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "lung-fused-ct-pathology",
+      "members": [
+        "r-057c487810ce7aec",
+        "r-b8076fd8fd4ce949",
+        "r-32677c53f7409ecf"
+      ],
+      "variation": [
+        "url",
+        "dim",
+        "modality",
+        "samples",
+        "diseases"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "cmb-lca",
+      "members": [
+        "r-15aa74b94a2a0db9",
+        "r-42fded8d1bcb7458",
+        "r-c334e71e65bb40f7",
+        "r-f396338e698ca0f4",
+        "r-0d8a2af2113048b6"
+      ],
+      "variation": [
+        "url",
+        "dim",
+        "modality",
+        "structure",
+        "samples",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "ahod0831",
+      "members": [
+        "r-a8a4010dc5e48328",
+        "r-57157a76a16122eb",
+        "r-93c95405f4c3e6a5",
+        "r-c7ee7033ac8e1999"
+      ],
+      "variation": [
+        "url",
+        "dim",
+        "modality",
+        "structure",
+        "samples",
+        "label",
+        "task"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "prostate-mri",
+      "members": [
+        "r-195938c1d3c3e000",
+        "r-8cf70a5707855b46"
+      ],
+      "variation": [
+        "dim"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "aren0532",
+      "members": [
+        "r-349e13f8c8cdc005",
+        "r-300862689d1754a6",
+        "r-a603ddb45a1da605",
+        "r-b35bf08c5b1e5a39",
+        "r-cd3cec5451c2eb9c",
+        "r-5b486f2c2a6a299f"
+      ],
+      "variation": [
+        "url",
+        "dim",
+        "modality",
+        "structure",
+        "samples",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "qubiq2020",
+      "members": [
+        "r-67919da98c8e0cde",
+        "r-ed109dbb871d2ebb"
+      ],
+      "variation": [
+        "structure",
+        "diseases"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "knoap2020",
+      "members": [
+        "r-dd23ac8ba8f561e5",
+        "r-e4851526ccd2fea7"
+      ],
+      "variation": [
+        "dim",
+        "modality",
+        "samples",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "prostate fused-mri-pathology",
+      "members": [
+        "r-8d4db1d2ec8698dc",
+        "r-c2dd53033641e637"
+      ],
+      "variation": [
+        "modality",
+        "structure"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "imageclef 2015",
+      "members": [
+        "r-042358a366fe1ce8",
+        "r-4afcef733acec7ca"
+      ],
+      "variation": [
+        "url",
+        "year"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "gamma",
+      "members": [
+        "r-339b294844a40af0",
+        "r-203f24cfb1bd0142"
+      ],
+      "variation": [
+        "dim",
+        "modality",
+        "samples",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "blood cell images",
+      "members": [
+        "r-ea518a326aef7059",
+        "r-9f413c8737b674fd"
+      ],
+      "variation": [
+        "url",
+        "year",
+        "modality",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "tn-scui2020",
+      "members": [
+        "r-50dbda6aff15cc7d",
+        "r-3d2cc121f072a6c4"
+      ],
+      "variation": [
+        "url",
+        "dim",
+        "modality",
+        "structure",
+        "samples",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "saras-mesad",
+      "members": [
+        "r-8ec9c7ff68f960c8",
+        "r-08b22fef45512b15"
+      ],
+      "variation": [
+        "url",
+        "dim",
+        "structure",
+        "samples",
+        "label",
+        "diseases"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "fetreg",
+      "members": [
+        "r-0a44a51a2d3a2c9c",
+        "r-3a102baf717a2fd9"
+      ],
+      "variation": [
+        "year",
+        "dim",
+        "structure",
+        "samples",
+        "diseases"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "sun-seg",
+      "members": [
+        "r-de0f6b61f88daa6c",
+        "r-e6337a77b6c1d7f0"
+      ],
+      "variation": [
+        "dim",
+        "samples",
+        "task"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "hyperkvasir",
+      "members": [
+        "r-c9c5ceac9442f926",
+        "r-99f7fa16c868f353"
+      ],
+      "variation": [
+        "url",
+        "dim",
+        "structure",
+        "samples",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "p2ilf",
+      "members": [
+        "r-3b995cbc5f9f492f",
+        "r-87c011dab5120934"
+      ],
+      "variation": [
+        "dim",
+        "modality",
+        "structure",
+        "samples",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "endo-fm",
+      "members": [
+        "r-32e745cd136e030f",
+        "r-18f039843f8e5b26"
+      ],
+      "variation": [
+        "year",
+        "dim",
+        "samples",
+        "label",
+        "task"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "segstrong-c",
+      "members": [
+        "r-f32e885f79fab35e",
+        "r-b6d5d530792ee68f"
+      ],
+      "variation": [
+        "year",
+        "dim",
+        "diseases"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "segcol",
+      "members": [
+        "r-4764542acb7dbc64",
+        "r-572ec375676f0fed"
+      ],
+      "variation": [
+        "year",
+        "dim",
+        "modality",
+        "diseases"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "fedsurg",
+      "members": [
+        "r-c77505163c998b4c",
+        "r-33820d1a37de8b62"
+      ],
+      "variation": [
+        "dim",
+        "diseases"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "iciar 2018 (microscopy)",
+      "members": [
+        "r-d916067d97d9f684",
+        "r-06429531c69f0b8c"
+      ],
+      "variation": [
+        "url",
+        "modality",
+        "structure",
+        "task"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "autopet",
+      "members": [
+        "r-a3cacf203dc6d7b9",
+        "r-e47c2942894a9957"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "autopet ii",
+      "members": [
+        "r-b10ff5178a534a31",
+        "r-1a06c5a65bc64b39"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "covid-19-ny-sbu",
+      "members": [
+        "r-cd14f5102f5d741d",
+        "r-394e381474a2c33a"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "isles 2024",
+      "members": [
+        "r-5c8c4347796b47c7",
+        "r-075a2b7776e95601"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "hecktor 2020",
+      "members": [
+        "r-d9657b32fc80c686",
+        "r-3d1419ffd8232988"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "hecktor 2021",
+      "members": [
+        "r-9530a5ba125e7156",
+        "r-d0722d4839c2188a"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "hecktor 2022",
+      "members": [
+        "r-687a98250bf59de3",
+        "r-23f8c143af497173"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "acrin-hnscc-fdg-pet-ct (acrin 6685)",
+      "members": [
+        "r-4c306c8c8a6a402d",
+        "r-2d757c2b25c4806a"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "acrin-flt-breast (acrin 6688)",
+      "members": [
+        "r-8d18216e69775a26",
+        "r-aebdc1e6f0a25578"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "acrin-fmiso-brain (acrin 6684)",
+      "members": [
+        "r-0fcd11c5d786320b",
+        "r-6035e7139b596643"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "acrin-nsclc-fdg-pet (acrin 6668)",
+      "members": [
+        "r-3d1c7df26234a722",
+        "r-7fb470e87d8f7499"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "aren0533",
+      "members": [
+        "r-e52e1c38b1adabd9",
+        "r-6d2dc417cbc2ae15"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "aren0533-tumor-annotations",
+      "members": [
+        "r-6c984447b57c2d0d",
+        "r-e2b8a096b1c48337"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "ahod0831-tumor-annotations",
+      "members": [
+        "r-f9c500ce2f9d3a53",
+        "r-f5ee7e4b893717ae"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "hnscc",
+      "members": [
+        "r-3dc523c7de3981eb",
+        "r-e4d601e30a270289"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "cc-tumor heterogeneity",
+      "members": [
+        "r-1255935a6875ff8c",
+        "r-6427ffeef3bce57c"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "tcga-blca",
+      "members": [
+        "r-b194c424cec92d28",
+        "r-958ca127756c8fab"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "tcga-hnsc",
+      "members": [
+        "r-dca180e1733864c7",
+        "r-8c06ea0160237e9b"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "tcga-kirp",
+      "members": [
+        "r-a3510377c80d8bd8",
+        "r-3c9adf4288697be3"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "tcga-lihc",
+      "members": [
+        "r-221efd96868c0a34",
+        "r-32c933172111f8f1"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "tcga-lusc",
+      "members": [
+        "r-d122e2fc2f5b0dbf",
+        "r-a85ce49c221d3cc3"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "tcga-prad",
+      "members": [
+        "r-971fe3345c44050f",
+        "r-a821b16c4c86afa8"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "tcga-ucec",
+      "members": [
+        "r-a3831c8078bdcc2f",
+        "r-3f3ebd2fc29327fb"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "cptac-lscc",
+      "members": [
+        "r-ae4a89eeb373ae47",
+        "r-f69661d44aa1e489"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "cptac-luad",
+      "members": [
+        "r-f1f14f9dd0d63675",
+        "r-0520faa636cbb6ea"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "cptac-pda",
+      "members": [
+        "r-f7e0ebb3377cd778",
+        "r-1e07f92ff325135c",
+        "r-1ae1ebc12cda026b"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "cptac-sar",
+      "members": [
+        "r-f8083c5ac2414ce8",
+        "r-a3839fd6b60e006c",
+        "r-704135b7ac9e2642"
+      ],
+      "variation": [
+        "dim",
+        "modality",
+        "structure"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "cptac-ucec",
+      "members": [
+        "r-ed0c109614fa9e19",
+        "r-bae9af2a8194a27e",
+        "r-f15203b3ac35329f"
+      ],
+      "variation": [
+        "dim",
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "nsclc-radiogenomics",
+      "members": [
+        "r-95e667f0643b3761",
+        "r-606bfda589fbd316"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "qin-breast",
+      "members": [
+        "r-01c915f2d244c340",
+        "r-32431dc5eaef6fce"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "qin-headneck",
+      "members": [
+        "r-3e159f855289ad80",
+        "r-0742df9e469ce473"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "ahep0731",
+      "members": [
+        "r-6130dcd45188bec1",
+        "r-0bfd0a510c5a10f2",
+        "r-7a2cf7c09b17d2f8"
+      ],
+      "variation": [
+        "modality",
+        "structure",
+        "task"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "anti-pd-1 lung",
+      "members": [
+        "r-b8b37ca19edb31c9",
+        "r-354d63bd7b873243"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "anti-pd-1 immunotherapy melanoma",
+      "members": [
+        "r-cc0433994b86efce",
+        "r-edf3c44f416c270c"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "breast-diagnosis",
+      "members": [
+        "r-2efe81be39f275ac",
+        "r-3cfb744002240b13"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "calgb50303",
+      "members": [
+        "r-a548a18f0f45f2a8",
+        "r-b901d7bc56b1cf0b"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "head-neck cetuximab (rtog 0522)",
+      "members": [
+        "r-3d3be8ed6ecb947c",
+        "r-8bdde0e60372372e"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "head-neck-pet-ct",
+      "members": [
+        "r-0adba3a7e1fc4fe3",
+        "r-da673e9ad7e3d85d"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "head-neck-radiomics-hn1",
+      "members": [
+        "r-1688fb207b566570",
+        "r-bb3dc8ed16b08ec5"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "lung-pet-ct-dx",
+      "members": [
+        "r-6c1d95b7682ca8aa",
+        "r-065c49f63e0ffd8b"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "parkinson",
+      "members": [
+        "r-2bdac9228108093b",
+        "r-4800d2d8db1dbb97"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "qidw",
+      "members": [
+        "r-2c95ca8c45d9b1f2",
+        "r-e1a0c79e239cab8c",
+        "r-9611bb4ee686588a"
+      ],
+      "variation": [
+        "modality",
+        "task"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "rider lung pet-ct",
+      "members": [
+        "r-527207dd22f5dd18",
+        "r-73a3b3eaafca312e"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "soft-tissue-sarcoma",
+      "members": [
+        "r-9e7e02b935d72421",
+        "r-b8925d557da6d1a9"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "seg soft tissue",
+      "members": [
+        "r-90dfb9a3bfe30662",
+        "r-b824cb9041acc03d"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "fastpet-ld",
+      "members": [
+        "r-82bfb95bb32139bf",
+        "r-70eac69a2b93196d"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "ct-vs-pet-ventilation-imaging",
+      "members": [
+        "r-27b95d9757fd7766",
+        "r-7ec2aaccc909fa4e"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "pseudo-phi-dicom-data",
+      "members": [
+        "r-23fb0f88611320e3",
+        "r-568b077ac981df1a"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "naf prostate",
+      "members": [
+        "r-a2fb1584b843e5b9",
+        "r-bf56d5a00219cc29"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "pdmr-833975-119-r",
+      "members": [
+        "r-e361943d4550e667",
+        "r-fdb38d31f434a80b"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "apollo-5-lscc",
+      "members": [
+        "r-46b9566d71216e02",
+        "r-7410d2a4a00f1c34"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "arar0331",
+      "members": [
+        "r-c4cf8686993e9741",
+        "r-d407329c89bd263a"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "calgb50303-tumor-annotations",
+      "members": [
+        "r-9a1f90f7f7929e15",
+        "r-0b4b91f503d243e3"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "curious2018-mr flair",
+      "members": [
+        "r-5d688721cddf3825",
+        "r-7b8fc4232b32dd1b"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "curious2018-us",
+      "members": [
+        "r-e86d3e2ca41ce006",
+        "r-1c0708d351e86c8a"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "curious2018-mr t1w",
+      "members": [
+        "r-55bfb7dbc36ba2d7",
+        "r-35548ceaf83b0db6"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "curious2019-mr-flair",
+      "members": [
+        "r-5ca3df4ec0a62e82",
+        "r-e4c33b365085856f"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "curious2019",
+      "members": [
+        "r-b47078936e73a47b",
+        "r-215fcf923c0f0602"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "curious2019 us",
+      "members": [
+        "r-a33446f2a5bdcf48",
+        "r-1ee0def4eb1d47a1"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "curious2019-mr t1w",
+      "members": [
+        "r-7571cb081046b26c",
+        "r-d8724a34d9210ed9"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "curious2022",
+      "members": [
+        "r-6c26baa8381ab00c",
+        "r-a3050ef01cf0ddb7"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "oasis-3",
+      "members": [
+        "r-00db7d2d668c6e7d",
+        "r-55aa9279342d16bc"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "learn2reg lumir",
+      "members": [
+        "r-e8925d8db98dda23",
+        "r-779458bdda32a45d"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "prostate-mr-us-biopsy",
+      "members": [
+        "r-cd5984161b11c30d",
+        "r-dce38389b6a88ff5"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "$$-regpro2023",
+      "members": [
+        "r-f892a99de7fdc0cd",
+        "r-aed45860d9003975"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "tadpole",
+      "members": [
+        "r-b2e3f1f0b2699937",
+        "r-9d33c03e4783d1eb"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "adni",
+      "members": [
+        "r-838263c515b3336c",
+        "r-097714cde08d39fc"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "adnidod",
+      "members": [
+        "r-c47e0f523f37213e",
+        "r-31df55f4bc11c546"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "aibl",
+      "members": [
+        "r-927a5f56ebf0fb7d",
+        "r-ada5ad9a3ed7beeb"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "petfrog",
+      "members": [
+        "r-611acc7203881020",
+        "r-f9eb7392a5eaff9f"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "mudi2019",
+      "members": [
+        "r-62dca8522006119d",
+        "r-75c266ec852f1d9f"
+      ],
+      "variation": [
+        "samples",
+        "label",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "name",
+      "key": "stacom 2011",
+      "members": [
+        "r-7e77052cd331d94b",
+        "r-5ac6d88fa2f4871f"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://workshop2021.isic-archive.com",
+      "members": [
+        "r-3f4fddb6f6f1ff18",
+        "r-cdfdf508bc5f1b34"
+      ],
+      "variation": [
+        "name",
+        "url",
+        "modality",
+        "samples",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.imageclef.org/2016/medical",
+      "members": [
+        "r-7f07cbbfb3b510e5",
+        "r-5c13abbf631884c7",
+        "r-ee13fa1cbc9fd28d",
+        "r-8199174b7886c34a",
+        "r-1c11c51bb44eb5d8",
+        "r-1bf989677a87e175",
+        "r-45ea7f23819e6870",
+        "r-ce3e446857e69adf"
+      ],
+      "variation": [
+        "name",
+        "year",
+        "samples",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://tianchi.aliyun.com/dataset/dataDetail?dataId=90672",
+      "members": [
+        "r-359c53fd984fef3c",
+        "r-0daf3337885015a9"
+      ],
+      "variation": [
+        "dim",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://tianchi.aliyun.com/dataset/dataDetail?dataId=127971",
+      "members": [
+        "r-01317e664138f8f8",
+        "r-f8aabd6d68d555b6"
+      ],
+      "variation": [
+        "name",
+        "samples",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://medmnist.com/v1",
+      "members": [
+        "r-5b581482ff4244e1",
+        "r-840eaf05fefececd",
+        "r-2dcad31f54d1e268"
+      ],
+      "variation": [
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://people.duke.edu/~sf59/software.html",
+      "members": [
+        "r-4a0733a6c6cbac70",
+        "r-bcc8fc2e71895678",
+        "r-d9b3311a2b2077a2",
+        "r-7cad4ac94030afbd",
+        "r-c9cddc85e5bbecfc",
+        "r-8fb6370a4e52e363",
+        "r-4d390dad71fd9df5",
+        "r-0c1c7c7653810ced"
+      ],
+      "variation": [
+        "name",
+        "year",
+        "samples"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "http://mrl.cs.vsb.cz/eyedataset",
+      "members": [
+        "r-664ebf8d625cc24f",
+        "r-b3a55f87b0a7aa22",
+        "r-1e9b93948edf6add",
+        "r-304d2b4fd4bec6af",
+        "r-d5f3ce7404774afd",
+        "r-3bd75d86e26f9cbd"
+      ],
+      "variation": [
+        "name",
+        "modality",
+        "samples"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=91357265",
+      "members": [
+        "r-d20aaa8a77c846fb",
+        "r-2615d0a3415fedf1",
+        "r-a255d44a07358af5"
+      ],
+      "variation": [
+        "dim",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.nlm.nih.gov/research/visible/visible_human.html",
+      "members": [
+        "r-2c9f7a9b14af0301",
+        "r-cdc7ee8d1cc0340a",
+        "r-85a57a0b4b7f6f5e"
+      ],
+      "variation": [
+        "dim",
+        "modality",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.radimagenet.com",
+      "members": [
+        "r-abe4a01d37dc2021",
+        "r-a01c1f8b7cc339c0",
+        "r-9717cd8e0f96c60f"
+      ],
+      "variation": [
+        "name",
+        "modality",
+        "samples",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93257955",
+      "members": [
+        "r-4bd021462dd58f28",
+        "r-163b5e01970b507f",
+        "r-198c5fda736ec9e0",
+        "r-fbbf9511b177fe6a"
+      ],
+      "variation": [
+        "dim",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=127665431",
+      "members": [
+        "r-af79519cc860fb3b",
+        "r-db9ce831e9a2e83a",
+        "r-3117e097c4b58380"
+      ],
+      "variation": [
+        "modality",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93258432",
+      "members": [
+        "r-167cb56dc94cf9e4",
+        "r-67bae33f394536a3"
+      ],
+      "variation": [
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93258436",
+      "members": [
+        "r-b4a7eed192755573",
+        "r-39745bf928fb82fb"
+      ],
+      "variation": [
+        "task"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=95224082",
+      "members": [
+        "r-e3d4ba085a4bda58",
+        "r-fd0b544813ae6dc4"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=33948248",
+      "members": [
+        "r-fcf818872593857b",
+        "r-b1616aba1ad04993"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=39878702",
+      "members": [
+        "r-057c487810ce7aec",
+        "r-b8076fd8fd4ce949"
+      ],
+      "variation": [
+        "modality",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93258420",
+      "members": [
+        "r-15aa74b94a2a0db9",
+        "r-42fded8d1bcb7458",
+        "r-c334e71e65bb40f7"
+      ],
+      "variation": [
+        "structure",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=119705284",
+      "members": [
+        "r-a8a4010dc5e48328",
+        "r-57157a76a16122eb"
+      ],
+      "variation": [
+        "dim"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://wiki.cancerimagingarchive.net/display/Public/PROSTATE-MRI",
+      "members": [
+        "r-195938c1d3c3e000",
+        "r-8cf70a5707855b46"
+      ],
+      "variation": [
+        "dim"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=109379682",
+      "members": [
+        "r-349e13f8c8cdc005",
+        "r-300862689d1754a6"
+      ],
+      "variation": [
+        "dim"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://qubiq.grand-challenge.org",
+      "members": [
+        "r-67919da98c8e0cde",
+        "r-ed109dbb871d2ebb"
+      ],
+      "variation": [
+        "structure",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://qubiq21.grand-challenge.org/QUBIQ2021",
+      "members": [
+        "r-ce7d1f57ab105fbf",
+        "r-ccce6d0387bfca90",
+        "r-1dc7c831f17623d6"
+      ],
+      "variation": [
+        "name",
+        "dim",
+        "modality",
+        "structure",
+        "samples",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://knoap2020.grand-challenge.org/Home",
+      "members": [
+        "r-dd23ac8ba8f561e5",
+        "r-e4851526ccd2fea7"
+      ],
+      "variation": [
+        "dim",
+        "modality",
+        "samples",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://tianchi.aliyun.com/dataset/dataDetail?dataId=94377",
+      "members": [
+        "r-606c3d02c24d17ed",
+        "r-c712cef6bf196ff4"
+      ],
+      "variation": [
+        "name",
+        "task"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://pengwin.grand-challenge.org",
+      "members": [
+        "r-b65b28d0056daddc",
+        "r-33c8710eb8eae591"
+      ],
+      "variation": [
+        "name",
+        "year",
+        "dim",
+        "modality",
+        "structure",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/cmb-pca",
+      "members": [
+        "r-4e3843dfe6bbdb81",
+        "r-a19f0806c5ae12f7",
+        "r-38e8863f5ed9e587"
+      ],
+      "variation": [
+        "dim",
+        "modality",
+        "samples",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology",
+      "members": [
+        "r-8d4db1d2ec8698dc",
+        "r-c2dd53033641e637"
+      ],
+      "variation": [
+        "modality",
+        "structure"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://isbi.deepdr.org",
+      "members": [
+        "r-1731f3da2a5f58dc",
+        "r-e188f4b50c98c62d",
+        "r-2116beb38e1f750a"
+      ],
+      "variation": [
+        "name",
+        "modality",
+        "structure",
+        "samples",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://gamma.grand-challenge.org",
+      "members": [
+        "r-f0ed1f42177a7d79",
+        "r-339b294844a40af0",
+        "r-4889aa3291896742",
+        "r-03f5f4fa95538833",
+        "r-6741918293108eb3",
+        "r-203f24cfb1bd0142"
+      ],
+      "variation": [
+        "name",
+        "dim",
+        "modality",
+        "samples",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://medicine.uiowa.edu/eye/inspire-datasets",
+      "members": [
+        "r-89246e0cbd3d0ab5",
+        "r-fb7204ac4ec60d6b"
+      ],
+      "variation": [
+        "name",
+        "samples"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www5.cs.fau.de/research/data/fundus-images",
+      "members": [
+        "r-99e448f0c2a8f504",
+        "r-25c66e13f331dfe6"
+      ],
+      "variation": [
+        "name",
+        "samples",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.kaggle.com/c/prostate-cancer-grade-assessment/data?select=train.csv",
+      "members": [
+        "r-88e889b627f88d39",
+        "r-27665052ef55a16d",
+        "r-b49a1e5c6b6905e9"
+      ],
+      "variation": [
+        "name",
+        "samples",
+        "task"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://cs.adelaide.edu.au/~carneiro/isbi14_challenge",
+      "members": [
+        "r-6ad5b8f4e77bf507",
+        "r-47a239861c0b10f4",
+        "r-ad7993f44212ef9a"
+      ],
+      "variation": [
+        "name",
+        "year",
+        "modality",
+        "structure",
+        "samples",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://tiger.grand-challenge.org/Home",
+      "members": [
+        "r-478458e1329d7d4f",
+        "r-3d64f68a9f3b876e",
+        "r-1251eabf50b1a6ae"
+      ],
+      "variation": [
+        "name",
+        "modality",
+        "samples",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://opendatalab.com/BreakHis",
+      "members": [
+        "r-b7911c648c9a1081",
+        "r-3b3d4d57d9e2035e",
+        "r-e6b666cb1cb61dbc"
+      ],
+      "variation": [
+        "name"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://bcnb.grand-challenge.org/Home",
+      "members": [
+        "r-abfe584424c7b92f",
+        "r-0f30c60d5a684c72",
+        "r-bc03abe5cd710518",
+        "r-161baf1d389be259",
+        "r-5cb291ca653f45c7",
+        "r-6d90040ef6f4d303"
+      ],
+      "variation": [
+        "name",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://2023paip.grand-challenge.org",
+      "members": [
+        "r-f6673bc60a63464f",
+        "r-ee0e4f5f82ac27ee"
+      ],
+      "variation": [
+        "name",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/aren0532",
+      "members": [
+        "r-a603ddb45a1da605",
+        "r-b35bf08c5b1e5a39",
+        "r-cd3cec5451c2eb9c",
+        "r-5b486f2c2a6a299f"
+      ],
+      "variation": [
+        "dim",
+        "modality",
+        "structure",
+        "samples",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://github.com/haifangong/TRFE-Net-for-thyroid-nodule-segmentation",
+      "members": [
+        "r-b67042d87c54342a",
+        "r-0ea8712a00dde656"
+      ],
+      "variation": [
+        "name",
+        "year",
+        "structure",
+        "samples",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://polyp.grand-challenge.org",
+      "members": [
+        "r-51e520b784566061",
+        "r-b78022e807972b25"
+      ],
+      "variation": [
+        "name",
+        "structure",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://aidasub-cleceliachy.grand-challenge.org",
+      "members": [
+        "r-b2126b24d93f3931",
+        "r-9daca6413c6c1edc"
+      ],
+      "variation": [
+        "name",
+        "structure",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.synapse.org/\\#!Synapse:syn25313156/wiki/610166",
+      "members": [
+        "r-0a44a51a2d3a2c9c",
+        "r-3a102baf717a2fd9"
+      ],
+      "variation": [
+        "year",
+        "dim",
+        "structure",
+        "samples",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://github.com/GewelsJI/VPS",
+      "members": [
+        "r-de0f6b61f88daa6c",
+        "r-e6337a77b6c1d7f0"
+      ],
+      "variation": [
+        "dim",
+        "samples",
+        "task"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://giana.grand-challenge.org",
+      "members": [
+        "r-aeee670f784b73e2",
+        "r-23779951aa9c8b86"
+      ],
+      "variation": [
+        "name",
+        "year",
+        "dim",
+        "samples",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://isbi-aida.grand-challenge.org",
+      "members": [
+        "r-bec6b82b47fd2e3b",
+        "r-7a59c432290a06ab"
+      ],
+      "variation": [
+        "name",
+        "samples"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://p2ilf.grand-challenge.org",
+      "members": [
+        "r-3b995cbc5f9f492f",
+        "r-87c011dab5120934",
+        "r-c467c9a9ec48af07"
+      ],
+      "variation": [
+        "name",
+        "dim",
+        "modality",
+        "structure",
+        "samples",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://github.com/med-air/Endo-FM",
+      "members": [
+        "r-32e745cd136e030f",
+        "r-18f039843f8e5b26"
+      ],
+      "variation": [
+        "year",
+        "dim",
+        "samples",
+        "label",
+        "task"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://github.com/hding2455/CaRTS",
+      "members": [
+        "r-f32e885f79fab35e",
+        "r-b6d5d530792ee68f"
+      ],
+      "variation": [
+        "year",
+        "dim",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.synapse.org/\\#!Synapse:syn54124209",
+      "members": [
+        "r-4764542acb7dbc64",
+        "r-572ec375676f0fed"
+      ],
+      "variation": [
+        "year",
+        "dim",
+        "modality",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.synapse.org/Synapse:syn53137385/wiki/625370",
+      "members": [
+        "r-c77505163c998b4c",
+        "r-33820d1a37de8b62"
+      ],
+      "variation": [
+        "dim",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "http://celltrackingchallenge.net",
+      "members": [
+        "r-cdf528d450707e0c",
+        "r-112c11fa129efc08",
+        "r-957b15799479f28a",
+        "r-4e8ee74406360143",
+        "r-aa1b7c2aeaf3a4cb"
+      ],
+      "variation": [
+        "name",
+        "year",
+        "dim",
+        "samples",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://github.com/MahmudulAlam/Complete-Blood-Cell-Count-Dataset",
+      "members": [
+        "r-5f464bc1d2bd2192",
+        "r-9aea25b7c7bc6fe3"
+      ],
+      "variation": [
+        "name",
+        "task"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "http://bioimlab.dei.unipd.it/Data\\%20Sets.htm",
+      "members": [
+        "r-494767e017d26e20",
+        "r-ef9acf961f1b047f"
+      ],
+      "variation": [
+        "name",
+        "year",
+        "samples",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://iciar2018-challenge.grand-challenge.org",
+      "members": [
+        "r-06429531c69f0b8c",
+        "r-bb69cd5a2f4d89ef"
+      ],
+      "variation": [
+        "name",
+        "year"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://autopet.grand-challenge.org",
+      "members": [
+        "r-a3cacf203dc6d7b9",
+        "r-e47c2942894a9957"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://autopet-ii.grand-challenge.org",
+      "members": [
+        "r-b10ff5178a534a31",
+        "r-1a06c5a65bc64b39"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://chaos.grand-challenge.org",
+      "members": [
+        "r-d7fee76dbd7c5f42",
+        "r-282f0ace85b9372b"
+      ],
+      "variation": [
+        "name",
+        "modality",
+        "structure",
+        "samples",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "http://medicaldecathlon.com",
+      "members": [
+        "r-b1390c95a282393b",
+        "r-219cbc57314c6bc7",
+        "r-a3f65060c57e1860",
+        "r-e020c88026b4f715",
+        "r-9c830a93834f354b",
+        "r-743de744bac02da8",
+        "r-ab0d8f8dae8c4484",
+        "r-c3f323eedc97d73b",
+        "r-9525468fbed74b25"
+      ],
+      "variation": [
+        "name",
+        "modality",
+        "structure",
+        "samples",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/covid-19-ny-sbu",
+      "members": [
+        "r-cd14f5102f5d741d",
+        "r-394e381474a2c33a"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.isles-challenge.org",
+      "members": [
+        "r-5c8c4347796b47c7",
+        "r-075a2b7776e95601"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://structseg2019.grand-challenge.org",
+      "members": [
+        "r-f15397500abe60db",
+        "r-f22ce5a1d69ef020",
+        "r-f58dec11c3b6eb74",
+        "r-0ba9ea65b0ef877a"
+      ],
+      "variation": [
+        "name",
+        "structure",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://learn2reg.grand-challenge.org",
+      "members": [
+        "r-c7a75507d7298935",
+        "r-b2aba8f511fdbb54",
+        "r-5d0c7c8070ec09ca",
+        "r-fc2996915736a0ad",
+        "r-9e0dc3a1ac34744d",
+        "r-70bdbad50fb56cae",
+        "r-e8925d8db98dda23",
+        "r-779458bdda32a45d",
+        "r-968c226d1fe7d7ab"
+      ],
+      "variation": [
+        "name",
+        "year",
+        "modality",
+        "structure",
+        "samples",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://continuousregistration.grand-challenge.org/home",
+      "members": [
+        "r-451fc2e7f9d23c4c",
+        "r-2fb8fb960de88dd1"
+      ],
+      "variation": [
+        "name",
+        "year",
+        "modality",
+        "structure",
+        "samples",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://continuousregistration.grand-challenge.org/data",
+      "members": [
+        "r-6087dfcc0fd030da",
+        "r-c8ef6efc138c055f",
+        "r-fedd9e3d6ad88bd1",
+        "r-c111ba9e41d24dc9"
+      ],
+      "variation": [
+        "name",
+        "year",
+        "modality",
+        "structure",
+        "samples",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.aicrowd.com/challenges/miccai-2020-hecktor",
+      "members": [
+        "r-d9657b32fc80c686",
+        "r-3d1419ffd8232988"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.aicrowd.com/challenges/miccai-2021-hecktor",
+      "members": [
+        "r-9530a5ba125e7156",
+        "r-d0722d4839c2188a"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.aicrowd.com/challenges/miccai-2022-hecktor",
+      "members": [
+        "r-687a98250bf59de3",
+        "r-23f8c143af497173"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.synapse.org/\\#!Synapse:syn3193805/wiki/217752",
+      "members": [
+        "r-6cc77189496164a5",
+        "r-d80501602e975ade"
+      ],
+      "variation": [
+        "name",
+        "structure",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/acrin-hnscc-fdg-pet-ct",
+      "members": [
+        "r-4c306c8c8a6a402d",
+        "r-2d757c2b25c4806a"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/acrin-flt-breast",
+      "members": [
+        "r-8d18216e69775a26",
+        "r-aebdc1e6f0a25578"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/acrin-fmiso-brain",
+      "members": [
+        "r-0fcd11c5d786320b",
+        "r-6035e7139b596643"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/acrin-nsclc-fdg-pet",
+      "members": [
+        "r-3d1c7df26234a722",
+        "r-7fb470e87d8f7499"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/aren0533",
+      "members": [
+        "r-e52e1c38b1adabd9",
+        "r-6d2dc417cbc2ae15"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=140312904",
+      "members": [
+        "r-6c984447b57c2d0d",
+        "r-e2b8a096b1c48337"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/aren0534",
+      "members": [
+        "r-95f54161830a7920",
+        "r-a1b4de780e456816",
+        "r-507ddf0dc86c739f"
+      ],
+      "variation": [
+        "dim",
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/ahod0831",
+      "members": [
+        "r-93c95405f4c3e6a5",
+        "r-c7ee7033ac8e1999"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://doi.org/10.7937/4QAD-4280",
+      "members": [
+        "r-f9c500ce2f9d3a53",
+        "r-f5ee7e4b893717ae"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/hnscc",
+      "members": [
+        "r-3dc523c7de3981eb",
+        "r-e4d601e30a270289"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/cc-tumor-heterogeneity",
+      "members": [
+        "r-1255935a6875ff8c",
+        "r-6427ffeef3bce57c"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/tcga-blca",
+      "members": [
+        "r-b194c424cec92d28",
+        "r-958ca127756c8fab"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/tcga-hnsc",
+      "members": [
+        "r-dca180e1733864c7",
+        "r-8c06ea0160237e9b"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/tcga-kirp",
+      "members": [
+        "r-a3510377c80d8bd8",
+        "r-3c9adf4288697be3"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/tcga-lihc",
+      "members": [
+        "r-221efd96868c0a34",
+        "r-32c933172111f8f1"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/tcga-lusc",
+      "members": [
+        "r-d122e2fc2f5b0dbf",
+        "r-a85ce49c221d3cc3"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/tcga-prad",
+      "members": [
+        "r-971fe3345c44050f",
+        "r-a821b16c4c86afa8"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/tcga-ucec",
+      "members": [
+        "r-a3831c8078bdcc2f",
+        "r-3f3ebd2fc29327fb"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/cptac-lscc",
+      "members": [
+        "r-ae4a89eeb373ae47",
+        "r-f69661d44aa1e489"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/cptac-luad",
+      "members": [
+        "r-f1f14f9dd0d63675",
+        "r-0520faa636cbb6ea"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/cptac-pda",
+      "members": [
+        "r-f7e0ebb3377cd778",
+        "r-1e07f92ff325135c",
+        "r-1ae1ebc12cda026b"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/cptac-sar",
+      "members": [
+        "r-f8083c5ac2414ce8",
+        "r-a3839fd6b60e006c",
+        "r-704135b7ac9e2642"
+      ],
+      "variation": [
+        "dim",
+        "modality",
+        "structure"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/cptac-ucec",
+      "members": [
+        "r-ed0c109614fa9e19",
+        "r-bae9af2a8194a27e",
+        "r-f15203b3ac35329f"
+      ],
+      "variation": [
+        "dim",
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/nsclc-radiogenomics",
+      "members": [
+        "r-95e667f0643b3761",
+        "r-606bfda589fbd316"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://doi.org/10.7937/DJG7-GZ87",
+      "members": [
+        "r-5b5dadb3f0165dd4",
+        "r-905f9c59450109bf",
+        "r-fbb7d88e92c2f7c5"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/cmb-gec",
+      "members": [
+        "r-79901dc929ab8554",
+        "r-52092998783fa4c8"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/cmb-lca",
+      "members": [
+        "r-f396338e698ca0f4",
+        "r-0d8a2af2113048b6"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://doi.org/10.7937/GWSP-WH72",
+      "members": [
+        "r-3864d07a1bcfb66d",
+        "r-2dcffee0e51e10a0",
+        "r-8c9ebddcff5f9693"
+      ],
+      "variation": [
+        "dim",
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/cmb-mml",
+      "members": [
+        "r-8c0fc47a4848b9d3",
+        "r-76f525c170609a04"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/qin-breast",
+      "members": [
+        "r-01c915f2d244c340",
+        "r-32431dc5eaef6fce"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/qin-headneck",
+      "members": [
+        "r-3e159f855289ad80",
+        "r-0742df9e469ce473"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "http://spineweb.digitalimaginggroup.ca/dataset.php",
+      "members": [
+        "r-1983b26f00e62b94",
+        "r-1e67a66b58401688"
+      ],
+      "variation": [
+        "name",
+        "year",
+        "dim",
+        "modality",
+        "samples",
+        "label",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/ahep0731",
+      "members": [
+        "r-6130dcd45188bec1",
+        "r-0bfd0a510c5a10f2",
+        "r-7a2cf7c09b17d2f8"
+      ],
+      "variation": [
+        "modality",
+        "structure",
+        "task"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/anti-pd-1_lung",
+      "members": [
+        "r-b8b37ca19edb31c9",
+        "r-354d63bd7b873243"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/anti-pd-1_melanoma",
+      "members": [
+        "r-cc0433994b86efce",
+        "r-edf3c44f416c270c"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/breast-diagnosis",
+      "members": [
+        "r-2efe81be39f275ac",
+        "r-3cfb744002240b13"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/calgb50303",
+      "members": [
+        "r-a548a18f0f45f2a8",
+        "r-b901d7bc56b1cf0b"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/head-neck-cetuximab",
+      "members": [
+        "r-3d3be8ed6ecb947c",
+        "r-8bdde0e60372372e"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://wiki.cancerimagingarchive.net/display/Public/Head-Neck-PET-CT",
+      "members": [
+        "r-0adba3a7e1fc4fe3",
+        "r-da673e9ad7e3d85d"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/head-neck-radiomics-hn1",
+      "members": [
+        "r-1688fb207b566570",
+        "r-bb3dc8ed16b08ec5"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/lung-pet-ct-dx",
+      "members": [
+        "r-6c1d95b7682ca8aa",
+        "r-065c49f63e0ffd8b"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/nlst",
+      "members": [
+        "r-50a88ba855f11a9a",
+        "r-a9e61c2f00389070"
+      ],
+      "variation": [
+        "name",
+        "dim",
+        "samples"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.ppmi-info.org/access-data-specimens/download-data",
+      "members": [
+        "r-2bdac9228108093b",
+        "r-4800d2d8db1dbb97"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://qidw.rsna.org",
+      "members": [
+        "r-2c95ca8c45d9b1f2",
+        "r-e1a0c79e239cab8c",
+        "r-9611bb4ee686588a"
+      ],
+      "variation": [
+        "modality",
+        "task"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/rider-lung-pet-ct",
+      "members": [
+        "r-527207dd22f5dd18",
+        "r-73a3b3eaafca312e"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/soft-tissue-sarcoma",
+      "members": [
+        "r-9e7e02b935d72421",
+        "r-b8925d557da6d1a9"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://tianchi.aliyun.com/dataset/dataDetail?dataId=89694",
+      "members": [
+        "r-90dfb9a3bfe30662",
+        "r-b824cb9041acc03d"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://fastpet-ld.grand-challenge.org",
+      "members": [
+        "r-82bfb95bb32139bf",
+        "r-70eac69a2b93196d"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/ct-vs-pet-ventilation-imaging",
+      "members": [
+        "r-27b95d9757fd7766",
+        "r-7ec2aaccc909fa4e"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "http://medicalood.dkfz.de/web",
+      "members": [
+        "r-045475719e0bd5d6",
+        "r-bb30825ca4329935"
+      ],
+      "variation": [
+        "name",
+        "modality",
+        "structure",
+        "samples",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/pseudo-phi-dicom-data",
+      "members": [
+        "r-23fb0f88611320e3",
+        "r-568b077ac981df1a"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/naf-prostate",
+      "members": [
+        "r-a2fb1584b843e5b9",
+        "r-bf56d5a00219cc29"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://doi.org/10.7937/TCIA.0ECK-C338",
+      "members": [
+        "r-e361943d4550e667",
+        "r-fdb38d31f434a80b"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://doi.org/10.7937/TCIA.QQ0G-EB24",
+      "members": [
+        "r-46b9566d71216e02",
+        "r-7410d2a4a00f1c34"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/collection/arar0331",
+      "members": [
+        "r-c4cf8686993e9741",
+        "r-d407329c89bd263a"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cancerimagingarchive.net/analysis-result/calgb50303-tumor-annotations",
+      "members": [
+        "r-9a1f90f7f7929e15",
+        "r-0b4b91f503d243e3"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://curious2018.grand-challenge.org",
+      "members": [
+        "r-5d688721cddf3825",
+        "r-e86d3e2ca41ce006",
+        "r-7b8fc4232b32dd1b",
+        "r-1c0708d351e86c8a"
+      ],
+      "variation": [
+        "name",
+        "modality",
+        "samples"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://curious2018.grand-challenge.org/Home",
+      "members": [
+        "r-55bfb7dbc36ba2d7",
+        "r-35548ceaf83b0db6"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://curious2019.grand-challenge.org/Data",
+      "members": [
+        "r-5ca3df4ec0a62e82",
+        "r-e4c33b365085856f"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://curious2019.grand-challenge.org/Home",
+      "members": [
+        "r-b47078936e73a47b",
+        "r-a33446f2a5bdcf48",
+        "r-215fcf923c0f0602",
+        "r-1ee0def4eb1d47a1"
+      ],
+      "variation": [
+        "name",
+        "modality",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://curious2019.grand-challenge.org",
+      "members": [
+        "r-7571cb081046b26c",
+        "r-d8724a34d9210ed9"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://curious2022.grand-challenge.org",
+      "members": [
+        "r-6c26baa8381ab00c",
+        "r-a3050ef01cf0ddb7"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.oasis-brains.org",
+      "members": [
+        "r-bb080ec13730ca35",
+        "r-00db7d2d668c6e7d",
+        "r-55aa9279342d16bc"
+      ],
+      "variation": [
+        "name",
+        "url",
+        "year",
+        "modality",
+        "samples",
+        "task"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://doi.org/10.7937/TCIA.2020.A61IOC1A",
+      "members": [
+        "r-cd5984161b11c30d",
+        "r-dce38389b6a88ff5"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://muregpro.github.io",
+      "members": [
+        "r-f892a99de7fdc0cd",
+        "r-aed45860d9003975"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://tadpole.grand-challenge.org/Home",
+      "members": [
+        "r-b2e3f1f0b2699937",
+        "r-9d33c03e4783d1eb"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://adni.loni.usc.edu",
+      "members": [
+        "r-838263c515b3336c",
+        "r-097714cde08d39fc"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://ida.loni.usc.edu/login.jsp?project=ADNIDOD",
+      "members": [
+        "r-c47e0f523f37213e",
+        "r-31df55f4bc11c546"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.aibl.csiro.au/adni/index.html",
+      "members": [
+        "r-927a5f56ebf0fb7d",
+        "r-ada5ad9a3ed7beeb"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://openneuro.org/datasets/ds002385/versions/1.1.0",
+      "members": [
+        "r-611acc7203881020",
+        "r-f9eb7392a5eaff9f"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "http://cmic.cs.ucl.ac.uk/cdmri19/challenge.html",
+      "members": [
+        "r-62dca8522006119d",
+        "r-75c266ec852f1d9f"
+      ],
+      "variation": [
+        "samples",
+        "label",
+        "task",
+        "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://www.cardiacatlas.org/motion-tracking-2011-challenge",
+      "members": [
+        "r-7e77052cd331d94b",
+        "r-5ac6d88fa2f4871f"
+      ],
+      "variation": [
+        "modality"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://cholectriplet2021.grand-challenge.org",
+      "members": [
+        "r-cec623fed2d14156",
+        "r-144e662f40a21850"
+      ],
+      "variation": [
+        "name",
+        "url",
+        "year",
+        "samples",
+        "label"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://cataracts2020.grand-challenge.org",
+      "members": [
+        "r-e401909192df8ead",
+        "r-59559bfb7367ff79"
+      ],
+      "variation": [
+        "name",
+        "structure",
+        "task",
+        "diseases"
+      ]
+    }
+  ]
+}

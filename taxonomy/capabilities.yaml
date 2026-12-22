@@ -1,0 +1,23 @@
+{
+  "C1": "Classification and recognition",
+  "C2": "Detection and localisation",
+  "C3": "Segmentation",
+  "C4": "Registration and reconstruction",
+  "C5": "Tracking and motion estimation",
+  "C6": "Multimodal integration",
+  "C7": "Representation learning",
+  "C8": "Vision-language alignment",
+  "C9": "Report and caption generation",
+  "C10": "Visual question answering",
+  "C11": "Instruction following",
+  "C12": "Spatial reasoning",
+  "C13": "Temporal reasoning",
+  "C14": "Clinical and diagnostic reasoning",
+  "C15": "Evidence-grounded reasoning",
+  "C16": "Image and video generation",
+  "C17": "Disease progression modelling",
+  "C18": "Future prediction",
+  "C19": "Action-conditioned world modelling",
+  "C20": "Clinical decision-making and planning",
+  "C21": "Other or unknown objectives"
+}

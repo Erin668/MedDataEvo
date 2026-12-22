@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "task_id": {
+      "type": "string"
+    },
+    "release_id": {
+      "type": "string"
+    },
+    "subset_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "objective": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "reported",
+        "original",
+        "subsequent",
+        "potential"
+      ]
+    },
+    "source": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "task_id",
+    "release_id",
+    "subset_id",
+    "objective",
+    "status",
+    "source"
+  ]
+}

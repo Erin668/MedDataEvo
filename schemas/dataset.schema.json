@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "dataset_id": {
+      "type": "string"
+    },
+    "dataset_family_id": {
+      "type": "string"
+    },
+    "dataset_name": {
+      "type": "string"
+    },
+    "releases": {
+      "type": "array"
+    }
+  },
+  "required": [
+    "dataset_id",
+    "dataset_family_id",
+    "dataset_name",
+    "releases"
+  ]
+}

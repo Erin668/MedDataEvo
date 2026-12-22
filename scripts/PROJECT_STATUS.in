@@ -1,0 +1,9 @@
+# Project status
+
+The pinned import, reconciliation, schema checks, multi-label mapping, evidence graph, cards, browsing pages, exports and descriptive analyses are implemented.
+
+{metrics}
+
+## Resume
+
+Install requirements and run `python scripts/pipeline.py` then `python -m unittest discover -s tests`. Review [flagged rows](data/review/queue.json) against original documentation, update [claims](data/verified/claims.json), and rebuild. Prioritize identity conflicts and ambiguous units. Confirm the pathology challenge crosswalk. Investigate ISIC task-specific overlap, Decathlon source cohorts, cataract workflow variants and external VQA source collections. MIMIC and MIMIC-CXR have no explicit named inventory rows. Additional sources require a separately pinned expansion. Full release curation and independent cohort counts remain open.

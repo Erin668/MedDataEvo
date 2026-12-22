@@ -1,0 +1,630 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "dataset_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dataset_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "aliases": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "dataset_family_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "release_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "release_year": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "data_collection_period": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "institution": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "country": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "homepage_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "paper_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "doi": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "download_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "medical_specialty": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "anatomical_region": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "organ": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "disease": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "clinical_procedure": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "imaging_modality": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "acquisition_method": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "input_structure": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "output_structure": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "sample_representation": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "dimensionality": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "data_format": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "paired_modalities": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "temporal_information": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "longitudinal_information": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "number_of_patients": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "number_of_studies": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "number_of_images": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "number_of_volumes": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "number_of_videos": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "number_of_frames": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "number_of_qa_pairs": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "duration_hours": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "image_resolution": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "video_fps": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "annotation_type": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "annotation_granularity": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "annotation_source": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "annotation_method": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "expert_verified": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "number_of_annotators": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "inter_annotator_agreement": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reasoning_available": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "evidence_available": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "original_tasks": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "subsequent_tasks": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "potential_applications": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "target_capabilities": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "learning_paradigms": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "representative_models": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "parent_datasets": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "derived_datasets": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "newly_added_information": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "dataset_evolution_type": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "original_data_source": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "historical_significance": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "first_documented_model_usage": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "official_split": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "patient_level_split": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "multi_center": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "external_test_set": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "overlap_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "access_type": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "licence": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "licence_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "last_verified": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "verification_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "upstream_record_id": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "upstream_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "original_metadata": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "evidence_sources": {
+      "type": [
+        "array",
+        "null"
+      ]
+    },
+    "field_level_provenance": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "status",
+          "source",
+          "confidence"
+        ],
+        "properties": {
+          "status": {
+            "enum": [
+              "unknown",
+              "not_applicable",
+              "explicitly_absent",
+              "verified_present",
+              "inferred",
+              "conflicting",
+              "reported"
+            ]
+          }
+        }
+      }
+    },
+    "extraction_method": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "confidence": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "review_notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "representation": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "supervision": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "reported_scale": {
+      "type": "string"
+    },
+    "reported_task": {
+      "type": "string"
+    },
+    "reported_anatomy": {
+      "type": "string"
+    },
+    "reported_condition": {
+      "type": "string"
+    },
+    "reported_label": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "reported_modality": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "dataset_id",
+    "dataset_name",
+    "aliases",
+    "dataset_family_id",
+    "release_id",
+    "version",
+    "release_year",
+    "data_collection_period",
+    "institution",
+    "country",
+    "homepage_url",
+    "paper_url",
+    "doi",
+    "download_url",
+    "medical_specialty",
+    "anatomical_region",
+    "organ",
+    "disease",
+    "clinical_procedure",
+    "imaging_modality",
+    "acquisition_method",
+    "input_structure",
+    "output_structure",
+    "sample_representation",
+    "dimensionality",
+    "data_format",
+    "paired_modalities",
+    "temporal_information",
+    "longitudinal_information",
+    "number_of_patients",
+    "number_of_studies",
+    "number_of_images",
+    "number_of_volumes",
+    "number_of_videos",
+    "number_of_frames",
+    "number_of_qa_pairs",
+    "duration_hours",
+    "image_resolution",
+    "video_fps",
+    "annotation_type",
+    "annotation_granularity",
+    "annotation_source",
+    "annotation_method",
+    "expert_verified",
+    "number_of_annotators",
+    "inter_annotator_agreement",
+    "reasoning_available",
+    "evidence_available",
+    "original_tasks",
+    "subsequent_tasks",
+    "potential_applications",
+    "target_capabilities",
+    "learning_paradigms",
+    "representative_models",
+    "parent_datasets",
+    "derived_datasets",
+    "newly_added_information",
+    "dataset_evolution_type",
+    "original_data_source",
+    "historical_significance",
+    "first_documented_model_usage",
+    "official_split",
+    "patient_level_split",
+    "multi_center",
+    "external_test_set",
+    "overlap_status",
+    "access_type",
+    "licence",
+    "licence_url",
+    "last_verified",
+    "verification_status",
+    "upstream_record_id",
+    "upstream_url",
+    "original_metadata",
+    "evidence_sources",
+    "field_level_provenance",
+    "extraction_method",
+    "confidence",
+    "review_notes",
+    "representation",
+    "supervision",
+    "reported_scale",
+    "reported_task",
+    "reported_anatomy",
+    "reported_condition",
+    "reported_label",
+    "reported_modality"
+  ]
+}

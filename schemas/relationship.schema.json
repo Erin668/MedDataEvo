@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "relationship_id": {
+      "type": "string"
+    },
+    "source_dataset_id": {
+      "type": "string"
+    },
+    "target_dataset_id": {
+      "type": "string"
+    },
+    "relationship_type": {
+      "enum": [
+        "derived_from",
+        "subset_of",
+        "extended_from",
+        "reannotated_from",
+        "extracted_from",
+        "overlaps_with",
+        "paired_with",
+        "merged_from",
+        "reformatted_from",
+        "version_of"
+      ]
+    },
+    "evidence_url": {
+      "type": "string",
+      "pattern": "^https?://"
+    },
+    "evidence_description": {
+      "type": "string"
+    },
+    "verification_status": {
+      "enum": [
+        "verified",
+        "suspected"
+      ]
+    },
+    "newly_added_information": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "relationship_id",
+    "source_dataset_id",
+    "target_dataset_id",
+    "relationship_type",
+    "evidence_url",
+    "evidence_description",
+    "verification_status",
+    "newly_added_information"
+  ]
+}

@@ -1,0 +1,13 @@
+medical_specialty,target_capabilities,release_count
+Dermatology,C1,10
+Dermatology,C3,4
+Ophthalmology,C1,37
+Ophthalmology,C2,2
+Ophthalmology,C3,21
+Pathology,C1,45
+Pathology,C10,2
+Pathology,C2,7
+Pathology,C3,38
+Surgery,C1,1
+Surgery,C2,1
+Surgery,C3,1

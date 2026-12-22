@@ -1,0 +1,15 @@
+{
+  "A1": "Structured clinical data",
+  "A2": "Two-dimensional medical images",
+  "A3": "Three-dimensional medical volumes",
+  "A4": "Medical videos",
+  "A5": "Physiological signals",
+  "A6": "Multi-sequence medical imaging",
+  "A7": "Multimodal medical imaging",
+  "A8": "Image-text data",
+  "A9": "Video-text data",
+  "A10": "Medical images with structured clinical information",
+  "A11": "Longitudinal clinical observations",
+  "A12": "Interactive and action-conditioned environments",
+  "A13": "Other or unknown representations"
+}

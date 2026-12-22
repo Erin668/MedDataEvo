@@ -1,0 +1,6 @@
+release_year,sample_representation,release_count
+2017,Multi-sequence volume + Voxel mask and radiomic features,2
+2018,Image + Segmentation mask,1
+2018,Multi-sequence volume + Voxel mask,1
+2020,Image + Segmentation mask,1
+2023,Video + Surgical action triplets,1

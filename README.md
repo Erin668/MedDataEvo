@@ -1,0 +1,47 @@
+# MedDataEvo
+### The Evolution of Medical AI Through the Lens of Datasets
+
+How has the evolution of medical datasets reflected and shaped the development of medical artificial intelligence?
+
+This research inventory follows changes in what a model observes, what supervision accompanies each sample and which capabilities researchers evaluate. It supports survey screening and evidence review. It contains metadata only.
+
+**1,124 candidate releases** · **994 provisional families** · **8 partially checked records** · [Migration audit](docs/migration.md)
+
+## Explore the inventory
+
+[Year](browse/by-year/README.md) · [Representation](browse/by-representation/README.md) · [Supervision](browse/by-supervision/README.md) · [Capability](browse/by-capability/README.md) · [Modality](browse/by-modality/README.md) · [Specialty](browse/by-specialty/README.md) · [Task](browse/by-task/README.md) · [Organ](browse/by-organ/README.md) · [Anatomy](browse/by-anatomy/README.md) · [Condition](browse/by-condition/README.md) · [Procedure](browse/by-procedure/README.md) · [Annotation](browse/by-annotation/README.md) · [Access](browse/by-access/README.md) · [Licence](browse/by-licence/README.md)
+
+## Historical coverage
+
+![Inventory chronology](assets/figures/timeline.svg)
+
+[Timeline](timeline/README.md) · [Input dimensions](assets/figures/inputs.svg) · [Task indicators](assets/figures/objectives.svg) · [Analysis tables and missingness](analysis/README.md)
+
+Which signals became available together? When did annotations enable new evaluations on existing observations? Dates reflect inventory coverage. A decline at the end of the series may reflect incomplete indexing.
+
+## Three independent axes
+
+| Axis | Research question | Vocabulary |
+|---|---|---|
+| A | What can a model observe? | [13 representations](taxonomy/representations.yaml) |
+| B | What information guides learning? | [18 forms of supervision](taxonomy/supervision.yaml) |
+| C | Which capabilities are evaluated? | [21 objectives](taxonomy/capabilities.yaml) |
+
+[Historical framework](docs/historical_framework.md) · [Field coverage](docs/data_dictionary.md)
+
+## Sample structure and reuse
+
+- **From video to annotated frames.** [CholecSeg8k](dataset-cards/r-63b8064da6b410a6.md) [↗](https://huggingface.co/datasets/minwoosun/CholecSeg8k) extracts images from [Cholec80](dataset-cards/r-7852b0f4972c46f4.md) [↗](https://github.com/CAMMA-public/TF-Cholec80). A frame and its segmentation mask support spatial evaluation. The frame count cannot measure additional patients.
+- **From an image to multiple questions.** The provisional [PathologyVQA](dataset-cards/r-7f47348d590ed2d1.md) [↗](https://pathvqachallenge.grand-challenge.org) crosswalk illustrates how one image can support several question–answer pairs. Image and question counts describe different units.
+
+[Evidence-backed lineage](lineage/README.md) · [Review queue](data/review/queue.json)
+
+## Reproduce and contribute
+
+Use Python 3.9–3.12. Run `make setup` then `make all`. On Windows, run `python -m pip install -r requirements.txt`, `python scripts/pipeline.py` and `python -m unittest discover -s tests`. Only `make fetch` retrieves pinned sources. [Exports](data/exports/) include CSV and JSON Lines.
+
+Read the [methods](docs/methodology.md), [inclusion criteria](docs/inclusion_criteria.md), [limitations](docs/limitations.md) and [contribution guide](CONTRIBUTING.md). All automated labels require review.
+
+## Attribution and citation
+
+The initial inventory comes from [Project Imaging-X](https://github.com/uni-medical/Project-Imaging-X). Cite [the survey](https://arxiv.org/abs/2603.27460), [MedDataEvo](CITATION.cff) and the relevant original dataset publications. See [attribution and licensing](ATTRIBUTION.md).
