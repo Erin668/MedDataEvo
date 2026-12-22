@@ -82,3 +82,14 @@ Current TCIA collection, version 12. This is a collection-level crosswalk. The i
 | licence | CC BY 4.0 for public components; controlled head imaging excluded | [1](https://www.cancerimagingarchive.net/collection/cmb-mel/) |
 
 - [Source](https://www.cancerimagingarchive.net/collection/cmb-mel/) TCIA lists melanoma radiology and histology. Imaging is not confined to skin. The data citation and update dates have different meanings. {"data_citation_year": 2022, "version_checked": 12, "collection_subjects": 66, "slide_images": 143, "public_radiology_instances": 75459, "controlled_radiology_instances": 127708, "updated": "2026-07-02"}
+
+## Pathology screening
+
+Pathology · partial · [1](https://www.cancerimagingarchive.net/collection/cmb-mel/)
+
+Previous field evidence retained.
+
+[First pathology download row](https://www.cancerimagingarchive.net/collection/cmb-mel/) — subjects 61, images 143, licence CC BY 4.0, access Public
+
+
+[Methods and open questions](../docs/pathology_verification_report.md)

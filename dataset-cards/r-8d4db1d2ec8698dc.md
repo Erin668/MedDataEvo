@@ -56,3 +56,14 @@ No verified edge recorded.
 
 - [src-802f34f31119005b](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L2306)
 - [src-ffc33db7753f98ea](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L360)
+
+## Pathology screening
+
+Mixed · component_only · [1](https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/)
+
+Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.
+
+[First pathology download row](https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/) — subjects 16, images 114, licence CC BY 3.0, access Public
+
+
+[Methods and open questions](../docs/pathology_verification_report.md)

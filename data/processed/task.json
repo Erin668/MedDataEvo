@@ -12854,12 +12854,120 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-f8e9f1eda0f4942f",
+    "release_id": "r-88e889b627f88d39",
+    "subset_id": null,
+    "objective": "Gleason grading",
+    "status": "original",
+    "source": "https://www.wouterbulten.nl/thesis/panda-challenge/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c85d26954ae305ca",
+    "release_id": "r-519ca2409418f42c",
+    "subset_id": null,
+    "objective": "Gleason grading",
+    "status": "original",
+    "source": "https://gleason2019.grand-challenge.org/Home/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-9f41796c3f53e207",
     "release_id": "r-7f47348d590ed2d1",
     "subset_id": null,
     "objective": "Visual question answering",
     "status": "original",
-    "source": "https://arxiv.org/abs/2003.10286",
+    "source": "https://pathvqachallenge.grand-challenge.org",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3f599a846c538226",
+    "release_id": "r-2b64ad84ab4f4303",
+    "subset_id": null,
+    "objective": "Metastasis detection",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/sln-breast/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-bc99121f83279612",
+    "release_id": "r-2c31ec27036ed0f1",
+    "subset_id": null,
+    "objective": "Nucleus segmentation",
+    "status": "original",
+    "source": "https://monuseg.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b3ed2a285b149945",
+    "release_id": "r-e6bb82ae8e7dcb16",
+    "subset_id": null,
+    "objective": "Nucleus classification",
+    "status": "original",
+    "source": "https://monusac-2020.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2ff4f620ddd66aeb",
+    "release_id": "r-e6bb82ae8e7dcb16",
+    "subset_id": null,
+    "objective": "Nucleus segmentation",
+    "status": "original",
+    "source": "https://monusac-2020.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f3c58c565bc391f3",
+    "release_id": "r-f0f241275a6ee0ec",
+    "subset_id": null,
+    "objective": "Colorectal tissue screening",
+    "status": "original",
+    "source": "https://digestpath2019.grand-challenge.org/Home/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ed822b87c949a720",
+    "release_id": "r-f0f241275a6ee0ec",
+    "subset_id": null,
+    "objective": "Signet ring cell detection",
+    "status": "original",
+    "source": "https://digestpath2019.grand-challenge.org/Home/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-6bf26a2900f37e4e",
+    "release_id": "r-46065efbb1802264",
+    "subset_id": null,
+    "objective": "Lesion localization",
+    "status": "original",
+    "source": "https://camelyon17.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-70b2a6350ec5bfe9",
+    "release_id": "r-46065efbb1802264",
+    "subset_id": null,
+    "objective": "Metastasis staging",
+    "status": "original",
+    "source": "https://camelyon17.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-4a581ed74c568dc2",
+    "release_id": "r-d5e01803e55bb5f8",
+    "subset_id": null,
+    "objective": "Histology registration",
+    "status": "original",
+    "source": "https://anhir.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-cd432278d93f648e",
+    "release_id": "r-6ad5b8f4e77bf507",
+    "subset_id": null,
+    "objective": "Overlapping cell segmentation",
+    "status": "original",
+    "source": "https://cs.adelaide.edu.au/~carneiro/isbi14_challenge/dataset.html",
     "subset_ids": []
   },
   {
@@ -12869,6 +12977,60 @@
     "objective": "Mitotic figure detection",
     "status": "original",
     "source": "https://midog.deepmicroscopy.org/2022/the-dataset",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-080375b720e25b7d",
+    "release_id": "r-f3b9b0677507be9e",
+    "subset_id": null,
+    "objective": "Stain registration",
+    "status": "original",
+    "source": "https://acrobat.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-a7cc5e313b9000a0",
+    "release_id": "r-46d486551aa2fe91",
+    "subset_id": null,
+    "objective": "Cancer risk classification",
+    "status": "original",
+    "source": "https://rc.signalprocessingsociety.org/conferences/isbi-2022/spsisbi22vid0010",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-0cfb226632c5e351",
+    "release_id": "r-46d486551aa2fe91",
+    "subset_id": null,
+    "objective": "Lesion subtyping",
+    "status": "original",
+    "source": "https://rc.signalprocessingsociety.org/conferences/isbi-2022/spsisbi22vid0010",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c25ed25cba2e1e7d",
+    "release_id": "r-bd0c4f252e0f15b8",
+    "subset_id": null,
+    "objective": "Cell counting",
+    "status": "original",
+    "source": "https://conic-challenge.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-91b2d5ccea8cbaa9",
+    "release_id": "r-bd0c4f252e0f15b8",
+    "subset_id": null,
+    "objective": "Nucleus classification",
+    "status": "original",
+    "source": "https://conic-challenge.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-23d9afea2ff19c60",
+    "release_id": "r-bd0c4f252e0f15b8",
+    "subset_id": null,
+    "objective": "Nucleus segmentation",
+    "status": "original",
+    "source": "https://conic-challenge.grand-challenge.org/",
     "subset_ids": []
   },
   {
@@ -12887,6 +13049,69 @@
     "objective": "Nucleus instance segmentation",
     "status": "original",
     "source": "https://warwick.ac.uk/fac/sci/dcs/research/tia/data/pannuke",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1bb7d939aa0a07b4",
+    "release_id": "r-d70a9df6fdec1cd1",
+    "subset_id": null,
+    "objective": "Perineural invasion detection",
+    "status": "original",
+    "source": "https://paip2021.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-8859dd236152f339",
+    "release_id": "r-11bf79460ed4145c",
+    "subset_id": null,
+    "objective": "Glomerulus segmentation",
+    "status": "original",
+    "source": "https://www.nature.com/articles/s42003-023-04848-5",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-57d0df305dda9941",
+    "release_id": "r-683b0095675520a4",
+    "subset_id": null,
+    "objective": "Histologic subtyping",
+    "status": "original",
+    "source": "https://acdc-lunghp.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-84023c43fce11014",
+    "release_id": "r-683b0095675520a4",
+    "subset_id": null,
+    "objective": "Tumor segmentation",
+    "status": "original",
+    "source": "https://acdc-lunghp.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-a6c0991669529e9d",
+    "release_id": "r-3ba0d3145f16d9f7",
+    "subset_id": null,
+    "objective": "Plasma cell segmentation",
+    "status": "original",
+    "source": "https://segpc-2021.grand-challenge.org/SegPC-2021/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-67030377e984a76c",
+    "release_id": "r-6cf01016e29b4865",
+    "subset_id": null,
+    "objective": "Mitotic figure detection",
+    "status": "original",
+    "source": "https://midog.deepmicroscopy.org/2021",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-87b6dc57b8184a42",
+    "release_id": "r-6cf01016e29b4865",
+    "subset_id": null,
+    "objective": "Cross-tumor mitotic figure detection",
+    "status": "subsequent",
+    "source": "https://midog.deepmicroscopy.org/2022/the-dataset",
     "subset_ids": []
   },
   {
@@ -12917,6 +13142,168 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-ddb314557053c206",
+    "release_id": "r-4a5cf284b1337f84",
+    "subset_id": null,
+    "objective": "Cell segmentation",
+    "status": "original",
+    "source": "https://neurips22-cellseg.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c2ec23a49d601277",
+    "release_id": "r-478458e1329d7d4f",
+    "subset_id": null,
+    "objective": "Tumor bulk segmentation",
+    "status": "original",
+    "source": "https://tiger.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b156bcf0f0fa8d88",
+    "release_id": "r-dfa5eb9d5d2dac92",
+    "subset_id": null,
+    "objective": "Immunohistochemical stain generation",
+    "status": "original",
+    "source": "https://bci.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f7928d90332b25f2",
+    "release_id": "r-5c9891db22bc42b5",
+    "subset_id": null,
+    "objective": "Weakly supervised tissue segmentation",
+    "status": "original",
+    "source": "https://wsss4luad.grand-challenge.org",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-13484a1b9f4e8ba9",
+    "release_id": "r-427448f3a93fa293",
+    "subset_id": null,
+    "objective": "Tissue segmentation",
+    "status": "original",
+    "source": "https://bcsegmentation.grand-challenge.org",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-a34532cc77ba4b33",
+    "release_id": "r-427448f3a93fa293",
+    "subset_id": null,
+    "objective": "Breast tissue segmentation for TIL assessment",
+    "status": "subsequent",
+    "source": "https://tiger.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3b436aa377e3be2f",
+    "release_id": "r-86e10afb29d0e89e",
+    "subset_id": null,
+    "objective": "Nucleus classification",
+    "status": "original",
+    "source": "https://nucls.grand-challenge.org/NuCLS/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f88844735d424aa7",
+    "release_id": "r-86e10afb29d0e89e",
+    "subset_id": null,
+    "objective": "Nucleus localization",
+    "status": "original",
+    "source": "https://nucls.grand-challenge.org/NuCLS/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-9125b86062e146cb",
+    "release_id": "r-86e10afb29d0e89e",
+    "subset_id": null,
+    "objective": "Nucleus segmentation",
+    "status": "original",
+    "source": "https://nucls.grand-challenge.org/NuCLS/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-94be27a9d176a741",
+    "release_id": "r-86e10afb29d0e89e",
+    "subset_id": null,
+    "objective": "Lymphocyte and plasma cell localization",
+    "status": "subsequent",
+    "source": "https://tiger.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-a361c974b19c1f42",
+    "release_id": "r-557e38ac7804b407",
+    "subset_id": null,
+    "objective": "Molecular subtyping",
+    "status": "original",
+    "source": "https://paip2020.grand-challenge.org/Home/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-50972504720859b5",
+    "release_id": "r-897005bf48b66d24",
+    "subset_id": null,
+    "objective": "HER2 prediction",
+    "status": "original",
+    "source": "https://ecdp2020.grand-challenge.org/Home/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f5cb2923ce803dc2",
+    "release_id": "r-85fdf6514c843c71",
+    "subset_id": null,
+    "objective": "Lymphocyte quantification",
+    "status": "original",
+    "source": "https://lysto.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e7333e3965e9459e",
+    "release_id": "r-feb3cedf46d247af",
+    "subset_id": null,
+    "objective": "Lymphocyte detection",
+    "status": "original",
+    "source": "https://lyon19.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-87b2c81aa458e9f4",
+    "release_id": "r-63cffefd9c318070",
+    "subset_id": null,
+    "objective": "Gland segmentation",
+    "status": "original",
+    "source": "https://tugraz.elsevierpure.com/ws/portalfiles/portal/46062262/1603.00275v2.pdf",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c90c4e3c5e7e7600",
+    "release_id": "r-84503767a2cab2cc",
+    "subset_id": null,
+    "objective": "Nucleus classification",
+    "status": "original",
+    "source": "https://wrap.warwick.ac.uk/id/eprint/126044/1/WRAP-HoVer-Net-simultaneous-segmentation-classification-images-Graham-2019.pdf",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-8f11266ac6172cba",
+    "release_id": "r-84503767a2cab2cc",
+    "subset_id": null,
+    "objective": "Nucleus segmentation",
+    "status": "original",
+    "source": "https://wrap.warwick.ac.uk/id/eprint/126044/1/WRAP-HoVer-Net-simultaneous-segmentation-classification-images-Graham-2019.pdf",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f1f803a3b14f73a6",
+    "release_id": "r-cafde5da9e4f68bb",
+    "subset_id": null,
+    "objective": "Tissue classification",
+    "status": "original",
+    "source": "https://arxiv.org/abs/1912.12142",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-97769c144a2f27c7",
     "release_id": "r-a1a760d5bf342aa0",
     "subset_id": null,
@@ -12932,6 +13319,375 @@
     "objective": "Nucleus instance segmentation",
     "status": "original",
     "source": "https://warwick.ac.uk/fac/sci/dcs/research/tia/data/pannuke",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-85282b73777877a7",
+    "release_id": "r-fa98f62c1452bd5e",
+    "subset_id": null,
+    "objective": "Tumor classification",
+    "status": "original",
+    "source": "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-9393097eb8c76619",
+    "release_id": "r-818b2293d0e28d79",
+    "subset_id": null,
+    "objective": "Gleason grading",
+    "status": "original",
+    "source": "https://data.mendeley.com/datasets/9xxm58dvs3/2",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-fa6ff5890e5569cc",
+    "release_id": "r-818b2293d0e28d79",
+    "subset_id": null,
+    "objective": "Region grading",
+    "status": "original",
+    "source": "https://data.mendeley.com/datasets/9xxm58dvs3/2",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e7910a19b8ffa0e7",
+    "release_id": "r-7d8ba9a4bee1099f",
+    "subset_id": null,
+    "objective": "Tissue classification",
+    "status": "original",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.1214456",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-7392dc3229a3a4b6",
+    "release_id": "r-269826593d107029",
+    "subset_id": null,
+    "objective": "Multi-class cell detection",
+    "status": "original",
+    "source": "https://github.com/TopoXLab/Dataset-BRCA-M2C/blob/main/readme.md",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e47fbd3995f30c57",
+    "release_id": "r-32015dafca29e581",
+    "subset_id": null,
+    "objective": "Gleason pattern segmentation",
+    "status": "original",
+    "source": "https://aggc22.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-323f8f22187a749b",
+    "release_id": "r-a12aa14c7e19fa8b",
+    "subset_id": null,
+    "objective": "Mitotic figure detection",
+    "status": "original",
+    "source": "https://tupac.grand-challenge.org/TUPAC/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-fae27708e417931d",
+    "release_id": "r-a12aa14c7e19fa8b",
+    "subset_id": null,
+    "objective": "Proliferation assessment",
+    "status": "original",
+    "source": "https://tupac.grand-challenge.org/TUPAC/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-33ce3eff64cdb337",
+    "release_id": "r-c2dd53033641e637",
+    "subset_id": null,
+    "objective": "Radiology and pathology alignment",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-193bf618b632f3b4",
+    "release_id": "r-530a30bb4b4893e1",
+    "subset_id": null,
+    "objective": "Cell classification",
+    "status": "original",
+    "source": "https://lhncbc.nlm.nih.gov/LHC-downloads/downloads.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-502463314ce98d38",
+    "release_id": "r-3d64f68a9f3b876e",
+    "subset_id": null,
+    "objective": "Lymphocyte and plasma cell detection",
+    "status": "original",
+    "source": "https://tiger.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3f98bd1165439f3e",
+    "release_id": "r-3d64f68a9f3b876e",
+    "subset_id": null,
+    "objective": "Tissue segmentation",
+    "status": "original",
+    "source": "https://tiger.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-44ee356e7727fb8f",
+    "release_id": "r-1251eabf50b1a6ae",
+    "subset_id": null,
+    "objective": "Tumor-infiltrating lymphocyte scoring",
+    "status": "original",
+    "source": "https://tiger.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-a6f365556b64950b",
+    "release_id": "r-ad678f3ead81b105",
+    "subset_id": null,
+    "objective": "Tissue classification",
+    "status": "original",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.53169",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-81672d1b66cddbca",
+    "release_id": "r-abfe584424c7b92f",
+    "subset_id": null,
+    "objective": "Axillary lymph node status",
+    "status": "original",
+    "source": "https://bcnb.grand-challenge.org/Home/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3172cf0620894012",
+    "release_id": "r-0f30c60d5a684c72",
+    "subset_id": null,
+    "objective": "Histologic grading",
+    "status": "original",
+    "source": "https://bcnb.grand-challenge.org/Home/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-cf29e51ace9ac628",
+    "release_id": "r-bc03abe5cd710518",
+    "subset_id": null,
+    "objective": "Molecular subtyping",
+    "status": "original",
+    "source": "https://bcnb.grand-challenge.org/Home/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e913058db5bc5167",
+    "release_id": "r-161baf1d389be259",
+    "subset_id": null,
+    "objective": "HER2 prediction",
+    "status": "original",
+    "source": "https://bcnb.grand-challenge.org/Home/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-633338a4426e012d",
+    "release_id": "r-5cb291ca653f45c7",
+    "subset_id": null,
+    "objective": "ER prediction",
+    "status": "original",
+    "source": "https://bcnb.grand-challenge.org/Home/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-49ad8a177d47e642",
+    "release_id": "r-6d90040ef6f4d303",
+    "subset_id": null,
+    "objective": "PR prediction",
+    "status": "original",
+    "source": "https://bcnb.grand-challenge.org/Home/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-45199e450423d9e8",
+    "release_id": "r-27665052ef55a16d",
+    "subset_id": null,
+    "objective": "Gleason grading",
+    "status": "original",
+    "source": "https://www.nature.com/articles/s41591-021-01620-2",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2475a7184001dcc8",
+    "release_id": "r-b49a1e5c6b6905e9",
+    "subset_id": null,
+    "objective": "Gleason grading",
+    "status": "original",
+    "source": "https://www.wouterbulten.nl/thesis/panda-challenge/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-acebef598af31e65",
+    "release_id": "r-f6673bc60a63464f",
+    "subset_id": null,
+    "objective": "Colon transfer evaluation",
+    "status": "original",
+    "source": "https://2023paip.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-798f64844affc136",
+    "release_id": "r-f6673bc60a63464f",
+    "subset_id": null,
+    "objective": "Pancreatic tumor cellularity estimation",
+    "status": "original",
+    "source": "https://2023paip.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-fc3b6be9bd3d6c96",
+    "release_id": "r-766d96a383e1f005",
+    "subset_id": null,
+    "objective": "Treatment response prediction",
+    "status": "original",
+    "source": "https://github.com/cwwang1979/MICCAI_ATEC23challenge",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-9b0d90d2dc84d834",
+    "release_id": "r-d3152a59596ee18a",
+    "subset_id": null,
+    "objective": "Stain registration",
+    "status": "original",
+    "source": "https://acrobat.grand-challenge.org/overview/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-4c74a9f517150853",
+    "release_id": "r-790ccf3948ef4b6c",
+    "subset_id": null,
+    "objective": "Cell detection",
+    "status": "original",
+    "source": "https://ocelot2023.grand-challenge.org/datasets/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-8086276e526d5c67",
+    "release_id": "r-d75171538dcdf264",
+    "subset_id": null,
+    "objective": "Outlier detection",
+    "status": "original",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.7844718",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-800378a1d4f73d67",
+    "release_id": "r-d75171538dcdf264",
+    "subset_id": null,
+    "objective": "Ovarian cancer subtyping",
+    "status": "original",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.7844718",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-68f5c27b0413642c",
+    "release_id": "r-2f602d93a5187f10",
+    "subset_id": null,
+    "objective": "Carcinoma detection",
+    "status": "original",
+    "source": "https://endo-aid.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b35875c29b51310e",
+    "release_id": "r-ee0e4f5f82ac27ee",
+    "subset_id": null,
+    "objective": "Colon transfer evaluation",
+    "status": "original",
+    "source": "https://2023paip.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-d75ada1311b0b6d8",
+    "release_id": "r-ee0e4f5f82ac27ee",
+    "subset_id": null,
+    "objective": "Pancreatic tumor cellularity estimation",
+    "status": "original",
+    "source": "https://2023paip.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-5be9908c284e34cd",
+    "release_id": "r-ffdfa70019e66527",
+    "subset_id": null,
+    "objective": "Metastasis detection",
+    "status": "original",
+    "source": "https://github.com/basveeling/pcam",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-68fcb80f6cf5990e",
+    "release_id": "r-65546ddf961991cf",
+    "subset_id": null,
+    "objective": "Cell classification",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/bone-marrow-cytomorphology_mll_helmholtz_fraunhofer/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c76cf7eaba305d37",
+    "release_id": "r-b8076fd8fd4ce949",
+    "subset_id": null,
+    "objective": "Radiology and pathology alignment",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-d4d2f1bbabd72ff4",
+    "release_id": "r-7b6d560041fbeafe",
+    "subset_id": null,
+    "objective": "Cell phenotyping",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-d5ea9ec0dd60d7ff",
+    "release_id": "r-7b6d560041fbeafe",
+    "subset_id": null,
+    "objective": "Lymphocyte quantification",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e719d9d86a954c18",
+    "release_id": "r-7b6d560041fbeafe",
+    "subset_id": null,
+    "objective": "Virtual staining",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-29f6b8d2611b1e98",
+    "release_id": "r-b8cb4ba17b9bfab1",
+    "subset_id": null,
+    "objective": "Stain normalization",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/sn-am/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-529fc7da46afbb78",
+    "release_id": "r-88de31bfcf033761",
+    "subset_id": null,
+    "objective": "Bevacizumab response prediction",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/ovarian-bevacizumab-response/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-fe5ec1fd7b66eeaa",
+    "release_id": "r-372c4fc48c9e073b",
+    "subset_id": null,
+    "objective": "Cell classification",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/aml-cytomorphology_lmu/",
     "subset_ids": []
   },
   {
@@ -12953,12 +13709,66 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-854c98903026f9d7",
+    "release_id": "r-1eecd2a288b15686",
+    "subset_id": null,
+    "objective": "Blast classification",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/c-nmc-2019/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-ee0778c62e637220",
     "release_id": "r-4a346a7aefd67746",
     "subset_id": null,
     "objective": "Tissue segmentation",
     "status": "original",
     "source": "https://www.cancerimagingarchive.net/collection/catch/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-6d40b42125bf0e52",
+    "release_id": "r-c83a8a69df02243a",
+    "subset_id": null,
+    "objective": "HER2 status prediction",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/her2-tumor-rois/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-6cd2ee8fe8259a3c",
+    "release_id": "r-c83a8a69df02243a",
+    "subset_id": null,
+    "objective": "Trastuzumab response prediction",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/her2-tumor-rois/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f76e09b293070d07",
+    "release_id": "r-a93b43a614cd22d2",
+    "subset_id": null,
+    "objective": "Cell classification",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/post-nat-brca/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-26836a72ac1a35b1",
+    "release_id": "r-a93b43a614cd22d2",
+    "subset_id": null,
+    "objective": "Tumor cellularity assessment",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/post-nat-brca/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-cd4119f4a810c782",
+    "release_id": "r-b3a154d79f330577",
+    "subset_id": null,
+    "objective": "Tumor viability classification",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/osteosarcoma-tumor-assessment/",
     "subset_ids": []
   },
   {
@@ -13061,6 +13871,51 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-e16fb0f50e146c9f",
+    "release_id": "r-71a035efaaab0612",
+    "subset_id": null,
+    "objective": "Neuron reconstruction",
+    "status": "original",
+    "source": "https://cremi.org",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-cdce1c342cd67e07",
+    "release_id": "r-a9fa68825b01fe8a",
+    "subset_id": null,
+    "objective": "Nucleus segmentation",
+    "status": "original",
+    "source": "https://www.nature.com/articles/s41592-019-0612-7",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-36e149febe388c37",
+    "release_id": "r-d916067d97d9f684",
+    "subset_id": null,
+    "objective": "Breast tissue classification",
+    "status": "original",
+    "source": "https://iciar2018-challenge.grand-challenge.org/Dataset/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3f3a67e708fc1963",
+    "release_id": "r-5f464bc1d2bd2192",
+    "subset_id": null,
+    "objective": "Blood cell counting",
+    "status": "original",
+    "source": "https://github.com/MahmudulAlam/Complete-Blood-Cell-Count-Dataset",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e83d906788070ef5",
+    "release_id": "r-1df37d58c4a9b079",
+    "subset_id": null,
+    "objective": "Subcellular localization",
+    "status": "original",
+    "source": "https://www.proteinatlas.org/news/2023-01-04/a-crowd-sourced-competition-to-extract-single-cell-features-from-bioimages",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-6cfc61ee9127d555",
     "release_id": "r-a4d4dea21be1c566",
     "subset_id": null,
@@ -13085,6 +13940,60 @@
     "objective": "Nerve tortuosity grading",
     "status": "original",
     "source": "https://pubmed.ncbi.nlm.nih.gov/21775658/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-81f5755a0bc51138",
+    "release_id": "r-f2c194829981d38d",
+    "subset_id": null,
+    "objective": "Cytology grading",
+    "status": "original",
+    "source": "https://github.com/parham-ap/cytology_dataset",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-51de7c5de287962b",
+    "release_id": "r-f2c194829981d38d",
+    "subset_id": null,
+    "objective": "Nucleus localization",
+    "status": "original",
+    "source": "https://github.com/parham-ap/cytology_dataset",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-8124f35f933c9b73",
+    "release_id": "r-3c449d8b727788ae",
+    "subset_id": null,
+    "objective": "Cell identification",
+    "status": "original",
+    "source": "https://bbbc.broadinstitute.org/BBBC041",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-fb02ffe7437109ca",
+    "release_id": "r-ce6e59b029a79ac9",
+    "subset_id": null,
+    "objective": "Denoising",
+    "status": "original",
+    "source": "https://github.com/yinhaoz/denoising-fluorescence",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c55b30d4ce0bff0a",
+    "release_id": "r-ec94afe721b4094d",
+    "subset_id": null,
+    "objective": "Sperm morphology classification",
+    "status": "original",
+    "source": "https://github.com/soroushj/mhsma-dataset",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-cd0239afa8c12be6",
+    "release_id": "r-06429531c69f0b8c",
+    "subset_id": null,
+    "objective": "Breast tissue classification",
+    "status": "original",
+    "source": "https://iciar2018-challenge.grand-challenge.org/Dataset/",
     "subset_ids": []
   },
   {
@@ -13142,6 +14051,24 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-a97c142cf0b143ef",
+    "release_id": "r-9aea25b7c7bc6fe3",
+    "subset_id": null,
+    "objective": "Blood cell detection",
+    "status": "original",
+    "source": "https://github.com/MahmudulAlam/Complete-Blood-Cell-Count-Dataset",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-d85808d4ec5f7558",
+    "release_id": "r-bb69cd5a2f4d89ef",
+    "subset_id": null,
+    "objective": "Breast tissue localization",
+    "status": "original",
+    "source": "https://iciar2018-challenge.grand-challenge.org/Dataset/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-cb5fa02927e90a91",
     "release_id": "r-169647254adaf6ab",
     "subset_id": null,
@@ -13157,6 +14084,24 @@
     "objective": "Attribute recognition",
     "status": "original",
     "source": "https://mrl.cs.vsb.cz/eyedataset.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-31adc56821ffcd50",
+    "release_id": "r-ad54b8bf1f595cc2",
+    "subset_id": null,
+    "objective": "Mitotic figure detection",
+    "status": "original",
+    "source": "https://mitos-atypia-14.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-22e4e51dfd8a2604",
+    "release_id": "r-ad54b8bf1f595cc2",
+    "subset_id": null,
+    "objective": "Nuclear atypia grading",
+    "status": "original",
+    "source": "https://mitos-atypia-14.grand-challenge.org/",
     "subset_ids": []
   },
   {
@@ -13223,6 +14168,15 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-56ea5b6e570c4639",
+    "release_id": "r-426cddc8befdd39a",
+    "subset_id": null,
+    "objective": "Peripheral blood cell classification",
+    "status": "original",
+    "source": "https://api.datacite.org/dois/10.17632/snkd93bnjr.1",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-b02b07be415df34e",
     "release_id": "r-3b20e0f4d0edd60c",
     "subset_id": null,
@@ -13258,6 +14212,42 @@
     "objective": "Longitudinal CT analysis of subcutaneous fat and tumour volumes",
     "status": "subsequent",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11901343/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f22a8097039cb6e5",
+    "release_id": "r-1ffb6b0390e5d7ae",
+    "subset_id": null,
+    "objective": "Mitochondrial segmentation",
+    "status": "original",
+    "source": "https://mitoem.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e98d2bc5a22b7068",
+    "release_id": "r-a66134ebe5b3f18d",
+    "subset_id": null,
+    "objective": "Cell segmentation",
+    "status": "original",
+    "source": "https://leapmanlab.github.io/dense-cell/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-0fd33733e6899662",
+    "release_id": "r-2f7251be01f32590",
+    "subset_id": null,
+    "objective": "Gland segmentation",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/pca_bx_3dpathology/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-084bd4a7e8f69d51",
+    "release_id": "r-2f7251be01f32590",
+    "subset_id": null,
+    "objective": "Risk stratification",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/pca_bx_3dpathology/",
     "subset_ids": []
   },
   {

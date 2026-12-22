@@ -61,6 +61,15 @@ Latest verified release field: 2026-12-22
 - [src-ea4d81495dbed782](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L6626)
 - [src-f6966f4d905cd9d9](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L695)
 
+## Pathology screening
+
+Excluded · [1](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0149399)
+
+Separate modality or scope. Clinical photography, ophthalmic microscopy and neuroimaging derivatives are outside the primary tissue and cytology inventory.
+
+
+[Methods and open questions](../docs/pathology_verification_report.md)
+
 ## Ophthalmology screening
 
 Adjacent · partial · [1](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0149399)

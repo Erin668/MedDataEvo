@@ -113,7 +113,7 @@
 | [Papilledema](../../dataset-cards/r-1d47c6f0b60c961f.md) [↗](https://www.kaggle.com/datasets/shashwatwork/identification-of-pseudopapilledema) | 2022 | Cls |
 | [ROD](../../dataset-cards/r-1a9dbdfa54b927b0.md) [↗](https://www.kaggle.com/datasets/gracemariabinu/retinal-occlusion-dataset/data) | 2023 | Cls |
 | [ToxoFundus](../../dataset-cards/r-e27cbb2c8f76a32d.md) [↗](https://www.kaggle.com/datasets/andrewmvd/ocular-toxoplasmosis-fundus-images-dataset) | 2023 | Cls |
-| [SLN-Breast](../../dataset-cards/r-2b64ad84ab4f4303.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=52763339) | 2019 | Cls |
+| [SLN-Breast](../../dataset-cards/r-2b64ad84ab4f4303.md) [↗](https://www.cancerimagingarchive.net/collection/sln-breast/) | 2019 | Cls |
 | [CAMELYON17](../../dataset-cards/r-46065efbb1802264.md) [↗](https://camelyon17.grand-challenge.org/Data/) | 2016 | Cls |
 | [BRIGHT](../../dataset-cards/r-46d486551aa2fe91.md) [↗](https://research.ibm.com/haifa/Workshops/BRIGHT/) | 2021 | Cls |
 | [PanNuke](../../dataset-cards/r-81e9ada5473e7017.md) [↗](https://warwick.ac.uk/fac/sci/dcs/research/tia/data/pannuke) | 2021 | Seg, Cls |
@@ -147,14 +147,14 @@
 | [PANDA](../../dataset-cards/r-27665052ef55a16d.md) [↗](https://www.kaggle.com/c/prostate-cancer-grade-assessment/data?select=train.csv) | 2020 | Cls |
 | [ATEC23](../../dataset-cards/r-766d96a383e1f005.md) [↗](https://github.com/cwwang1979/MICCAI_ATEC23challenge) | 2023 | Cls |
 | [OCEAN](../../dataset-cards/r-d75171538dcdf264.md) [↗](https://zenodo.org/record/7844718) | 2023 | Cls |
-| [PatchCamelyon](../../dataset-cards/r-ffdfa70019e66527.md) [↗](https://patchcamelyon.grand-challenge.org/) | 2018 | Cls |
-| [Bone Marrow Cytomorphology](../../dataset-cards/r-65546ddf961991cf.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=101941770) | 2021 | Cls |
-| [CPTAC-COAD](../../dataset-cards/r-e5ae432d93705d9f.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70227852) | 2021 | Cls |
-| [AML-Cytomorphology_LMU](../../dataset-cards/r-372c4fc48c9e073b.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=61080958) | 2019 | Cls |
+| [PatchCamelyon](../../dataset-cards/r-ffdfa70019e66527.md) [↗](https://github.com/basveeling/pcam) | 2018 | Cls |
+| [Bone Marrow Cytomorphology](../../dataset-cards/r-65546ddf961991cf.md) [↗](https://www.cancerimagingarchive.net/collection/bone-marrow-cytomorphology_mll_helmholtz_fraunhofer/) | 2021 | Cls |
+| [CPTAC-COAD](../../dataset-cards/r-e5ae432d93705d9f.md) [↗](https://www.cancerimagingarchive.net/collection/cptac-coad/) | 2021 | Cls |
+| [AML-Cytomorphology_LMU](../../dataset-cards/r-372c4fc48c9e073b.md) [↗](https://www.cancerimagingarchive.net/collection/aml-cytomorphology_lmu/) | 2019 | Cls |
 | [TIL-WSI-TCGA](../../dataset-cards/r-382cf8367373ec80.md) [↗](https://www.cancerimagingarchive.net/analysis-result/til-wsi-tcga/) | 2018 | Cls |
-| [C-NMC 2019](../../dataset-cards/r-1eecd2a288b15686.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=52758223) | 2019 | Cls |
-| [Post-NAT-BRCA](../../dataset-cards/r-a93b43a614cd22d2.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=52758117) | 2019 | Cls |
-| [Osteosarcoma Tumor Assessment](../../dataset-cards/r-b3a154d79f330577.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=52756935) | 2019 | Cls |
+| [C-NMC 2019](../../dataset-cards/r-1eecd2a288b15686.md) [↗](https://www.cancerimagingarchive.net/collection/c-nmc-2019/) | 2019 | Cls |
+| [Post-NAT-BRCA](../../dataset-cards/r-a93b43a614cd22d2.md) [↗](https://www.cancerimagingarchive.net/collection/post-nat-brca/) | 2019 | Cls |
+| [Osteosarcoma Tumor Assessment](../../dataset-cards/r-b3a154d79f330577.md) [↗](https://www.cancerimagingarchive.net/collection/osteosarcoma-tumor-assessment/) | 2019 | Cls |
 | [ImageCLEF 2015](../../dataset-cards/r-4afcef733acec7ca.md) [↗](https://www.imageclef.org/2015/medical) | 2015 | Cls |
 | [ImageCLEF 2016](../../dataset-cards/r-1bf989677a87e175.md) [↗](https://www.imageclef.org/2016/medical) | 2016 | Cls |
 | [RadImageNet (Subset: US)](../../dataset-cards/r-9717cd8e0f96c60f.md) [↗](https://www.radimagenet.com/) | 2022 | Cls |
@@ -198,7 +198,7 @@
 | [MITOS-ATYPIA-14](../../dataset-cards/r-ad54b8bf1f595cc2.md) [↗](https://mitos-atypia-14.grand-challenge.org/) | 2013 | Cls |
 | [HAM10000](../../dataset-cards/r-e7871498b90e77aa.md) [↗](https://doi.org/10.7910/DVN/DBW86T) | 2018 | Cls |
 | [RFMiD](../../dataset-cards/r-e34c0bfb94c4a35c.md) [↗](https://riadd.grand-challenge.org/download-all-classes/) | Unknown | Cls |
-| [PBC_dataset_normal_DIB](../../dataset-cards/r-426cddc8befdd39a.md) [↗](https://data.mendeley.com/datasets/snkd93bnjr/1) | Unknown | Cls |
+| [PBC_dataset_normal_DIB](../../dataset-cards/r-426cddc8befdd39a.md) [↗](https://data.mendeley.com/datasets/snkd93bnjr/1) | 2020 | Cls |
 | [CT-RATE](../../dataset-cards/r-b98240912f889a48.md) [↗](https://huggingface.co/datasets/ibrahimhamamci/CT-RATE) | 2024 | Cls |
 | [LUNA16](../../dataset-cards/r-aa8a2bf4eadd8659.md) [↗](https://luna16.grand-challenge.org/) | 2016 | Det/Cls |
 | [BIMCV COVID-19+](../../dataset-cards/r-53266cf66bba7b0c.md) [↗](https://bimcv.cipf.es/bimcv-projects/bimcv-covid19/) | 2020 | Seg/ Cls/ Loc |
@@ -370,7 +370,7 @@
 | [ISIC17](../../dataset-cards/r-bd2df1377d736f92.md) [↗](https://challenge.isic-archive.com/landing/2017/) | 2017 | Seg |
 | [PH2](../../dataset-cards/r-18f7f6bc494e0a35.md) [↗](https://www.fc.up.pt/addi/ph2%5C%20database.html) | 2013 | Cls |
 | [Dermofit Image Library](../../dataset-cards/r-cdfdf508bc5f1b34.md) [↗](https://licensing.edinburgh-innovations.ed.ac.uk/product/dermofit-image-library) | 2021 | Cls |
-| [CATCH](../../dataset-cards/r-4a346a7aefd67746.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=101941773) | 2022 | Seg |
+| [CATCH](../../dataset-cards/r-4a346a7aefd67746.md) [↗](https://www.cancerimagingarchive.net/collection/catch/) | 2022 | Seg |
 | [MSD01 BrainTumour](../../dataset-cards/r-743de744bac02da8.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg |
 | [BraTS-TCGA-GBM](../../dataset-cards/r-e1007e75608c624f.md) [↗](https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/) | 2017 | Seg |
 | [BraTS-TCGA-LGG](../../dataset-cards/r-850fdab39ba5d432.md) [↗](https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/) | 2017 | Seg |
@@ -417,7 +417,7 @@
 | [Cranium Image Dataset](../../dataset-cards/r-7581588e800ea91c.md) [↗](https://tianchi.aliyun.com/dataset/dataDetail?dataId=82967) | 2020 | Det |
 | [The Visible Human Project](../../dataset-cards/r-2c9f7a9b14af0301.md) [↗](https://www.nlm.nih.gov/research/visible/visible_human.html) | 1994 | NA |
 | [Brain CT Images with ICH Masks](../../dataset-cards/r-785d5b32e224b3bf.md) [↗](https://www.kaggle.com/datasets/vbookshelf/computed-tomography-ct-images) | 2019 | Seg |
-| [CMB-CRC](../../dataset-cards/r-4bd021462dd58f28.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93257955) | 2022 | Seg, Cls |
+| [CMB-CRC](../../dataset-cards/r-4bd021462dd58f28.md) [↗](https://www.cancerimagingarchive.net/collection/cmb-crc/) | 2022 | Seg, Cls |
 | [CMB-GEC](../../dataset-cards/r-af79519cc860fb3b.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=127665431) | 2022 | Seg, Cls |
 | [CMB-MEL](../../dataset-cards/r-167cb56dc94cf9e4.md) [↗](https://www.cancerimagingarchive.net/collection/cmb-mel/) | 2022 | Seg |
 | [CMB-MML](../../dataset-cards/r-b4a7eed192755573.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93258436) | 2021 | NA |
@@ -468,7 +468,7 @@
 | [SpinalDisease2020](../../dataset-cards/r-6ebb2ba05edaa483.md) [↗](https://tianchi.aliyun.com/competition/entrance/531796/information) | 2020 | Det |
 | [The Visible Human Project](../../dataset-cards/r-cdc7ee8d1cc0340a.md) [↗](https://www.nlm.nih.gov/research/visible/visible_human.html) | 1994 | NA |
 | [CMB-CRC](../../dataset-cards/r-198c5fda736ec9e0.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93257955) | 2022 | Seg, Cls |
-| [CMB-MML](../../dataset-cards/r-39745bf928fb82fb.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93258436) | 2021 | Pred |
+| [CMB-MML](../../dataset-cards/r-39745bf928fb82fb.md) [↗](https://www.cancerimagingarchive.net/collection/cmb-mml/) | 2021 | Pred |
 | [CMB-PCA](../../dataset-cards/r-4e3843dfe6bbdb81.md) [↗](https://www.cancerimagingarchive.net/collection/cmb-pca/) | 2022 | Cls, Pred |
 | [ICDC-Glioma (GLIOMA01)_3D-MR](../../dataset-cards/r-3b69c7d5faece774.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70227341) | 2021 | NA |
 | [Prostate Fused-MRI-Pathology](../../dataset-cards/r-8d4db1d2ec8698dc.md) [↗](https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/) | 2016 | NA |
@@ -515,7 +515,7 @@
 | [iChallenge-GAMMA_2D-Fundus](../../dataset-cards/r-6741918293108eb3.md) [↗](https://gamma.grand-challenge.org/) | 2021 | Seg |
 | [PANDA_radboud](../../dataset-cards/r-88e889b627f88d39.md) [↗](https://www.kaggle.com/c/prostate-cancer-grade-assessment/data?select=train.csv) | 2020 | Seg |
 | [Gleason](../../dataset-cards/r-519ca2409418f42c.md) [↗](https://gleason2019.grand-challenge.org/Home/) | 2019 | Seg |
-| [MoNuSeg](../../dataset-cards/r-2c31ec27036ed0f1.md) [↗](https://monuseg.grand-challenge.org/Home/) | 2018 | Seg |
+| [MoNuSeg](../../dataset-cards/r-2c31ec27036ed0f1.md) [↗](https://monuseg.grand-challenge.org/Data/) | 2018 | Seg |
 | [MoNuSAC2020](../../dataset-cards/r-e6bb82ae8e7dcb16.md) [↗](https://monusac-2020.grand-challenge.org/) | 2019 | Seg |
 | [DigestPath19](../../dataset-cards/r-f0f241275a6ee0ec.md) [↗](https://digestpath2019.grand-challenge.org/Home/) | 2019 | Det |
 | [ANHIR](../../dataset-cards/r-d5e01803e55bb5f8.md) [↗](https://anhir.grand-challenge.org/) | 2018 | Reg |
@@ -543,13 +543,13 @@
 | [BRCA-M2C](../../dataset-cards/r-269826593d107029.md) [↗](https://opendatalab.org.cn/BRCA-M2C/) | 2021 | Seg |
 | [warwick](../../dataset-cards/r-bc851226e8f6ed4b.md) [↗](https://opendatalab.org.cn/warwick) | 2015 | Seg |
 | [CRAG](../../dataset-cards/r-512999406907024a.md) [↗](https://github.com/XiaoyuZHK/CRAG-Dataset_Aug_ToCOCO) | 2019 | Seg |
-| [CMB-GEC](../../dataset-cards/r-db9ce831e9a2e83a.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=127665431) | 2022 | Seg, Cls |
-| [CMB-PCA](../../dataset-cards/r-fd0b544813ae6dc4.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=95224082) | 2022 | Cls, Pred |
+| [CMB-GEC](../../dataset-cards/r-db9ce831e9a2e83a.md) [↗](https://www.cancerimagingarchive.net/collection/cmb-gec/) | 2022 | Seg, Cls |
+| [CMB-PCA](../../dataset-cards/r-fd0b544813ae6dc4.md) [↗](https://www.cancerimagingarchive.net/collection/cmb-pca/) | 2022 | Cls, Pred |
 | [AGGC22](../../dataset-cards/r-32015dafca29e581.md) [↗](https://aggc22.grand-challenge.org/) | 2022 | Seg |
 | [TUPAC](../../dataset-cards/r-a12aa14c7e19fa8b.md) [↗](https://tupac.grand-challenge.org/TUPAC/) | 2015 | Reg |
 | [Prostate Fused-MRI-Pathology](../../dataset-cards/r-c2dd53033641e637.md) [↗](https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/) | 2016 | NA |
 | [Breast Cancer Cell Seg Dataset](../../dataset-cards/r-cf8637b5c2b801d0.md) [↗](https://www.heywhale.com/mw/dataset/5e9c625bebb37f002c61526a) | 2020 | Seg |
-| [TIGER-wsirois](../../dataset-cards/r-3d64f68a9f3b876e.md) [↗](https://tiger.grand-challenge.org/Home/) | 2022 | Seg |
+| [TIGER-wsirois](../../dataset-cards/r-3d64f68a9f3b876e.md) [↗](https://tiger.grand-challenge.org/Data/) | 2022 | Seg |
 | [TIGER-wsitils](../../dataset-cards/r-1251eabf50b1a6ae.md) [↗](https://tiger.grand-challenge.org/Home/) | 2022 | Reg |
 | [Breast Cancer Cell Seg 2](../../dataset-cards/r-0331d2fffcc8d81d.md) [↗](https://www.heywhale.com/mw/dataset/5e9e9b35ebb37f002c625423) | 2020 | Seg |
 | [FocusPath](../../dataset-cards/r-c09a5a257742b267.md) [↗](https://www.heywhale.com/mw/dataset/5e85dc8b95b029002ca7ea03) | 2020 | IQA |
@@ -560,22 +560,22 @@
 | [OCELOT2023](../../dataset-cards/r-790ccf3948ef4b6c.md) [↗](https://ocelot2023.grand-challenge.org/) | 2023 | Det |
 | [Endo-Aid](../../dataset-cards/r-2f602d93a5187f10.md) [↗](https://endo-aid.grand-challenge.org/) | 2022 | Cls |
 | [PAIP2023](../../dataset-cards/r-ee0e4f5f82ac27ee.md) [↗](https://2023paip.grand-challenge.org/) | 2022 | Seg |
-| [Lung-Fused-CT-Pathology](../../dataset-cards/r-b8076fd8fd4ce949.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=39878702) | 2018 | Seg |
-| [HNSCC-mIF-mIHC](../../dataset-cards/r-7b6d560041fbeafe.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70226184) | 2020 | No |
-| [SN-AM](../../dataset-cards/r-b8cb4ba17b9bfab1.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=52757009) | 2019 | Seg |
-| [Ovarian Bevacizumab Response](../../dataset-cards/r-88de31bfcf033761.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=83593077) | 2023 | NA |
-| [CMB-LCA](../../dataset-cards/r-c334e71e65bb40f7.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93258420) | 2022 | NA |
-| [Hungarian-Colorectal-Screening](../../dataset-cards/r-2f8a0007762a3123.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=91357370) | 2022 | NA |
-| [DLBCL-Morphology](../../dataset-cards/r-32f32c78c7ac643d.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=119702520) | 2022 | Seg |
-| [CPTAC-OV](../../dataset-cards/r-1e4f7516055701a8.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70227856) | 2021 | NA |
-| [CODEX imaging of HCC](../../dataset-cards/r-29706bfebe04ba57.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=140313174) | 2023 | NA |
-| [CPTAC-BRCA](../../dataset-cards/r-8034158be86d7125.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70227748) | 2021 | NA |
-| [MiMM_SBILab](../../dataset-cards/r-13496275ecd4b64a.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=52756988) | 2019 | Loc |
+| [Lung-Fused-CT-Pathology](../../dataset-cards/r-b8076fd8fd4ce949.md) [↗](https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/) | 2018 | Seg |
+| [HNSCC-mIF-mIHC](../../dataset-cards/r-7b6d560041fbeafe.md) [↗](https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/) | 2020 | No |
+| [SN-AM](../../dataset-cards/r-b8cb4ba17b9bfab1.md) [↗](https://www.cancerimagingarchive.net/collection/sn-am/) | 2019 | Seg |
+| [Ovarian Bevacizumab Response](../../dataset-cards/r-88de31bfcf033761.md) [↗](https://www.cancerimagingarchive.net/collection/ovarian-bevacizumab-response/) | 2021 | NA |
+| [CMB-LCA](../../dataset-cards/r-c334e71e65bb40f7.md) [↗](https://www.cancerimagingarchive.net/collection/cmb-lca/) | 2022 | NA |
+| [Hungarian-Colorectal-Screening](../../dataset-cards/r-2f8a0007762a3123.md) [↗](https://www.cancerimagingarchive.net/collection/hungarian-colorectal-screening/) | 2022 | NA |
+| [DLBCL-Morphology](../../dataset-cards/r-32f32c78c7ac643d.md) [↗](https://www.cancerimagingarchive.net/collection/dlbcl-morphology/) | 2022 | Seg |
+| [CPTAC-OV](../../dataset-cards/r-1e4f7516055701a8.md) [↗](https://www.cancerimagingarchive.net/collection/cptac-ov/) | 2021 | NA |
+| [CODEX imaging of HCC](../../dataset-cards/r-29706bfebe04ba57.md) [↗](https://www.cancerimagingarchive.net/collection/codex-imaging-of-hcc/) | 2023 | NA |
+| [CPTAC-BRCA](../../dataset-cards/r-8034158be86d7125.md) [↗](https://www.cancerimagingarchive.net/collection/cptac-brca/) | 2021 | NA |
+| [MiMM_SBILab](../../dataset-cards/r-13496275ecd4b64a.md) [↗](https://www.cancerimagingarchive.net/collection/mimm_sbilab/) | 2019 | Loc |
 | [Pan-Cancer-Nuclei-Seg](../../dataset-cards/r-6d883cd58fdd86c4.md) [↗](https://www.cancerimagingarchive.net/analysis-result/pan-cancer-nuclei-seg/) | 2020 | Seg |
-| [CPTAC-AML](../../dataset-cards/r-680e2a575fcbc7e1.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=47677483) | 2019 | NA |
-| [NADT-Prostate](../../dataset-cards/r-ef58ceea47509d16.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=91357374) | 2021 | NA |
-| [HER2 tumor ROIs](../../dataset-cards/r-c83a8a69df02243a.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=119702524) | 2022 | Seg |
-| [CRC_FFPE-CODEX_CellNeighs](../../dataset-cards/r-09521edbf19ba24b.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70227790) | 2020 | NA |
+| [CPTAC-AML](../../dataset-cards/r-680e2a575fcbc7e1.md) [↗](https://www.cancerimagingarchive.net/collection/cptac-aml/) | 2019 | NA |
+| [NADT-Prostate](../../dataset-cards/r-ef58ceea47509d16.md) [↗](https://www.cancerimagingarchive.net/collection/nadt-prostate/) | 2021 | NA |
+| [HER2 tumor ROIs](../../dataset-cards/r-c83a8a69df02243a.md) [↗](https://www.cancerimagingarchive.net/collection/her2-tumor-rois/) | 2022 | Seg |
+| [CRC_FFPE-CODEX_CellNeighs](../../dataset-cards/r-09521edbf19ba24b.md) [↗](https://www.cancerimagingarchive.net/collection/crc_ffpe-codex_cellneighs/) | 2020 | NA |
 | [HC18](../../dataset-cards/r-678d0a2b4de1afca.md) [↗](https://hc18.grand-challenge.org) | 2018 | Meas |
 | [BUSI](../../dataset-cards/r-155385df26a7611e.md) [↗](https://scholar.cu.edu.eg/?q=afahmy/pages/dataset) | 2019 | Seg |
 | [CLUST15](../../dataset-cards/r-a8dd5ec59a4c5db5.md) [↗](https://clust.ethz.ch/) | 2015 | Track |
@@ -632,7 +632,7 @@
 | [CellTracking2023](../../dataset-cards/r-aa1b7c2aeaf3a4cb.md) [↗](http://celltrackingchallenge.net/) | 2023 | Tracking, Seg |
 | [OCCISC (InstSeg)](../../dataset-cards/r-ad7993f44212ef9a.md) [↗](https://cs.adelaide.edu.au/~carneiro/isbi14_challenge/) | 2014 | Seg |
 | [CBC (Detection)](../../dataset-cards/r-9aea25b7c7bc6fe3.md) [↗](https://github.com/MahmudulAlam/Complete-Blood-Cell-Count-Dataset) | 2019 | Det |
-| [ICIAR 2018 (WSI)](../../dataset-cards/r-bb69cd5a2f4d89ef.md) [↗](https://iciar2018-challenge.grand-challenge.org/) | 2018 | Seg |
+| [ICIAR 2018 (WSI)](../../dataset-cards/r-bb69cd5a2f4d89ef.md) [↗](https://iciar2018-challenge.grand-challenge.org/Dataset/) | 2018 | Seg |
 | [AREN0534](../../dataset-cards/r-a255d44a07358af5.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=91357265) | 2021 | Est |
 | [CMB-CRC](../../dataset-cards/r-fbbf9511b177fe6a.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93257955) | 2022 | Seg, Cls |
 | [CMB-GEC](../../dataset-cards/r-3117e097c4b58380.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=127665431) | 2022 | Seg, Cls |

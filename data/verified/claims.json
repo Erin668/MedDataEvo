@@ -7554,5 +7554,4773 @@
       "access_type": "Research only"
     },
     "evidence_description": "Duke software and data page restricts use to research. Contact the licensing office for other uses."
+  },
+  {
+    "evidence_id": "ev-6d6b8d65c7006a1f",
+    "verification_scope": "release",
+    "target_id": "r-519ca2409418f42c",
+    "verified_at": "2026-12-22",
+    "source_url": "https://gleason2019.grand-challenge.org/Home/",
+    "source_type": "official_documentation",
+    "source_title": "Gleason — gleason2019.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "input_structure": "H&E tissue microarray core",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Prostate"
+      ],
+      "disease": [
+        "Prostate cancer"
+      ],
+      "original_tasks": [
+        "Gleason grading"
+      ],
+      "annotation_type": [
+        "expert grades"
+      ],
+      "output_structure": "expert grades",
+      "annotation_granularity": "Image"
+    },
+    "evidence_description": "H&E tissue microarray cores."
+  },
+  {
+    "evidence_id": "ev-b62e617599b9180c",
+    "verification_scope": "release",
+    "target_id": "r-2c31ec27036ed0f1",
+    "verified_at": "2026-12-22",
+    "source_url": "https://monuseg.grand-challenge.org/Data/",
+    "source_type": "official_documentation",
+    "source_title": "MoNuSeg — monuseg.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "input_structure": "Histology image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "disease": [
+        "cancer"
+      ],
+      "number_of_images": 44,
+      "original_tasks": [
+        "Nucleus segmentation"
+      ],
+      "annotation_type": [
+        "instance contours"
+      ],
+      "output_structure": "instance contours",
+      "annotation_granularity": "Contour",
+      "licence": "CC BY-NC-SA 4.0",
+      "original_data_source": "TCGA",
+      "official_split": true
+    },
+    "evidence_description": "TCGA H&E fields. Approximately 22000 nuclear boundaries in training."
+  },
+  {
+    "evidence_id": "ev-ed23f97b95ead2ba",
+    "verification_scope": "release",
+    "target_id": "r-e6bb82ae8e7dcb16",
+    "verified_at": "2026-12-22",
+    "source_url": "https://monusac-2020.grand-challenge.org/",
+    "source_type": "official_documentation",
+    "source_title": "MoNuSAC2020 — monusac-2020.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "input_structure": "Histology image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "disease": [
+        "cancer"
+      ],
+      "original_tasks": [
+        "Nucleus segmentation",
+        "Nucleus classification"
+      ],
+      "annotation_type": [
+        "instance masks",
+        "cell classes"
+      ],
+      "output_structure": "instance masks, cell classes",
+      "annotation_granularity": "Pixel, Cell"
+    },
+    "evidence_description": "Epithelial cells, lymphocytes, macrophages and neutrophils."
+  },
+  {
+    "evidence_id": "ev-07d93eed8be36e07",
+    "verification_scope": "release",
+    "target_id": "r-f0f241275a6ee0ec",
+    "verified_at": "2026-12-22",
+    "source_url": "https://digestpath2019.grand-challenge.org/Home/",
+    "source_type": "official_documentation",
+    "source_title": "DigestPath19 — digestpath2019.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "input_structure": "Histology image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Digestive"
+      ],
+      "disease": [
+        "cancer"
+      ],
+      "original_tasks": [
+        "Signet ring cell detection",
+        "Colorectal tissue screening"
+      ],
+      "annotation_type": [
+        "cell locations",
+        "tissue labels"
+      ],
+      "output_structure": "cell locations, tissue labels",
+      "annotation_granularity": "Object"
+    },
+    "evidence_description": "Documented imaging_modality, input_structure, medical_specialty, anatomical_region, disease, original_tasks, annotation_type, output_structure, annotation_granularity"
+  },
+  {
+    "evidence_id": "ev-ce10758e3583f092",
+    "verification_scope": "release",
+    "target_id": "r-46065efbb1802264",
+    "verified_at": "2026-12-22",
+    "source_url": "https://camelyon17.grand-challenge.org/Data/",
+    "source_type": "official_documentation",
+    "source_title": "CAMELYON17 — camelyon17.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Axillary lymph node"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "number_of_patients": 200,
+      "licence": "CC0",
+      "original_tasks": [
+        "Metastasis staging",
+        "Lesion localization"
+      ],
+      "annotation_type": [
+        "patient stage",
+        "lesion contours"
+      ],
+      "output_structure": "patient stage, lesion contours",
+      "annotation_granularity": "Patient, Contour",
+      "release_year": 2016,
+      "original_data_source": "CAMELYON16 lesion training material",
+      "official_split": true
+    },
+    "evidence_description": "1000 slides grouped into five per patient. Additional CAMELYON16 material is documented."
+  },
+  {
+    "evidence_id": "ev-34f42dc7f66f4059",
+    "verification_scope": "release",
+    "target_id": "r-d5e01803e55bb5f8",
+    "verified_at": "2026-12-22",
+    "source_url": "https://anhir.grand-challenge.org/",
+    "source_type": "official_documentation",
+    "source_title": "ANHIR — anhir.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "input_structure": "Histology image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "original_tasks": [
+        "Histology registration"
+      ],
+      "annotation_type": [
+        "landmark correspondences"
+      ],
+      "output_structure": "landmark correspondences",
+      "annotation_granularity": "Landmark"
+    },
+    "evidence_description": "Documented imaging_modality, input_structure, medical_specialty, original_tasks, annotation_type, output_structure, annotation_granularity"
+  },
+  {
+    "evidence_id": "ev-ff0b1051a1de7df3",
+    "verification_scope": "release",
+    "target_id": "r-6ad5b8f4e77bf507",
+    "verified_at": "2026-12-22",
+    "source_url": "https://cs.adelaide.edu.au/~carneiro/isbi14_challenge/dataset.html",
+    "source_type": "official_documentation",
+    "source_title": "Overlapping Cervical Cells — cs.adelaide.edu.au",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Cytology"
+      ],
+      "input_structure": "Real extended depth of field or synthetic cervical cytology image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Cervix"
+      ],
+      "original_tasks": [
+        "Overlapping cell segmentation"
+      ],
+      "annotation_type": [
+        "cell masks"
+      ],
+      "output_structure": "cell masks",
+      "annotation_granularity": "Pixel"
+    },
+    "evidence_description": "Do not combine synthetic images and donor counts."
+  },
+  {
+    "evidence_id": "ev-b30eef6cf7fcd9c8",
+    "verification_scope": "release",
+    "target_id": "r-f3b9b0677507be9e",
+    "verified_at": "2026-12-22",
+    "source_url": "https://acrobat.grand-challenge.org/",
+    "source_type": "official_documentation",
+    "source_title": "ACROBAT — acrobat.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "original_tasks": [
+        "Stain registration"
+      ],
+      "annotation_type": [
+        "landmark correspondences"
+      ],
+      "output_structure": "landmark correspondences",
+      "annotation_granularity": "Landmark"
+    },
+    "evidence_description": "ACROBAT 2022 benchmark."
+  },
+  {
+    "evidence_id": "ev-6fa87813906b5aa8",
+    "verification_scope": "release",
+    "target_id": "r-46d486551aa2fe91",
+    "verified_at": "2026-12-22",
+    "source_url": "https://rc.signalprocessingsociety.org/conferences/isbi-2022/spsisbi22vid0010",
+    "source_type": "official_documentation",
+    "source_title": "BRIGHT — rc.signalprocessingsociety.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "original_tasks": [
+        "Cancer risk classification",
+        "Lesion subtyping"
+      ],
+      "annotation_type": [
+        "three classes",
+        "six classes"
+      ],
+      "output_structure": "three classes, six classes",
+      "annotation_granularity": "Image"
+    },
+    "evidence_description": "Documented imaging_modality, input_structure, medical_specialty, anatomical_region, disease, original_tasks, annotation_type, output_structure, annotation_granularity"
+  },
+  {
+    "evidence_id": "ev-ff8f510ba8c72cb6",
+    "verification_scope": "release",
+    "target_id": "r-bd0c4f252e0f15b8",
+    "verified_at": "2026-12-22",
+    "source_url": "https://conic-challenge.grand-challenge.org/",
+    "source_type": "official_documentation",
+    "source_title": "CoNIC2022 — conic-challenge.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "input_structure": "Histology image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Colon"
+      ],
+      "original_tasks": [
+        "Nucleus segmentation",
+        "Nucleus classification",
+        "Cell counting"
+      ],
+      "annotation_type": [
+        "instance masks",
+        "cell classes",
+        "class counts"
+      ],
+      "output_structure": "instance masks, cell classes, class counts",
+      "annotation_granularity": "Pixel, Cell, Image"
+    },
+    "evidence_description": "Colon H&E fields."
+  },
+  {
+    "evidence_id": "ev-9f99f9e51314ada1",
+    "verification_scope": "release",
+    "target_id": "r-d70a9df6fdec1cd1",
+    "verified_at": "2026-12-22",
+    "source_url": "https://paip2021.grand-challenge.org/",
+    "source_type": "official_documentation",
+    "source_title": "PAIP2021 — paip2021.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "disease": [
+        "cancer"
+      ],
+      "original_tasks": [
+        "Perineural invasion detection"
+      ],
+      "annotation_type": [
+        "invasion status"
+      ],
+      "output_structure": "invasion status"
+    },
+    "evidence_description": "Documented imaging_modality, input_structure, medical_specialty, disease, original_tasks, annotation_type, output_structure"
+  },
+  {
+    "evidence_id": "ev-06a576f0e2359aa3",
+    "verification_scope": "release",
+    "target_id": "r-11bf79460ed4145c",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.nature.com/articles/s42003-023-04848-5",
+    "source_type": "official_documentation",
+    "source_title": "HuBMAP — www.nature.com",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "input_structure": "Histology image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Kidney"
+      ],
+      "original_tasks": [
+        "Glomerulus segmentation"
+      ],
+      "annotation_type": [
+        "pixel masks"
+      ],
+      "output_structure": "pixel masks",
+      "annotation_granularity": "Pixel"
+    },
+    "evidence_description": "Renal component only."
+  },
+  {
+    "evidence_id": "ev-62afc0e096df923e",
+    "verification_scope": "release",
+    "target_id": "r-683b0095675520a4",
+    "verified_at": "2026-12-22",
+    "source_url": "https://acdc-lunghp.grand-challenge.org/",
+    "source_type": "official_documentation",
+    "source_title": "ACDC-LungHP — acdc-lunghp.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Lung"
+      ],
+      "disease": [
+        "lung cancer"
+      ],
+      "original_tasks": [
+        "Tumor segmentation",
+        "Histologic subtyping"
+      ],
+      "annotation_type": [
+        "region masks",
+        "subtype label"
+      ],
+      "output_structure": "region masks, subtype label",
+      "annotation_granularity": "Pixel"
+    },
+    "evidence_description": "Documented imaging_modality, input_structure, medical_specialty, anatomical_region, disease, original_tasks, annotation_type, output_structure, annotation_granularity"
+  },
+  {
+    "evidence_id": "ev-30f09cfc23df195d",
+    "verification_scope": "release",
+    "target_id": "r-3ba0d3145f16d9f7",
+    "verified_at": "2026-12-22",
+    "source_url": "https://segpc-2021.grand-challenge.org/SegPC-2021/",
+    "source_type": "official_documentation",
+    "source_title": "SegPC 2021 — segpc-2021.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Light microscopy"
+      ],
+      "input_structure": "Microscopy image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Bone marrow"
+      ],
+      "disease": [
+        "Multiple myeloma"
+      ],
+      "original_tasks": [
+        "Plasma cell segmentation"
+      ],
+      "annotation_type": [
+        "cell masks"
+      ],
+      "output_structure": "cell masks",
+      "annotation_granularity": "Pixel"
+    },
+    "evidence_description": "Documented imaging_modality, input_structure, medical_specialty, anatomical_region, disease, original_tasks, annotation_type, output_structure, annotation_granularity"
+  },
+  {
+    "evidence_id": "ev-c7ccafa1b5fa5456",
+    "verification_scope": "release",
+    "target_id": "r-6cf01016e29b4865",
+    "verified_at": "2026-12-22",
+    "source_url": "https://midog.deepmicroscopy.org/2021",
+    "source_type": "official_documentation",
+    "source_title": "MIDOG2021 — midog.deepmicroscopy.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "input_structure": "Histology image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "original_tasks": [
+        "Mitotic figure detection"
+      ],
+      "annotation_type": [
+        "cell locations"
+      ],
+      "output_structure": "cell locations",
+      "annotation_granularity": "Object"
+    },
+    "evidence_description": "Human breast cancer, multiple scanners."
+  },
+  {
+    "evidence_id": "ev-85bf24a573bb0c39",
+    "verification_scope": "release",
+    "target_id": "r-4a5cf284b1337f84",
+    "verified_at": "2026-12-22",
+    "source_url": "https://neurips22-cellseg.grand-challenge.org/",
+    "source_type": "official_documentation",
+    "source_title": "Weakly Supervised Cell Seg — neurips22-cellseg.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Light microscopy"
+      ],
+      "input_structure": "Microscopy image",
+      "original_tasks": [
+        "Cell segmentation"
+      ],
+      "annotation_type": [
+        "cell masks"
+      ],
+      "output_structure": "cell masks",
+      "annotation_granularity": "Pixel"
+    },
+    "evidence_description": "General microscopy benchmark."
+  },
+  {
+    "evidence_id": "ev-d71c0138921f9f6e",
+    "verification_scope": "release",
+    "target_id": "r-478458e1329d7d4f",
+    "verified_at": "2026-12-22",
+    "source_url": "https://tiger.grand-challenge.org/Data/",
+    "source_type": "official_documentation",
+    "source_title": "TIGER-wsibulk — tiger.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "number_of_images": 93,
+      "original_tasks": [
+        "Tumor bulk segmentation"
+      ],
+      "annotation_type": [
+        "coarse regions"
+      ],
+      "output_structure": "coarse regions"
+    },
+    "evidence_description": "TIGER WSIBULK. Biopsies and surgical resections."
+  },
+  {
+    "evidence_id": "ev-9bed21534aef7842",
+    "verification_scope": "release",
+    "target_id": "r-dfa5eb9d5d2dac92",
+    "verified_at": "2026-12-22",
+    "source_url": "https://bci.grand-challenge.org/",
+    "source_type": "official_documentation",
+    "source_title": "BCI — bci.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology",
+        "Immunohistochemistry"
+      ],
+      "input_structure": "H&E image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "number_of_images": 9746,
+      "original_tasks": [
+        "Immunohistochemical stain generation"
+      ],
+      "annotation_type": [
+        "paired target image"
+      ],
+      "output_structure": "paired target image",
+      "annotation_granularity": "Pair",
+      "official_split": true
+    },
+    "evidence_description": "3896 training and 977 test pairs. H&E input and HER2 IHC target."
+  },
+  {
+    "evidence_id": "ev-57ce81a13efef050",
+    "verification_scope": "release",
+    "target_id": "r-5c9891db22bc42b5",
+    "verified_at": "2026-12-22",
+    "source_url": "https://wsss4luad.grand-challenge.org",
+    "source_type": "official_documentation",
+    "source_title": "WSSS4LUAD — wsss4luad.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "input_structure": "Histology image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Lung"
+      ],
+      "disease": [
+        "Lung adenocarcinoma"
+      ],
+      "original_tasks": [
+        "Weakly supervised tissue segmentation"
+      ],
+      "annotation_type": [
+        "tissue masks"
+      ],
+      "output_structure": "tissue masks",
+      "annotation_granularity": "Pixel",
+      "official_split": true,
+      "original_data_source": "GDPH and TCGA"
+    },
+    "evidence_description": "49 GDPH and 14 TCGA training slides. Training labels can overlap. Validation 40 patches and test 80 patches. No patient disjointness inferred."
+  },
+  {
+    "evidence_id": "ev-0b3a2749904c4e64",
+    "verification_scope": "release",
+    "target_id": "r-427448f3a93fa293",
+    "verified_at": "2026-12-22",
+    "source_url": "https://bcsegmentation.grand-challenge.org",
+    "source_type": "official_documentation",
+    "source_title": "Breast Cancer Seg — bcsegmentation.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "input_structure": "Histology image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "original_tasks": [
+        "Tissue segmentation"
+      ],
+      "annotation_type": [
+        "region masks"
+      ],
+      "output_structure": "region masks",
+      "annotation_granularity": "Pixel",
+      "original_data_source": "TCGA"
+    },
+    "evidence_description": "Over 20000 region annotations from TCGA."
+  },
+  {
+    "evidence_id": "ev-a2f67271b7233fc9",
+    "verification_scope": "release",
+    "target_id": "r-86e10afb29d0e89e",
+    "verified_at": "2026-12-22",
+    "source_url": "https://nucls.grand-challenge.org/NuCLS/",
+    "source_type": "official_documentation",
+    "source_title": "NuCLS — nucls.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "input_structure": "Histology image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "original_tasks": [
+        "Nucleus localization",
+        "Nucleus segmentation",
+        "Nucleus classification"
+      ],
+      "annotation_type": [
+        "cell locations",
+        "instance masks",
+        "cell classes"
+      ],
+      "output_structure": "cell locations, instance masks, cell classes",
+      "annotation_granularity": "Object, Pixel, Cell",
+      "original_data_source": "TCGA"
+    },
+    "evidence_description": "Over 220000 labeled nuclei across TCGA breast subsets."
+  },
+  {
+    "evidence_id": "ev-1851f8b36619759b",
+    "verification_scope": "release",
+    "target_id": "r-557e38ac7804b407",
+    "verified_at": "2026-12-22",
+    "source_url": "https://paip2020.grand-challenge.org/Home/",
+    "source_type": "official_documentation",
+    "source_title": "PAIP2020 — paip2020.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Colorectum"
+      ],
+      "disease": [
+        "Colorectal cancer"
+      ],
+      "original_tasks": [
+        "Molecular subtyping"
+      ],
+      "annotation_type": [
+        "subtype label"
+      ],
+      "output_structure": "subtype label"
+    },
+    "evidence_description": "Documented imaging_modality, input_structure, medical_specialty, anatomical_region, disease, original_tasks, annotation_type, output_structure"
+  },
+  {
+    "evidence_id": "ev-26886b7decd5abe3",
+    "verification_scope": "release",
+    "target_id": "r-897005bf48b66d24",
+    "verified_at": "2026-12-22",
+    "source_url": "https://ecdp2020.grand-challenge.org/Home/",
+    "source_type": "official_documentation",
+    "source_title": "HEROHE — ecdp2020.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "licence": "CC BY-NC-ND 3.0",
+      "original_tasks": [
+        "HER2 prediction"
+      ],
+      "annotation_type": [
+        "HER2 status"
+      ],
+      "output_structure": "HER2 status",
+      "annotation_granularity": "Slide",
+      "access_type": "Research use",
+      "release_year": 2019
+    },
+    "evidence_description": "Research use. Training set released October 2019."
+  },
+  {
+    "evidence_id": "ev-efef670ada39148b",
+    "verification_scope": "release",
+    "target_id": "r-85fdf6514c843c71",
+    "verified_at": "2026-12-22",
+    "source_url": "https://lysto.grand-challenge.org/",
+    "source_type": "official_documentation",
+    "source_title": "Lymphocyte Assessment — lysto.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Immunohistochemistry"
+      ],
+      "input_structure": "Immunohistochemistry image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "disease": [
+        "cancer"
+      ],
+      "original_tasks": [
+        "Lymphocyte quantification"
+      ],
+      "annotation_type": [
+        "cell counts"
+      ],
+      "output_structure": "cell counts",
+      "annotation_granularity": "Image"
+    },
+    "evidence_description": "CD3 and CD8 stained sections."
+  },
+  {
+    "evidence_id": "ev-cd7e9cbe326e1e14",
+    "verification_scope": "release",
+    "target_id": "r-feb3cedf46d247af",
+    "verified_at": "2026-12-22",
+    "source_url": "https://lyon19.grand-challenge.org/Data/",
+    "source_type": "official_documentation",
+    "source_title": "LYON19 — lyon19.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Immunohistochemistry"
+      ],
+      "input_structure": "Immunohistochemistry image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast",
+        "Colon",
+        "Prostate"
+      ],
+      "disease": [
+        "cancer"
+      ],
+      "original_tasks": [
+        "Lymphocyte detection"
+      ],
+      "annotation_type": [
+        "cell locations"
+      ],
+      "output_structure": "cell locations",
+      "annotation_granularity": "Object"
+    },
+    "evidence_description": "Documented imaging_modality, input_structure, medical_specialty, anatomical_region, disease, original_tasks, annotation_type, output_structure, annotation_granularity"
+  },
+  {
+    "evidence_id": "ev-9553b7b117402c7d",
+    "verification_scope": "release",
+    "target_id": "r-63cffefd9c318070",
+    "verified_at": "2026-12-22",
+    "source_url": "https://tugraz.elsevierpure.com/ws/portalfiles/portal/46062262/1603.00275v2.pdf",
+    "source_type": "official_documentation",
+    "source_title": "GlaS — tugraz.elsevierpure.com",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "input_structure": "Histology image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Colorectum"
+      ],
+      "disease": [
+        "Colorectal cancer"
+      ],
+      "number_of_images": 165,
+      "original_tasks": [
+        "Gland segmentation"
+      ],
+      "annotation_type": [
+        "instance masks"
+      ],
+      "output_structure": "instance masks",
+      "annotation_granularity": "Pixel"
+    },
+    "evidence_description": "16 H&E sections. Section count does not determine patient count."
+  },
+  {
+    "evidence_id": "ev-53d5f8fa4191d16b",
+    "verification_scope": "release",
+    "target_id": "r-cafde5da9e4f68bb",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/abs/1912.12142",
+    "source_type": "official_documentation",
+    "source_title": "LC25000 — arxiv.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "input_structure": "Histology image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Lung",
+        "Colon"
+      ],
+      "disease": [
+        "cancer"
+      ],
+      "number_of_images": 25000,
+      "original_tasks": [
+        "Tissue classification"
+      ],
+      "annotation_type": [
+        "five classes"
+      ],
+      "output_structure": "five classes",
+      "annotation_granularity": "Image"
+    },
+    "evidence_description": "5000 images per class. Augmented images are not independent cases."
+  },
+  {
+    "evidence_id": "ev-3e2895e66f841f62",
+    "verification_scope": "release",
+    "target_id": "r-fa98f62c1452bd5e",
+    "verified_at": "2026-12-22",
+    "source_url": "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/",
+    "source_type": "official_documentation",
+    "source_title": "BreakHis (40x) — web.inf.ufpr.br",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "input_structure": "Histology image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast tumor"
+      ],
+      "original_tasks": [
+        "Tumor classification"
+      ],
+      "annotation_type": [
+        "benign or malignant"
+      ],
+      "output_structure": "benign or malignant",
+      "licence": "CC BY 4.0"
+    },
+    "evidence_description": "40x row lists 1995 but class counts 652 and 1370 do not sum to it. Page also reports both 9109 and 7909 overall. No single total accepted."
+  },
+  {
+    "evidence_id": "ev-f10708d0aae85a5f",
+    "verification_scope": "release",
+    "target_id": "r-818b2293d0e28d79",
+    "verified_at": "2026-12-22",
+    "source_url": "https://data.mendeley.com/datasets/9xxm58dvs3/2",
+    "source_type": "official_documentation",
+    "source_title": "SICAPv2 — data.mendeley.com",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Prostate"
+      ],
+      "disease": [
+        "Prostate cancer"
+      ],
+      "original_tasks": [
+        "Gleason grading",
+        "Region grading"
+      ],
+      "annotation_type": [
+        "slide scores",
+        "regional grades"
+      ],
+      "output_structure": "slide scores, regional grades",
+      "annotation_granularity": "Slide, Image"
+    },
+    "evidence_description": "Documented imaging_modality, input_structure, medical_specialty, anatomical_region, disease, original_tasks, annotation_type, output_structure, annotation_granularity"
+  },
+  {
+    "evidence_id": "ev-24f0994b413dd2e1",
+    "verification_scope": "release",
+    "target_id": "r-7d8ba9a4bee1099f",
+    "verified_at": "2026-12-22",
+    "source_url": "https://api.datacite.org/dois/10.5281/zenodo.1214456",
+    "source_type": "official_documentation",
+    "source_title": "CRC100K — api.datacite.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "input_structure": "Histology image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Colorectum"
+      ],
+      "disease": [
+        "Colorectal cancer"
+      ],
+      "original_tasks": [
+        "Tissue classification"
+      ],
+      "annotation_type": [
+        "patch labels"
+      ],
+      "output_structure": "patch labels",
+      "annotation_granularity": "Patch",
+      "release_year": 2018,
+      "licence": "CC BY 4.0"
+    },
+    "evidence_description": "NCT-CRC-HE-100K distribution. Distinguish validation set."
+  },
+  {
+    "evidence_id": "ev-5404e94c288f00ba",
+    "verification_scope": "release",
+    "target_id": "r-32015dafca29e581",
+    "verified_at": "2026-12-22",
+    "source_url": "https://aggc22.grand-challenge.org/",
+    "source_type": "official_documentation",
+    "source_title": "AGGC22 — aggc22.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Prostate"
+      ],
+      "disease": [
+        "Prostate cancer"
+      ],
+      "original_tasks": [
+        "Gleason pattern segmentation"
+      ],
+      "annotation_type": [
+        "region masks"
+      ],
+      "output_structure": "region masks",
+      "annotation_granularity": "Pixel"
+    },
+    "evidence_description": "Documented imaging_modality, input_structure, medical_specialty, anatomical_region, disease, original_tasks, annotation_type, output_structure, annotation_granularity"
+  },
+  {
+    "evidence_id": "ev-c3a521725376be08",
+    "verification_scope": "release",
+    "target_id": "r-a12aa14c7e19fa8b",
+    "verified_at": "2026-12-22",
+    "source_url": "https://tupac.grand-challenge.org/TUPAC/",
+    "source_type": "official_documentation",
+    "source_title": "TUPAC — tupac.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "original_tasks": [
+        "Proliferation assessment",
+        "Mitotic figure detection"
+      ],
+      "annotation_type": [
+        "proliferation score",
+        "cell locations"
+      ],
+      "output_structure": "proliferation score, cell locations",
+      "annotation_granularity": "Object"
+    },
+    "evidence_description": "Documented imaging_modality, input_structure, medical_specialty, anatomical_region, disease, original_tasks, annotation_type, output_structure, annotation_granularity"
+  },
+  {
+    "evidence_id": "ev-3b8e87007ae3d89b",
+    "verification_scope": "release",
+    "target_id": "r-530a30bb4b4893e1",
+    "verified_at": "2026-12-22",
+    "source_url": "https://lhncbc.nlm.nih.gov/LHC-downloads/downloads.html",
+    "source_type": "official_documentation",
+    "source_title": "Malaria Cell Image Dataset — lhncbc.nlm.nih.gov",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Light microscopy"
+      ],
+      "input_structure": "Microscopy image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Blood"
+      ],
+      "disease": [
+        "Malaria"
+      ],
+      "number_of_images": 27558,
+      "original_tasks": [
+        "Cell classification"
+      ],
+      "annotation_type": [
+        "infected or uninfected"
+      ],
+      "output_structure": "infected or uninfected"
+    },
+    "evidence_description": "Balanced cell crops. Separate the cell collection from other NIH downloads."
+  },
+  {
+    "evidence_id": "ev-096e7aa10a2ab536",
+    "verification_scope": "release",
+    "target_id": "r-3d64f68a9f3b876e",
+    "verified_at": "2026-12-22",
+    "source_url": "https://tiger.grand-challenge.org/Data/",
+    "source_type": "official_documentation",
+    "source_title": "TIGER-wsirois — tiger.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "original_tasks": [
+        "Tissue segmentation",
+        "Lymphocyte and plasma cell detection"
+      ],
+      "annotation_type": [
+        "region masks",
+        "cell locations"
+      ],
+      "output_structure": "region masks, cell locations",
+      "annotation_granularity": "Pixel, Object"
+    },
+    "evidence_description": "TIGER WSIROIS."
+  },
+  {
+    "evidence_id": "ev-c11f9d866d34d190",
+    "verification_scope": "release",
+    "target_id": "r-1251eabf50b1a6ae",
+    "verified_at": "2026-12-22",
+    "source_url": "https://tiger.grand-challenge.org/Data/",
+    "source_type": "official_documentation",
+    "source_title": "TIGER-wsitils — tiger.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "number_of_images": 82,
+      "original_tasks": [
+        "Tumor-infiltrating lymphocyte scoring"
+      ],
+      "annotation_type": [
+        "slide score"
+      ],
+      "output_structure": "slide score",
+      "annotation_granularity": "Slide"
+    },
+    "evidence_description": "TIGER WSITILS. One visual score per slide."
+  },
+  {
+    "evidence_id": "ev-40ebb38f2ff60942",
+    "verification_scope": "release",
+    "target_id": "r-ad678f3ead81b105",
+    "verified_at": "2026-12-22",
+    "source_url": "https://api.datacite.org/dois/10.5281/zenodo.53169",
+    "source_type": "official_documentation",
+    "source_title": "Colorectal Histology MNIST — api.datacite.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "input_structure": "Histology image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Colorectum"
+      ],
+      "disease": [
+        "Colorectal cancer"
+      ],
+      "number_of_images": 5000,
+      "original_tasks": [
+        "Tissue classification"
+      ],
+      "annotation_type": [
+        "eight classes"
+      ],
+      "output_structure": "eight classes",
+      "annotation_granularity": "Image",
+      "release_year": 2016,
+      "licence": "CC BY 4.0"
+    },
+    "evidence_description": "150 by 150 pixel histology patches."
+  },
+  {
+    "evidence_id": "ev-390b6aba86bdc0c8",
+    "verification_scope": "release",
+    "target_id": "r-27665052ef55a16d",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.nature.com/articles/s41591-021-01620-2",
+    "source_type": "official_documentation",
+    "source_title": "PANDA — www.nature.com",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Prostate"
+      ],
+      "disease": [
+        "Prostate cancer"
+      ],
+      "original_tasks": [
+        "Gleason grading"
+      ],
+      "annotation_type": [
+        "grade group"
+      ],
+      "output_structure": "grade group",
+      "annotation_granularity": "Slide"
+    },
+    "evidence_description": "PANDA combines two centers. Biopsies are not patient counts."
+  },
+  {
+    "evidence_id": "ev-19fb695e207230da",
+    "verification_scope": "release",
+    "target_id": "r-f6673bc60a63464f",
+    "verified_at": "2026-12-22",
+    "source_url": "https://2023paip.grand-challenge.org/",
+    "source_type": "official_documentation",
+    "source_title": "PAIP 2023 — 2023paip.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Pancreas",
+        "Colon"
+      ],
+      "disease": [
+        "cancer"
+      ],
+      "original_tasks": [
+        "Pancreatic tumor cellularity estimation",
+        "Colon transfer evaluation"
+      ],
+      "annotation_type": [
+        "cellularity"
+      ],
+      "output_structure": "cellularity"
+    },
+    "evidence_description": "Documented imaging_modality, input_structure, medical_specialty, anatomical_region, disease, original_tasks, annotation_type, output_structure"
+  },
+  {
+    "evidence_id": "ev-414f8464d7e8c2f6",
+    "verification_scope": "release",
+    "target_id": "r-766d96a383e1f005",
+    "verified_at": "2026-12-22",
+    "source_url": "https://github.com/cwwang1979/MICCAI_ATEC23challenge",
+    "source_type": "official_documentation",
+    "source_title": "ATEC23 — github.com",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "input_structure": "Histology image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Ovary"
+      ],
+      "disease": [
+        "Ovarian cancer"
+      ],
+      "original_tasks": [
+        "Treatment response prediction"
+      ],
+      "annotation_type": [
+        "response label"
+      ],
+      "output_structure": "response label"
+    },
+    "evidence_description": "Documented imaging_modality, input_structure, medical_specialty, anatomical_region, disease, original_tasks, annotation_type, output_structure"
+  },
+  {
+    "evidence_id": "ev-32160d7f894b0782",
+    "verification_scope": "release",
+    "target_id": "r-d3152a59596ee18a",
+    "verified_at": "2026-12-22",
+    "source_url": "https://acrobat.grand-challenge.org/overview/",
+    "source_type": "official_documentation",
+    "source_title": "ACROBAT2023 — acrobat.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "original_tasks": [
+        "Stain registration"
+      ],
+      "annotation_type": [
+        "landmark correspondences"
+      ],
+      "output_structure": "landmark correspondences",
+      "annotation_granularity": "Landmark"
+    },
+    "evidence_description": "Check the edition before reusing ACROBAT 2022 splits."
+  },
+  {
+    "evidence_id": "ev-22537ec059fce176",
+    "verification_scope": "release",
+    "target_id": "r-790ccf3948ef4b6c",
+    "verified_at": "2026-12-22",
+    "source_url": "https://ocelot2023.grand-challenge.org/datasets/",
+    "source_type": "official_documentation",
+    "source_title": "OCELOT2023 — ocelot2023.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "input_structure": "Paired small and large fields of view",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "disease": [
+        "cancer"
+      ],
+      "original_tasks": [
+        "Cell detection"
+      ],
+      "annotation_type": [
+        "cell locations"
+      ],
+      "output_structure": "cell locations",
+      "annotation_granularity": "Object"
+    },
+    "evidence_description": "Paired cell and tissue fields at different scales."
+  },
+  {
+    "evidence_id": "ev-d9f9bab159c6e2d3",
+    "verification_scope": "release",
+    "target_id": "r-d75171538dcdf264",
+    "verified_at": "2026-12-22",
+    "source_url": "https://api.datacite.org/dois/10.5281/zenodo.7844718",
+    "source_type": "official_documentation",
+    "source_title": "OCEAN — api.datacite.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "input_structure": "Histology image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Ovary"
+      ],
+      "disease": [
+        "Ovarian cancer"
+      ],
+      "licence": "CC BY-NC-ND 4.0",
+      "original_tasks": [
+        "Ovarian cancer subtyping",
+        "Outlier detection"
+      ],
+      "annotation_type": [
+        "subtype label",
+        "outlier label"
+      ],
+      "output_structure": "subtype label, outlier label",
+      "release_year": 2023
+    },
+    "evidence_description": "Documented imaging_modality, input_structure, medical_specialty, anatomical_region, disease, licence, original_tasks, annotation_type, output_structure, release_year"
+  },
+  {
+    "evidence_id": "ev-60da4c77a297f0ff",
+    "verification_scope": "release",
+    "target_id": "r-2f602d93a5187f10",
+    "verified_at": "2026-12-22",
+    "source_url": "https://endo-aid.grand-challenge.org/",
+    "source_type": "official_documentation",
+    "source_title": "Endo-Aid — endo-aid.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Endometrium"
+      ],
+      "disease": [
+        "Endometrial carcinoma"
+      ],
+      "original_tasks": [
+        "Carcinoma detection"
+      ],
+      "annotation_type": [
+        "slide diagnosis"
+      ],
+      "output_structure": "slide diagnosis",
+      "annotation_granularity": "Slide"
+    },
+    "evidence_description": "Pipelle biopsies."
+  },
+  {
+    "evidence_id": "ev-ccb0be456048ce67",
+    "verification_scope": "release",
+    "target_id": "r-ee0e4f5f82ac27ee",
+    "verified_at": "2026-12-22",
+    "source_url": "https://2023paip.grand-challenge.org/",
+    "source_type": "official_documentation",
+    "source_title": "PAIP2023 — 2023paip.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Pancreas",
+        "Colon"
+      ],
+      "disease": [
+        "cancer"
+      ],
+      "original_tasks": [
+        "Pancreatic tumor cellularity estimation",
+        "Colon transfer evaluation"
+      ],
+      "annotation_type": [
+        "cellularity"
+      ],
+      "output_structure": "cellularity"
+    },
+    "evidence_description": "Documented imaging_modality, input_structure, medical_specialty, anatomical_region, disease, original_tasks, annotation_type, output_structure"
+  },
+  {
+    "evidence_id": "ev-f639c26148b0ef52",
+    "verification_scope": "release",
+    "target_id": "r-ffdfa70019e66527",
+    "verified_at": "2026-12-22",
+    "source_url": "https://github.com/basveeling/pcam",
+    "source_type": "official_documentation",
+    "source_title": "PatchCamelyon — github.com",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "input_structure": "96 by 96 pixel lymph node patch",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Lymph node"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "number_of_images": 327680,
+      "licence": "CC0",
+      "original_tasks": [
+        "Metastasis detection"
+      ],
+      "annotation_type": [
+        "binary patch label"
+      ],
+      "output_structure": "binary patch label",
+      "annotation_granularity": "Patch",
+      "original_data_source": "CAMELYON16"
+    },
+    "evidence_description": "96 by 96 pixel tiles derived from CAMELYON16. MIT applies to code."
+  },
+  {
+    "evidence_id": "ev-b26d029e63a4ea87",
+    "verification_scope": "release",
+    "target_id": "r-a6b8aad437755f76",
+    "verified_at": "2026-12-22",
+    "source_url": "https://github.com/wisdomikezogwo/quilt1m",
+    "source_type": "official_documentation",
+    "source_title": "Quilt-1M — github.com",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "input_structure": "Histology image and text",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "annotation_type": [
+        "caption pairs"
+      ],
+      "output_structure": "Image-text pair",
+      "annotation_granularity": "Pair"
+    },
+    "evidence_description": "Count is specific to the repository description. Reconcile with other Quilt releases."
+  },
+  {
+    "evidence_id": "ev-e3b998944dbcf6a3",
+    "verification_scope": "release",
+    "target_id": "r-71a035efaaab0612",
+    "verified_at": "2026-12-22",
+    "source_url": "https://cremi.org",
+    "source_type": "official_documentation",
+    "source_title": "CREMI — cremi.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Electron microscopy"
+      ],
+      "input_structure": "Electron microscopy image",
+      "anatomical_region": [
+        "Neural tissue"
+      ],
+      "original_tasks": [
+        "Neuron reconstruction"
+      ],
+      "annotation_type": [
+        "neuronal connectivity"
+      ],
+      "output_structure": "neuronal connectivity"
+    },
+    "evidence_description": "Connectomics reference material."
+  },
+  {
+    "evidence_id": "ev-252aabcdd7a81bcc",
+    "verification_scope": "release",
+    "target_id": "r-a9fa68825b01fe8a",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.nature.com/articles/s41592-019-0612-7",
+    "source_type": "official_documentation",
+    "source_title": "2018 Data Science Bowl — www.nature.com",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Light microscopy"
+      ],
+      "input_structure": "Microscopy image",
+      "original_tasks": [
+        "Nucleus segmentation"
+      ],
+      "annotation_type": [
+        "instance masks"
+      ],
+      "output_structure": "instance masks",
+      "annotation_granularity": "Pixel"
+    },
+    "evidence_description": "Documented imaging_modality, input_structure, original_tasks, annotation_type, output_structure, annotation_granularity"
+  },
+  {
+    "evidence_id": "ev-bc7d4a6efbc02eae",
+    "verification_scope": "release",
+    "target_id": "r-d916067d97d9f684",
+    "verified_at": "2026-12-22",
+    "source_url": "https://iciar2018-challenge.grand-challenge.org/Dataset/",
+    "source_type": "official_documentation",
+    "source_title": "ICIAR 2018 (Microscopy) — iciar2018-challenge.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology (microscopy)"
+      ],
+      "input_structure": "H&E breast microscopy field",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "number_of_images": 400,
+      "licence": "CC BY-NC-ND",
+      "original_tasks": [
+        "Breast tissue classification"
+      ],
+      "annotation_type": [
+        "four classes"
+      ],
+      "output_structure": "four classes",
+      "annotation_granularity": "Image",
+      "access_type": "Request through organizer",
+      "number_of_annotators": 2
+    },
+    "evidence_description": "H&E microscopy. Each class has 100 images. Two experts excluded disagreements."
+  },
+  {
+    "evidence_id": "ev-9579e6931a435fed",
+    "verification_scope": "release",
+    "target_id": "r-5f464bc1d2bd2192",
+    "verified_at": "2026-12-22",
+    "source_url": "https://github.com/MahmudulAlam/Complete-Blood-Cell-Count-Dataset",
+    "source_type": "official_documentation",
+    "source_title": "CBC (Counting) — github.com",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Light microscopy"
+      ],
+      "input_structure": "Microscopy image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Blood"
+      ],
+      "original_tasks": [
+        "Blood cell counting"
+      ],
+      "annotation_type": [
+        "cell boxes"
+      ],
+      "output_structure": "cell boxes",
+      "annotation_granularity": "Object"
+    },
+    "evidence_description": "README reports 360 images but lists 300 training, 60 validation and 60 test. Count unresolved."
+  },
+  {
+    "evidence_id": "ev-2630dd8e0ee8d996",
+    "verification_scope": "release",
+    "target_id": "r-1df37d58c4a9b079",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.proteinatlas.org/news/2023-01-04/a-crowd-sourced-competition-to-extract-single-cell-features-from-bioimages",
+    "source_type": "official_documentation",
+    "source_title": "Kaggle-HPA — www.proteinatlas.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Fluorescence microscopy"
+      ],
+      "input_structure": "Fluorescence microscopy image",
+      "original_tasks": [
+        "Subcellular localization"
+      ],
+      "annotation_type": [
+        "protein labels"
+      ],
+      "output_structure": "protein labels"
+    },
+    "evidence_description": "Documented imaging_modality, input_structure, original_tasks, annotation_type, output_structure"
+  },
+  {
+    "evidence_id": "ev-da73d00e5b753b29",
+    "verification_scope": "release",
+    "target_id": "r-f2c194829981d38d",
+    "verified_at": "2026-12-22",
+    "source_url": "https://github.com/parham-ap/cytology_dataset",
+    "source_type": "official_documentation",
+    "source_title": "Cervix93 Cytology — github.com",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Cytology"
+      ],
+      "input_structure": "Cervical image stack with extended depth of field image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Cervix"
+      ],
+      "disease": [
+        "Cervical lesions"
+      ],
+      "original_tasks": [
+        "Cytology grading",
+        "Nucleus localization"
+      ],
+      "annotation_type": [
+        "frame grades",
+        "point coordinates"
+      ],
+      "output_structure": "frame grades, point coordinates",
+      "annotation_granularity": "Frame and point",
+      "official_split": true
+    },
+    "evidence_description": "93 stacks with corresponding extended depth of field images and 2705 manual point annotations."
+  },
+  {
+    "evidence_id": "ev-579fd09ddf75cac0",
+    "verification_scope": "release",
+    "target_id": "r-19f231ad2c131ab9",
+    "verified_at": "2026-12-22",
+    "source_url": "https://github.com/stanfordmlgroup/DLBCL-Morph",
+    "source_type": "official_documentation",
+    "source_title": "DLBCL-Morph — github.com",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Lymph node"
+      ],
+      "disease": [
+        "Diffuse large B-cell lymphoma"
+      ]
+    },
+    "evidence_description": "209 diffuse large B-cell lymphoma cases with geometric features from tissue microarrays."
+  },
+  {
+    "evidence_id": "ev-9c20206a9b83e2ec",
+    "verification_scope": "release",
+    "target_id": "r-3c449d8b727788ae",
+    "verified_at": "2026-12-22",
+    "source_url": "https://bbbc.broadinstitute.org/BBBC041",
+    "source_type": "official_documentation",
+    "source_title": "BBBC041 — bbbc.broadinstitute.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Light microscopy"
+      ],
+      "input_structure": "Microscopy image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Blood"
+      ],
+      "disease": [
+        "Malaria"
+      ],
+      "number_of_images": 1364,
+      "original_tasks": [
+        "Cell identification"
+      ],
+      "annotation_type": [
+        "cell annotations"
+      ],
+      "output_structure": "cell annotations",
+      "licence": "CC BY-NC-SA 3.0"
+    },
+    "evidence_description": "Approximately 80000 cells. Multiple source sites."
+  },
+  {
+    "evidence_id": "ev-a19ac46f7f7f275d",
+    "verification_scope": "release",
+    "target_id": "r-ce6e59b029a79ac9",
+    "verified_at": "2026-12-22",
+    "source_url": "https://github.com/yinhaoz/denoising-fluorescence",
+    "source_type": "official_documentation",
+    "source_title": "FMD — github.com",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Fluorescence microscopy"
+      ],
+      "input_structure": "Fluorescence microscopy image",
+      "original_tasks": [
+        "Denoising"
+      ],
+      "annotation_type": [
+        "reference image"
+      ],
+      "output_structure": "reference image"
+    },
+    "evidence_description": "Documented imaging_modality, input_structure, original_tasks, annotation_type, output_structure"
+  },
+  {
+    "evidence_id": "ev-6fd772bef742811f",
+    "verification_scope": "release",
+    "target_id": "r-ec94afe721b4094d",
+    "verified_at": "2026-12-22",
+    "source_url": "https://github.com/soroushj/mhsma-dataset",
+    "source_type": "official_documentation",
+    "source_title": "MHSMA — github.com",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Light microscopy"
+      ],
+      "input_structure": "Microscopy image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Sperm"
+      ],
+      "disease": [
+        "Male infertility"
+      ],
+      "number_of_patients": 235,
+      "original_tasks": [
+        "Sperm morphology classification"
+      ],
+      "annotation_type": [
+        "component labels"
+      ],
+      "output_structure": "component labels",
+      "official_split": true
+    },
+    "evidence_description": "Two crop sizes. Do not add the same examples twice."
+  },
+  {
+    "evidence_id": "ev-c6da8b86d32212c7",
+    "verification_scope": "release",
+    "target_id": "r-06429531c69f0b8c",
+    "verified_at": "2026-12-22",
+    "source_url": "https://iciar2018-challenge.grand-challenge.org/Dataset/",
+    "source_type": "official_documentation",
+    "source_title": "ICIAR 2018 (Microscopy) — iciar2018-challenge.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology (microscopy)"
+      ],
+      "input_structure": "H&E breast microscopy field",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "number_of_images": 400,
+      "licence": "CC BY-NC-ND",
+      "original_tasks": [
+        "Breast tissue classification"
+      ],
+      "annotation_type": [
+        "four classes"
+      ],
+      "output_structure": "four classes",
+      "annotation_granularity": "Image",
+      "access_type": "Request through organizer",
+      "number_of_annotators": 2
+    },
+    "evidence_description": "H&E microscopy. Each class has 100 images. Two experts excluded disagreements."
+  },
+  {
+    "evidence_id": "ev-cf0ba5404f1f4900",
+    "verification_scope": "release",
+    "target_id": "r-9aea25b7c7bc6fe3",
+    "verified_at": "2026-12-22",
+    "source_url": "https://github.com/MahmudulAlam/Complete-Blood-Cell-Count-Dataset",
+    "source_type": "official_documentation",
+    "source_title": "CBC (Detection) — github.com",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Light microscopy"
+      ],
+      "input_structure": "Microscopy image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Blood"
+      ],
+      "original_tasks": [
+        "Blood cell detection"
+      ],
+      "annotation_type": [
+        "bounding boxes"
+      ],
+      "output_structure": "bounding boxes",
+      "annotation_granularity": "Object"
+    },
+    "evidence_description": "Same CBC source as the counting entry."
+  },
+  {
+    "evidence_id": "ev-e2074632219983da",
+    "verification_scope": "release",
+    "target_id": "r-bb69cd5a2f4d89ef",
+    "verified_at": "2026-12-22",
+    "source_url": "https://iciar2018-challenge.grand-challenge.org/Dataset/",
+    "source_type": "official_documentation",
+    "source_title": "ICIAR 2018 (WSI) — iciar2018-challenge.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "licence": "CC BY-NC-ND",
+      "original_tasks": [
+        "Breast tissue localization"
+      ],
+      "annotation_type": [
+        "region contours"
+      ],
+      "output_structure": "region contours",
+      "annotation_granularity": "Contour",
+      "access_type": "Request through organizer"
+    },
+    "evidence_description": "BACH slide track."
+  },
+  {
+    "evidence_id": "ev-f5c9b3c03acb02a4",
+    "verification_scope": "release",
+    "target_id": "r-ad54b8bf1f595cc2",
+    "verified_at": "2026-12-22",
+    "source_url": "https://mitos-atypia-14.grand-challenge.org/",
+    "source_type": "official_documentation",
+    "source_title": "MITOS-ATYPIA-14 — mitos-atypia-14.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "input_structure": "Histology image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "original_tasks": [
+        "Mitotic figure detection",
+        "Nuclear atypia grading"
+      ],
+      "annotation_type": [
+        "cell locations",
+        "atypia grade"
+      ],
+      "output_structure": "cell locations, atypia grade",
+      "annotation_granularity": "Object, Image"
+    },
+    "evidence_description": "Documented imaging_modality, input_structure, medical_specialty, anatomical_region, disease, original_tasks, annotation_type, output_structure, annotation_granularity"
+  },
+  {
+    "evidence_id": "ev-69873b8084194173",
+    "verification_scope": "release",
+    "target_id": "r-426cddc8befdd39a",
+    "verified_at": "2026-12-22",
+    "source_url": "https://api.datacite.org/dois/10.17632/snkd93bnjr.1",
+    "source_type": "official_documentation",
+    "source_title": "PBC_dataset_normal_DIB — api.datacite.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Light microscopy"
+      ],
+      "input_structure": "Microscopy image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Blood"
+      ],
+      "number_of_images": 17092,
+      "licence": "CC BY 4.0",
+      "original_tasks": [
+        "Peripheral blood cell classification"
+      ],
+      "annotation_type": [
+        "eight classes"
+      ],
+      "output_structure": "eight classes",
+      "annotation_granularity": "Cell",
+      "release_year": 2020
+    },
+    "evidence_description": "Normal cells collected with CellaVision DM96."
+  },
+  {
+    "evidence_id": "ev-0003723158b95140",
+    "verification_scope": "release",
+    "target_id": "r-abfe584424c7b92f",
+    "verified_at": "2026-12-22",
+    "source_url": "https://bcnb.grand-challenge.org/Home/",
+    "source_type": "official_documentation",
+    "source_title": "BCNB Task-1 — bcnb.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "original_tasks": [
+        "Axillary lymph node status"
+      ],
+      "annotation_type": [
+        "three nodal groups"
+      ],
+      "output_structure": "three nodal groups",
+      "annotation_granularity": "Patient"
+    },
+    "evidence_description": "Shared BCNB cohort of 1058 patients. Task follows organizer list order. Per-target missingness unreported."
+  },
+  {
+    "evidence_id": "ev-1c1568b533eb68b8",
+    "verification_scope": "release",
+    "target_id": "r-0f30c60d5a684c72",
+    "verified_at": "2026-12-22",
+    "source_url": "https://bcnb.grand-challenge.org/Home/",
+    "source_type": "official_documentation",
+    "source_title": "BCNB Task-2 — bcnb.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "original_tasks": [
+        "Histologic grading"
+      ],
+      "annotation_type": [
+        "three grades"
+      ],
+      "output_structure": "three grades",
+      "annotation_granularity": "Patient"
+    },
+    "evidence_description": "Shared BCNB cohort of 1058 patients. Task follows organizer list order. Per-target missingness unreported."
+  },
+  {
+    "evidence_id": "ev-1b276876ba476304",
+    "verification_scope": "release",
+    "target_id": "r-bc03abe5cd710518",
+    "verified_at": "2026-12-22",
+    "source_url": "https://bcnb.grand-challenge.org/Home/",
+    "source_type": "official_documentation",
+    "source_title": "BCNB Task-3 — bcnb.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "original_tasks": [
+        "Molecular subtyping"
+      ],
+      "annotation_type": [
+        "four subtypes"
+      ],
+      "output_structure": "four subtypes",
+      "annotation_granularity": "Patient"
+    },
+    "evidence_description": "Shared BCNB cohort of 1058 patients. Task follows organizer list order. Per-target missingness unreported."
+  },
+  {
+    "evidence_id": "ev-b7e3170290c829ec",
+    "verification_scope": "release",
+    "target_id": "r-161baf1d389be259",
+    "verified_at": "2026-12-22",
+    "source_url": "https://bcnb.grand-challenge.org/Home/",
+    "source_type": "official_documentation",
+    "source_title": "BCNB Task-4 — bcnb.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "original_tasks": [
+        "HER2 prediction"
+      ],
+      "annotation_type": [
+        "binary status"
+      ],
+      "output_structure": "binary status",
+      "annotation_granularity": "Patient"
+    },
+    "evidence_description": "Shared BCNB cohort of 1058 patients. Task follows organizer list order. Per-target missingness unreported."
+  },
+  {
+    "evidence_id": "ev-9d83e3ca4b3b6af6",
+    "verification_scope": "release",
+    "target_id": "r-5cb291ca653f45c7",
+    "verified_at": "2026-12-22",
+    "source_url": "https://bcnb.grand-challenge.org/Home/",
+    "source_type": "official_documentation",
+    "source_title": "BCNB Task-5 — bcnb.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "original_tasks": [
+        "ER prediction"
+      ],
+      "annotation_type": [
+        "binary status"
+      ],
+      "output_structure": "binary status",
+      "annotation_granularity": "Patient"
+    },
+    "evidence_description": "Shared BCNB cohort of 1058 patients. Task follows organizer list order. Per-target missingness unreported."
+  },
+  {
+    "evidence_id": "ev-9021625dc2debcbd",
+    "verification_scope": "release",
+    "target_id": "r-6d90040ef6f4d303",
+    "verified_at": "2026-12-22",
+    "source_url": "https://bcnb.grand-challenge.org/Home/",
+    "source_type": "official_documentation",
+    "source_title": "BCNB Task-6 — bcnb.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "original_tasks": [
+        "PR prediction"
+      ],
+      "annotation_type": [
+        "binary status"
+      ],
+      "output_structure": "binary status",
+      "annotation_granularity": "Patient"
+    },
+    "evidence_description": "Shared BCNB cohort of 1058 patients. Task follows organizer list order. Per-target missingness unreported."
+  },
+  {
+    "evidence_id": "ev-8633da668df7752f",
+    "verification_scope": "release",
+    "target_id": "r-2b64ad84ab4f4303",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/sln-breast/",
+    "source_type": "official_documentation",
+    "source_title": "SLN-Breast — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Axillary lymph node"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "number_of_images": 130,
+      "number_of_patients": 78,
+      "original_tasks": [
+        "Metastasis detection"
+      ],
+      "annotation_type": [
+        "slide status"
+      ],
+      "output_structure": "slide status",
+      "annotation_granularity": "Slide"
+    },
+    "evidence_description": "36 positive slides from 27 patients."
+  },
+  {
+    "evidence_id": "ev-5eb038815e630c11",
+    "verification_scope": "release",
+    "target_id": "r-c2dd53033641e637",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/",
+    "source_type": "official_documentation",
+    "source_title": "Prostate Fused-MRI-Pathology — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology",
+        "MRI"
+      ],
+      "input_structure": "MRI and digitized histology",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Prostate"
+      ],
+      "disease": [
+        "Prostate cancer"
+      ],
+      "original_tasks": [
+        "Radiology and pathology alignment"
+      ],
+      "annotation_type": [
+        "spatial correspondence"
+      ],
+      "output_structure": "spatial correspondence"
+    },
+    "evidence_description": "28 MRI subjects. Pathology download table lists 16 subjects and 114 images."
+  },
+  {
+    "evidence_id": "ev-0b393c48996c1250",
+    "verification_scope": "release",
+    "target_id": "r-65546ddf961991cf",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/bone-marrow-cytomorphology_mll_helmholtz_fraunhofer/",
+    "source_type": "official_documentation",
+    "source_title": "Bone Marrow Cytomorphology — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Light microscopy"
+      ],
+      "input_structure": "Microscopy image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Bone marrow"
+      ],
+      "disease": [
+        "Hematologic malignancies"
+      ],
+      "number_of_images": 171375,
+      "number_of_patients": 945,
+      "original_tasks": [
+        "Cell classification"
+      ],
+      "annotation_type": [
+        "cytomorphology classes"
+      ],
+      "output_structure": "cytomorphology classes",
+      "annotation_granularity": "Cell"
+    },
+    "evidence_description": "Expert-labeled marrow smear images."
+  },
+  {
+    "evidence_id": "ev-75bc7f921cc343d3",
+    "verification_scope": "release",
+    "target_id": "r-b8076fd8fd4ce949",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/",
+    "source_type": "official_documentation",
+    "source_title": "Lung-Fused-CT-Pathology — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology",
+        "CT"
+      ],
+      "input_structure": "CT and digitized histology",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Lung"
+      ],
+      "disease": [
+        "Lung adenocarcinoma"
+      ],
+      "original_tasks": [
+        "Radiology and pathology alignment"
+      ],
+      "annotation_type": [
+        "tumor extent on CT"
+      ],
+      "output_structure": "tumor extent on CT"
+    },
+    "evidence_description": "Slide images and histologic compartments mapped onto CT."
+  },
+  {
+    "evidence_id": "ev-f01e95ee71bca288",
+    "verification_scope": "release",
+    "target_id": "r-7b6d560041fbeafe",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/",
+    "source_type": "official_documentation",
+    "source_title": "HNSCC-mIF-mIHC — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Immunofluorescence",
+        "Immunohistochemistry"
+      ],
+      "input_structure": "Immunofluorescence/Immunohistochemistry image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Head and neck"
+      ],
+      "disease": [
+        "Head and neck squamous cell carcinoma"
+      ],
+      "number_of_patients": 8,
+      "annotation_granularity": "Cell and paired section",
+      "original_tasks": [
+        "Lymphocyte quantification",
+        "Virtual staining",
+        "Cell phenotyping"
+      ],
+      "annotation_type": [
+        "CD3 and CD8 measurements",
+        "Registered mIF target",
+        "Tumor and immune cell labels"
+      ],
+      "output_structure": "CD3 and CD8 measurements, Registered mIF target, Tumor and immune cell labels"
+    },
+    "evidence_description": "The same sections were stained twice and registered. Tissue and cell observations share patient identity."
+  },
+  {
+    "evidence_id": "ev-2552b7e5c3e45655",
+    "verification_scope": "release",
+    "target_id": "r-b8cb4ba17b9bfab1",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/sn-am/",
+    "source_type": "official_documentation",
+    "source_title": "SN-AM — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Light microscopy"
+      ],
+      "input_structure": "Microscopy image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Bone marrow"
+      ],
+      "disease": [
+        "Leukemia",
+        "Multiple myeloma"
+      ],
+      "number_of_images": 190,
+      "original_tasks": [
+        "Stain normalization"
+      ],
+      "annotation_type": [
+        "reference appearance"
+      ],
+      "output_structure": "reference appearance",
+      "image_resolution": "2560 x 1920",
+      "data_format": "BMP"
+    },
+    "evidence_description": "90 B-ALL and 100 multiple myeloma images. The archive has a mismatch between study and subject counts."
+  },
+  {
+    "evidence_id": "ev-c57f4f41d07de31d",
+    "verification_scope": "release",
+    "target_id": "r-88de31bfcf033761",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/ovarian-bevacizumab-response/",
+    "source_type": "official_documentation",
+    "source_title": "Ovarian Bevacizumab Response — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Ovary"
+      ],
+      "disease": [
+        "Ovarian cancer"
+      ],
+      "number_of_patients": 78,
+      "annotation_granularity": "Patient",
+      "original_tasks": [
+        "Bevacizumab response prediction"
+      ],
+      "annotation_type": [
+        "Treatment response"
+      ],
+      "output_structure": "Treatment response"
+    },
+    "evidence_description": "The narrative describes 288 H&E slides from 78 patients. The download table lists 285 images. The version difference is unresolved."
+  },
+  {
+    "evidence_id": "ev-6a199239464fa17c",
+    "verification_scope": "release",
+    "target_id": "r-e5ae432d93705d9f",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cptac-coad/",
+    "source_type": "official_documentation",
+    "source_title": "CPTAC-COAD — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Colon"
+      ],
+      "disease": [
+        "Colon cancer"
+      ],
+      "number_of_images": 373
+    },
+    "evidence_description": "Documented imaging_modality, input_structure, medical_specialty, anatomical_region, disease, number_of_images"
+  },
+  {
+    "evidence_id": "ev-4adb42460979bbb8",
+    "verification_scope": "release",
+    "target_id": "r-2f8a0007762a3123",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/hungarian-colorectal-screening/",
+    "source_type": "official_documentation",
+    "source_title": "Hungarian-Colorectal-Screening — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Colon"
+      ],
+      "disease": [
+        "Colorectal cancer"
+      ],
+      "number_of_images": 200,
+      "data_format": "MRXS",
+      "annotation_type": [
+        "ICD-10 code"
+      ],
+      "annotation_granularity": "Slide",
+      "output_structure": "Slide diagnosis codes"
+    },
+    "evidence_description": "Whole-slide row only. ICD-10 codes are attached to each slide. Cropped patches are separate."
+  },
+  {
+    "evidence_id": "ev-344de3fd8b262fb7",
+    "verification_scope": "release",
+    "target_id": "r-32f32c78c7ac643d",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/dlbcl-morphology/",
+    "source_type": "official_documentation",
+    "source_title": "DLBCL-Morphology — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Lymph node"
+      ],
+      "disease": [
+        "Diffuse large B-cell lymphoma"
+      ],
+      "number_of_images": 246,
+      "annotation_type": [
+        "Pathologist ROI",
+        "Computed nuclear features",
+        "Survival data"
+      ],
+      "annotation_granularity": "Region, nucleus and case",
+      "output_structure": "ROI, nucleus geometry and follow-up"
+    },
+    "evidence_description": "42 tissue microarray scans contain cores from 209 cases. An additional whole-slide series covers 149 cases. No disjoint patient union inferred."
+  },
+  {
+    "evidence_id": "ev-306eb3843d933751",
+    "verification_scope": "release",
+    "target_id": "r-1e4f7516055701a8",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cptac-ov/",
+    "source_type": "official_documentation",
+    "source_title": "CPTAC-OV — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Ovary"
+      ],
+      "disease": [
+        "Ovarian cancer"
+      ],
+      "number_of_images": 222
+    },
+    "evidence_description": "Documented imaging_modality, input_structure, medical_specialty, anatomical_region, disease, number_of_images"
+  },
+  {
+    "evidence_id": "ev-5d6bd8395d8bf2cf",
+    "verification_scope": "release",
+    "target_id": "r-29706bfebe04ba57",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/codex-imaging-of-hcc/",
+    "source_type": "official_documentation",
+    "source_title": "CODEX imaging of HCC — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "CODEX multiplex imaging"
+      ],
+      "input_structure": "CODEX multiplex imaging image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Liver"
+      ],
+      "disease": [
+        "Hepatocellular carcinoma"
+      ]
+    },
+    "evidence_description": "Single cell phenotyping. Do not equate cell and image counts."
+  },
+  {
+    "evidence_id": "ev-383f223ee07faf65",
+    "verification_scope": "release",
+    "target_id": "r-8034158be86d7125",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cptac-brca/",
+    "source_type": "official_documentation",
+    "source_title": "CPTAC-BRCA — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "number_of_images": 642
+    },
+    "evidence_description": "Documented imaging_modality, input_structure, medical_specialty, anatomical_region, disease, number_of_images"
+  },
+  {
+    "evidence_id": "ev-63070c474a80127f",
+    "verification_scope": "release",
+    "target_id": "r-372c4fc48c9e073b",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/aml-cytomorphology_lmu/",
+    "source_type": "official_documentation",
+    "source_title": "AML-Cytomorphology_LMU — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Light microscopy"
+      ],
+      "input_structure": "Microscopy image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Blood"
+      ],
+      "disease": [
+        "Acute myeloid leukemia"
+      ],
+      "number_of_images": 18365,
+      "number_of_patients": 200,
+      "original_tasks": [
+        "Cell classification"
+      ],
+      "annotation_type": [
+        "cytomorphology classes"
+      ],
+      "output_structure": "cytomorphology classes",
+      "annotation_granularity": "Cell"
+    },
+    "evidence_description": "Includes 100 patients with AML and 100 controls."
+  },
+  {
+    "evidence_id": "ev-292cf62c15a11f1c",
+    "verification_scope": "release",
+    "target_id": "r-13496275ecd4b64a",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/mimm_sbilab/",
+    "source_type": "official_documentation",
+    "source_title": "MiMM_SBILab — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Light microscopy"
+      ],
+      "input_structure": "Microscopy image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Bone marrow"
+      ],
+      "disease": [
+        "Multiple myeloma"
+      ],
+      "number_of_images": 85
+    },
+    "evidence_description": "Documented imaging_modality, input_structure, medical_specialty, anatomical_region, disease, number_of_images"
+  },
+  {
+    "evidence_id": "ev-6cef4e0e71a2ef2c",
+    "verification_scope": "release",
+    "target_id": "r-1eecd2a288b15686",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/c-nmc-2019/",
+    "source_type": "official_documentation",
+    "source_title": "C-NMC 2019 — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Light microscopy"
+      ],
+      "input_structure": "Microscopy image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Blood"
+      ],
+      "disease": [
+        "Leukemia"
+      ],
+      "original_tasks": [
+        "Blast classification"
+      ],
+      "annotation_type": [
+        "binary cell labels"
+      ],
+      "output_structure": "binary cell labels",
+      "annotation_granularity": "Cell",
+      "official_split": true
+    },
+    "evidence_description": "Split descriptions total 15114 cell images, while the mixed-format archive row lists 15135. Public final test labels are withheld. No reconciled total."
+  },
+  {
+    "evidence_id": "ev-5d69160ca374c314",
+    "verification_scope": "release",
+    "target_id": "r-680e2a575fcbc7e1",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cptac-aml/",
+    "source_type": "official_documentation",
+    "source_title": "CPTAC-AML — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Bone marrow",
+        "Blood"
+      ],
+      "disease": [
+        "Acute myeloid leukemia"
+      ]
+    },
+    "evidence_description": "Imported 122 matches an older slide table. Retain latest table separately."
+  },
+  {
+    "evidence_id": "ev-9da7f61b0a6c6a7e",
+    "verification_scope": "release",
+    "target_id": "r-ef58ceea47509d16",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/nadt-prostate/",
+    "source_type": "official_documentation",
+    "source_title": "NADT-Prostate — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology",
+        "Immunohistochemistry"
+      ],
+      "input_structure": "Whole-slide histopathology/Immunohistochemistry image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Prostate"
+      ],
+      "disease": [
+        "Prostate cancer"
+      ]
+    },
+    "evidence_description": "Documented imaging_modality, input_structure, medical_specialty, anatomical_region, disease"
+  },
+  {
+    "evidence_id": "ev-fb76cd7b4b840a3e",
+    "verification_scope": "release",
+    "target_id": "r-c83a8a69df02243a",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/her2-tumor-rois/",
+    "source_type": "official_documentation",
+    "source_title": "HER2 tumor ROIs — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "annotation_granularity": "Region, slide and patient",
+      "original_tasks": [
+        "HER2 status prediction",
+        "Trastuzumab response prediction"
+      ],
+      "annotation_type": [
+        "HER2 status and tumor ROI",
+        "Treatment response"
+      ],
+      "output_structure": "HER2 status and tumor ROI, Treatment response"
+    },
+    "evidence_description": "The study includes HER2-positive and negative samples. The two prediction objectives have different denominators."
+  },
+  {
+    "evidence_id": "ev-2d921d9806355d89",
+    "verification_scope": "release",
+    "target_id": "r-09521edbf19ba24b",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/crc_ffpe-codex_cellneighs/",
+    "source_type": "official_documentation",
+    "source_title": "CRC_FFPE-CODEX_CellNeighs — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "CODEX multiplex imaging"
+      ],
+      "input_structure": "CODEX multiplex imaging image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Colon"
+      ],
+      "disease": [
+        "Colorectal cancer"
+      ],
+      "number_of_patients": 35
+    },
+    "evidence_description": "140 tissue regions and 35 patients in the study. Repository image count has a different denominator."
+  },
+  {
+    "evidence_id": "ev-0a46396e1de986f3",
+    "verification_scope": "release",
+    "target_id": "r-a93b43a614cd22d2",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/post-nat-brca/",
+    "source_type": "official_documentation",
+    "source_title": "Post-NAT-BRCA — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "input_structure": "Whole-slide image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "number_of_images": 96,
+      "data_format": "SVS",
+      "annotation_granularity": "Tumor bed and individual cell",
+      "original_tasks": [
+        "Tumor cellularity assessment",
+        "Cell classification"
+      ],
+      "annotation_type": [
+        "Malignant proportion in tumor bed",
+        "Cell type"
+      ],
+      "output_structure": "Malignant proportion in tumor bed, Cell type"
+    },
+    "evidence_description": "Post-treatment breast resections with residual tumor annotations and clinical tables."
+  },
+  {
+    "evidence_id": "ev-107f949e80d561d2",
+    "verification_scope": "release",
+    "target_id": "r-b3a154d79f330577",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/osteosarcoma-tumor-assessment/",
+    "source_type": "official_documentation",
+    "source_title": "Osteosarcoma Tumor Assessment — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "input_structure": "H&E histology image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Bone"
+      ],
+      "disease": [
+        "Osteosarcoma"
+      ],
+      "number_of_images": 1144,
+      "number_of_patients": 4,
+      "original_tasks": [
+        "Tumor viability classification"
+      ],
+      "annotation_type": [
+        "tissue class"
+      ],
+      "output_structure": "tissue class",
+      "annotation_granularity": "Tile",
+      "number_of_annotators": 2,
+      "image_resolution": "1024 x 1024"
+    },
+    "evidence_description": "Four patients selected from 50 archival cases. Two pathologists divided the annotation work. Each tile has one label."
+  },
+  {
+    "evidence_id": "ev-34ae25b1c431b298",
+    "verification_scope": "release",
+    "target_id": "r-2f7251be01f32590",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/pca_bx_3dpathology/",
+    "source_type": "official_documentation",
+    "source_title": "PCa Bx 3Dpathology — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "3D light-sheet microscopy"
+      ],
+      "input_structure": "3D H&E analog and synthetic CK8 with clinical outcomes",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Prostate"
+      ],
+      "disease": [
+        "Prostate cancer"
+      ],
+      "number_of_patients": 50,
+      "acquisition_method": "Open-top light-sheet microscopy",
+      "annotation_granularity": "Voxel and patient",
+      "original_tasks": [
+        "Gland segmentation",
+        "Risk stratification"
+      ],
+      "annotation_type": [
+        "Lumen, epithelium and stroma masks",
+        "Biochemical recurrence"
+      ],
+      "output_structure": "Lumen, epithelium and stroma masks, Biochemical recurrence"
+    },
+    "evidence_description": "50 patients studied with open-top light-sheet microscopy. H&E-like images and synthetic CK8 use twofold downsampling. Gland masks use fourfold downsampling. Online publication year and 2022 journal issue differ."
+  },
+  {
+    "evidence_id": "ev-32ddfbf175e0c3fb",
+    "verification_scope": "release",
+    "target_id": "r-269826593d107029",
+    "verified_at": "2026-12-22",
+    "source_url": "https://github.com/TopoXLab/Dataset-BRCA-M2C/blob/main/readme.md",
+    "source_type": "official_documentation",
+    "source_title": "BRCA-M2C — github.com",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "input_structure": "Histology image",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Breast"
+      ],
+      "disease": [
+        "Breast cancer"
+      ],
+      "original_tasks": [
+        "Multi-class cell detection"
+      ],
+      "annotation_type": [
+        "point coordinates"
+      ],
+      "output_structure": "point coordinates",
+      "annotation_granularity": "Point"
+    },
+    "evidence_description": "TCGA breast patches downsampled to 20x."
+  },
+  {
+    "evidence_id": "ev-311f8802a2b4f30a",
+    "verification_scope": "release",
+    "target_id": "r-1ffb6b0390e5d7ae",
+    "verified_at": "2026-12-22",
+    "source_url": "https://mitoem.grand-challenge.org/",
+    "source_type": "official_documentation",
+    "source_title": "MitoEM — mitoem.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Electron microscopy"
+      ],
+      "input_structure": "Electron microscopy image",
+      "original_tasks": [
+        "Mitochondrial segmentation"
+      ],
+      "annotation_type": [
+        "instance masks"
+      ],
+      "output_structure": "instance masks",
+      "annotation_granularity": "Pixel"
+    },
+    "evidence_description": "Research microscopy."
+  },
+  {
+    "evidence_id": "ev-750c570c1cf91bf7",
+    "verification_scope": "release",
+    "target_id": "r-a66134ebe5b3f18d",
+    "verified_at": "2026-12-22",
+    "source_url": "https://leapmanlab.github.io/dense-cell/",
+    "source_type": "official_documentation",
+    "source_title": "3D Platelet EM — leapmanlab.github.io",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Electron microscopy"
+      ],
+      "input_structure": "Electron microscopy image",
+      "anatomical_region": [
+        "Blood"
+      ],
+      "original_tasks": [
+        "Cell segmentation"
+      ],
+      "annotation_type": [
+        "instance masks"
+      ],
+      "output_structure": "instance masks",
+      "annotation_granularity": "Pixel"
+    },
+    "evidence_description": "Research microscopy."
+  },
+  {
+    "evidence_id": "ev-96fff81901d749cc",
+    "verification_scope": "release",
+    "target_id": "r-a9e61c2f00389070",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/nlst/",
+    "source_type": "official_documentation",
+    "source_title": "National Lung Screening Trial (NLST) 2D-Pathology — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "imaging_modality": [
+        "Tissue microarray"
+      ],
+      "input_structure": "Primary tumor tissue microarray",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Lung"
+      ],
+      "disease": [
+        "Lung cancer"
+      ]
+    },
+    "evidence_description": "Primary tumor and control resources require separate counts."
+  },
+  {
+    "evidence_id": "ev-9944f5ba564f2d07",
+    "verification_scope": "release",
+    "target_id": "r-2b64ad84ab4f4303",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/sln-breast/",
+    "source_type": "official_documentation",
+    "source_title": "SLN-Breast — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "access_type": "Public (pathology download)",
+      "licence": "CC BY 3.0 (pathology download)",
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/sln-breast/",
+      "release_year": 2019
+    },
+    "evidence_description": "TCIA pathology file terms and date of the first numbered archive version where reported."
+  },
+  {
+    "evidence_id": "ev-4ca2c00b153973fc",
+    "verification_scope": "release",
+    "target_id": "r-4bd021462dd58f28",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cmb-crc/",
+    "source_type": "official_documentation",
+    "source_title": "CMB-CRC — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/cmb-crc/",
+      "medical_specialty": [
+        "Oncology",
+        "Radiology",
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Colon"
+      ],
+      "disease": [
+        "Colorectal cancer"
+      ],
+      "input_structure": "Whole-slide images and radiology studies"
+    },
+    "evidence_description": "Cancer Moonshot Biobank collection with whole-slide and radiology data. Current tissue subset shown separately."
+  },
+  {
+    "evidence_id": "ev-47693cdc137e6fd0",
+    "verification_scope": "release",
+    "target_id": "r-db9ce831e9a2e83a",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cmb-gec/",
+    "source_type": "official_documentation",
+    "source_title": "CMB-GEC — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/cmb-gec/",
+      "medical_specialty": [
+        "Oncology",
+        "Radiology",
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Esophagus"
+      ],
+      "disease": [
+        "Gastroesophageal cancer"
+      ],
+      "input_structure": "Whole-slide images and radiology studies"
+    },
+    "evidence_description": "Cancer Moonshot Biobank collection with whole-slide and radiology data. Current tissue subset shown separately."
+  },
+  {
+    "evidence_id": "ev-613dac049ca4e4db",
+    "verification_scope": "release",
+    "target_id": "r-39745bf928fb82fb",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cmb-mml/",
+    "source_type": "official_documentation",
+    "source_title": "CMB-MML — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/cmb-mml/",
+      "medical_specialty": [
+        "Oncology",
+        "Radiology",
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Blood and bone"
+      ],
+      "disease": [
+        "Multiple myeloma"
+      ],
+      "input_structure": "Whole-slide images and radiology studies"
+    },
+    "evidence_description": "Cancer Moonshot Biobank collection with whole-slide and radiology data. Current tissue subset shown separately."
+  },
+  {
+    "evidence_id": "ev-1a57ffbbdc4bde01",
+    "verification_scope": "release",
+    "target_id": "r-fd0b544813ae6dc4",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cmb-pca/",
+    "source_type": "official_documentation",
+    "source_title": "CMB-PCA — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/cmb-pca/",
+      "medical_specialty": [
+        "Oncology",
+        "Radiology",
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Prostate"
+      ],
+      "disease": [
+        "Prostate cancer"
+      ],
+      "input_structure": "Whole-slide images and radiology studies"
+    },
+    "evidence_description": "Cancer Moonshot Biobank collection with whole-slide and radiology data. Current tissue subset shown separately."
+  },
+  {
+    "evidence_id": "ev-feaca2b59b7cece4",
+    "verification_scope": "release",
+    "target_id": "r-c2dd53033641e637",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/",
+    "source_type": "official_documentation",
+    "source_title": "Prostate Fused-MRI-Pathology — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "access_type": "Public (pathology download)",
+      "licence": "CC BY 3.0 (pathology download)",
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/",
+      "release_year": 2016
+    },
+    "evidence_description": "TCIA pathology file terms and date of the first numbered archive version where reported."
+  },
+  {
+    "evidence_id": "ev-fa5a22009d09d34d",
+    "verification_scope": "release",
+    "target_id": "r-65546ddf961991cf",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/bone-marrow-cytomorphology_mll_helmholtz_fraunhofer/",
+    "source_type": "official_documentation",
+    "source_title": "Bone Marrow Cytomorphology — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "access_type": "Public (pathology download)",
+      "licence": "CC BY 4.0 (pathology download)",
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/bone-marrow-cytomorphology_mll_helmholtz_fraunhofer/",
+      "release_year": 2021
+    },
+    "evidence_description": "TCIA pathology file terms and date of the first numbered archive version where reported."
+  },
+  {
+    "evidence_id": "ev-6be24e358f035f2f",
+    "verification_scope": "release",
+    "target_id": "r-b8076fd8fd4ce949",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/",
+    "source_type": "official_documentation",
+    "source_title": "Lung-Fused-CT-Pathology — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "access_type": "Public (pathology download)",
+      "licence": "CC BY 3.0 (pathology download)",
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/",
+      "release_year": 2018
+    },
+    "evidence_description": "TCIA pathology file terms and date of the first numbered archive version where reported."
+  },
+  {
+    "evidence_id": "ev-50144ccf52319044",
+    "verification_scope": "release",
+    "target_id": "r-7b6d560041fbeafe",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/",
+    "source_type": "official_documentation",
+    "source_title": "HNSCC-mIF-mIHC — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "access_type": "Public (pathology download)",
+      "licence": "CC BY 4.0 (pathology download)",
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/",
+      "release_year": 2020
+    },
+    "evidence_description": "TCIA pathology file terms and date of the first numbered archive version where reported."
+  },
+  {
+    "evidence_id": "ev-c9d83c8a2b52022d",
+    "verification_scope": "release",
+    "target_id": "r-b8cb4ba17b9bfab1",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/sn-am/",
+    "source_type": "official_documentation",
+    "source_title": "SN-AM — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "access_type": "Public (pathology download)",
+      "licence": "CC BY 3.0 (pathology download)",
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/sn-am/",
+      "release_year": 2019
+    },
+    "evidence_description": "TCIA pathology file terms and date of the first numbered archive version where reported."
+  },
+  {
+    "evidence_id": "ev-fb23e1c6fe8016fd",
+    "verification_scope": "release",
+    "target_id": "r-88de31bfcf033761",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/ovarian-bevacizumab-response/",
+    "source_type": "official_documentation",
+    "source_title": "Ovarian Bevacizumab Response — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "access_type": "Public (pathology download)",
+      "licence": "CC BY 4.0 (pathology download)",
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/ovarian-bevacizumab-response/",
+      "release_year": 2021
+    },
+    "evidence_description": "TCIA pathology file terms and date of the first numbered archive version where reported."
+  },
+  {
+    "evidence_id": "ev-b4f47b57acffaec1",
+    "verification_scope": "release",
+    "target_id": "r-c334e71e65bb40f7",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cmb-lca/",
+    "source_type": "official_documentation",
+    "source_title": "CMB-LCA — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/cmb-lca/",
+      "medical_specialty": [
+        "Oncology",
+        "Radiology",
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Lung"
+      ],
+      "disease": [
+        "Lung cancer"
+      ],
+      "input_structure": "Whole-slide images and radiology studies"
+    },
+    "evidence_description": "Cancer Moonshot Biobank collection with whole-slide and radiology data. Current tissue subset shown separately."
+  },
+  {
+    "evidence_id": "ev-cd77cb38c6ffe575",
+    "verification_scope": "release",
+    "target_id": "r-e5ae432d93705d9f",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cptac-coad/",
+    "source_type": "official_documentation",
+    "source_title": "CPTAC-COAD — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "access_type": "Public (pathology download)",
+      "licence": "CC BY 4.0 (pathology download)",
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/cptac-coad/",
+      "release_year": 2021
+    },
+    "evidence_description": "TCIA pathology file terms and date of the first numbered archive version where reported."
+  },
+  {
+    "evidence_id": "ev-d6efb585a1c7b18e",
+    "verification_scope": "release",
+    "target_id": "r-2f8a0007762a3123",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/hungarian-colorectal-screening/",
+    "source_type": "official_documentation",
+    "source_title": "Hungarian-Colorectal-Screening — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "access_type": "Public (pathology download)",
+      "licence": "CC BY 4.0 (pathology download)",
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/hungarian-colorectal-screening/",
+      "release_year": 2022
+    },
+    "evidence_description": "TCIA pathology file terms and date of the first numbered archive version where reported."
+  },
+  {
+    "evidence_id": "ev-f21e85c1fe78ce50",
+    "verification_scope": "release",
+    "target_id": "r-32f32c78c7ac643d",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/dlbcl-morphology/",
+    "source_type": "official_documentation",
+    "source_title": "DLBCL-Morphology — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "access_type": "Public (pathology download)",
+      "licence": "CC BY-NC 4.0 (pathology download)",
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/dlbcl-morphology/",
+      "release_year": 2022
+    },
+    "evidence_description": "TCIA pathology file terms and date of the first numbered archive version where reported."
+  },
+  {
+    "evidence_id": "ev-c2d5cf27676c94ea",
+    "verification_scope": "release",
+    "target_id": "r-1e4f7516055701a8",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cptac-ov/",
+    "source_type": "official_documentation",
+    "source_title": "CPTAC-OV — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "access_type": "Public (pathology download)",
+      "licence": "CC BY 4.0 (pathology download)",
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/cptac-ov/",
+      "release_year": 2021
+    },
+    "evidence_description": "TCIA pathology file terms and date of the first numbered archive version where reported."
+  },
+  {
+    "evidence_id": "ev-1f58c21c100706cb",
+    "verification_scope": "release",
+    "target_id": "r-29706bfebe04ba57",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/codex-imaging-of-hcc/",
+    "source_type": "official_documentation",
+    "source_title": "CODEX imaging of HCC — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "access_type": "Public (pathology download)",
+      "licence": "CC BY 4.0 (pathology download)",
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/codex-imaging-of-hcc/",
+      "release_year": 2023
+    },
+    "evidence_description": "TCIA pathology file terms and date of the first numbered archive version where reported."
+  },
+  {
+    "evidence_id": "ev-1c4cdc5b420cd3a3",
+    "verification_scope": "release",
+    "target_id": "r-8034158be86d7125",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cptac-brca/",
+    "source_type": "official_documentation",
+    "source_title": "CPTAC-BRCA — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "access_type": "Public (pathology download)",
+      "licence": "CC BY 4.0 (pathology download)",
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/cptac-brca/",
+      "release_year": 2021
+    },
+    "evidence_description": "TCIA pathology file terms and date of the first numbered archive version where reported."
+  },
+  {
+    "evidence_id": "ev-a88cc41a573113f7",
+    "verification_scope": "release",
+    "target_id": "r-372c4fc48c9e073b",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/aml-cytomorphology_lmu/",
+    "source_type": "official_documentation",
+    "source_title": "AML-Cytomorphology_LMU — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "access_type": "Public (pathology download)",
+      "licence": "CC BY 3.0 (pathology download)",
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/aml-cytomorphology_lmu/",
+      "release_year": 2019
+    },
+    "evidence_description": "TCIA pathology file terms and date of the first numbered archive version where reported."
+  },
+  {
+    "evidence_id": "ev-be492a07fafc6b92",
+    "verification_scope": "release",
+    "target_id": "r-13496275ecd4b64a",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/mimm_sbilab/",
+    "source_type": "official_documentation",
+    "source_title": "MiMM_SBILab — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "access_type": "Public (pathology download)",
+      "licence": "CC BY 3.0 (pathology download)",
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/mimm_sbilab/",
+      "release_year": 2019
+    },
+    "evidence_description": "TCIA pathology file terms and date of the first numbered archive version where reported."
+  },
+  {
+    "evidence_id": "ev-f2031b9f7f195b01",
+    "verification_scope": "release",
+    "target_id": "r-1eecd2a288b15686",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/c-nmc-2019/",
+    "source_type": "official_documentation",
+    "source_title": "C-NMC 2019 — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "access_type": "Public (pathology download)",
+      "licence": "CC BY 3.0 (pathology download)",
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/c-nmc-2019/",
+      "release_year": 2019
+    },
+    "evidence_description": "TCIA pathology file terms and date of the first numbered archive version where reported."
+  },
+  {
+    "evidence_id": "ev-570eef180c259b05",
+    "verification_scope": "release",
+    "target_id": "r-680e2a575fcbc7e1",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cptac-aml/",
+    "source_type": "official_documentation",
+    "source_title": "CPTAC-AML — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "access_type": "Public (pathology download)",
+      "licence": "CC BY 4.0 (pathology download)",
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/cptac-aml/",
+      "release_year": 2019
+    },
+    "evidence_description": "TCIA pathology file terms and date of the first numbered archive version where reported."
+  },
+  {
+    "evidence_id": "ev-9e9edabe70035cf9",
+    "verification_scope": "release",
+    "target_id": "r-4a346a7aefd67746",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/catch/",
+    "source_type": "official_documentation",
+    "source_title": "CATCH — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/catch/"
+    },
+    "evidence_description": "TCIA pathology file terms and date of the first numbered archive version where reported."
+  },
+  {
+    "evidence_id": "ev-63ca199e1ffb5e90",
+    "verification_scope": "release",
+    "target_id": "r-ef58ceea47509d16",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/nadt-prostate/",
+    "source_type": "official_documentation",
+    "source_title": "NADT-Prostate — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "access_type": "Public (pathology download)",
+      "licence": "CC BY 4.0 (pathology download)",
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/nadt-prostate/",
+      "release_year": 2021
+    },
+    "evidence_description": "TCIA pathology file terms and date of the first numbered archive version where reported."
+  },
+  {
+    "evidence_id": "ev-d4c6844a4abdb0d4",
+    "verification_scope": "release",
+    "target_id": "r-c83a8a69df02243a",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/her2-tumor-rois/",
+    "source_type": "official_documentation",
+    "source_title": "HER2 tumor ROIs — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "access_type": "Public (pathology download)",
+      "licence": "CC BY 4.0 (pathology download)",
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/her2-tumor-rois/",
+      "release_year": 2022
+    },
+    "evidence_description": "TCIA pathology file terms and date of the first numbered archive version where reported."
+  },
+  {
+    "evidence_id": "ev-d5406f7b97af100d",
+    "verification_scope": "release",
+    "target_id": "r-09521edbf19ba24b",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/crc_ffpe-codex_cellneighs/",
+    "source_type": "official_documentation",
+    "source_title": "CRC_FFPE-CODEX_CellNeighs — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "access_type": "Public (pathology download)",
+      "licence": "CC BY 4.0 (pathology download)",
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/crc_ffpe-codex_cellneighs/",
+      "release_year": 2020
+    },
+    "evidence_description": "TCIA pathology file terms and date of the first numbered archive version where reported."
+  },
+  {
+    "evidence_id": "ev-f042af5a1d94c969",
+    "verification_scope": "release",
+    "target_id": "r-a93b43a614cd22d2",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/post-nat-brca/",
+    "source_type": "official_documentation",
+    "source_title": "Post-NAT-BRCA — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "access_type": "Public (pathology download)",
+      "licence": "CC BY 3.0 (pathology download)",
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/post-nat-brca/",
+      "release_year": 2019
+    },
+    "evidence_description": "TCIA pathology file terms and date of the first numbered archive version where reported."
+  },
+  {
+    "evidence_id": "ev-14b64e78abf87b8e",
+    "verification_scope": "release",
+    "target_id": "r-b3a154d79f330577",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/osteosarcoma-tumor-assessment/",
+    "source_type": "official_documentation",
+    "source_title": "Osteosarcoma Tumor Assessment — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "access_type": "Public (pathology download)",
+      "licence": "CC BY 3.0 (pathology download)",
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/osteosarcoma-tumor-assessment/",
+      "release_year": 2019
+    },
+    "evidence_description": "TCIA pathology file terms and date of the first numbered archive version where reported."
+  },
+  {
+    "evidence_id": "ev-076698745e7063dc",
+    "verification_scope": "release",
+    "target_id": "r-2f7251be01f32590",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/pca_bx_3dpathology/",
+    "source_type": "official_documentation",
+    "source_title": "PCa Bx 3Dpathology — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "access_type": "Public (pathology download)",
+      "licence": "CC BY 4.0 (pathology download)",
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/pca_bx_3dpathology/",
+      "release_year": 2023
+    },
+    "evidence_description": "TCIA pathology file terms and date of the first numbered archive version where reported."
+  },
+  {
+    "evidence_id": "ev-47c268208ff2e289",
+    "verification_scope": "release",
+    "target_id": "r-27665052ef55a16d",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.1038/s41591-021-01620-2",
+    "source_type": "publication",
+    "source_title": "Artificial intelligence for diagnosis and Gleason grading of prostate cancer: the PANDA challenge",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.1038/s41591-021-01620-2",
+      "publication_year": 2022
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-2e1e3f9dbdd4beea",
+    "verification_scope": "release",
+    "target_id": "r-e6bb82ae8e7dcb16",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.1109/tmi.2021.3085712",
+    "source_type": "publication",
+    "source_title": "MoNuSAC2020: A Multi-Organ Nuclei Segmentation and Classification Challenge",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.1109/tmi.2021.3085712",
+      "publication_year": 2021
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-0de65d7a6f6bb5ff",
+    "verification_scope": "release",
+    "target_id": "r-a9fa68825b01fe8a",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.1038/s41592-019-0612-7",
+    "source_type": "publication",
+    "source_title": "Nucleus segmentation across imaging experiments: the 2018 Data Science Bowl",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.1038/s41592-019-0612-7",
+      "publication_year": 2019
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-8f9122200d3aec31",
+    "verification_scope": "release",
+    "target_id": "r-63cffefd9c318070",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.1016/j.media.2016.08.008",
+    "source_type": "publication",
+    "source_title": "Gland segmentation in colon histology images: The glas challenge contest",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.1016/j.media.2016.08.008",
+      "publication_year": 2017
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-02ff2f85a57c6559",
+    "verification_scope": "release",
+    "target_id": "r-2c31ec27036ed0f1",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.1109/tmi.2019.2947628",
+    "source_type": "publication",
+    "source_title": "A Multi-Organ Nucleus Segmentation Challenge",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.1109/tmi.2019.2947628",
+      "publication_year": 2020
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-85a103ae26db731f",
+    "verification_scope": "release",
+    "target_id": "r-fa98f62c1452bd5e",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.1109/tbme.2015.2496264",
+    "source_type": "publication",
+    "source_title": "A Dataset for Breast Cancer Histopathological Image Classification",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.1109/tbme.2015.2496264",
+      "publication_year": 2016
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-ef179aa8ff629418",
+    "verification_scope": "release",
+    "target_id": "r-46065efbb1802264",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.1093/gigascience/giy065",
+    "source_type": "publication",
+    "source_title": "1399 H&E-stained sentinel lymph node sections of breast cancer patients: the CAMELYON dataset",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.1093/gigascience/giy065",
+      "publication_year": 2018
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-9391bd1762878f42",
+    "verification_scope": "release",
+    "target_id": "r-530a30bb4b4893e1",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.7717/peerj.4568",
+    "source_type": "publication",
+    "source_title": "Pre-trained convolutional neural networks as feature extractors toward improved malaria parasite detection in thin blood smear images",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.7717/peerj.4568",
+      "publication_year": 2018
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-4a462fbbd7297a01",
+    "verification_scope": "release",
+    "target_id": "r-426cddc8befdd39a",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.1016/j.dib.2020.105474",
+    "source_type": "publication",
+    "source_title": "A dataset of microscopic peripheral blood cell images for development of automatic recognition systems",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.1016/j.dib.2020.105474",
+      "publication_year": 2020
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-352eb5c7af1553be",
+    "verification_scope": "release",
+    "target_id": "r-abfe584424c7b92f",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.3389/fonc.2021.759007",
+    "source_type": "publication",
+    "source_title": "Predicting Axillary Lymph Node Metastasis in Early Breast Cancer Using Deep Learning on Primary Tumor Biopsy Slides",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.3389/fonc.2021.759007",
+      "publication_year": 2021
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-7cd26a3c67ae39f0",
+    "verification_scope": "release",
+    "target_id": "r-65546ddf961991cf",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.1182/blood.2020010568",
+    "source_type": "publication",
+    "source_title": "Highly accurate differentiation of bone marrow cell morphologies using deep neural networks on a large image data set",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.1182/blood.2020010568",
+      "publication_year": 2021
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-69b81ac94beacaf3",
+    "verification_scope": "release",
+    "target_id": "r-372c4fc48c9e073b",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.1038/s42256-019-0101-9",
+    "source_type": "publication",
+    "source_title": "Human-level recognition of blast cells in acute myeloid leukaemia with convolutional neural networks",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.1038/s42256-019-0101-9",
+      "publication_year": 2019
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-dd161ecf1b655b49",
+    "verification_scope": "release",
+    "target_id": "r-c2dd53033641e637",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.1002/jmri.24975",
+    "source_type": "publication",
+    "source_title": "Identifying in vivo DCE MRI markers associated with microvessel architecture and gleason grades of prostate cancer",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.1002/jmri.24975",
+      "publication_year": 2015
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-d7662cb31cdebeb2",
+    "verification_scope": "release",
+    "target_id": "r-2f7251be01f32590",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.1158/0008-5472.can-21-2843",
+    "source_type": "publication",
+    "source_title": "Prostate Cancer Risk Stratification via Nondestructive 3D Pathology with Deep Learning–Assisted Gland Analysis",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.1158/0008-5472.can-21-2843",
+      "publication_year": 2021
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-3d97bb8d953143df",
+    "verification_scope": "release",
+    "target_id": "r-897005bf48b66d24",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.3390/jimaging8080213",
+    "source_type": "publication",
+    "source_title": "HEROHE Challenge: Predicting HER2 Status in Breast Cancer from Hematoxylin–Eosin Whole-Slide Imaging",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.3390/jimaging8080213",
+      "publication_year": 2022
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-d41bd6cd65a6bc85",
+    "verification_scope": "release",
+    "target_id": "r-d916067d97d9f684",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.1016/j.media.2019.05.010",
+    "source_type": "publication",
+    "source_title": "BACH: Grand challenge on breast cancer histology images",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.1016/j.media.2019.05.010",
+      "publication_year": 2019
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-2972242863cd0686",
+    "verification_scope": "release",
+    "target_id": "r-06429531c69f0b8c",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.1016/j.media.2019.05.010",
+    "source_type": "publication",
+    "source_title": "BACH: Grand challenge on breast cancer histology images",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.1016/j.media.2019.05.010",
+      "publication_year": 2019
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-24bb57b8b2361312",
+    "verification_scope": "release",
+    "target_id": "r-bb69cd5a2f4d89ef",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.1016/j.media.2019.05.010",
+    "source_type": "publication",
+    "source_title": "BACH: Grand challenge on breast cancer histology images",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.1016/j.media.2019.05.010",
+      "publication_year": 2019
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-3bbcc9cb005915a3",
+    "verification_scope": "release",
+    "target_id": "r-f3b9b0677507be9e",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.1038/s41597-023-02422-6",
+    "source_type": "publication",
+    "source_title": "A Multi-Stain Breast Cancer Histological Whole-Slide-Image Data Set from Routine Diagnostics",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.1038/s41597-023-02422-6",
+      "publication_year": 2023
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-ccb6a976e68e608e",
+    "verification_scope": "release",
+    "target_id": "r-b8cb4ba17b9bfab1",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.1016/j.media.2020.101788",
+    "source_type": "publication",
+    "source_title": "GCTI-SN: Geometry-inspired chemical and tissue invariant stain normalization of microscopic medical images",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.1016/j.media.2020.101788",
+      "publication_year": 2020
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-2c1ba8c4aecb7fda",
+    "verification_scope": "release",
+    "target_id": "r-7b6d560041fbeafe",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.1007/978-3-031-43987-2_68",
+    "source_type": "publication",
+    "source_title": "An AI-Ready Multiplex Staining Dataset for Reproducible and Accurate Characterization of Tumor Immune Microenvironment",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.1007/978-3-031-43987-2_68",
+      "publication_year": 2023
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-dc19b3729398fb44",
+    "verification_scope": "release",
+    "target_id": "r-88de31bfcf033761",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.1016/j.compmedimag.2022.102093",
+    "source_type": "publication",
+    "source_title": "Weakly supervised deep learning for prediction of treatment effectiveness on ovarian cancer from histopathology images",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.1016/j.compmedimag.2022.102093",
+      "publication_year": 2022
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-ae80d7cd174ad95a",
+    "verification_scope": "release",
+    "target_id": "r-2f8a0007762a3123",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.1038/s41597-022-01450-y",
+    "source_type": "publication",
+    "source_title": "HunCRC: annotated pathological slides to enhance deep learning applications in colorectal cancer screening",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.1038/s41597-022-01450-y",
+      "publication_year": 2022
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-e43ad4712e96d22d",
+    "verification_scope": "release",
+    "target_id": "r-29706bfebe04ba57",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.1016/j.cell.2023.07.026",
+    "source_type": "publication",
+    "source_title": "Tumor-associated macrophages trigger MAIT cell dysfunction at the HCC invasive margin",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.1016/j.cell.2023.07.026",
+      "publication_year": 2023
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-255fe19e6a5bf12f",
+    "verification_scope": "release",
+    "target_id": "r-09521edbf19ba24b",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.1016/j.cell.2020.07.005",
+    "source_type": "publication",
+    "source_title": "Coordinated Cellular Neighborhoods Orchestrate Antitumoral Immunity at the Colorectal Cancer Invasive Front",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.1016/j.cell.2020.07.005",
+      "publication_year": 2020
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-27d855640db7bc66",
+    "verification_scope": "release",
+    "target_id": "r-c83a8a69df02243a",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.1038/s41379-021-00911-w",
+    "source_type": "publication",
+    "source_title": "Deep learning trained on hematoxylin and eosin tumor region of Interest predicts HER2 status and trastuzumab treatment response in HER2+ breast cancer",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.1038/s41379-021-00911-w",
+      "publication_year": 2022
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-9c0884dcb3ab1ee9",
+    "verification_scope": "release",
+    "target_id": "r-b3a154d79f330577",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.1007/978-3-319-59575-7_2",
+    "source_type": "publication",
+    "source_title": "Histopathological Diagnosis for Viable and Non-viable Tumor Prediction for Osteosarcoma Using Convolutional Neural Network",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.1007/978-3-319-59575-7_2",
+      "publication_year": 2017
+    },
+    "evidence_description": "Crossref published date of the associated paper. Separate from archive publication."
+  },
+  {
+    "evidence_id": "ev-c3bd2cd0135c7417",
+    "verification_scope": "release",
+    "target_id": "r-bb69cd5a2f4d89ef",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.sciencedirect.com/science/article/pii/S1361841518307941",
+    "source_type": "publication",
+    "source_title": "BACH challenge paper",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "number_of_images": 30
+    },
+    "evidence_description": "30 slides in the whole-slide track, separate from 400 fields."
+  },
+  {
+    "evidence_id": "ev-5096046cc60ebc3f",
+    "verification_scope": "release",
+    "target_id": "r-bd0c4f252e0f15b8",
+    "verified_at": "2026-12-22",
+    "source_url": "https://grand-challenge.org/blogs/conic-challenge/",
+    "source_type": "official_documentation",
+    "source_title": "CoNIC2022 — grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "original_data_source": "Lizard and additional colon biopsy data"
+    },
+    "evidence_description": "Challenge organizers describe the additional labeled nuclei."
+  },
+  {
+    "evidence_id": "ev-eddc7c5421d32d93",
+    "verification_scope": "release",
+    "target_id": "r-a1a760d5bf342aa0",
+    "verified_at": "2026-12-22",
+    "source_url": "https://huggingface.co/datasets/RationAI/PanNuke",
+    "source_type": "official_documentation",
+    "source_title": "PanNuke (Seg) — huggingface.co",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "number_of_images": 7901
+    },
+    "evidence_description": "Dataset card for the RationAI distribution only."
+  },
+  {
+    "evidence_id": "ev-fdd2f2604b9a3e87",
+    "verification_scope": "release",
+    "target_id": "r-abfe584424c7b92f",
+    "verified_at": "2026-12-22",
+    "source_url": "https://bcnb.grand-challenge.org/Home/",
+    "source_type": "official_documentation",
+    "source_title": "BCNB Task-1 — bcnb.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "official_split": true,
+      "number_of_annotators": 2
+    },
+    "evidence_description": "Two independent pathologists. Cohort partition 6/2/2."
+  },
+  {
+    "evidence_id": "ev-7af9208577bd0652",
+    "verification_scope": "release",
+    "target_id": "r-0f30c60d5a684c72",
+    "verified_at": "2026-12-22",
+    "source_url": "https://bcnb.grand-challenge.org/Home/",
+    "source_type": "official_documentation",
+    "source_title": "BCNB Task-2 — bcnb.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "official_split": true,
+      "number_of_annotators": 2
+    },
+    "evidence_description": "Two independent pathologists. Cohort partition 6/2/2."
+  },
+  {
+    "evidence_id": "ev-d40c29947e3520e9",
+    "verification_scope": "release",
+    "target_id": "r-bc03abe5cd710518",
+    "verified_at": "2026-12-22",
+    "source_url": "https://bcnb.grand-challenge.org/Home/",
+    "source_type": "official_documentation",
+    "source_title": "BCNB Task-3 — bcnb.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "official_split": true,
+      "number_of_annotators": 2
+    },
+    "evidence_description": "Two independent pathologists. Cohort partition 6/2/2."
+  },
+  {
+    "evidence_id": "ev-83e31b461d329a53",
+    "verification_scope": "release",
+    "target_id": "r-161baf1d389be259",
+    "verified_at": "2026-12-22",
+    "source_url": "https://bcnb.grand-challenge.org/Home/",
+    "source_type": "official_documentation",
+    "source_title": "BCNB Task-4 — bcnb.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "official_split": true,
+      "number_of_annotators": 2
+    },
+    "evidence_description": "Two independent pathologists. Cohort partition 6/2/2."
+  },
+  {
+    "evidence_id": "ev-46f668350d2a8877",
+    "verification_scope": "release",
+    "target_id": "r-5cb291ca653f45c7",
+    "verified_at": "2026-12-22",
+    "source_url": "https://bcnb.grand-challenge.org/Home/",
+    "source_type": "official_documentation",
+    "source_title": "BCNB Task-5 — bcnb.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "official_split": true,
+      "number_of_annotators": 2
+    },
+    "evidence_description": "Two independent pathologists. Cohort partition 6/2/2."
+  },
+  {
+    "evidence_id": "ev-cb0251f827175edd",
+    "verification_scope": "release",
+    "target_id": "r-6d90040ef6f4d303",
+    "verified_at": "2026-12-22",
+    "source_url": "https://bcnb.grand-challenge.org/Home/",
+    "source_type": "official_documentation",
+    "source_title": "BCNB Task-6 — bcnb.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "official_split": true,
+      "number_of_annotators": 2
+    },
+    "evidence_description": "Two independent pathologists. Cohort partition 6/2/2."
+  },
+  {
+    "evidence_id": "ev-902a5989f2829a52",
+    "verification_scope": "release",
+    "target_id": "r-6cf01016e29b4865",
+    "verified_at": "2026-12-22",
+    "source_url": "https://midog.deepmicroscopy.org/2022/the-dataset",
+    "source_type": "official_documentation",
+    "source_title": "MIDOG2021 — midog.deepmicroscopy.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Cross-tumor mitotic figure detection"
+      ]
+    },
+    "evidence_description": "MIDOG 2022 incorporates cases from 2021."
+  },
+  {
+    "evidence_id": "ev-ebdd893b93482764",
+    "verification_scope": "release",
+    "target_id": "r-7f47348d590ed2d1",
+    "verified_at": "2026-12-22",
+    "source_url": "https://pathvqachallenge.grand-challenge.org",
+    "source_type": "official_documentation",
+    "source_title": "PathologyVQA — pathvqachallenge.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "number_of_images": 4998,
+      "number_of_qa_pairs": 32799,
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "input_structure": "Image + Question",
+      "output_structure": "Answer",
+      "original_tasks": [
+        "Visual question answering"
+      ],
+      "annotation_type": [
+        "Question-answer pairs"
+      ],
+      "annotation_granularity": "Question",
+      "sample_representation": "Image + Question + Answer",
+      "homepage_url": "https://pathvqachallenge.grand-challenge.org"
+    },
+    "evidence_description": "Organizer states both counts separately. Multiple questions can refer to the same image."
+  },
+  {
+    "evidence_id": "ev-7b0debb3496d8e09",
+    "verification_scope": "release",
+    "target_id": "r-7f47348d590ed2d1",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/abs/2003.10286",
+    "source_type": "publication",
+    "source_title": "PathVQA original preprint",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "paper_url": "https://arxiv.org/abs/2003.10286"
+    },
+    "evidence_description": "Counts and task match the challenge page."
+  },
+  {
+    "evidence_id": "ev-1cf2177a4c74d8f4",
+    "verification_scope": "release",
+    "target_id": "r-88e889b627f88d39",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.wouterbulten.nl/thesis/panda-challenge/",
+    "source_type": "publication",
+    "source_title": "Bulten, PANDA challenge, Table 4.1",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "input_structure": "Digitized prostate biopsy",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Prostate"
+      ],
+      "disease": [
+        "Prostate cancer"
+      ],
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "original_tasks": [
+        "Gleason grading"
+      ],
+      "annotation_type": [
+        "Grade group"
+      ],
+      "output_structure": "Grade group",
+      "annotation_granularity": "Slide"
+    },
+    "evidence_description": "Radboud development set. 1028 cases and 5160 biopsies. Excludes tuning and validation sets."
+  },
+  {
+    "evidence_id": "ev-eaffe949cb19351d",
+    "verification_scope": "release",
+    "target_id": "r-b49a1e5c6b6905e9",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.wouterbulten.nl/thesis/panda-challenge/",
+    "source_type": "publication",
+    "source_title": "Bulten, PANDA challenge, Table 4.1",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "input_structure": "Digitized prostate biopsy",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "anatomical_region": [
+        "Prostate"
+      ],
+      "disease": [
+        "Prostate cancer"
+      ],
+      "imaging_modality": [
+        "Whole-slide histopathology"
+      ],
+      "original_tasks": [
+        "Gleason grading"
+      ],
+      "annotation_type": [
+        "Grade group"
+      ],
+      "output_structure": "Grade group",
+      "annotation_granularity": "Slide"
+    },
+    "evidence_description": "Karolinska development set. 1085 cases and 5456 biopsies. Excludes tuning and validation sets."
+  },
+  {
+    "evidence_id": "ev-00e5c522eaeaf4df",
+    "verification_scope": "release",
+    "target_id": "r-88e889b627f88d39",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.wouterbulten.nl/thesis/panda-challenge/",
+    "source_type": "official_documentation",
+    "source_title": "PANDA_radboud and PANDA",
+    "verification_method": "Review of organizer source attribution",
+    "verified_fields": {},
+    "evidence_description": "Radboud development set. 1028 cases and 5160 biopsies. Excludes tuning and validation sets.",
+    "relationship": {
+      "relationship_type": "subset_of",
+      "target_release_id": "r-27665052ef55a16d",
+      "newly_added_information": "Radboud development set. 1028 cases and 5160 biopsies. Excludes tuning and validation sets."
+    }
+  },
+  {
+    "evidence_id": "ev-e2d6adc8913823ed",
+    "verification_scope": "release",
+    "target_id": "r-b49a1e5c6b6905e9",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.wouterbulten.nl/thesis/panda-challenge/",
+    "source_type": "official_documentation",
+    "source_title": "PANDA_karolinska and PANDA",
+    "verification_method": "Review of organizer source attribution",
+    "verified_fields": {},
+    "evidence_description": "Karolinska development set. 1085 cases and 5456 biopsies. Excludes tuning and validation sets.",
+    "relationship": {
+      "relationship_type": "subset_of",
+      "target_release_id": "r-27665052ef55a16d",
+      "newly_added_information": "Karolinska development set. 1085 cases and 5456 biopsies. Excludes tuning and validation sets."
+    }
+  },
+  {
+    "evidence_id": "ev-6e18b95875b9eecb",
+    "verification_scope": "release",
+    "target_id": "r-3d64f68a9f3b876e",
+    "verified_at": "2026-12-22",
+    "source_url": "https://tiger.grand-challenge.org/Data/",
+    "source_type": "publication",
+    "source_title": "TIGER training data",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "number_of_images": 195,
+      "original_data_source": "Includes BCSS and NuCLS material"
+    },
+    "evidence_description": "WSIROIS includes regions from 195 slides. BCSS tissue contours and NuCLS annotations are described separately."
+  },
+  {
+    "evidence_id": "ev-ed975b469d719f0d",
+    "verification_scope": "release",
+    "target_id": "r-3d64f68a9f3b876e",
+    "verified_at": "2026-12-22",
+    "source_url": "https://tiger.grand-challenge.org/Data/",
+    "source_type": "official_documentation",
+    "source_title": "TIGER-wsirois and Breast Cancer Seg",
+    "verification_method": "Review of organizer source attribution",
+    "verified_fields": {},
+    "evidence_description": "BCSS tissue compartments used in TIGER regions.",
+    "relationship": {
+      "relationship_type": "derived_from",
+      "target_release_id": "r-427448f3a93fa293",
+      "newly_added_information": "BCSS tissue compartments used in TIGER regions."
+    }
+  },
+  {
+    "evidence_id": "ev-c0b290214510079a",
+    "verification_scope": "release",
+    "target_id": "r-427448f3a93fa293",
+    "verified_at": "2026-12-22",
+    "source_url": "https://tiger.grand-challenge.org/Data/",
+    "source_type": "official_documentation",
+    "source_title": "Breast Cancer Seg — tiger.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Breast tissue segmentation for TIL assessment"
+      ]
+    },
+    "evidence_description": "BCSS tissue compartments used in TIGER regions."
+  },
+  {
+    "evidence_id": "ev-256b34582ab34f9a",
+    "verification_scope": "release",
+    "target_id": "r-3d64f68a9f3b876e",
+    "verified_at": "2026-12-22",
+    "source_url": "https://tiger.grand-challenge.org/Data/",
+    "source_type": "official_documentation",
+    "source_title": "TIGER-wsirois and NuCLS",
+    "verification_method": "Review of organizer source attribution",
+    "verified_fields": {},
+    "evidence_description": "NuCLS annotations transformed to cell boxes for TIGER.",
+    "relationship": {
+      "relationship_type": "derived_from",
+      "target_release_id": "r-86e10afb29d0e89e",
+      "newly_added_information": "NuCLS annotations transformed to cell boxes for TIGER."
+    }
+  },
+  {
+    "evidence_id": "ev-a90b8438c3fd58eb",
+    "verification_scope": "release",
+    "target_id": "r-86e10afb29d0e89e",
+    "verified_at": "2026-12-22",
+    "source_url": "https://tiger.grand-challenge.org/Data/",
+    "source_type": "official_documentation",
+    "source_title": "NuCLS — tiger.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Lymphocyte and plasma cell localization"
+      ]
+    },
+    "evidence_description": "NuCLS annotations transformed to cell boxes for TIGER."
+  },
+  {
+    "evidence_id": "ev-6dc8b3e237880591",
+    "verification_scope": "release",
+    "target_id": "r-e6bb82ae8e7dcb16",
+    "verified_at": "2026-12-22",
+    "source_url": "https://monusac-2020.grand-challenge.org/Data/",
+    "source_type": "official_documentation",
+    "source_title": "MoNuSAC2020 — monusac-2020.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "anatomical_region": [
+        "Lung",
+        "Prostate",
+        "Kidney",
+        "Breast"
+      ],
+      "data_format": "SVS, TIFF and XML"
+    },
+    "evidence_description": "Training data page lists four organs and XML contours."
+  },
+  {
+    "evidence_id": "ev-12c97a65f3d9ebbb",
+    "verification_scope": "release",
+    "target_id": "r-5c9891db22bc42b5",
+    "verified_at": "2026-12-22",
+    "source_url": "https://wsss4luad.grand-challenge.org",
+    "source_type": "official_documentation",
+    "source_title": "WSSS4LUAD — wsss4luad.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "publication_year": 2022
+    },
+    "evidence_description": "Associated Medical Image Analysis citation on the challenge page."
+  },
+  {
+    "evidence_id": "ev-c83faea3bf2cf6fa",
+    "verification_scope": "release",
+    "target_id": "r-84503767a2cab2cc",
+    "verified_at": "2026-12-22",
+    "source_url": "https://wrap.warwick.ac.uk/id/eprint/126044/1/WRAP-HoVer-Net-simultaneous-segmentation-classification-images-Graham-2019.pdf",
+    "source_type": "publication",
+    "source_title": "HoVer-Net, CoNSeP dataset description",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "number_of_images": 41,
+      "number_of_patients": 16,
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "anatomical_region": [
+        "Colorectum"
+      ],
+      "disease": [
+        "Colorectal adenocarcinoma"
+      ],
+      "input_structure": "1000 by 1000 pixel H&E tile",
+      "original_tasks": [
+        "Nucleus segmentation",
+        "Nucleus classification"
+      ],
+      "annotation_type": [
+        "Nuclear boundary",
+        "Nucleus category"
+      ],
+      "annotation_granularity": "Nucleus",
+      "output_structure": "Nucleus instances and categories",
+      "publication_year": 2019,
+      "paper_url": "https://wrap.warwick.ac.uk/id/eprint/126044/1/WRAP-HoVer-Net-simultaneous-segmentation-classification-images-Graham-2019.pdf"
+    },
+    "evidence_description": "41 H&E tiles from 16 whole slides, one slide per patient. The mirror manifest has not been audited."
+  },
+  {
+    "evidence_id": "ev-213e46079c74cc0f",
+    "verification_scope": "release",
+    "target_id": "r-bb69cd5a2f4d89ef",
+    "verified_at": "2026-12-22",
+    "source_url": "https://iciar2018-challenge.grand-challenge.org/Dataset/",
+    "source_type": "official_documentation",
+    "source_title": "ICIAR 2018 (WSI) — iciar2018-challenge.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "number_of_annotators": 2,
+      "data_format": "SVS"
+    },
+    "evidence_description": "Two medical experts delineated tissue regions as closed coordinate lists."
+  },
+  {
+    "evidence_id": "ev-3d3cfbbc864bde93",
+    "verification_scope": "release",
+    "target_id": "r-d916067d97d9f684",
+    "verified_at": "2026-12-22",
+    "source_url": "https://iciar2018-challenge.grand-challenge.org/Dataset/",
+    "source_type": "official_documentation",
+    "source_title": "ICIAR 2018 (Microscopy) — iciar2018-challenge.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "data_format": "TIFF",
+      "image_resolution": "2048 x 1536"
+    },
+    "evidence_description": "Microscopy specifications."
+  },
+  {
+    "evidence_id": "ev-84fbb4a4982731d8",
+    "verification_scope": "release",
+    "target_id": "r-06429531c69f0b8c",
+    "verified_at": "2026-12-22",
+    "source_url": "https://iciar2018-challenge.grand-challenge.org/Dataset/",
+    "source_type": "official_documentation",
+    "source_title": "ICIAR 2018 (Microscopy) — iciar2018-challenge.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "data_format": "TIFF",
+      "image_resolution": "2048 x 1536"
+    },
+    "evidence_description": "Microscopy specifications."
+  },
+  {
+    "evidence_id": "ev-afa726f72b140d58",
+    "verification_scope": "release",
+    "target_id": "r-65546ddf961991cf",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/bone-marrow-cytomorphology_mll_helmholtz_fraunhofer/",
+    "source_type": "official_documentation",
+    "source_title": "Bone Marrow Cytomorphology — www.cancerimagingarchive.net",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "acquisition_method": "Brightfield microscopy at 40x",
+      "annotation_source": "Expert cytomorphology review"
+    },
+    "evidence_description": "TCIA collection summary."
+  },
+  {
+    "evidence_id": "ev-4276d18c5e9fe3ba",
+    "verification_scope": "release",
+    "target_id": "r-2c31ec27036ed0f1",
+    "verified_at": "2026-12-22",
+    "source_url": "https://monuseg.grand-challenge.org/Data/",
+    "source_type": "official_documentation",
+    "source_title": "MoNuSeg — monuseg.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "homepage_url": "https://monuseg.grand-challenge.org/Data/"
+    },
+    "evidence_description": "Public project or dataset documentation."
+  },
+  {
+    "evidence_id": "ev-b37eae23605c9344",
+    "verification_scope": "release",
+    "target_id": "r-e6bb82ae8e7dcb16",
+    "verified_at": "2026-12-22",
+    "source_url": "https://monusac-2020.grand-challenge.org/",
+    "source_type": "official_documentation",
+    "source_title": "MoNuSAC2020 — monusac-2020.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "homepage_url": "https://monusac-2020.grand-challenge.org/"
+    },
+    "evidence_description": "Public project or dataset documentation."
+  },
+  {
+    "evidence_id": "ev-7d2aee9636653b47",
+    "verification_scope": "release",
+    "target_id": "r-46065efbb1802264",
+    "verified_at": "2026-12-22",
+    "source_url": "https://camelyon17.grand-challenge.org/Data/",
+    "source_type": "official_documentation",
+    "source_title": "CAMELYON17 — camelyon17.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "homepage_url": "https://camelyon17.grand-challenge.org/Data/"
+    },
+    "evidence_description": "Public project or dataset documentation."
+  },
+  {
+    "evidence_id": "ev-235ef80941dd282e",
+    "verification_scope": "release",
+    "target_id": "r-bd0c4f252e0f15b8",
+    "verified_at": "2026-12-22",
+    "source_url": "https://conic-challenge.grand-challenge.org/",
+    "source_type": "official_documentation",
+    "source_title": "CoNIC2022 — conic-challenge.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "homepage_url": "https://conic-challenge.grand-challenge.org/"
+    },
+    "evidence_description": "Public project or dataset documentation."
+  },
+  {
+    "evidence_id": "ev-e2dd311fc850d3a6",
+    "verification_scope": "release",
+    "target_id": "r-5c9891db22bc42b5",
+    "verified_at": "2026-12-22",
+    "source_url": "https://wsss4luad.grand-challenge.org",
+    "source_type": "official_documentation",
+    "source_title": "WSSS4LUAD — wsss4luad.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "homepage_url": "https://wsss4luad.grand-challenge.org"
+    },
+    "evidence_description": "Public project or dataset documentation."
+  },
+  {
+    "evidence_id": "ev-3f06576c5800b382",
+    "verification_scope": "release",
+    "target_id": "r-427448f3a93fa293",
+    "verified_at": "2026-12-22",
+    "source_url": "https://bcsegmentation.grand-challenge.org",
+    "source_type": "official_documentation",
+    "source_title": "Breast Cancer Seg — bcsegmentation.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "homepage_url": "https://bcsegmentation.grand-challenge.org"
+    },
+    "evidence_description": "Public project or dataset documentation."
+  },
+  {
+    "evidence_id": "ev-d2403189cbda3d11",
+    "verification_scope": "release",
+    "target_id": "r-86e10afb29d0e89e",
+    "verified_at": "2026-12-22",
+    "source_url": "https://nucls.grand-challenge.org/NuCLS/",
+    "source_type": "official_documentation",
+    "source_title": "NuCLS — nucls.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "homepage_url": "https://nucls.grand-challenge.org/NuCLS/"
+    },
+    "evidence_description": "Public project or dataset documentation."
+  },
+  {
+    "evidence_id": "ev-45054de24c7030e2",
+    "verification_scope": "release",
+    "target_id": "r-fa98f62c1452bd5e",
+    "verified_at": "2026-12-22",
+    "source_url": "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/",
+    "source_type": "official_documentation",
+    "source_title": "BreakHis (40x) — web.inf.ufpr.br",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "homepage_url": "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/"
+    },
+    "evidence_description": "Public project or dataset documentation."
+  },
+  {
+    "evidence_id": "ev-97ed247eea3d6777",
+    "verification_scope": "release",
+    "target_id": "r-3d64f68a9f3b876e",
+    "verified_at": "2026-12-22",
+    "source_url": "https://tiger.grand-challenge.org/Data/",
+    "source_type": "official_documentation",
+    "source_title": "TIGER-wsirois — tiger.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "homepage_url": "https://tiger.grand-challenge.org/Data/"
+    },
+    "evidence_description": "Public project or dataset documentation."
+  },
+  {
+    "evidence_id": "ev-a2d8e29b22fc1184",
+    "verification_scope": "release",
+    "target_id": "r-abfe584424c7b92f",
+    "verified_at": "2026-12-22",
+    "source_url": "https://bcnb.grand-challenge.org/Home/",
+    "source_type": "official_documentation",
+    "source_title": "BCNB Task-1 — bcnb.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "homepage_url": "https://bcnb.grand-challenge.org/Home/"
+    },
+    "evidence_description": "Public project or dataset documentation."
+  },
+  {
+    "evidence_id": "ev-7cb5938f13e8c30e",
+    "verification_scope": "release",
+    "target_id": "r-ffdfa70019e66527",
+    "verified_at": "2026-12-22",
+    "source_url": "https://github.com/basveeling/pcam",
+    "source_type": "official_documentation",
+    "source_title": "PatchCamelyon — github.com",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "homepage_url": "https://github.com/basveeling/pcam"
+    },
+    "evidence_description": "Public project or dataset documentation."
+  },
+  {
+    "evidence_id": "ev-607137020e2c79b5",
+    "verification_scope": "release",
+    "target_id": "r-d916067d97d9f684",
+    "verified_at": "2026-12-22",
+    "source_url": "https://iciar2018-challenge.grand-challenge.org/Dataset/",
+    "source_type": "official_documentation",
+    "source_title": "ICIAR 2018 (Microscopy) — iciar2018-challenge.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "homepage_url": "https://iciar2018-challenge.grand-challenge.org/Dataset/"
+    },
+    "evidence_description": "Public project or dataset documentation."
+  },
+  {
+    "evidence_id": "ev-c0ed51558b887ce7",
+    "verification_scope": "release",
+    "target_id": "r-f2c194829981d38d",
+    "verified_at": "2026-12-22",
+    "source_url": "https://github.com/parham-ap/cytology_dataset",
+    "source_type": "official_documentation",
+    "source_title": "Cervix93 Cytology — github.com",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "homepage_url": "https://github.com/parham-ap/cytology_dataset"
+    },
+    "evidence_description": "Public project or dataset documentation."
+  },
+  {
+    "evidence_id": "ev-ce61f34181edb1e1",
+    "verification_scope": "release",
+    "target_id": "r-bb69cd5a2f4d89ef",
+    "verified_at": "2026-12-22",
+    "source_url": "https://iciar2018-challenge.grand-challenge.org/Dataset/",
+    "source_type": "official_documentation",
+    "source_title": "ICIAR 2018 (WSI) — iciar2018-challenge.grand-challenge.org",
+    "verification_method": "Review of named source, collection table or publication metadata",
+    "verified_fields": {
+      "homepage_url": "https://iciar2018-challenge.grand-challenge.org/Dataset/"
+    },
+    "evidence_description": "Public project or dataset documentation."
   }
 ]

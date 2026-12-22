@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Pathology | inferred |
+| Medical specialty | Pathology | verified_present |
 | Reported anatomy | Colon, Prostate | reported |
 | Organ | Unknown | unknown |
 | Reported condition | Colon/Prostate Cancer | reported |
@@ -25,21 +25,21 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | Whole-slide image | verified_present |
+| Output structure | invasion status | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
+| Annotation type | invasion status | verified_present |
 | Annotation granularity | Unknown | unknown |
 | Reported label | True | reported |
 | Reported task | Det | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Perineural invasion detection | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | registration | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,5 +54,22 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-22
+
+[PAIP2021 — paip2021.grand-challenge.org](https://paip2021.grand-challenge.org/) — Documented imaging_modality, input_structure, medical_specialty, disease, original_tasks, annotation_type, output_structure
+
 - [src-84cad58bc98580a0](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L3874)
 - [src-bfedffc0be8747ee](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L484)
+
+## Pathology screening
+
+Pathology · partial · [1](https://paip2021.grand-challenge.org/)
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Perineural invasion detection | invasion status | Unknown |
+
+
+[Methods and open questions](../docs/pathology_verification_report.md)

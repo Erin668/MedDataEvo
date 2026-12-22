@@ -213,6 +213,9 @@ def publish(t, s):
     skin_cards = render(t, table, show, export)
     from ophthalmology import render as render_eye
 
+    from pathology import render as render_pathology
+
+    pathology_cards = render_pathology(t, table, show, export)
     eye_cards = render_eye(t, table, show, export)
     pages = {}
     byid = {r["release_id"]: r for r in rows}
@@ -306,6 +309,7 @@ def publish(t, s):
         pages["dataset-cards/" + r["release_id"] + ".md"] = (
             card
             + skin_cards.get(r["release_id"], "")
+            + pathology_cards.get(r["release_id"], "")
             + eye_cards.get(r["release_id"], "")
         )
     for dim, key in dims.items():
@@ -349,7 +353,13 @@ def publish(t, s):
     analyse(rows, edges)
     figures(rows)
     # Matplotlib writes spaces at line breaks inside SVG path data on Windows.
-    for stem in ("inputs", "objectives", "timeline", "ophthalmology_scope"):
+    for stem in (
+        "inputs",
+        "objectives",
+        "timeline",
+        "ophthalmology_scope",
+        "pathology_scope",
+    ):
         svg = Path("assets/figures", stem + ".svg")
         if svg.exists():
             write(

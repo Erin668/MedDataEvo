@@ -23,21 +23,20 @@
   "documented_corrections": 1,
   "families": 990,
   "releases": 1124,
-  "task_assertions": 1504,
+  "task_assertions": 1614,
   "subsets": 2,
-  "verified_edges": 15,
+  "verified_edges": 19,
   "fully_verified": 0,
-  "partially_verified": 134,
-  "provisional_matches": 1,
-  "unresolved": 902,
+  "partially_verified": 237,
+  "provisional_matches": 0,
+  "unresolved": 900,
   "manual_review": 1124,
   "inferred_labels": 2637,
   "releases_with_inference": 1106,
   "provisional_families": 989,
   "release_status_counts": {
-    "partial": 134,
-    "requires_manual_review": 801,
-    "unverified": 188,
-    "provisional": 1
+    "partial": 237,
+    "requires_manual_review": 726,
+    "unverified": 161
   }
 }

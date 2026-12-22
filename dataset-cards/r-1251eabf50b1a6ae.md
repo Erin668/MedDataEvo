@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Pathology | inferred |
+| Medical specialty | Pathology | verified_present |
 | Reported anatomy | Breast | reported |
 | Organ | Breast | inferred |
 | Reported condition | Breast Cancer | reported |
@@ -20,26 +20,26 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Reported modality | Histopathology (Patch) | reported |
 | Reported scale | 82 | reported |
 | Number of patients | Unknown | unknown |
-| Number of images | Unknown | unknown |
+| Number of images | 82 | verified_present |
 | Number of volumes | Unknown | unknown |
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | Whole-slide image | verified_present |
+| Output structure | slide score | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Annotation type | slide score | verified_present |
+| Annotation granularity | Slide | verified_present |
 | Reported label | True | reported |
 | Reported task | Reg | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Tumor-infiltrating lymphocyte scoring | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | registration | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Shared url; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,5 +54,25 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-22
+
+[TIGER-wsitils — tiger.grand-challenge.org](https://tiger.grand-challenge.org/Data/) — TIGER WSITILS. One visual score per slide.
+
 - [src-7cac227752a3f818](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L4610)
 - [src-7a204c189cbc7951](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L530)
+
+## Pathology screening
+
+Pathology · partial · [1](https://tiger.grand-challenge.org/Data/)
+
+TIGER WSITILS. One visual score per slide.
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Tumor-infiltrating lymphocyte scoring | slide score | Unknown |
+
+- [related view](r-478458e1329d7d4f.md) — Different TIGER annotations. Shared sources do not establish exact overlap. [Source](https://tiger.grand-challenge.org/Data/)
+
+[Methods and open questions](../docs/pathology_verification_report.md)

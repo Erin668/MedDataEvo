@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Pathology | inferred |
+| Medical specialty | Pathology | verified_present |
 | Reported anatomy | Lung, Prostate, | reported |
 | Organ | Unknown | unknown |
 | Reported condition | NA | reported |
@@ -25,21 +25,21 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | Histology image | verified_present |
+| Output structure | instance masks, cell classes | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Annotation type | instance masks, cell classes | verified_present |
+| Annotation granularity | Pixel, Cell | verified_present |
 | Reported label | True | reported |
 | Reported task | Seg | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Nucleus segmentation, Nucleus classification | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | registration | inferred |
 | Licence | Unknown | unknown |
-| Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Paper url | https://doi.org/10.1109/tmi.2021.3085712 | verified_present |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,5 +54,33 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-22
+
+[MoNuSAC2020 — monusac-2020.grand-challenge.org](https://monusac-2020.grand-challenge.org/) — Epithelial cells, lymphocytes, macrophages and neutrophils.
+
+[MoNuSAC2020: A Multi-Organ Nuclei Segmentation and Classification Challenge](https://doi.org/10.1109/tmi.2021.3085712) — Crossref published date of the associated paper. Separate from archive publication.
+
+[MoNuSAC2020 — monusac-2020.grand-challenge.org](https://monusac-2020.grand-challenge.org/Data/) — Training data page lists four organs and XML contours.
+
+[MoNuSAC2020 — monusac-2020.grand-challenge.org](https://monusac-2020.grand-challenge.org/) — Public project or dataset documentation.
+
 - [src-74f8677e1d209ea6](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L3698)
 - [src-6e36b86145e03620](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L473)
+
+## Pathology screening
+
+Pathology · partial · [1](https://monusac-2020.grand-challenge.org/) [2](https://doi.org/10.1109/tmi.2021.3085712) [3](https://monusac-2020.grand-challenge.org/Data/)
+
+Epithelial cells, lymphocytes, macrophages and neutrophils.
+
+[MoNuSAC training data](https://monusac-2020.grand-challenge.org/Data/) — nuclear_boundaries 31000
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Nucleus segmentation | instance masks | Unknown |
+| Nucleus classification | cell classes | Unknown |
+
+
+[Methods and open questions](../docs/pathology_verification_report.md)

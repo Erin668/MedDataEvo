@@ -17,6 +17,10 @@ graph LR
   r8217e7dab772088d["MuReD"] -->|derived_from| re34c0bfb94c4a35c["RFMiD"]
   r73eeeb52b06d0555["CatRelDet"] -->|subset_of| ree17729748444c30["Cataract-101"]
   r32ded821e57921c5["CaDIS"] -->|derived_from| r5a98265b01a2128f["CATARACTS"]
+  r88e889b627f88d39["PANDA_radboud"] -->|subset_of| r27665052ef55a16d["PANDA"]
+  rb49a1e5c6b6905e9["PANDA_karolinska"] -->|subset_of| r27665052ef55a16d["PANDA"]
+  r3d64f68a9f3b876e["TIGER-wsirois"] -->|derived_from| r427448f3a93fa293["Breast Cancer Seg"]
+  r3d64f68a9f3b876e["TIGER-wsirois"] -->|derived_from| r86e10afb29d0e89e["NuCLS"]
 ```
 
 | Source | Relation | Target | Evidence |
@@ -36,3 +40,7 @@ graph LR
 | [MuReD](../dataset-cards/r-8217e7dab772088d.md) [↗](https://data.mendeley.com/datasets/pc4mb3h8hz/1) | derived_from | [RFMiD](../dataset-cards/r-e34c0bfb94c4a35c.md) [↗](https://riadd.grand-challenge.org/download-all-classes/) | [MuReD combines ARIA, STARE and RFMiD after processing. Exact intersection unavailable.](https://api.datacite.org/dois/10.17632/pc4mb3h8hz.1) — MuReD combines ARIA, STARE and RFMiD after processing. Exact intersection unavailable. |
 | [CatRelDet](../dataset-cards/r-73eeeb52b06d0555.md) [↗](https://ftp.itec.aau.at/datasets/ovid/relevant-cat-actions/index.html) | subset_of | [Cataract-101](../dataset-cards/r-ee17729748444c30.md) [↗](https://zenodo.org/record/1220951) | [22 Cataract-101 videos with action relevance annotations.](https://ftp.itec.aau.at/datasets/ovid/relevant-cat-actions/index.html) — 22 Cataract-101 videos with action relevance annotations. |
 | [CaDIS](../dataset-cards/r-32ded821e57921c5.md) [↗](https://cataracts.grand-challenge.org/CaDIS/) | derived_from | [CATARACTS](../dataset-cards/r-5a98265b01a2128f.md) [↗](https://cataracts.grand-challenge.org/) | [CaDIS frames from 25 CATARACTS training videos.](https://arxiv.org/abs/2110.10965) — CaDIS frames from 25 CATARACTS training videos. |
+| [PANDA_radboud](../dataset-cards/r-88e889b627f88d39.md) [↗](https://www.kaggle.com/c/prostate-cancer-grade-assessment/data?select=train.csv) | subset_of | [PANDA](../dataset-cards/r-27665052ef55a16d.md) [↗](https://www.kaggle.com/c/prostate-cancer-grade-assessment/data?select=train.csv) | [Radboud development set. 1028 cases and 5160 biopsies. Excludes tuning and validation sets.](https://www.wouterbulten.nl/thesis/panda-challenge/) — Radboud development set. 1028 cases and 5160 biopsies. Excludes tuning and validation sets. |
+| [PANDA_karolinska](../dataset-cards/r-b49a1e5c6b6905e9.md) [↗](https://www.kaggle.com/c/prostate-cancer-grade-assessment/data?select=train.csv) | subset_of | [PANDA](../dataset-cards/r-27665052ef55a16d.md) [↗](https://www.kaggle.com/c/prostate-cancer-grade-assessment/data?select=train.csv) | [Karolinska development set. 1085 cases and 5456 biopsies. Excludes tuning and validation sets.](https://www.wouterbulten.nl/thesis/panda-challenge/) — Karolinska development set. 1085 cases and 5456 biopsies. Excludes tuning and validation sets. |
+| [TIGER-wsirois](../dataset-cards/r-3d64f68a9f3b876e.md) [↗](https://tiger.grand-challenge.org/Data/) | derived_from | [Breast Cancer Seg](../dataset-cards/r-427448f3a93fa293.md) [↗](https://bcsegmentation.grand-challenge.org) | [BCSS tissue compartments used in TIGER regions.](https://tiger.grand-challenge.org/Data/) — BCSS tissue compartments used in TIGER regions. |
+| [TIGER-wsirois](../dataset-cards/r-3d64f68a9f3b876e.md) [↗](https://tiger.grand-challenge.org/Data/) | derived_from | [NuCLS](../dataset-cards/r-86e10afb29d0e89e.md) [↗](https://nucls.grand-challenge.org/NuCLS/) | [NuCLS annotations transformed to cell boxes for TIGER.](https://tiger.grand-challenge.org/Data/) — NuCLS annotations transformed to cell boxes for TIGER. |

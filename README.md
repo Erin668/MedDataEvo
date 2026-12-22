@@ -1,7 +1,4 @@
 # MedDataEvo
-### Ophthalmology evidence review
-
-[Scope and open questions](docs/ophthalmology_verification_report.md) · [Evolution](docs/ophthalmology_evolution.md) · [Records](data/exports/ophthalmology_verified.jsonl) · [Corrections](data/exports/ophthalmology_corrections.csv) · [Lineage](data/exports/ophthalmology_lineage.jsonl)
 
 ## The Evolution of Medical AI Through the Lens of Datasets
 
@@ -9,7 +6,15 @@ How has the evolution of medical datasets reflected and shaped the development o
 
 This research inventory follows changes in what a model observes, what supervision accompanies each sample and which capabilities researchers evaluate. It supports survey screening and evidence review. It contains metadata only.
 
-**1,124 candidate releases** · **990 families (1 verified)** · **134 partially checked records** · [Migration audit](docs/migration.md)
+**1,124 candidate releases** · **990 families (1 verified)** · **237 partially checked records** · [Migration audit](docs/migration.md)
+
+## Pathology evidence review
+
+[Scope and source tables](docs/pathology_verification_report.md) · [Evolution](docs/pathology_evolution.md) · [Records](data/exports/pathology_verified.jsonl) · [Corrections](data/exports/pathology_corrections.csv) · [Lineage](data/exports/pathology_lineage.jsonl)
+
+## Ophthalmology evidence review
+
+[Scope and open questions](docs/ophthalmology_verification_report.md) · [Evolution](docs/ophthalmology_evolution.md) · [Records](data/exports/ophthalmology_verified.jsonl) · [Corrections](data/exports/ophthalmology_corrections.csv) · [Lineage](data/exports/ophthalmology_lineage.jsonl)
 
 ## Dermatology evidence review
 
@@ -48,7 +53,7 @@ Which signals became available together? When did annotations enable new evaluat
 ## Sample structure and reuse
 
 - **From video to annotated frames.** [CholecSeg8k](dataset-cards/r-63b8064da6b410a6.md) [↗](https://huggingface.co/datasets/minwoosun/CholecSeg8k) extracts images from [Cholec80](dataset-cards/r-7852b0f4972c46f4.md) [↗](https://github.com/CAMMA-public/TF-Cholec80). A frame and its segmentation mask support spatial evaluation. The frame count cannot measure additional patients.
-- **From an image to multiple questions.** The provisional [PathologyVQA](dataset-cards/r-7f47348d590ed2d1.md) [↗](https://pathvqachallenge.grand-challenge.org) crosswalk illustrates how one image can support several question–answer pairs. Image and question counts describe different units.
+- **From an image to multiple questions.** The [PathologyVQA](dataset-cards/r-7f47348d590ed2d1.md) [↗](https://pathvqachallenge.grand-challenge.org) challenge illustrates how one image can support several question–answer pairs. Image and question counts describe different units.
 
 [Evidence-backed lineage](lineage/README.md) · [Review queue](data/review/queue.json)
 

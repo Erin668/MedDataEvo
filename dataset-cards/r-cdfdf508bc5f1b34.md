@@ -94,3 +94,12 @@ Dermofit Image Library. Standardized skin lesion photography. No verified patien
 | publication year | 2013 | [1](https://licensing.edinburgh-innovations.ed.ac.uk/product/dermofit-image-library) |
 
 - [Source](https://licensing.edinburgh-innovations.ed.ac.uk/product/dermofit-image-library) University licensing catalogue. A lesion mask accompanies each image; academic access is fee-based. {"masks": 1300, "classes": 10}
+
+## Pathology screening
+
+Excluded · [1](https://licensing.edinburgh-innovations.ed.ac.uk/product/dermofit-image-library) [2](https://homepages.inf.ed.ac.uk/rbf/DERMOFIT/datasets.htm) [3](https://arxiv.org/pdf/2512.21472)
+
+Separate modality or scope. Clinical photography, ophthalmic microscopy and neuroimaging derivatives are outside the primary tissue and cytology inventory.
+
+
+[Methods and open questions](../docs/pathology_verification_report.md)

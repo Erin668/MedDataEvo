@@ -1,0 +1,5412 @@
+{
+  "records": [
+    {
+      "release_id": "r-7f07cbbfb3b510e5",
+      "name": "ImageCLEF 2016",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.imageclef.org/2016/medical"
+      ],
+      "claims": [],
+      "note": "Medical figure benchmark contains microscopy categories. No pathology count inferred from the full benchmark."
+    },
+    {
+      "release_id": "r-5c13abbf631884c7",
+      "name": "ImageCLEF 2016",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.imageclef.org/2016/medical"
+      ],
+      "claims": [],
+      "note": "Medical figure benchmark contains microscopy categories. No pathology count inferred from the full benchmark."
+    },
+    {
+      "release_id": "r-5b581482ff4244e1",
+      "name": "MedMNIST",
+      "group": "mixed",
+      "tasks": [
+        {
+          "objective": "Tissue classification",
+          "annotation": "Nine classes",
+          "scope": "PathMNIST v1"
+        }
+      ],
+      "sources": [
+        "https://medmnist.com/v1"
+      ],
+      "claims": [],
+      "note": "PathMNIST subset only. Nine tissue classes with 89996 training, 10004 validation and 7180 test images. No benchmark-wide pathology total."
+    },
+    {
+      "release_id": "r-afa77b7c4bf75464",
+      "name": "National Lung Screening Trial",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/nlst/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "Primary tumor tissue microarray only",
+        "subjects": 451,
+        "images": 1225,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/nlst/"
+      }
+    },
+    {
+      "release_id": "r-840eaf05fefececd",
+      "name": "MedMNIST",
+      "group": "mixed",
+      "tasks": [
+        {
+          "objective": "Tissue classification",
+          "annotation": "Nine classes",
+          "scope": "PathMNIST v1"
+        }
+      ],
+      "sources": [
+        "https://medmnist.com/v1"
+      ],
+      "claims": [],
+      "note": "PathMNIST subset only. Nine tissue classes with 89996 training, 10004 validation and 7180 test images. No benchmark-wide pathology total."
+    },
+    {
+      "release_id": "r-4bd021462dd58f28",
+      "name": "CMB-CRC",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-crc/"
+      ],
+      "claims": [
+        "ev-4ca2c00b153973fc"
+      ],
+      "note": "Cancer Moonshot Biobank collection with whole-slide and radiology data. Current tissue subset shown separately.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 102,
+        "images": 206,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-crc/"
+      }
+    },
+    {
+      "release_id": "r-af79519cc860fb3b",
+      "name": "CMB-GEC",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-gec/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 26,
+        "images": 32,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-gec/"
+      }
+    },
+    {
+      "release_id": "r-167cb56dc94cf9e4",
+      "name": "CMB-MEL",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-mel/"
+      ],
+      "claims": [
+        "skin-2bc3656b687cad2d",
+        "skin-86a4684495510bf7",
+        "skin-2bc3656b687cad2d",
+        "skin-86a4684495510bf7"
+      ],
+      "note": "Cancer Moonshot Biobank collection with whole-slide and radiology data. Current tissue subset shown separately.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 61,
+        "images": 143,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-mel/"
+      }
+    },
+    {
+      "release_id": "r-b4a7eed192755573",
+      "name": "CMB-MML",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-mml/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 177,
+        "images": 1071,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-mml/"
+      }
+    },
+    {
+      "release_id": "r-e3d4ba085a4bda58",
+      "name": "CMB-PCA",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-pca/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 76,
+        "images": 93,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-pca/"
+      }
+    },
+    {
+      "release_id": "r-fcf818872593857b",
+      "name": "CPTAC-LSCC_CT_PET",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-lscc/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 212,
+        "images": 1081,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-lscc/"
+      }
+    },
+    {
+      "release_id": "r-057c487810ce7aec",
+      "name": "Lung-Fused-CT-Pathology",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 6,
+        "images": 25,
+        "licence": "CC BY 3.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/"
+      }
+    },
+    {
+      "release_id": "r-15aa74b94a2a0db9",
+      "name": "CMB-LCA",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-lca/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 207,
+        "images": 316,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-lca/"
+      }
+    },
+    {
+      "release_id": "r-ee13fa1cbc9fd28d",
+      "name": "ImageCLEF 2016 (Duplicate)",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.imageclef.org/2016/medical"
+      ],
+      "claims": [],
+      "note": "Medical figure benchmark contains microscopy categories. No pathology count inferred from the full benchmark."
+    },
+    {
+      "release_id": "r-2dcad31f54d1e268",
+      "name": "MedMNIST",
+      "group": "mixed",
+      "tasks": [
+        {
+          "objective": "Tissue classification",
+          "annotation": "Nine classes",
+          "scope": "PathMNIST v1"
+        }
+      ],
+      "sources": [
+        "https://medmnist.com/v1"
+      ],
+      "claims": [],
+      "note": "PathMNIST subset only. Nine tissue classes with 89996 training, 10004 validation and 7180 test images. No benchmark-wide pathology total."
+    },
+    {
+      "release_id": "r-8199174b7886c34a",
+      "name": "ImageCLEF 2016",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.imageclef.org/2016/medical"
+      ],
+      "claims": [],
+      "note": "Medical figure benchmark contains microscopy categories. No pathology count inferred from the full benchmark."
+    },
+    {
+      "release_id": "r-163b5e01970b507f",
+      "name": "CMB-CRC",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-crc/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 102,
+        "images": 206,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-crc/"
+      }
+    },
+    {
+      "release_id": "r-1c11c51bb44eb5d8",
+      "name": "ImageCLEF 2016",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.imageclef.org/2016/medical"
+      ],
+      "claims": [],
+      "note": "Medical figure benchmark contains microscopy categories. No pathology count inferred from the full benchmark."
+    },
+    {
+      "release_id": "r-198c5fda736ec9e0",
+      "name": "CMB-CRC",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-crc/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 102,
+        "images": 206,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-crc/"
+      }
+    },
+    {
+      "release_id": "r-39745bf928fb82fb",
+      "name": "CMB-MML",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-mml/"
+      ],
+      "claims": [
+        "ev-613dac049ca4e4db"
+      ],
+      "note": "Cancer Moonshot Biobank collection with whole-slide and radiology data. Current tissue subset shown separately.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 177,
+        "images": 1071,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-mml/"
+      }
+    },
+    {
+      "release_id": "r-4e3843dfe6bbdb81",
+      "name": "CMB-PCA",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-pca/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 76,
+        "images": 93,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-pca/"
+      }
+    },
+    {
+      "release_id": "r-3b69c7d5faece774",
+      "name": "ICDC-Glioma (GLIOMA01)_3D-MR",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/icdc-glioma/"
+      ],
+      "claims": [],
+      "note": "Canine glioma collection. 76 subjects with pathology versus 57 with radiology. The intersection is not inferred."
+    },
+    {
+      "release_id": "r-8d4db1d2ec8698dc",
+      "name": "Prostate Fused-MRI-Pathology",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 16,
+        "images": 114,
+        "licence": "CC BY 3.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/"
+      }
+    },
+    {
+      "release_id": "r-42fded8d1bcb7458",
+      "name": "CMB-LCA",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-lca/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 207,
+        "images": 316,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-lca/"
+      }
+    },
+    {
+      "release_id": "r-042358a366fe1ce8",
+      "name": "ImageCLEF 2015",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.imageclef.org/2015/medical"
+      ],
+      "claims": [],
+      "note": "Medical figure benchmark contains microscopy categories. No pathology count inferred from the full benchmark."
+    },
+    {
+      "release_id": "r-56e284a2d3cb76bb",
+      "name": "ImageCLEF 2016",
+      "group": "unresolved",
+      "tasks": [],
+      "sources": [],
+      "claims": [],
+      "note": "No accessible authoritative match. Inspect the original link and confirm the edition, units and rights before correction."
+    },
+    {
+      "release_id": "r-88e889b627f88d39",
+      "name": "PANDA_radboud",
+      "group": "component",
+      "tasks": [
+        {
+          "objective": "Gleason grading",
+          "annotation": "grade group",
+          "scope": "5160 development biopsies",
+          "evidence_url": "https://www.wouterbulten.nl/thesis/panda-challenge/"
+        }
+      ],
+      "sources": [
+        "https://www.nature.com/articles/s41591-021-01620-2",
+        "https://www.wouterbulten.nl/thesis/panda-challenge/"
+      ],
+      "claims": [
+        "ev-1cf2177a4c74d8f4"
+      ],
+      "note": "Radboud development set. 1028 cases and 5160 biopsies. Excludes tuning and validation sets.",
+      "component": {
+        "scope": "PANDA development set, Radboud",
+        "cases": 1028,
+        "biopsies": 5160,
+        "url": "https://www.wouterbulten.nl/thesis/panda-challenge/"
+      }
+    },
+    {
+      "release_id": "r-519ca2409418f42c",
+      "name": "Gleason",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Gleason grading",
+          "annotation": "expert grades",
+          "scope": null,
+          "evidence_url": "https://gleason2019.grand-challenge.org/Home/"
+        }
+      ],
+      "sources": [
+        "https://gleason2019.grand-challenge.org/Home/"
+      ],
+      "claims": [
+        "ev-6d6b8d65c7006a1f"
+      ],
+      "note": "H&E tissue microarray cores."
+    },
+    {
+      "release_id": "r-7f47348d590ed2d1",
+      "name": "PathologyVQA",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Visual question answering",
+          "annotation": "Question-answer pair",
+          "scope": "32799 pairs from 4998 images",
+          "evidence_url": "https://pathvqachallenge.grand-challenge.org"
+        }
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2003.10286",
+        "https://pathvqachallenge.grand-challenge.org"
+      ],
+      "claims": [
+        "ev-ebdd893b93482764",
+        "ev-7b0debb3496d8e09"
+      ],
+      "note": "Image-question pairs are repeated observations of source images."
+    },
+    {
+      "release_id": "r-2b64ad84ab4f4303",
+      "name": "SLN-Breast",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Metastasis detection",
+          "annotation": "slide status",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/sln-breast/"
+        }
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/sln-breast/"
+      ],
+      "claims": [
+        "ev-8633da668df7752f",
+        "ev-9944f5ba564f2d07"
+      ],
+      "note": "36 positive slides from 27 patients.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 78,
+        "images": 130,
+        "licence": "CC BY 3.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/sln-breast/"
+      }
+    },
+    {
+      "release_id": "r-2c31ec27036ed0f1",
+      "name": "MoNuSeg",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Nucleus segmentation",
+          "annotation": "instance contours",
+          "scope": "30 training and 14 test images",
+          "evidence_url": "https://monuseg.grand-challenge.org/Data/"
+        }
+      ],
+      "sources": [
+        "https://monuseg.grand-challenge.org/Data/",
+        "https://doi.org/10.1109/tmi.2019.2947628"
+      ],
+      "claims": [
+        "ev-b62e617599b9180c",
+        "ev-02ff2f85a57c6559",
+        "ev-4276d18c5e9fe3ba"
+      ],
+      "note": "TCGA H&E fields. Approximately 22000 nuclear boundaries in training.",
+      "component": {
+        "scope": "MoNuSeg training data",
+        "images": 30,
+        "approximate_nuclear_boundaries": 22000,
+        "url": "https://monuseg.grand-challenge.org/Data/"
+      },
+      "observations": [
+        {
+          "unit": "fields",
+          "scope": "Training",
+          "count": 30,
+          "url": "https://monuseg.grand-challenge.org/Data/"
+        },
+        {
+          "unit": "fields",
+          "scope": "Test",
+          "count": 14,
+          "url": "https://monuseg.grand-challenge.org/Data/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-e6bb82ae8e7dcb16",
+      "name": "MoNuSAC2020",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Nucleus segmentation",
+          "annotation": "instance masks",
+          "scope": null,
+          "evidence_url": "https://monusac-2020.grand-challenge.org/"
+        },
+        {
+          "objective": "Nucleus classification",
+          "annotation": "cell classes",
+          "scope": null,
+          "evidence_url": "https://monusac-2020.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://monusac-2020.grand-challenge.org/",
+        "https://doi.org/10.1109/tmi.2021.3085712",
+        "https://monusac-2020.grand-challenge.org/Data/"
+      ],
+      "claims": [
+        "ev-ed23f97b95ead2ba",
+        "ev-2e1e3f9dbdd4beea",
+        "ev-6dc8b3e237880591",
+        "ev-b37eae23605c9344"
+      ],
+      "note": "Epithelial cells, lymphocytes, macrophages and neutrophils.",
+      "component": {
+        "scope": "MoNuSAC training data",
+        "nuclear_boundaries": 31000,
+        "url": "https://monusac-2020.grand-challenge.org/Data/"
+      }
+    },
+    {
+      "release_id": "r-f0f241275a6ee0ec",
+      "name": "DigestPath19",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Signet ring cell detection",
+          "annotation": "cell locations",
+          "scope": null,
+          "evidence_url": "https://digestpath2019.grand-challenge.org/Home/"
+        },
+        {
+          "objective": "Colorectal tissue screening",
+          "annotation": "tissue labels",
+          "scope": null,
+          "evidence_url": "https://digestpath2019.grand-challenge.org/Home/"
+        }
+      ],
+      "sources": [
+        "https://digestpath2019.grand-challenge.org/Home/"
+      ],
+      "claims": [
+        "ev-07d93eed8be36e07"
+      ],
+      "note": ""
+    },
+    {
+      "release_id": "r-46065efbb1802264",
+      "name": "CAMELYON17",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Metastasis staging",
+          "annotation": "patient stage",
+          "scope": "100 training and 100 test patients",
+          "evidence_url": "https://camelyon17.grand-challenge.org/Data/"
+        },
+        {
+          "objective": "Lesion localization",
+          "annotation": "lesion contours",
+          "scope": "50 annotated slides",
+          "evidence_url": "https://camelyon17.grand-challenge.org/Data/"
+        }
+      ],
+      "sources": [
+        "https://camelyon17.grand-challenge.org/Data/",
+        "https://doi.org/10.1093/gigascience/giy065"
+      ],
+      "claims": [
+        "ev-ce10758e3583f092",
+        "ev-ef179aa8ff629418",
+        "ev-7d2aee9636653b47"
+      ],
+      "note": "1000 slides grouped into five per patient. Additional CAMELYON16 material is documented.",
+      "observations": [
+        {
+          "unit": "patients",
+          "scope": "Training",
+          "count": 100,
+          "url": "https://camelyon17.grand-challenge.org/Data/"
+        },
+        {
+          "unit": "patients",
+          "scope": "Test",
+          "count": 100,
+          "url": "https://camelyon17.grand-challenge.org/Data/"
+        },
+        {
+          "unit": "slides",
+          "scope": "All patients",
+          "count": 1000,
+          "url": "https://camelyon17.grand-challenge.org/Data/"
+        },
+        {
+          "unit": "slides",
+          "scope": "Detailed lesion contours",
+          "count": 50,
+          "url": "https://camelyon17.grand-challenge.org/Data/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-d5e01803e55bb5f8",
+      "name": "ANHIR",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Histology registration",
+          "annotation": "landmark correspondences",
+          "scope": null,
+          "evidence_url": "https://anhir.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://anhir.grand-challenge.org/"
+      ],
+      "claims": [
+        "ev-34f42dc7f66f4059"
+      ],
+      "note": ""
+    },
+    {
+      "release_id": "r-6ad5b8f4e77bf507",
+      "name": "Overlapping Cervical Cells",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Overlapping cell segmentation",
+          "annotation": "cell masks",
+          "scope": "16 real EDF images and 945 synthetic images",
+          "evidence_url": "https://cs.adelaide.edu.au/~carneiro/isbi14_challenge/dataset.html"
+        }
+      ],
+      "sources": [
+        "https://cs.adelaide.edu.au/~carneiro/isbi14_challenge/dataset.html"
+      ],
+      "claims": [
+        "ev-ff0b1051a1de7df3"
+      ],
+      "note": "Do not combine synthetic images and donor counts."
+    },
+    {
+      "release_id": "r-c2be547a7a5f499e",
+      "name": "MIDOG2022",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Mitotic figure detection",
+          "annotation": "Mitotic figure location",
+          "evidence_url": "https://midog.deepmicroscopy.org/2022/the-dataset"
+        }
+      ],
+      "sources": [
+        "https://midog.deepmicroscopy.org/2022/the-dataset",
+        "https://zenodo.org/records/6547151"
+      ],
+      "claims": [
+        "skin-29cf10006f419f79",
+        "skin-7cce270929285e22"
+      ],
+      "note": "Includes 150 human breast cases from MIDOG 2021 as well as canine material."
+    },
+    {
+      "release_id": "r-f3b9b0677507be9e",
+      "name": "ACROBAT",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Stain registration",
+          "annotation": "landmark correspondences",
+          "scope": null,
+          "evidence_url": "https://acrobat.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://acrobat.grand-challenge.org/",
+        "https://doi.org/10.1038/s41597-023-02422-6"
+      ],
+      "claims": [
+        "ev-b30eef6cf7fcd9c8",
+        "ev-3bbcc9cb005915a3"
+      ],
+      "note": "ACROBAT 2022 benchmark."
+    },
+    {
+      "release_id": "r-46d486551aa2fe91",
+      "name": "BRIGHT",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Cancer risk classification",
+          "annotation": "three classes",
+          "scope": null,
+          "evidence_url": "https://rc.signalprocessingsociety.org/conferences/isbi-2022/spsisbi22vid0010"
+        },
+        {
+          "objective": "Lesion subtyping",
+          "annotation": "six classes",
+          "scope": null,
+          "evidence_url": "https://rc.signalprocessingsociety.org/conferences/isbi-2022/spsisbi22vid0010"
+        }
+      ],
+      "sources": [
+        "https://rc.signalprocessingsociety.org/conferences/isbi-2022/spsisbi22vid0010"
+      ],
+      "claims": [
+        "ev-6fa87813906b5aa8"
+      ],
+      "note": ""
+    },
+    {
+      "release_id": "r-bd0c4f252e0f15b8",
+      "name": "CoNIC2022",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Nucleus segmentation",
+          "annotation": "instance masks",
+          "scope": null,
+          "evidence_url": "https://conic-challenge.grand-challenge.org/"
+        },
+        {
+          "objective": "Nucleus classification",
+          "annotation": "cell classes",
+          "scope": null,
+          "evidence_url": "https://conic-challenge.grand-challenge.org/"
+        },
+        {
+          "objective": "Cell counting",
+          "annotation": "class counts",
+          "scope": null,
+          "evidence_url": "https://conic-challenge.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://conic-challenge.grand-challenge.org/",
+        "https://grand-challenge.org/blogs/conic-challenge/"
+      ],
+      "claims": [
+        "ev-ff8f510ba8c72cb6",
+        "ev-5096046cc60ebc3f",
+        "ev-235ef80941dd282e"
+      ],
+      "note": "Colon H&E fields."
+    },
+    {
+      "release_id": "r-81e9ada5473e7017",
+      "name": "PanNuke",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Nucleus instance segmentation",
+          "annotation": "Instance mask, Nucleus class",
+          "evidence_url": "https://warwick.ac.uk/fac/sci/dcs/research/tia/data/pannuke"
+        },
+        {
+          "objective": "Nucleus classification",
+          "annotation": "Instance mask, Nucleus class",
+          "evidence_url": "https://warwick.ac.uk/fac/sci/dcs/research/tia/data/pannuke"
+        }
+      ],
+      "sources": [
+        "https://warwick.ac.uk/fac/sci/dcs/research/tia/data/pannuke",
+        "https://arxiv.org/pdf/2003.10778",
+        "https://warwick.ac.uk/fac/sci/dcs/research/tia/data/pannuke/",
+        "https://arxiv.org/abs/2306.15350"
+      ],
+      "claims": [
+        "skin-fcbbc617474707ec",
+        "skin-c244a906c69f2bbd",
+        "skin-bf88bb73e5de80d1"
+      ],
+      "note": "PanNuke nucleus instance and type annotations. Warwick has moved its landing page.",
+      "uses": [
+        {
+          "task": "Nucleus instance segmentation with transformer models",
+          "url": "https://arxiv.org/abs/2306.15350"
+        }
+      ]
+    },
+    {
+      "release_id": "r-db09f3420b6756a7",
+      "name": "Malignant Lymphoma Cls",
+      "group": "candidate",
+      "tasks": [],
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6448331/"
+      ],
+      "claims": [],
+      "note": "Possible IICBU lymphoma collection. Mirror mapping not established."
+    },
+    {
+      "release_id": "r-d70a9df6fdec1cd1",
+      "name": "PAIP2021",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Perineural invasion detection",
+          "annotation": "invasion status",
+          "scope": null,
+          "evidence_url": "https://paip2021.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://paip2021.grand-challenge.org/"
+      ],
+      "claims": [
+        "ev-9f99f9e51314ada1"
+      ],
+      "note": ""
+    },
+    {
+      "release_id": "r-d141158901006f11",
+      "name": "Breast Cancer Cell Seg",
+      "group": "candidate",
+      "tasks": [],
+      "sources": [
+        "https://bioimage.ucsb.edu/research/bio-segmentation"
+      ],
+      "claims": [],
+      "note": "UCSB lists 58 breast H&E images with masks. Mirror equivalence unknown."
+    },
+    {
+      "release_id": "r-ae3b64904ee6a6b1",
+      "name": "Histopathologic Cancer Det",
+      "group": "candidate",
+      "tasks": [
+        {
+          "objective": "Metastasis detection",
+          "annotation": "patch labels",
+          "scope": null,
+          "evidence_url": "https://github.com/science-machine/biomlbench/blob/main/biomlbench/tasks/kaggle/histopathologic-cancer-detection/description.md"
+        }
+      ],
+      "sources": [
+        "https://github.com/science-machine/biomlbench/blob/main/biomlbench/tasks/kaggle/histopathologic-cancer-detection/description.md"
+      ],
+      "claims": [],
+      "note": "Competition description reports PCam reuse. Exact partitions require confirmation."
+    },
+    {
+      "release_id": "r-11bf79460ed4145c",
+      "name": "HuBMAP",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Glomerulus segmentation",
+          "annotation": "pixel masks",
+          "scope": null,
+          "evidence_url": "https://www.nature.com/articles/s42003-023-04848-5"
+        }
+      ],
+      "sources": [
+        "https://www.nature.com/articles/s42003-023-04848-5"
+      ],
+      "claims": [
+        "ev-06a576f0e2359aa3"
+      ],
+      "note": "Renal component only."
+    },
+    {
+      "release_id": "r-683b0095675520a4",
+      "name": "ACDC-LungHP",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Tumor segmentation",
+          "annotation": "region masks",
+          "scope": "200 H&E biopsy samples in stage one",
+          "evidence_url": "https://acdc-lunghp.grand-challenge.org/"
+        },
+        {
+          "objective": "Histologic subtyping",
+          "annotation": "subtype label",
+          "scope": null,
+          "evidence_url": "https://acdc-lunghp.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://acdc-lunghp.grand-challenge.org/"
+      ],
+      "claims": [
+        "ev-62afc0e096df923e"
+      ],
+      "note": ""
+    },
+    {
+      "release_id": "r-3ba0d3145f16d9f7",
+      "name": "SegPC 2021",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Plasma cell segmentation",
+          "annotation": "cell masks",
+          "scope": null,
+          "evidence_url": "https://segpc-2021.grand-challenge.org/SegPC-2021/"
+        }
+      ],
+      "sources": [
+        "https://segpc-2021.grand-challenge.org/SegPC-2021/"
+      ],
+      "claims": [
+        "ev-30f09cfc23df195d"
+      ],
+      "note": ""
+    },
+    {
+      "release_id": "r-6cf01016e29b4865",
+      "name": "MIDOG2021",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Mitotic figure detection",
+          "annotation": "cell locations",
+          "scope": "200 training cases",
+          "evidence_url": "https://midog.deepmicroscopy.org/2021"
+        }
+      ],
+      "sources": [
+        "https://midog.deepmicroscopy.org/2021",
+        "https://midog.deepmicroscopy.org/2022/the-dataset"
+      ],
+      "claims": [
+        "ev-c7ccafa1b5fa5456",
+        "ev-902a5989f2829a52"
+      ],
+      "note": "Human breast cancer, multiple scanners.",
+      "uses": [
+        {
+          "task": "Cross-tumor mitotic figure detection",
+          "url": "https://midog.deepmicroscopy.org/2022/the-dataset"
+        }
+      ]
+    },
+    {
+      "release_id": "r-cdfdf508bc5f1b34",
+      "name": "Dermofit Image Library",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://licensing.edinburgh-innovations.ed.ac.uk/product/dermofit-image-library",
+        "https://homepages.inf.ed.ac.uk/rbf/DERMOFIT/datasets.htm",
+        "https://arxiv.org/pdf/2512.21472"
+      ],
+      "claims": [],
+      "note": "Separate modality or scope. Clinical photography, ophthalmic microscopy and neuroimaging derivatives are outside the primary tissue and cytology inventory."
+    },
+    {
+      "release_id": "r-4a5cf284b1337f84",
+      "name": "Weakly Supervised Cell Seg",
+      "group": "adjacent",
+      "tasks": [
+        {
+          "objective": "Cell segmentation",
+          "annotation": "cell masks",
+          "scope": null,
+          "evidence_url": "https://neurips22-cellseg.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://neurips22-cellseg.grand-challenge.org/"
+      ],
+      "claims": [
+        "ev-85bf24a573bb0c39"
+      ],
+      "note": "General microscopy benchmark."
+    },
+    {
+      "release_id": "r-478458e1329d7d4f",
+      "name": "TIGER-wsibulk",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Tumor bulk segmentation",
+          "annotation": "coarse regions",
+          "scope": null,
+          "evidence_url": "https://tiger.grand-challenge.org/Data/"
+        }
+      ],
+      "sources": [
+        "https://tiger.grand-challenge.org/Data/"
+      ],
+      "claims": [
+        "ev-d71c0138921f9f6e"
+      ],
+      "note": "TIGER WSIBULK. Biopsies and surgical resections."
+    },
+    {
+      "release_id": "r-dfa5eb9d5d2dac92",
+      "name": "BCI",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Immunohistochemical stain generation",
+          "annotation": "paired target image",
+          "scope": "4873 pairs",
+          "evidence_url": "https://bci.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://bci.grand-challenge.org/"
+      ],
+      "claims": [
+        "ev-9bed21534aef7842"
+      ],
+      "note": "3896 training and 977 test pairs. H&E input and HER2 IHC target.",
+      "observations": [
+        {
+          "unit": "pairs",
+          "scope": "Training",
+          "count": 3896,
+          "url": "https://bci.grand-challenge.org/"
+        },
+        {
+          "unit": "pairs",
+          "scope": "Test",
+          "count": 977,
+          "url": "https://bci.grand-challenge.org/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-5c9891db22bc42b5",
+      "name": "WSSS4LUAD",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Weakly supervised tissue segmentation",
+          "annotation": "tissue masks",
+          "scope": "10091 train, 40 validation and 80 test patches",
+          "evidence_url": "https://wsss4luad.grand-challenge.org"
+        }
+      ],
+      "sources": [
+        "https://wsss4luad.grand-challenge.org"
+      ],
+      "claims": [
+        "ev-57ce81a13efef050",
+        "ev-12c97a65f3d9ebbb",
+        "ev-e2dd311fc850d3a6"
+      ],
+      "note": "49 GDPH and 14 TCGA training slides. Training labels can overlap. Validation 40 patches and test 80 patches. No patient disjointness inferred.",
+      "component": {
+        "scope": "WSSS4LUAD training",
+        "patches": 10091,
+        "slides": 63,
+        "url": "https://wsss4luad.grand-challenge.org"
+      },
+      "observations": [
+        {
+          "unit": "patches",
+          "scope": "Training",
+          "count": 10091,
+          "url": "https://wsss4luad.grand-challenge.org"
+        },
+        {
+          "unit": "patches",
+          "scope": "Validation",
+          "count": 40,
+          "url": "https://wsss4luad.grand-challenge.org"
+        },
+        {
+          "unit": "patches",
+          "scope": "Test",
+          "count": 80,
+          "url": "https://wsss4luad.grand-challenge.org"
+        }
+      ]
+    },
+    {
+      "release_id": "r-427448f3a93fa293",
+      "name": "Breast Cancer Seg",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Tissue segmentation",
+          "annotation": "region masks",
+          "scope": null,
+          "evidence_url": "https://bcsegmentation.grand-challenge.org"
+        }
+      ],
+      "sources": [
+        "https://bcsegmentation.grand-challenge.org",
+        "https://tiger.grand-challenge.org/Data/"
+      ],
+      "claims": [
+        "ev-0b3a2749904c4e64",
+        "ev-c0b290214510079a",
+        "ev-3f06576c5800b382"
+      ],
+      "note": "Over 20000 region annotations from TCGA.",
+      "uses": [
+        {
+          "task": "Breast tissue segmentation for TIL assessment",
+          "url": "https://tiger.grand-challenge.org/Data/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-86e10afb29d0e89e",
+      "name": "NuCLS",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Nucleus localization",
+          "annotation": "cell locations",
+          "scope": null,
+          "evidence_url": "https://nucls.grand-challenge.org/NuCLS/"
+        },
+        {
+          "objective": "Nucleus segmentation",
+          "annotation": "instance masks",
+          "scope": null,
+          "evidence_url": "https://nucls.grand-challenge.org/NuCLS/"
+        },
+        {
+          "objective": "Nucleus classification",
+          "annotation": "cell classes",
+          "scope": null,
+          "evidence_url": "https://nucls.grand-challenge.org/NuCLS/"
+        }
+      ],
+      "sources": [
+        "https://nucls.grand-challenge.org/NuCLS/",
+        "https://tiger.grand-challenge.org/Data/"
+      ],
+      "claims": [
+        "ev-a2f67271b7233fc9",
+        "ev-a90b8438c3fd58eb",
+        "ev-d2403189cbda3d11"
+      ],
+      "note": "Over 220000 labeled nuclei across TCGA breast subsets.",
+      "uses": [
+        {
+          "task": "Lymphocyte and plasma cell localization",
+          "url": "https://tiger.grand-challenge.org/Data/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-557e38ac7804b407",
+      "name": "PAIP2020",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Molecular subtyping",
+          "annotation": "subtype label",
+          "scope": null,
+          "evidence_url": "https://paip2020.grand-challenge.org/Home/"
+        }
+      ],
+      "sources": [
+        "https://paip2020.grand-challenge.org/Home/"
+      ],
+      "claims": [
+        "ev-1851f8b36619759b"
+      ],
+      "note": ""
+    },
+    {
+      "release_id": "r-897005bf48b66d24",
+      "name": "HEROHE",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "HER2 prediction",
+          "annotation": "HER2 status",
+          "scope": null,
+          "evidence_url": "https://ecdp2020.grand-challenge.org/Home/"
+        }
+      ],
+      "sources": [
+        "https://ecdp2020.grand-challenge.org/Home/",
+        "https://doi.org/10.3390/jimaging8080213"
+      ],
+      "claims": [
+        "ev-26886b7decd5abe3",
+        "ev-3d97bb8d953143df"
+      ],
+      "note": "Research use. Training set released October 2019."
+    },
+    {
+      "release_id": "r-85fdf6514c843c71",
+      "name": "Lymphocyte Assessment",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Lymphocyte quantification",
+          "annotation": "cell counts",
+          "scope": null,
+          "evidence_url": "https://lysto.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://lysto.grand-challenge.org/"
+      ],
+      "claims": [
+        "ev-efef670ada39148b"
+      ],
+      "note": "CD3 and CD8 stained sections."
+    },
+    {
+      "release_id": "r-feb3cedf46d247af",
+      "name": "LYON19",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Lymphocyte detection",
+          "annotation": "cell locations",
+          "scope": null,
+          "evidence_url": "https://lyon19.grand-challenge.org/Data/"
+        }
+      ],
+      "sources": [
+        "https://lyon19.grand-challenge.org/Data/"
+      ],
+      "claims": [
+        "ev-cd7e9cbe326e1e14"
+      ],
+      "note": ""
+    },
+    {
+      "release_id": "r-63cffefd9c318070",
+      "name": "GlaS",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Gland segmentation",
+          "annotation": "instance masks",
+          "scope": null,
+          "evidence_url": "https://tugraz.elsevierpure.com/ws/portalfiles/portal/46062262/1603.00275v2.pdf"
+        }
+      ],
+      "sources": [
+        "https://tugraz.elsevierpure.com/ws/portalfiles/portal/46062262/1603.00275v2.pdf",
+        "https://doi.org/10.1016/j.media.2016.08.008"
+      ],
+      "claims": [
+        "ev-9553b7b117402c7d",
+        "ev-8f9122200d3aec31"
+      ],
+      "note": "16 H&E sections. Section count does not determine patient count."
+    },
+    {
+      "release_id": "r-84503767a2cab2cc",
+      "name": "CoNSeP",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Nucleus segmentation",
+          "annotation": "instance masks",
+          "scope": null,
+          "evidence_url": "https://wrap.warwick.ac.uk/id/eprint/126044/1/WRAP-HoVer-Net-simultaneous-segmentation-classification-images-Graham-2019.pdf"
+        },
+        {
+          "objective": "Nucleus classification",
+          "annotation": "cell classes",
+          "scope": null,
+          "evidence_url": "https://wrap.warwick.ac.uk/id/eprint/126044/1/WRAP-HoVer-Net-simultaneous-segmentation-classification-images-Graham-2019.pdf"
+        }
+      ],
+      "sources": [
+        "https://arxiv.org/pdf/1912.12378",
+        "https://wrap.warwick.ac.uk/id/eprint/126044/1/WRAP-HoVer-Net-simultaneous-segmentation-classification-images-Graham-2019.pdf"
+      ],
+      "claims": [
+        "ev-c83faea3bf2cf6fa"
+      ],
+      "note": "41 H&E tiles from 16 whole slides, one slide per patient. The mirror manifest has not been audited."
+    },
+    {
+      "release_id": "r-2265d168fde7d1e4",
+      "name": "PCam",
+      "group": "candidate",
+      "tasks": [
+        {
+          "objective": "Metastasis detection",
+          "annotation": "patch labels",
+          "scope": null,
+          "evidence_url": "https://github.com/basveeling/pcam"
+        }
+      ],
+      "sources": [
+        "https://github.com/basveeling/pcam"
+      ],
+      "claims": [],
+      "note": "PCam mirror. Original benchmark has 327680 tiles. Imported mirror contents not independently compared."
+    },
+    {
+      "release_id": "r-cafde5da9e4f68bb",
+      "name": "LC25000",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Tissue classification",
+          "annotation": "five classes",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/abs/1912.12142"
+        }
+      ],
+      "sources": [
+        "https://arxiv.org/abs/1912.12142"
+      ],
+      "claims": [
+        "ev-53d5f8fa4191d16b"
+      ],
+      "note": "5000 images per class. Augmented images are not independent cases. Imported mirror contents not independently compared."
+    },
+    {
+      "release_id": "r-a1a760d5bf342aa0",
+      "name": "PanNuke (Seg)",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Nucleus instance segmentation",
+          "annotation": "Instance mask, Nucleus class",
+          "evidence_url": "https://warwick.ac.uk/fac/sci/dcs/research/tia/data/pannuke"
+        },
+        {
+          "objective": "Nucleus classification",
+          "annotation": "Instance mask, Nucleus class",
+          "evidence_url": "https://warwick.ac.uk/fac/sci/dcs/research/tia/data/pannuke"
+        }
+      ],
+      "sources": [
+        "https://warwick.ac.uk/fac/sci/dcs/research/tia/data/pannuke",
+        "https://arxiv.org/pdf/2003.10778",
+        "https://huggingface.co/datasets/RationAI/PanNuke"
+      ],
+      "claims": [
+        "skin-a450a711eb5a8435",
+        "skin-fb00f8dd36fbfa63",
+        "skin-e6f6517a928adc7a",
+        "skin-bb5e7875f29512ba",
+        "ev-eddc7c5421d32d93"
+      ],
+      "note": "Separate repository packaging. Check source folds before pooling with PanNuke."
+    },
+    {
+      "release_id": "r-fa98f62c1452bd5e",
+      "name": "BreakHis (40x)",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Tumor classification",
+          "annotation": "benign or malignant",
+          "scope": null,
+          "evidence_url": "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/"
+        }
+      ],
+      "sources": [
+        "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/",
+        "https://doi.org/10.1109/tbme.2015.2496264"
+      ],
+      "claims": [
+        "ev-3e2895e66f841f62",
+        "ev-85a103ae26db731f",
+        "ev-45054de24c7030e2"
+      ],
+      "note": "40x row lists 1995 but class counts 652 and 1370 do not sum to it. Page also reports both 9109 and 7909 overall. No single total accepted.",
+      "component": {
+        "scope": "BreakHis all magnifications",
+        "patients": 82,
+        "url": "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/"
+      },
+      "observations": [
+        {
+          "unit": "images",
+          "scope": "40x benign",
+          "count": 652,
+          "url": "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/"
+        },
+        {
+          "unit": "images",
+          "scope": "40x malignant",
+          "count": 1370,
+          "url": "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/"
+        },
+        {
+          "unit": "images",
+          "scope": "40x reported total",
+          "count": 1995,
+          "url": "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-818b2293d0e28d79",
+      "name": "SICAPv2",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Gleason grading",
+          "annotation": "slide scores",
+          "scope": null,
+          "evidence_url": "https://data.mendeley.com/datasets/9xxm58dvs3/2"
+        },
+        {
+          "objective": "Region grading",
+          "annotation": "regional grades",
+          "scope": null,
+          "evidence_url": "https://data.mendeley.com/datasets/9xxm58dvs3/2"
+        }
+      ],
+      "sources": [
+        "https://data.mendeley.com/datasets/9xxm58dvs3/2"
+      ],
+      "claims": [
+        "ev-f10708d0aae85a5f"
+      ],
+      "note": " Imported mirror contents not independently compared."
+    },
+    {
+      "release_id": "r-41687e65383529c4",
+      "name": "Kumar",
+      "group": "candidate",
+      "tasks": [],
+      "sources": [
+        "https://monuseg.grand-challenge.org/Data/"
+      ],
+      "claims": [],
+      "note": "Possible overlap with the 2017 Kumar nuclei material cited by MoNuSeg. File match unresolved."
+    },
+    {
+      "release_id": "r-67c4dc83430a4635",
+      "name": "HErlev",
+      "group": "candidate",
+      "tasks": [],
+      "sources": [
+        "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0330103"
+      ],
+      "claims": [],
+      "note": "Herlev study located. Imported scale and version need reconciliation."
+    },
+    {
+      "release_id": "r-7d8ba9a4bee1099f",
+      "name": "CRC100K",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Tissue classification",
+          "annotation": "patch labels",
+          "scope": "100000 training patches",
+          "evidence_url": "https://api.datacite.org/dois/10.5281/zenodo.1214456"
+        }
+      ],
+      "sources": [
+        "https://api.datacite.org/dois/10.5281/zenodo.1214456"
+      ],
+      "claims": [
+        "ev-24f0994b413dd2e1"
+      ],
+      "note": "NCT-CRC-HE-100K distribution. Distinguish validation set. Imported mirror contents not independently compared."
+    },
+    {
+      "release_id": "r-269826593d107029",
+      "name": "BRCA-M2C",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Multi-class cell detection",
+          "annotation": "point coordinates",
+          "scope": null,
+          "evidence_url": "https://github.com/TopoXLab/Dataset-BRCA-M2C/blob/main/readme.md"
+        }
+      ],
+      "sources": [
+        "https://github.com/TopoXLab/Dataset-BRCA-M2C/blob/main/readme.md"
+      ],
+      "claims": [
+        "ev-32ddfbf175e0c3fb"
+      ],
+      "note": "TCGA breast patches downsampled to 20x. Imported mirror contents not independently compared."
+    },
+    {
+      "release_id": "r-bc851226e8f6ed4b",
+      "name": "warwick",
+      "group": "candidate",
+      "tasks": [],
+      "sources": [
+        "https://tugraz.elsevierpure.com/ws/portalfiles/portal/46062262/1603.00275v2.pdf"
+      ],
+      "claims": [],
+      "note": "Warwick title alone cannot establish a GlaS copy."
+    },
+    {
+      "release_id": "r-512999406907024a",
+      "name": "CRAG",
+      "group": "candidate",
+      "tasks": [],
+      "sources": [
+        "https://arxiv.org/pdf/2309.07394",
+        "https://arxiv.org/pdf/1912.12378"
+      ],
+      "claims": [],
+      "note": "CRAG source comparison lists 173 training and 40 test images. The import links to an augmentation and conversion repository."
+    },
+    {
+      "release_id": "r-516737a8b876077b",
+      "name": "Chaoyang",
+      "group": "candidate",
+      "tasks": [],
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12508467/"
+      ],
+      "claims": [],
+      "note": "Later analysis describes 6160 patches. Unable to establish the Drive version."
+    },
+    {
+      "release_id": "r-db9ce831e9a2e83a",
+      "name": "CMB-GEC",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-gec/"
+      ],
+      "claims": [
+        "ev-47693cdc137e6fd0"
+      ],
+      "note": "Cancer Moonshot Biobank collection with whole-slide and radiology data. Current tissue subset shown separately.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 26,
+        "images": 32,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-gec/"
+      }
+    },
+    {
+      "release_id": "r-fd0b544813ae6dc4",
+      "name": "CMB-PCA",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-pca/"
+      ],
+      "claims": [
+        "ev-1a57ffbbdc4bde01"
+      ],
+      "note": "Cancer Moonshot Biobank collection with whole-slide and radiology data. Current tissue subset shown separately.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 76,
+        "images": 93,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-pca/"
+      }
+    },
+    {
+      "release_id": "r-32015dafca29e581",
+      "name": "AGGC22",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Gleason pattern segmentation",
+          "annotation": "region masks",
+          "scope": null,
+          "evidence_url": "https://aggc22.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://aggc22.grand-challenge.org/"
+      ],
+      "claims": [
+        "ev-5404e94c288f00ba"
+      ],
+      "note": ""
+    },
+    {
+      "release_id": "r-a12aa14c7e19fa8b",
+      "name": "TUPAC",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Proliferation assessment",
+          "annotation": "proliferation score",
+          "scope": null,
+          "evidence_url": "https://tupac.grand-challenge.org/TUPAC/"
+        },
+        {
+          "objective": "Mitotic figure detection",
+          "annotation": "cell locations",
+          "scope": null,
+          "evidence_url": "https://tupac.grand-challenge.org/TUPAC/"
+        }
+      ],
+      "sources": [
+        "https://tupac.grand-challenge.org/TUPAC/"
+      ],
+      "claims": [
+        "ev-c3a521725376be08"
+      ],
+      "note": ""
+    },
+    {
+      "release_id": "r-c2dd53033641e637",
+      "name": "Prostate Fused-MRI-Pathology",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Radiology and pathology alignment",
+          "annotation": "spatial correspondence",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/"
+        }
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/",
+        "https://doi.org/10.1002/jmri.24975"
+      ],
+      "claims": [
+        "ev-5eb038815e630c11",
+        "ev-feaca2b59b7cece4",
+        "ev-dd161ecf1b655b49"
+      ],
+      "note": "28 MRI subjects. Pathology download table lists 16 subjects and 114 images.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 16,
+        "images": 114,
+        "licence": "CC BY 3.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/"
+      }
+    },
+    {
+      "release_id": "r-530a30bb4b4893e1",
+      "name": "Malaria Cell Image Dataset",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Cell classification",
+          "annotation": "infected or uninfected",
+          "scope": null,
+          "evidence_url": "https://lhncbc.nlm.nih.gov/LHC-downloads/downloads.html"
+        }
+      ],
+      "sources": [
+        "https://lhncbc.nlm.nih.gov/LHC-downloads/downloads.html",
+        "https://doi.org/10.7717/peerj.4568"
+      ],
+      "claims": [
+        "ev-3b8e87007ae3d89b",
+        "ev-9391bd1762878f42"
+      ],
+      "note": "Balanced cell crops. Separate the cell collection from other NIH downloads."
+    },
+    {
+      "release_id": "r-58ad45161e0a768e",
+      "name": "HEp-2 Cell Classification",
+      "group": "candidate",
+      "tasks": [],
+      "sources": [
+        "https://www.mdpi.com/2079-9292/8/1/20"
+      ],
+      "claims": [],
+      "note": "HEp-2 comparison available. Edition and split unresolved."
+    },
+    {
+      "release_id": "r-cf8637b5c2b801d0",
+      "name": "Breast Cancer Cell Seg Dataset",
+      "group": "candidate",
+      "tasks": [],
+      "sources": [
+        "https://bioimage.ucsb.edu/research/bio-segmentation"
+      ],
+      "claims": [],
+      "note": "UCSB lists 58 breast H&E images with masks. Mirror equivalence unknown."
+    },
+    {
+      "release_id": "r-3d64f68a9f3b876e",
+      "name": "TIGER-wsirois",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Tissue segmentation",
+          "annotation": "region masks",
+          "scope": null,
+          "evidence_url": "https://tiger.grand-challenge.org/Data/"
+        },
+        {
+          "objective": "Lymphocyte and plasma cell detection",
+          "annotation": "cell locations",
+          "scope": null,
+          "evidence_url": "https://tiger.grand-challenge.org/Data/"
+        }
+      ],
+      "sources": [
+        "https://tiger.grand-challenge.org/Data/"
+      ],
+      "claims": [
+        "ev-096e7aa10a2ab536",
+        "ev-6e18b95875b9eecb",
+        "ev-97ed247eea3d6777"
+      ],
+      "note": "195 whole slides. BCSS contributes tissue regions. NuCLS supplies annotations converted into fixed-size cell boxes."
+    },
+    {
+      "release_id": "r-1251eabf50b1a6ae",
+      "name": "TIGER-wsitils",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Tumor-infiltrating lymphocyte scoring",
+          "annotation": "slide score",
+          "scope": null,
+          "evidence_url": "https://tiger.grand-challenge.org/Data/"
+        }
+      ],
+      "sources": [
+        "https://tiger.grand-challenge.org/Data/"
+      ],
+      "claims": [
+        "ev-c11f9d866d34d190"
+      ],
+      "note": "TIGER WSITILS. One visual score per slide."
+    },
+    {
+      "release_id": "r-0331d2fffcc8d81d",
+      "name": "Breast Cancer Cell Seg 2",
+      "group": "candidate",
+      "tasks": [],
+      "sources": [
+        "https://bioimage.ucsb.edu/research/bio-segmentation"
+      ],
+      "claims": [],
+      "note": "UCSB lists 58 breast H&E images with masks. Mirror equivalence unknown."
+    },
+    {
+      "release_id": "r-d81c3117e041fb7c",
+      "name": "Malignant Lymphoma Cls Dataset",
+      "group": "candidate",
+      "tasks": [],
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6448331/"
+      ],
+      "claims": [],
+      "note": "Possible IICBU lymphoma collection. Mirror mapping not established."
+    },
+    {
+      "release_id": "r-77dcbced177eae83",
+      "name": "Lung and Colon Histopathology",
+      "group": "candidate",
+      "tasks": [],
+      "sources": [
+        "https://arxiv.org/abs/1912.12142"
+      ],
+      "claims": [],
+      "note": "Candidate LC25000 mirror. No file comparison."
+    },
+    {
+      "release_id": "r-c09a5a257742b267",
+      "name": "FocusPath",
+      "group": "candidate",
+      "tasks": [
+        {
+          "objective": "Focus assessment",
+          "annotation": "focus quality",
+          "scope": null,
+          "evidence_url": "https://ivc.uwaterloo.ca/code/FocusLiteNN/FocusLiteNN.html"
+        }
+      ],
+      "sources": [
+        "https://ivc.uwaterloo.ca/code/FocusLiteNN/FocusLiteNN.html"
+      ],
+      "claims": [],
+      "note": "FocusPath used by FocusLiteNN. Hosted subset identity uncertain.",
+      "uses": [
+        {
+          "task": "Microscopy focus quality estimation",
+          "url": "https://ivc.uwaterloo.ca/code/FocusLiteNN/FocusLiteNN.html"
+        }
+      ]
+    },
+    {
+      "release_id": "r-ea518a326aef7059",
+      "name": "Blood Cell Images",
+      "group": "candidate",
+      "tasks": [],
+      "sources": [
+        "https://ijcrt.org/papers/IJCRT2305684.pdf"
+      ],
+      "claims": [],
+      "note": "Possible augmented blood cell collection. Underlying patient and crop counts unresolved."
+    },
+    {
+      "release_id": "r-ad678f3ead81b105",
+      "name": "Colorectal Histology MNIST",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Tissue classification",
+          "annotation": "eight classes",
+          "scope": null,
+          "evidence_url": "https://api.datacite.org/dois/10.5281/zenodo.53169"
+        }
+      ],
+      "sources": [
+        "https://api.datacite.org/dois/10.5281/zenodo.53169"
+      ],
+      "claims": [
+        "ev-40ebb38f2ff60942"
+      ],
+      "note": "150 by 150 pixel histology patches."
+    },
+    {
+      "release_id": "r-b7911c648c9a1081",
+      "name": "BreakHis 100x",
+      "group": "candidate",
+      "tasks": [
+        {
+          "objective": "Tumor classification",
+          "annotation": "benign or malignant",
+          "scope": null,
+          "evidence_url": "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/"
+        }
+      ],
+      "sources": [
+        "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/"
+      ],
+      "claims": [],
+      "note": "100x source table lists 2081 images. Mirror not reconciled."
+    },
+    {
+      "release_id": "r-3b3d4d57d9e2035e",
+      "name": "BreakHis 200x",
+      "group": "candidate",
+      "tasks": [
+        {
+          "objective": "Tumor classification",
+          "annotation": "benign or malignant",
+          "scope": null,
+          "evidence_url": "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/"
+        }
+      ],
+      "sources": [
+        "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/"
+      ],
+      "claims": [],
+      "note": "200x source table lists 2013 images. Mirror not reconciled."
+    },
+    {
+      "release_id": "r-e6b666cb1cb61dbc",
+      "name": "BreakHis 400x",
+      "group": "candidate",
+      "tasks": [
+        {
+          "objective": "Tumor classification",
+          "annotation": "benign or malignant",
+          "scope": null,
+          "evidence_url": "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/"
+        }
+      ],
+      "sources": [
+        "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/"
+      ],
+      "claims": [],
+      "note": "400x source table lists 1820 images. Mirror not reconciled."
+    },
+    {
+      "release_id": "r-abfe584424c7b92f",
+      "name": "BCNB Task-1",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Axillary lymph node status",
+          "annotation": "three nodal groups",
+          "scope": null,
+          "evidence_url": "https://bcnb.grand-challenge.org/Home/"
+        }
+      ],
+      "sources": [
+        "https://bcnb.grand-challenge.org/Home/",
+        "https://doi.org/10.3389/fonc.2021.759007",
+        "https://bcnb.grand-challenge.org/"
+      ],
+      "claims": [
+        "ev-0003723158b95140",
+        "ev-352eb5c7af1553be",
+        "ev-fdd2f2604b9a3e87",
+        "ev-a2d8e29b22fc1184"
+      ],
+      "note": "Shared BCNB cohort of 1058 patients. Task follows organizer list order. Per-target missingness unreported.",
+      "component": {
+        "scope": "Shared BCNB parent, all tasks",
+        "patients": 1058,
+        "url": "https://bcnb.grand-challenge.org/Home/"
+      },
+      "uses": [
+        {
+          "task": "Prediction of axillary node status",
+          "url": "https://bcnb.grand-challenge.org/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-0f30c60d5a684c72",
+      "name": "BCNB Task-2",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Histologic grading",
+          "annotation": "three grades",
+          "scope": null,
+          "evidence_url": "https://bcnb.grand-challenge.org/Home/"
+        }
+      ],
+      "sources": [
+        "https://bcnb.grand-challenge.org/Home/"
+      ],
+      "claims": [
+        "ev-1c1568b533eb68b8",
+        "ev-7af9208577bd0652"
+      ],
+      "note": "Shared BCNB cohort of 1058 patients. Task follows organizer list order. Per-target missingness unreported.",
+      "component": {
+        "scope": "Shared BCNB parent, all tasks",
+        "patients": 1058,
+        "url": "https://bcnb.grand-challenge.org/Home/"
+      }
+    },
+    {
+      "release_id": "r-bc03abe5cd710518",
+      "name": "BCNB Task-3",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Molecular subtyping",
+          "annotation": "four subtypes",
+          "scope": null,
+          "evidence_url": "https://bcnb.grand-challenge.org/Home/"
+        }
+      ],
+      "sources": [
+        "https://bcnb.grand-challenge.org/Home/"
+      ],
+      "claims": [
+        "ev-1b276876ba476304",
+        "ev-d40c29947e3520e9"
+      ],
+      "note": "Shared BCNB cohort of 1058 patients. Task follows organizer list order. Per-target missingness unreported.",
+      "component": {
+        "scope": "Shared BCNB parent, all tasks",
+        "patients": 1058,
+        "url": "https://bcnb.grand-challenge.org/Home/"
+      }
+    },
+    {
+      "release_id": "r-161baf1d389be259",
+      "name": "BCNB Task-4",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "HER2 prediction",
+          "annotation": "binary status",
+          "scope": null,
+          "evidence_url": "https://bcnb.grand-challenge.org/Home/"
+        }
+      ],
+      "sources": [
+        "https://bcnb.grand-challenge.org/Home/"
+      ],
+      "claims": [
+        "ev-b7e3170290c829ec",
+        "ev-83e31b461d329a53"
+      ],
+      "note": "Shared BCNB cohort of 1058 patients. Task follows organizer list order. Per-target missingness unreported.",
+      "component": {
+        "scope": "Shared BCNB parent, all tasks",
+        "patients": 1058,
+        "url": "https://bcnb.grand-challenge.org/Home/"
+      }
+    },
+    {
+      "release_id": "r-5cb291ca653f45c7",
+      "name": "BCNB Task-5",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "ER prediction",
+          "annotation": "binary status",
+          "scope": null,
+          "evidence_url": "https://bcnb.grand-challenge.org/Home/"
+        }
+      ],
+      "sources": [
+        "https://bcnb.grand-challenge.org/Home/"
+      ],
+      "claims": [
+        "ev-9d83e3ca4b3b6af6",
+        "ev-46f668350d2a8877"
+      ],
+      "note": "Shared BCNB cohort of 1058 patients. Task follows organizer list order. Per-target missingness unreported.",
+      "component": {
+        "scope": "Shared BCNB parent, all tasks",
+        "patients": 1058,
+        "url": "https://bcnb.grand-challenge.org/Home/"
+      }
+    },
+    {
+      "release_id": "r-6d90040ef6f4d303",
+      "name": "BCNB Task-6",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "PR prediction",
+          "annotation": "binary status",
+          "scope": null,
+          "evidence_url": "https://bcnb.grand-challenge.org/Home/"
+        }
+      ],
+      "sources": [
+        "https://bcnb.grand-challenge.org/Home/"
+      ],
+      "claims": [
+        "ev-9021625dc2debcbd",
+        "ev-cb0251f827175edd"
+      ],
+      "note": "Shared BCNB cohort of 1058 patients. Task follows organizer list order. Per-target missingness unreported.",
+      "component": {
+        "scope": "Shared BCNB parent, all tasks",
+        "patients": 1058,
+        "url": "https://bcnb.grand-challenge.org/Home/"
+      }
+    },
+    {
+      "release_id": "r-27665052ef55a16d",
+      "name": "PANDA",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Gleason grading",
+          "annotation": "grade group",
+          "scope": "10616 development biopsies",
+          "evidence_url": "https://www.wouterbulten.nl/thesis/panda-challenge/"
+        }
+      ],
+      "sources": [
+        "https://www.nature.com/articles/s41591-021-01620-2",
+        "https://doi.org/10.1038/s41591-021-01620-2",
+        "https://www.wouterbulten.nl/thesis/panda-challenge/"
+      ],
+      "claims": [
+        "ev-390b6aba86bdc0c8",
+        "ev-47c268208ff2e289"
+      ],
+      "note": "Combined development set. 2113 cases and 10616 biopsies. Excludes tuning and validation sets.",
+      "component": {
+        "scope": "PANDA development set, Combined",
+        "cases": 2113,
+        "biopsies": 10616,
+        "url": "https://www.wouterbulten.nl/thesis/panda-challenge/"
+      }
+    },
+    {
+      "release_id": "r-b49a1e5c6b6905e9",
+      "name": "PANDA_karolinska",
+      "group": "component",
+      "tasks": [
+        {
+          "objective": "Gleason grading",
+          "annotation": "grade group",
+          "scope": "5456 development biopsies",
+          "evidence_url": "https://www.wouterbulten.nl/thesis/panda-challenge/"
+        }
+      ],
+      "sources": [
+        "https://www.nature.com/articles/s41591-021-01620-2",
+        "https://www.wouterbulten.nl/thesis/panda-challenge/"
+      ],
+      "claims": [
+        "ev-eaffe949cb19351d"
+      ],
+      "note": "Karolinska development set. 1085 cases and 5456 biopsies. Excludes tuning and validation sets.",
+      "component": {
+        "scope": "PANDA development set, Karolinska",
+        "cases": 1085,
+        "biopsies": 5456,
+        "url": "https://www.wouterbulten.nl/thesis/panda-challenge/"
+      }
+    },
+    {
+      "release_id": "r-f6673bc60a63464f",
+      "name": "PAIP 2023",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Pancreatic tumor cellularity estimation",
+          "annotation": "cellularity",
+          "scope": null,
+          "evidence_url": "https://2023paip.grand-challenge.org/"
+        },
+        {
+          "objective": "Colon transfer evaluation",
+          "annotation": "cellularity",
+          "scope": null,
+          "evidence_url": "https://2023paip.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://2023paip.grand-challenge.org/"
+      ],
+      "claims": [
+        "ev-19fb695e207230da"
+      ],
+      "note": ""
+    },
+    {
+      "release_id": "r-766d96a383e1f005",
+      "name": "ATEC23",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Treatment response prediction",
+          "annotation": "response label",
+          "scope": null,
+          "evidence_url": "https://github.com/cwwang1979/MICCAI_ATEC23challenge"
+        }
+      ],
+      "sources": [
+        "https://github.com/cwwang1979/MICCAI_ATEC23challenge"
+      ],
+      "claims": [
+        "ev-414f8464d7e8c2f6"
+      ],
+      "note": ""
+    },
+    {
+      "release_id": "r-d3152a59596ee18a",
+      "name": "ACROBAT2023",
+      "group": "component",
+      "tasks": [
+        {
+          "objective": "Stain registration",
+          "annotation": "landmark correspondences",
+          "scope": null,
+          "evidence_url": "https://acrobat.grand-challenge.org/overview/"
+        }
+      ],
+      "sources": [
+        "https://acrobat.grand-challenge.org/overview/"
+      ],
+      "claims": [
+        "ev-32160d7f894b0782"
+      ],
+      "note": "Check the edition before reusing ACROBAT 2022 splits."
+    },
+    {
+      "release_id": "r-790ccf3948ef4b6c",
+      "name": "OCELOT2023",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Cell detection",
+          "annotation": "cell locations",
+          "scope": null,
+          "evidence_url": "https://ocelot2023.grand-challenge.org/datasets/"
+        }
+      ],
+      "sources": [
+        "https://ocelot2023.grand-challenge.org/datasets/"
+      ],
+      "claims": [
+        "ev-22537ec059fce176"
+      ],
+      "note": "Paired cell and tissue fields at different scales."
+    },
+    {
+      "release_id": "r-d75171538dcdf264",
+      "name": "OCEAN",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Ovarian cancer subtyping",
+          "annotation": "subtype label",
+          "scope": null,
+          "evidence_url": "https://api.datacite.org/dois/10.5281/zenodo.7844718"
+        },
+        {
+          "objective": "Outlier detection",
+          "annotation": "outlier label",
+          "scope": null,
+          "evidence_url": "https://api.datacite.org/dois/10.5281/zenodo.7844718"
+        }
+      ],
+      "sources": [
+        "https://api.datacite.org/dois/10.5281/zenodo.7844718"
+      ],
+      "claims": [
+        "ev-d9f9bab159c6e2d3"
+      ],
+      "note": ""
+    },
+    {
+      "release_id": "r-2f602d93a5187f10",
+      "name": "Endo-Aid",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Carcinoma detection",
+          "annotation": "slide diagnosis",
+          "scope": "91 whole slides",
+          "evidence_url": "https://endo-aid.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://endo-aid.grand-challenge.org/"
+      ],
+      "claims": [
+        "ev-60da4c77a297f0ff"
+      ],
+      "note": "Pipelle biopsies."
+    },
+    {
+      "release_id": "r-ee0e4f5f82ac27ee",
+      "name": "PAIP2023",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Pancreatic tumor cellularity estimation",
+          "annotation": "cellularity",
+          "scope": null,
+          "evidence_url": "https://2023paip.grand-challenge.org/"
+        },
+        {
+          "objective": "Colon transfer evaluation",
+          "annotation": "cellularity",
+          "scope": null,
+          "evidence_url": "https://2023paip.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://2023paip.grand-challenge.org/"
+      ],
+      "claims": [
+        "ev-ccb0be456048ce67"
+      ],
+      "note": ""
+    },
+    {
+      "release_id": "r-ffdfa70019e66527",
+      "name": "PatchCamelyon",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Metastasis detection",
+          "annotation": "binary patch label",
+          "scope": null,
+          "evidence_url": "https://github.com/basveeling/pcam"
+        }
+      ],
+      "sources": [
+        "https://github.com/basveeling/pcam"
+      ],
+      "claims": [
+        "ev-f639c26148b0ef52",
+        "ev-7cb5938f13e8c30e"
+      ],
+      "note": "96 by 96 pixel tiles derived from CAMELYON16. MIT applies to code."
+    },
+    {
+      "release_id": "r-65546ddf961991cf",
+      "name": "Bone Marrow Cytomorphology",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Cell classification",
+          "annotation": "cytomorphology classes",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/bone-marrow-cytomorphology_mll_helmholtz_fraunhofer/"
+        }
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/bone-marrow-cytomorphology_mll_helmholtz_fraunhofer/",
+        "https://doi.org/10.1182/blood.2020010568"
+      ],
+      "claims": [
+        "ev-0b393c48996c1250",
+        "ev-fa5a22009d09d34d",
+        "ev-7cd26a3c67ae39f0",
+        "ev-afa726f72b140d58"
+      ],
+      "note": "Expert-labeled marrow smear images.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 945,
+        "images": 171375,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/bone-marrow-cytomorphology_mll_helmholtz_fraunhofer/"
+      }
+    },
+    {
+      "release_id": "r-b8076fd8fd4ce949",
+      "name": "Lung-Fused-CT-Pathology",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Radiology and pathology alignment",
+          "annotation": "tumor extent on CT",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/"
+        }
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/"
+      ],
+      "claims": [
+        "ev-75bc7f921cc343d3",
+        "ev-6be24e358f035f2f"
+      ],
+      "note": "Slide images and histologic compartments mapped onto CT.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 6,
+        "images": 25,
+        "licence": "CC BY 3.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/"
+      }
+    },
+    {
+      "release_id": "r-7b6d560041fbeafe",
+      "name": "HNSCC-mIF-mIHC",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Lymphocyte quantification",
+          "annotation": "CD3 and CD8 measurements",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/"
+        },
+        {
+          "objective": "Virtual staining",
+          "annotation": "Registered mIF target",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/"
+        },
+        {
+          "objective": "Cell phenotyping",
+          "annotation": "Tumor and immune cell labels",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/"
+        }
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/",
+        "https://doi.org/10.1007/978-3-031-43987-2_68"
+      ],
+      "claims": [
+        "ev-f01e95ee71bca288",
+        "ev-50144ccf52319044",
+        "ev-2c1ba8c4aecb7fda"
+      ],
+      "note": "The same sections were stained twice and registered. Tissue and cell observations share patient identity.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 8,
+        "images": 3216,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/"
+      }
+    },
+    {
+      "release_id": "r-b8cb4ba17b9bfab1",
+      "name": "SN-AM",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Stain normalization",
+          "annotation": "reference appearance",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/sn-am/"
+        }
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/sn-am/",
+        "https://doi.org/10.1016/j.media.2020.101788"
+      ],
+      "claims": [
+        "ev-2552b7e5c3e45655",
+        "ev-c9d83c8a2b52022d",
+        "ev-ccb6a976e68e608e"
+      ],
+      "note": "90 B-ALL and 100 multiple myeloma images. The archive has a mismatch between study and subject counts.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 16,
+        "images": 190,
+        "licence": "CC BY 3.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/sn-am/",
+        "caveat": "Slide download lists 16 subjects and 60 studies. Collection header lists 60 subjects."
+      },
+      "observations": [
+        {
+          "unit": "images",
+          "scope": "B-ALL",
+          "count": 90,
+          "url": "https://www.cancerimagingarchive.net/collection/sn-am/"
+        },
+        {
+          "unit": "images",
+          "scope": "Multiple myeloma",
+          "count": 100,
+          "url": "https://www.cancerimagingarchive.net/collection/sn-am/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-88de31bfcf033761",
+      "name": "Ovarian Bevacizumab Response",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Bevacizumab response prediction",
+          "annotation": "Treatment response",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/ovarian-bevacizumab-response/"
+        }
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/ovarian-bevacizumab-response/",
+        "https://doi.org/10.1016/j.compmedimag.2022.102093"
+      ],
+      "claims": [
+        "ev-c57f4f41d07de31d",
+        "ev-fb23e1c6fe8016fd",
+        "ev-dc19b3729398fb44"
+      ],
+      "note": "The narrative describes 288 H&E slides from 78 patients. The download table lists 285 images. The version difference is unresolved.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 78,
+        "images": 285,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/ovarian-bevacizumab-response/",
+        "caveat": "Narrative describes 288 slides."
+      },
+      "observations": [
+        {
+          "unit": "slides",
+          "scope": "Study description",
+          "count": 288,
+          "url": "https://www.cancerimagingarchive.net/collection/ovarian-bevacizumab-response/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-c334e71e65bb40f7",
+      "name": "CMB-LCA",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-lca/"
+      ],
+      "claims": [
+        "ev-b4f47b57acffaec1"
+      ],
+      "note": "Cancer Moonshot Biobank collection with whole-slide and radiology data. Current tissue subset shown separately.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 207,
+        "images": 316,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-lca/"
+      }
+    },
+    {
+      "release_id": "r-e5ae432d93705d9f",
+      "name": "CPTAC-COAD",
+      "group": "pathology",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-coad/"
+      ],
+      "claims": [
+        "ev-6a199239464fa17c",
+        "ev-cd77cb38c6ffe575"
+      ],
+      "note": "",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 106,
+        "images": 373,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-coad/"
+      }
+    },
+    {
+      "release_id": "r-2f8a0007762a3123",
+      "name": "Hungarian-Colorectal-Screening",
+      "group": "pathology",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/hungarian-colorectal-screening/",
+        "https://doi.org/10.1038/s41597-022-01450-y"
+      ],
+      "claims": [
+        "ev-4adb42460979bbb8",
+        "ev-d6efb585a1c7b18e",
+        "ev-ae80d7cd174ad95a"
+      ],
+      "note": "Whole-slide row only. ICD-10 codes are attached to each slide. Cropped patches are separate.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 200,
+        "images": 200,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/hungarian-colorectal-screening/"
+      }
+    },
+    {
+      "release_id": "r-32f32c78c7ac643d",
+      "name": "DLBCL-Morphology",
+      "group": "pathology",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/dlbcl-morphology/"
+      ],
+      "claims": [
+        "ev-344de3fd8b262fb7",
+        "ev-f21e85c1fe78ce50"
+      ],
+      "note": "42 tissue microarray scans contain cores from 209 cases. An additional whole-slide series covers 149 cases. No disjoint patient union inferred.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 209,
+        "images": 246,
+        "licence": "CC BY-NC 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/dlbcl-morphology/"
+      },
+      "observations": [
+        {
+          "unit": "TMA scans",
+          "scope": "Tissue microarray",
+          "count": 42,
+          "url": "https://www.cancerimagingarchive.net/collection/dlbcl-morphology/"
+        },
+        {
+          "unit": "cases",
+          "scope": "Tissue microarray",
+          "count": 209,
+          "url": "https://www.cancerimagingarchive.net/collection/dlbcl-morphology/"
+        },
+        {
+          "unit": "cases",
+          "scope": "Whole-slide series",
+          "count": 149,
+          "url": "https://www.cancerimagingarchive.net/collection/dlbcl-morphology/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-1e4f7516055701a8",
+      "name": "CPTAC-OV",
+      "group": "pathology",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-ov/"
+      ],
+      "claims": [
+        "ev-306eb3843d933751",
+        "ev-c2d5cf27676c94ea"
+      ],
+      "note": "",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 102,
+        "images": 222,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-ov/"
+      }
+    },
+    {
+      "release_id": "r-29706bfebe04ba57",
+      "name": "CODEX imaging of HCC",
+      "group": "pathology",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/codex-imaging-of-hcc/",
+        "https://doi.org/10.1016/j.cell.2023.07.026"
+      ],
+      "claims": [
+        "ev-5d6bd8395d8bf2cf",
+        "ev-1f58c21c100706cb",
+        "ev-e43ad4712e96d22d"
+      ],
+      "note": "Single cell phenotyping. Do not equate cell and image counts.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 15,
+        "images": 646,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/codex-imaging-of-hcc/"
+      }
+    },
+    {
+      "release_id": "r-195938c1d3c3e000",
+      "name": "Prostate-MRI",
+      "group": "candidate",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/prostate-mri/"
+      ],
+      "claims": [],
+      "note": "Biopsy confirmed cohort. MRI and pathology file types require separate review."
+    },
+    {
+      "release_id": "r-8034158be86d7125",
+      "name": "CPTAC-BRCA",
+      "group": "pathology",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-brca/"
+      ],
+      "claims": [
+        "ev-383f223ee07faf65",
+        "ev-1c4cdc5b420cd3a3"
+      ],
+      "note": "",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 134,
+        "images": 642,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-brca/"
+      }
+    },
+    {
+      "release_id": "r-372c4fc48c9e073b",
+      "name": "AML-Cytomorphology_LMU",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Cell classification",
+          "annotation": "cytomorphology classes",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/aml-cytomorphology_lmu/"
+        }
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/aml-cytomorphology_lmu/",
+        "https://doi.org/10.1038/s42256-019-0101-9"
+      ],
+      "claims": [
+        "ev-63070c474a80127f",
+        "ev-a88cc41a573113f7",
+        "ev-69b81ac94beacaf3"
+      ],
+      "note": "Includes 100 patients with AML and 100 controls.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 200,
+        "images": 18365,
+        "licence": "CC BY 3.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/aml-cytomorphology_lmu/"
+      }
+    },
+    {
+      "release_id": "r-13496275ecd4b64a",
+      "name": "MiMM_SBILab",
+      "group": "pathology",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/mimm_sbilab/"
+      ],
+      "claims": [
+        "ev-292cf62c15a11f1c",
+        "ev-be492a07fafc6b92"
+      ],
+      "note": "",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 5,
+        "images": 85,
+        "licence": "CC BY 3.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/mimm_sbilab/"
+      }
+    },
+    {
+      "release_id": "r-6d883cd58fdd86c4",
+      "name": "Pan-Cancer-Nuclei-Seg",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Nucleus segmentation",
+          "annotation": "Nucleus segmentations",
+          "evidence_url": "https://www.cancerimagingarchive.net/analysis-result/pan-cancer-nuclei-seg/"
+        }
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/analysis-result/pan-cancer-nuclei-seg/",
+        "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=64685083"
+      ],
+      "claims": [
+        "skin-54468bf27ffbafdc",
+        "skin-c035a1c72655434a"
+      ],
+      "note": "1365 patches with instance masks are one part of the TCGA analysis release."
+    },
+    {
+      "release_id": "r-382cf8367373ec80",
+      "name": "TIL-WSI-TCGA",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Tumour-infiltrating lymphocyte mapping",
+          "annotation": "CNN-derived lymphocyte maps",
+          "evidence_url": "https://www.cancerimagingarchive.net/analysis-result/til-wsi-tcga/"
+        }
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/analysis-result/til-wsi-tcga/"
+      ],
+      "claims": [
+        "skin-1fa39856493a777b",
+        "skin-25d3d2e3d217c522"
+      ],
+      "note": "TCGA analysis maps. 5202 images and 4759 subjects in the cited table."
+    },
+    {
+      "release_id": "r-1eecd2a288b15686",
+      "name": "C-NMC 2019",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Blast classification",
+          "annotation": "binary cell labels",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/c-nmc-2019/"
+        }
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/c-nmc-2019/"
+      ],
+      "claims": [
+        "ev-6cef4e0e71a2ef2c",
+        "ev-f2031b9f7f195b01"
+      ],
+      "note": "Split descriptions total 15114 cell images, while the mixed-format archive row lists 15135. Public final test labels are withheld. No reconciled total.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 118,
+        "images": 15135,
+        "licence": "CC BY 3.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/c-nmc-2019/",
+        "caveat": "Split text totals 15114 cell images. Download table differs."
+      },
+      "observations": [
+        {
+          "unit": "cell images",
+          "scope": "Training",
+          "count": 10661,
+          "url": "https://www.cancerimagingarchive.net/collection/c-nmc-2019/"
+        },
+        {
+          "unit": "cell images",
+          "scope": "Preliminary test",
+          "count": 1867,
+          "url": "https://www.cancerimagingarchive.net/collection/c-nmc-2019/"
+        },
+        {
+          "unit": "cell images",
+          "scope": "Final test",
+          "count": 2586,
+          "url": "https://www.cancerimagingarchive.net/collection/c-nmc-2019/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-680e2a575fcbc7e1",
+      "name": "CPTAC-AML",
+      "group": "pathology",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-aml/"
+      ],
+      "claims": [
+        "ev-5d69160ca374c314",
+        "ev-570eef180c259b05"
+      ],
+      "note": "Imported 122 matches an older slide table. Retain latest table separately.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 180,
+        "images": 273,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-aml/"
+      }
+    },
+    {
+      "release_id": "r-4a346a7aefd67746",
+      "name": "CATCH",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Tissue segmentation",
+          "annotation": "Tissue polygon",
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/catch/"
+        }
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/catch/",
+        "https://pubmed.ncbi.nlm.nih.gov/36167846/"
+      ],
+      "claims": [
+        "skin-2be3388600e00cc4",
+        "skin-442bf6f293f93d88",
+        "ev-9e9edabe70035cf9"
+      ],
+      "note": "Canine cases excluded from human patient counts.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 282,
+        "images": 350,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/catch/"
+      }
+    },
+    {
+      "release_id": "r-ef58ceea47509d16",
+      "name": "NADT-Prostate",
+      "group": "pathology",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/nadt-prostate/"
+      ],
+      "claims": [
+        "ev-9da7f61b0a6c6a7e",
+        "ev-63ca199e1ffb5e90"
+      ],
+      "note": "",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 37,
+        "images": 1401,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/nadt-prostate/"
+      }
+    },
+    {
+      "release_id": "r-c83a8a69df02243a",
+      "name": "HER2 tumor ROIs",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "HER2 status prediction",
+          "annotation": "HER2 status and tumor ROI",
+          "scope": "188 H&E slides in model training",
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/her2-tumor-rois/"
+        },
+        {
+          "objective": "Trastuzumab response prediction",
+          "annotation": "Treatment response",
+          "scope": "187 HER2-positive patients in the study",
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/her2-tumor-rois/"
+        }
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/her2-tumor-rois/",
+        "https://doi.org/10.1038/s41379-021-00911-w"
+      ],
+      "claims": [
+        "ev-fb76cd7b4b840a3e",
+        "ev-d4c6844a4abdb0d4",
+        "ev-27d855640db7bc66"
+      ],
+      "note": "The study includes HER2-positive and negative samples. The two prediction objectives have different denominators.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 273,
+        "images": 273,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/her2-tumor-rois/"
+      }
+    },
+    {
+      "release_id": "r-09521edbf19ba24b",
+      "name": "CRC_FFPE-CODEX_CellNeighs",
+      "group": "pathology",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/crc_ffpe-codex_cellneighs/",
+        "https://doi.org/10.1016/j.cell.2020.07.005"
+      ],
+      "claims": [
+        "ev-2d921d9806355d89",
+        "ev-d5406f7b97af100d",
+        "ev-255fe19e6a5bf12f"
+      ],
+      "note": "140 tissue regions and 35 patients in the study. Repository image count has a different denominator.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 35,
+        "images": 200,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/crc_ffpe-codex_cellneighs/"
+      }
+    },
+    {
+      "release_id": "r-a93b43a614cd22d2",
+      "name": "Post-NAT-BRCA",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Tumor cellularity assessment",
+          "annotation": "Malignant proportion in tumor bed",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/post-nat-brca/"
+        },
+        {
+          "objective": "Cell classification",
+          "annotation": "Cell type",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/post-nat-brca/"
+        }
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/post-nat-brca/"
+      ],
+      "claims": [
+        "ev-0a46396e1de986f3",
+        "ev-f042af5a1d94c969"
+      ],
+      "note": "Post-treatment breast resections with residual tumor annotations and clinical tables.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 54,
+        "images": 96,
+        "licence": "CC BY 3.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/post-nat-brca/"
+      }
+    },
+    {
+      "release_id": "r-b3a154d79f330577",
+      "name": "Osteosarcoma Tumor Assessment",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Tumor viability classification",
+          "annotation": "tissue class",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/osteosarcoma-tumor-assessment/"
+        }
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/osteosarcoma-tumor-assessment/",
+        "https://doi.org/10.1007/978-3-319-59575-7_2"
+      ],
+      "claims": [
+        "ev-107f949e80d561d2",
+        "ev-14b64e78abf87b8e",
+        "ev-9c0884dcb3ab1ee9"
+      ],
+      "note": "Four patients selected from 50 archival cases. Two pathologists divided the annotation work. Each tile has one label.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 4,
+        "images": 1144,
+        "licence": "CC BY 3.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/osteosarcoma-tumor-assessment/"
+      },
+      "observations": [
+        {
+          "unit": "tiles",
+          "scope": "Non-tumor",
+          "count": 536,
+          "url": "https://www.cancerimagingarchive.net/collection/osteosarcoma-tumor-assessment/"
+        },
+        {
+          "unit": "tiles",
+          "scope": "Necrosis",
+          "count": 263,
+          "url": "https://www.cancerimagingarchive.net/collection/osteosarcoma-tumor-assessment/"
+        },
+        {
+          "unit": "tiles",
+          "scope": "Viable tumor",
+          "count": 345,
+          "url": "https://www.cancerimagingarchive.net/collection/osteosarcoma-tumor-assessment/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-a6b8aad437755f76",
+      "name": "Quilt-1M",
+      "group": "pathology",
+      "tasks": [],
+      "sources": [
+        "https://github.com/wisdomikezogwo/quilt1m"
+      ],
+      "claims": [
+        "ev-b26d029e63a4ea87"
+      ],
+      "note": "Count is specific to the repository description. Reconcile with other Quilt releases."
+    },
+    {
+      "release_id": "r-4afcef733acec7ca",
+      "name": "ImageCLEF 2015",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.imageclef.org/2015/medical"
+      ],
+      "claims": [],
+      "note": "Medical figure benchmark contains microscopy categories. No pathology count inferred from the full benchmark."
+    },
+    {
+      "release_id": "r-1bf989677a87e175",
+      "name": "ImageCLEF 2016",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.imageclef.org/2016/medical"
+      ],
+      "claims": [],
+      "note": "Medical figure benchmark contains microscopy categories. No pathology count inferred from the full benchmark."
+    },
+    {
+      "release_id": "r-c12cfe1615bd875c",
+      "name": "CMB-MEL",
+      "group": "pathology",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-mel/"
+      ],
+      "claims": [
+        "skin-e21620d1f3d6cba1",
+        "skin-6ee71621d41ef8a8"
+      ],
+      "note": "Previous field evidence retained.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 61,
+        "images": 143,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-mel/"
+      }
+    },
+    {
+      "release_id": "r-cdf528d450707e0c",
+      "name": "CellTracking2019",
+      "group": "candidate",
+      "tasks": [
+        {
+          "objective": "Cell tracking",
+          "annotation": "cell trajectories",
+          "scope": null,
+          "evidence_url": "https://celltrackingchallenge.net/"
+        }
+      ],
+      "sources": [
+        "https://celltrackingchallenge.net/"
+      ],
+      "claims": [],
+      "note": "Multi-edition benchmark. No edition-specific counts transferred."
+    },
+    {
+      "release_id": "r-71a035efaaab0612",
+      "name": "CREMI",
+      "group": "adjacent",
+      "tasks": [
+        {
+          "objective": "Neuron reconstruction",
+          "annotation": "neuronal connectivity",
+          "scope": null,
+          "evidence_url": "https://cremi.org"
+        }
+      ],
+      "sources": [
+        "https://cremi.org"
+      ],
+      "claims": [
+        "ev-e3b998944dbcf6a3"
+      ],
+      "note": "Connectomics reference material."
+    },
+    {
+      "release_id": "r-cbb01130186cc9cb",
+      "name": "Bacteria Detection",
+      "group": "unresolved",
+      "tasks": [],
+      "sources": [],
+      "claims": [],
+      "note": "No accessible authoritative match. Inspect the original link and confirm the edition, units and rights before correction."
+    },
+    {
+      "release_id": "r-9f413c8737b674fd",
+      "name": "Blood Cell Images",
+      "group": "candidate",
+      "tasks": [],
+      "sources": [
+        "https://ijcrt.org/papers/IJCRT2305684.pdf"
+      ],
+      "claims": [],
+      "note": "Possible augmented blood cell collection. Underlying patient and crop counts unresolved."
+    },
+    {
+      "release_id": "r-7f9f8477cf6aa4b0",
+      "name": "Leukemia Classification",
+      "group": "candidate",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/c-nmc-2019/"
+      ],
+      "claims": [],
+      "note": "Scale resembles C-NMC. No proof of identity."
+    },
+    {
+      "release_id": "r-112c11fa129efc08",
+      "name": "CellTracking2021",
+      "group": "candidate",
+      "tasks": [
+        {
+          "objective": "Cell tracking",
+          "annotation": "cell trajectories",
+          "scope": null,
+          "evidence_url": "https://celltrackingchallenge.net/"
+        }
+      ],
+      "sources": [
+        "https://celltrackingchallenge.net/"
+      ],
+      "claims": [],
+      "note": "Edition-specific data not established."
+    },
+    {
+      "release_id": "r-b274b74e613b9efc",
+      "name": "B-ALL Classification",
+      "group": "candidate",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/c-nmc-2019/"
+      ],
+      "claims": [],
+      "note": "Possible C-NMC task. Competition and archive identity not confirmed."
+    },
+    {
+      "release_id": "r-a9fa68825b01fe8a",
+      "name": "2018 Data Science Bowl",
+      "group": "adjacent",
+      "tasks": [
+        {
+          "objective": "Nucleus segmentation",
+          "annotation": "instance masks",
+          "scope": null,
+          "evidence_url": "https://www.nature.com/articles/s41592-019-0612-7"
+        }
+      ],
+      "sources": [
+        "https://www.nature.com/articles/s41592-019-0612-7",
+        "https://doi.org/10.1038/s41592-019-0612-7"
+      ],
+      "claims": [
+        "ev-252aabcdd7a81bcc",
+        "ev-0de65d7a6f6bb5ff"
+      ],
+      "note": ""
+    },
+    {
+      "release_id": "r-45ea7f23819e6870",
+      "name": "GSB2016",
+      "group": "candidate",
+      "tasks": [],
+      "sources": [
+        "https://www.imageclef.org/2016/medical"
+      ],
+      "claims": [],
+      "note": "GSB2016 links to ImageCLEF. Identity is not established."
+    },
+    {
+      "release_id": "r-47a239861c0b10f4",
+      "name": "OCCISC (SemSeg)",
+      "group": "candidate",
+      "tasks": [
+        {
+          "objective": "Overlapping cell segmentation",
+          "annotation": "cell masks",
+          "scope": null,
+          "evidence_url": "https://cs.adelaide.edu.au/~carneiro/isbi14_challenge/dataset.html"
+        }
+      ],
+      "sources": [
+        "https://cs.adelaide.edu.au/~carneiro/isbi14_challenge/dataset.html"
+      ],
+      "claims": [],
+      "note": "Shared ISBI challenge. Semantic export unconfirmed."
+    },
+    {
+      "release_id": "r-d916067d97d9f684",
+      "name": "ICIAR 2018 (Microscopy)",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Breast tissue classification",
+          "annotation": "four classes",
+          "scope": null,
+          "evidence_url": "https://iciar2018-challenge.grand-challenge.org/Dataset/"
+        }
+      ],
+      "sources": [
+        "https://iciar2018-challenge.grand-challenge.org/Dataset/",
+        "https://doi.org/10.1016/j.media.2019.05.010",
+        "https://www.sciencedirect.com/science/article/pii/S1361841518307941"
+      ],
+      "claims": [
+        "ev-bc7d4a6efbc02eae",
+        "ev-d41bd6cd65a6bc85",
+        "ev-3d3cfbbc864bde93",
+        "ev-607137020e2c79b5"
+      ],
+      "note": "H&E microscopy. Each class has 100 images. Two experts excluded disagreements.",
+      "observations": [
+        {
+          "unit": "images",
+          "scope": "Normal",
+          "count": 100,
+          "url": "https://iciar2018-challenge.grand-challenge.org/Dataset/"
+        },
+        {
+          "unit": "images",
+          "scope": "Benign",
+          "count": 100,
+          "url": "https://iciar2018-challenge.grand-challenge.org/Dataset/"
+        },
+        {
+          "unit": "images",
+          "scope": "In situ carcinoma",
+          "count": 100,
+          "url": "https://iciar2018-challenge.grand-challenge.org/Dataset/"
+        },
+        {
+          "unit": "images",
+          "scope": "Invasive carcinoma",
+          "count": 100,
+          "url": "https://iciar2018-challenge.grand-challenge.org/Dataset/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-5f464bc1d2bd2192",
+      "name": "CBC (Counting)",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Blood cell counting",
+          "annotation": "cell boxes",
+          "scope": null,
+          "evidence_url": "https://github.com/MahmudulAlam/Complete-Blood-Cell-Count-Dataset"
+        }
+      ],
+      "sources": [
+        "https://github.com/MahmudulAlam/Complete-Blood-Cell-Count-Dataset"
+      ],
+      "claims": [
+        "ev-9579e6931a435fed"
+      ],
+      "note": "README states 360 images. Its train, validation and test counts sum to 420. Archive reuse and split overlap need verification."
+    },
+    {
+      "release_id": "r-3e8fee1e1adcd93e",
+      "name": "HuSHeM",
+      "group": "candidate",
+      "tasks": [],
+      "sources": [
+        "https://data.mendeley.com/datasets/tt3yj2pf38/2"
+      ],
+      "claims": [],
+      "note": "Sperm image record located. Head crop correspondence unresolved."
+    },
+    {
+      "release_id": "r-1df37d58c4a9b079",
+      "name": "Kaggle-HPA",
+      "group": "adjacent",
+      "tasks": [
+        {
+          "objective": "Subcellular localization",
+          "annotation": "protein labels",
+          "scope": null,
+          "evidence_url": "https://www.proteinatlas.org/news/2023-01-04/a-crowd-sourced-competition-to-extract-single-cell-features-from-bioimages"
+        }
+      ],
+      "sources": [
+        "https://www.proteinatlas.org/news/2023-01-04/a-crowd-sourced-competition-to-extract-single-cell-features-from-bioimages"
+      ],
+      "claims": [
+        "ev-2630dd8e0ee8d996"
+      ],
+      "note": ""
+    },
+    {
+      "release_id": "r-a4d4dea21be1c566",
+      "name": "nanni2016texture",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0149399"
+      ],
+      "claims": [],
+      "note": "Separate modality or scope. Clinical photography, ophthalmic microscopy and neuroimaging derivatives are outside the primary tissue and cytology inventory."
+    },
+    {
+      "release_id": "r-81cb4f93b32526d7",
+      "name": "Corneal Endothelial Cell",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://www.nature.com/articles/s41598-019-41034-2"
+      ],
+      "claims": [],
+      "note": "Separate modality or scope. Clinical photography, ophthalmic microscopy and neuroimaging derivatives are outside the primary tissue and cytology inventory."
+    },
+    {
+      "release_id": "r-494767e017d26e20",
+      "name": "Corneal Nerve",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://www.research.unipd.it/retrieve/7ac816d4-3f32-4045-b6f3-c77ce47bf8df/s11760-023-02790-x.pdf"
+      ],
+      "claims": [],
+      "note": "Separate modality or scope. Clinical photography, ophthalmic microscopy and neuroimaging derivatives are outside the primary tissue and cytology inventory."
+    },
+    {
+      "release_id": "r-ef9acf961f1b047f",
+      "name": "Corneal Nerve Tortuosity",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/21775658/"
+      ],
+      "claims": [],
+      "note": "Separate modality or scope. Clinical photography, ophthalmic microscopy and neuroimaging derivatives are outside the primary tissue and cytology inventory."
+    },
+    {
+      "release_id": "r-f2c194829981d38d",
+      "name": "Cervix93 Cytology",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Cytology grading",
+          "annotation": "frame grades",
+          "scope": "93 stacks and corresponding EDF images",
+          "evidence_url": "https://github.com/parham-ap/cytology_dataset"
+        },
+        {
+          "objective": "Nucleus localization",
+          "annotation": "point coordinates",
+          "scope": null,
+          "evidence_url": "https://github.com/parham-ap/cytology_dataset"
+        }
+      ],
+      "sources": [
+        "https://github.com/parham-ap/cytology_dataset"
+      ],
+      "claims": [
+        "ev-da73d00e5b753b29",
+        "ev-c0ed51558b887ce7"
+      ],
+      "note": "93 stacks with corresponding extended depth of field images and 2705 manual point annotations.",
+      "observations": [
+        {
+          "unit": "stacks",
+          "scope": "Negative",
+          "count": 16,
+          "url": "https://github.com/parham-ap/cytology_dataset"
+        },
+        {
+          "unit": "stacks",
+          "scope": "LSIL",
+          "count": 46,
+          "url": "https://github.com/parham-ap/cytology_dataset"
+        },
+        {
+          "unit": "stacks",
+          "scope": "HSIL",
+          "count": 31,
+          "url": "https://github.com/parham-ap/cytology_dataset"
+        },
+        {
+          "unit": "points",
+          "scope": "Negative",
+          "count": 238,
+          "url": "https://github.com/parham-ap/cytology_dataset"
+        },
+        {
+          "unit": "points",
+          "scope": "LSIL",
+          "count": 1536,
+          "url": "https://github.com/parham-ap/cytology_dataset"
+        },
+        {
+          "unit": "points",
+          "scope": "HSIL",
+          "count": 931,
+          "url": "https://github.com/parham-ap/cytology_dataset"
+        }
+      ]
+    },
+    {
+      "release_id": "r-19f231ad2c131ab9",
+      "name": "DLBCL-Morph",
+      "group": "pathology",
+      "tasks": [],
+      "sources": [
+        "https://github.com/stanfordmlgroup/DLBCL-Morph"
+      ],
+      "claims": [
+        "ev-579fd09ddf75cac0"
+      ],
+      "note": "209 diffuse large B-cell lymphoma cases with geometric features from tissue microarrays."
+    },
+    {
+      "release_id": "r-d0c74f0d9df19a63",
+      "name": "2-PM Vessel Dataset",
+      "group": "unresolved",
+      "tasks": [],
+      "sources": [],
+      "claims": [],
+      "note": "No accessible authoritative match. Inspect the original link and confirm the edition, units and rights before correction."
+    },
+    {
+      "release_id": "r-3c449d8b727788ae",
+      "name": "BBBC041",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Cell identification",
+          "annotation": "cell annotations",
+          "scope": null,
+          "evidence_url": "https://bbbc.broadinstitute.org/BBBC041"
+        }
+      ],
+      "sources": [
+        "https://bbbc.broadinstitute.org/BBBC041"
+      ],
+      "claims": [
+        "ev-9c20206a9b83e2ec"
+      ],
+      "note": "Approximately 80000 cells. Multiple source sites."
+    },
+    {
+      "release_id": "r-ce6e59b029a79ac9",
+      "name": "FMD",
+      "group": "adjacent",
+      "tasks": [
+        {
+          "objective": "Denoising",
+          "annotation": "reference image",
+          "scope": null,
+          "evidence_url": "https://github.com/yinhaoz/denoising-fluorescence"
+        }
+      ],
+      "sources": [
+        "https://github.com/yinhaoz/denoising-fluorescence"
+      ],
+      "claims": [
+        "ev-a19ac46f7f7f275d"
+      ],
+      "note": ""
+    },
+    {
+      "release_id": "r-9b2897050e7c0a88",
+      "name": "Blood Cell Detection",
+      "group": "candidate",
+      "tasks": [],
+      "sources": [
+        "https://data.mendeley.com/datasets/pjs2h8xtym/1"
+      ],
+      "claims": [],
+      "note": "A similarly sized later deposit cannot authenticate the original package."
+    },
+    {
+      "release_id": "r-d40e8870ccd8929a",
+      "name": "Tuberculosis Image",
+      "group": "candidate",
+      "tasks": [],
+      "sources": [
+        "https://data.mendeley.com/datasets/34gymtj5yc/2"
+      ],
+      "claims": [],
+      "note": "Related sputum microscopy study. No verified version link."
+    },
+    {
+      "release_id": "r-ec94afe721b4094d",
+      "name": "MHSMA",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Sperm morphology classification",
+          "annotation": "component labels",
+          "scope": "1000 training, 240 validation and 300 test images",
+          "evidence_url": "https://github.com/soroushj/mhsma-dataset"
+        }
+      ],
+      "sources": [
+        "https://github.com/soroushj/mhsma-dataset"
+      ],
+      "claims": [
+        "ev-6fd772bef742811f"
+      ],
+      "note": "Two crop sizes. Do not add the same examples twice.",
+      "observations": [
+        {
+          "unit": "images",
+          "scope": "Training",
+          "count": 1000,
+          "url": "https://github.com/soroushj/mhsma-dataset"
+        },
+        {
+          "unit": "images",
+          "scope": "Validation",
+          "count": 240,
+          "url": "https://github.com/soroushj/mhsma-dataset"
+        },
+        {
+          "unit": "images",
+          "scope": "Test",
+          "count": 300,
+          "url": "https://github.com/soroushj/mhsma-dataset"
+        }
+      ]
+    },
+    {
+      "release_id": "r-06429531c69f0b8c",
+      "name": "ICIAR 2018 (Microscopy)",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Breast tissue classification",
+          "annotation": "four classes",
+          "scope": null,
+          "evidence_url": "https://iciar2018-challenge.grand-challenge.org/Dataset/"
+        }
+      ],
+      "sources": [
+        "https://iciar2018-challenge.grand-challenge.org/Dataset/",
+        "https://doi.org/10.1016/j.media.2019.05.010",
+        "https://www.sciencedirect.com/science/article/pii/S1361841518307941"
+      ],
+      "claims": [
+        "ev-c6da8b86d32212c7",
+        "ev-2972242863cd0686",
+        "ev-84fbb4a4982731d8"
+      ],
+      "note": "H&E microscopy. Each class has 100 images. Two experts excluded disagreements.",
+      "observations": [
+        {
+          "unit": "images",
+          "scope": "Normal",
+          "count": 100,
+          "url": "https://iciar2018-challenge.grand-challenge.org/Dataset/"
+        },
+        {
+          "unit": "images",
+          "scope": "Benign",
+          "count": 100,
+          "url": "https://iciar2018-challenge.grand-challenge.org/Dataset/"
+        },
+        {
+          "unit": "images",
+          "scope": "In situ carcinoma",
+          "count": 100,
+          "url": "https://iciar2018-challenge.grand-challenge.org/Dataset/"
+        },
+        {
+          "unit": "images",
+          "scope": "Invasive carcinoma",
+          "count": 100,
+          "url": "https://iciar2018-challenge.grand-challenge.org/Dataset/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-ce3e446857e69adf",
+      "name": "ImageCLEF 2016",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.imageclef.org/2016/medical"
+      ],
+      "claims": [],
+      "note": "Medical figure benchmark contains microscopy categories. No pathology count inferred from the full benchmark."
+    },
+    {
+      "release_id": "r-957b15799479f28a",
+      "name": "CellTracking2024",
+      "group": "candidate",
+      "tasks": [
+        {
+          "objective": "Cell tracking",
+          "annotation": "cell trajectories",
+          "scope": null,
+          "evidence_url": "https://celltrackingchallenge.net/"
+        }
+      ],
+      "sources": [
+        "https://celltrackingchallenge.net/"
+      ],
+      "claims": [],
+      "note": "Edition-specific data not established."
+    },
+    {
+      "release_id": "r-4e8ee74406360143",
+      "name": "CellTracking2022",
+      "group": "candidate",
+      "tasks": [
+        {
+          "objective": "Cell tracking",
+          "annotation": "cell trajectories",
+          "scope": null,
+          "evidence_url": "https://celltrackingchallenge.net/"
+        }
+      ],
+      "sources": [
+        "https://celltrackingchallenge.net/"
+      ],
+      "claims": [],
+      "note": "Edition-specific data not established."
+    },
+    {
+      "release_id": "r-aa1b7c2aeaf3a4cb",
+      "name": "CellTracking2023",
+      "group": "candidate",
+      "tasks": [
+        {
+          "objective": "Cell tracking",
+          "annotation": "cell trajectories",
+          "scope": null,
+          "evidence_url": "https://celltrackingchallenge.net/"
+        }
+      ],
+      "sources": [
+        "https://celltrackingchallenge.net/"
+      ],
+      "claims": [],
+      "note": "Edition-specific data not established."
+    },
+    {
+      "release_id": "r-ad7993f44212ef9a",
+      "name": "OCCISC (InstSeg)",
+      "group": "candidate",
+      "tasks": [
+        {
+          "objective": "Overlapping cell segmentation",
+          "annotation": "instance masks",
+          "scope": null,
+          "evidence_url": "https://cs.adelaide.edu.au/~carneiro/isbi14_challenge/dataset.html"
+        }
+      ],
+      "sources": [
+        "https://cs.adelaide.edu.au/~carneiro/isbi14_challenge/dataset.html"
+      ],
+      "claims": [],
+      "note": "Shared ISBI challenge. Instance export unconfirmed."
+    },
+    {
+      "release_id": "r-9aea25b7c7bc6fe3",
+      "name": "CBC (Detection)",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Blood cell detection",
+          "annotation": "bounding boxes",
+          "scope": null,
+          "evidence_url": "https://github.com/MahmudulAlam/Complete-Blood-Cell-Count-Dataset"
+        }
+      ],
+      "sources": [
+        "https://github.com/MahmudulAlam/Complete-Blood-Cell-Count-Dataset"
+      ],
+      "claims": [
+        "ev-cf0ba5404f1f4900"
+      ],
+      "note": "README states 360 images. Its train, validation and test counts sum to 420. Archive reuse and split overlap need verification."
+    },
+    {
+      "release_id": "r-bb69cd5a2f4d89ef",
+      "name": "ICIAR 2018 (WSI)",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Breast tissue localization",
+          "annotation": "region contours",
+          "scope": "30 whole slides",
+          "evidence_url": "https://iciar2018-challenge.grand-challenge.org/Dataset/"
+        }
+      ],
+      "sources": [
+        "https://iciar2018-challenge.grand-challenge.org/Dataset/",
+        "https://doi.org/10.1016/j.media.2019.05.010",
+        "https://www.sciencedirect.com/science/article/pii/S1361841518307941"
+      ],
+      "claims": [
+        "ev-e2074632219983da",
+        "ev-24bb57b8b2361312",
+        "ev-c3bd2cd0135c7417",
+        "ev-213e46079c74cc0f",
+        "ev-ce61f34181edb1e1"
+      ],
+      "note": "BACH slide track."
+    },
+    {
+      "release_id": "r-fbbf9511b177fe6a",
+      "name": "CMB-CRC",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-crc/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 102,
+        "images": 206,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-crc/"
+      }
+    },
+    {
+      "release_id": "r-3117e097c4b58380",
+      "name": "CMB-GEC",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-gec/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 26,
+        "images": 32,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-gec/"
+      }
+    },
+    {
+      "release_id": "r-67bae33f394536a3",
+      "name": "CMB-MEL",
+      "group": "pathology",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-mel/"
+      ],
+      "claims": [
+        "skin-32c8faac9f46ed77",
+        "skin-9186b7982ccda36d"
+      ],
+      "note": "Previous field evidence retained.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 61,
+        "images": 143,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-mel/"
+      }
+    },
+    {
+      "release_id": "r-b1616aba1ad04993",
+      "name": "CPTAC-LSCC_CT_PET",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-lscc/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 212,
+        "images": 1081,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-lscc/"
+      }
+    },
+    {
+      "release_id": "r-ad54b8bf1f595cc2",
+      "name": "MITOS-ATYPIA-14",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Mitotic figure detection",
+          "annotation": "cell locations",
+          "scope": null,
+          "evidence_url": "https://mitos-atypia-14.grand-challenge.org/"
+        },
+        {
+          "objective": "Nuclear atypia grading",
+          "annotation": "atypia grade",
+          "scope": null,
+          "evidence_url": "https://mitos-atypia-14.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://mitos-atypia-14.grand-challenge.org/"
+      ],
+      "claims": [
+        "ev-f5c9b3c03acb02a4"
+      ],
+      "note": ""
+    },
+    {
+      "release_id": "r-426cddc8befdd39a",
+      "name": "PBC_dataset_normal_DIB",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Peripheral blood cell classification",
+          "annotation": "eight classes",
+          "scope": null,
+          "evidence_url": "https://api.datacite.org/dois/10.17632/snkd93bnjr.1"
+        }
+      ],
+      "sources": [
+        "https://api.datacite.org/dois/10.17632/snkd93bnjr.1",
+        "https://doi.org/10.1016/j.dib.2020.105474"
+      ],
+      "claims": [
+        "ev-69873b8084194173",
+        "ev-4a462fbbd7297a01"
+      ],
+      "note": "Normal cells collected with CellaVision DM96."
+    },
+    {
+      "release_id": "r-b194c424cec92d28",
+      "name": "TCGA-BLCA",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-blca/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue. The collection provides a tissue slide search link."
+    },
+    {
+      "release_id": "r-c2f3af5d26ef9b6d",
+      "name": "TCGA-COAD",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-coad/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-1d9e2bb51ece5688",
+      "name": "TCGA-ESCA",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-esca/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-6a5c5043b2dacf21",
+      "name": "TCGA-GBM",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-gbm/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue. The collection provides a tissue slide search link."
+    },
+    {
+      "release_id": "r-dca180e1733864c7",
+      "name": "TCGA-HNSC",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-hnsc/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue. The collection provides a tissue slide search link."
+    },
+    {
+      "release_id": "r-8b6a5f904d4f27a3",
+      "name": "TCGA-KICH",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-kich/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-ab0a4dfc81ddce1b",
+      "name": "TCGA-KIRC",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-kirc/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-5659ea92f43d6f44",
+      "name": "TCGA-KIRC-Radiogenomics",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/analysis-result/tcga-kirc-radiogenomics/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-a3510377c80d8bd8",
+      "name": "TCGA-KIRP",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-kirp/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-b2a7d156d7b0a104",
+      "name": "TCGA-LGG",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-lgg/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-221efd96868c0a34",
+      "name": "TCGA-LIHC",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-lihc/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-510b207fdc689aa3",
+      "name": "TCGA-LUAD",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-luad/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-d122e2fc2f5b0dbf",
+      "name": "TCGA-LUSC",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-lusc/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-e33296b9a1d4905c",
+      "name": "TCGA-OV",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-ov/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-259663a5a1fab273",
+      "name": "TCGA-OV-Radiogenomics",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/analysis-result/tcga-ov-radiogenomics/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-e13b804d7115f94e",
+      "name": "TCGA-OV-Proteogenomics",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/analysis-result/tcga-ov-proteogenomics/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-971fe3345c44050f",
+      "name": "TCGA-PRAD",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-prad/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-ec08ecdb28afb55e",
+      "name": "TCGA-READ",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-read/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-e02ca84db8c3e968",
+      "name": "TCGA-SARC",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-sarc/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-a3831c8078bdcc2f",
+      "name": "TCGA-UCEC",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-ucec/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-1c78ccd94d52ddf2",
+      "name": "CPTAC-CCRCC",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-ccrcc/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 222,
+        "images": 783,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-ccrcc/"
+      }
+    },
+    {
+      "release_id": "r-3b20e0f4d0edd60c",
+      "name": "CPTAC-CM",
+      "group": "pathology",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-cm/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9701687/"
+      ],
+      "claims": [
+        "skin-4ee127d8bc544445",
+        "skin-01325afef545e661",
+        "skin-85708a3363bfee4a"
+      ],
+      "note": "Previous field evidence retained.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 182,
+        "images": 777,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-cm/"
+      }
+    },
+    {
+      "release_id": "r-37e8d76849d14b98",
+      "name": "CPTAC-GBM",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-gbm/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 200,
+        "images": 533,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-gbm/"
+      }
+    },
+    {
+      "release_id": "r-59ddd759ca809952",
+      "name": "CPTAC-HNSCC",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-hnscc/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 112,
+        "images": 390,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-hnscc/"
+      }
+    },
+    {
+      "release_id": "r-ae4a89eeb373ae47",
+      "name": "CPTAC-LSCC",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-lscc/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 212,
+        "images": 1081,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-lscc/"
+      }
+    },
+    {
+      "release_id": "r-f1f14f9dd0d63675",
+      "name": "CPTAC-LUAD",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-luad/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 243,
+        "images": 1137,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-luad/"
+      }
+    },
+    {
+      "release_id": "r-f7e0ebb3377cd778",
+      "name": "CPTAC-PDA",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-pda/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 168,
+        "images": 557,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-pda/"
+      }
+    },
+    {
+      "release_id": "r-f8083c5ac2414ce8",
+      "name": "CPTAC-SAR",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-sar/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 177,
+        "images": 695,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-sar/"
+      }
+    },
+    {
+      "release_id": "r-ed0c109614fa9e19",
+      "name": "CPTAC-UCEC",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-ucec/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 250,
+        "images": 887,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-ucec/"
+      }
+    },
+    {
+      "release_id": "r-5b5dadb3f0165dd4",
+      "name": "CMB-CRC",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-crc/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 102,
+        "images": 206,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-crc/"
+      }
+    },
+    {
+      "release_id": "r-79901dc929ab8554",
+      "name": "CMB-GEC",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-gec/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 26,
+        "images": 32,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-gec/"
+      }
+    },
+    {
+      "release_id": "r-f396338e698ca0f4",
+      "name": "CMB-LCA",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-lca/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 207,
+        "images": 316,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-lca/"
+      }
+    },
+    {
+      "release_id": "r-3864d07a1bcfb66d",
+      "name": "CMB-MEL",
+      "group": "pathology",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-mel/"
+      ],
+      "claims": [
+        "skin-edb1ec0c179f3b29",
+        "skin-98b5d5348be4f557"
+      ],
+      "note": "Previous field evidence retained.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 61,
+        "images": 143,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-mel/"
+      }
+    },
+    {
+      "release_id": "r-8c0fc47a4848b9d3",
+      "name": "CMB-MML",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-mml/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 177,
+        "images": 1071,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-mml/"
+      }
+    },
+    {
+      "release_id": "r-a19f0806c5ae12f7",
+      "name": "CMB-PCA",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-pca/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 76,
+        "images": 93,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-pca/"
+      }
+    },
+    {
+      "release_id": "r-50a88ba855f11a9a",
+      "name": "National Lung Screening Trial (NLST)",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/nlst/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "Primary tumor tissue microarray only",
+        "subjects": 451,
+        "images": 1225,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/nlst/"
+      }
+    },
+    {
+      "release_id": "r-32677c53f7409ecf",
+      "name": "Lung-Fused-CT-Pathology",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 6,
+        "images": 25,
+        "licence": "CC BY 3.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/"
+      }
+    },
+    {
+      "release_id": "r-a9e61c2f00389070",
+      "name": "National Lung Screening Trial (NLST) 2D-Pathology",
+      "group": "pathology",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/nlst/"
+      ],
+      "claims": [
+        "ev-96fff81901d749cc"
+      ],
+      "note": "Primary tumor and control resources require separate counts.",
+      "component": {
+        "scope": "Primary tumor tissue microarray only",
+        "subjects": 451,
+        "images": 1225,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/nlst/"
+      }
+    },
+    {
+      "release_id": "r-cd5984161b11c30d",
+      "name": "Prostate-MR-US-Biopsy",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/prostate-mri-us-biopsy/"
+      ],
+      "claims": [],
+      "note": "Biopsy or prostatectomy context. No independent digital slide count established for this MRI release."
+    },
+    {
+      "release_id": "r-122c585cc8473fe7",
+      "name": "TCGA-GBM-QI-Radiogenomics",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/analysis-result/tcga-gbm-qi-radiogenomics/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-fc1023f7c3366e4b",
+      "name": "TCGA-GBM-Radiogenomics",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/analysis-result/tcga-gbm-radiogenomics/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-92a8178c87046fb5",
+      "name": "TCGA-BRCA",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-brca/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-5c34110eeda90d6d",
+      "name": "TCGA-CESC",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-cesc/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-b8905314f0903cd8",
+      "name": "TCGA-Breast-Radiogenomics",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/analysis-result/tcga-breast-radiogenomics/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-e1007e75608c624f",
+      "name": "BraTS-TCGA-GBM",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/"
+      ],
+      "claims": [],
+      "note": "Separate modality or scope. Clinical photography, ophthalmic microscopy and neuroimaging derivatives are outside the primary tissue and cytology inventory."
+    },
+    {
+      "release_id": "r-850fdab39ba5d432",
+      "name": "BraTS-TCGA-LGG",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/"
+      ],
+      "claims": [],
+      "note": "Separate modality or scope. Clinical photography, ophthalmic microscopy and neuroimaging derivatives are outside the primary tissue and cytology inventory."
+    },
+    {
+      "release_id": "r-4f92b1645cde1316",
+      "name": "TCGA-LGG-Mask",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/analysis-result/tcga-lgg-mask/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-7149849160332715",
+      "name": "ICDC-Glioma",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/icdc-glioma/"
+      ],
+      "claims": [],
+      "note": "Canine glioma collection. 76 subjects with pathology versus 57 with radiology. The intersection is not inferred."
+    },
+    {
+      "release_id": "r-3180689183756e97",
+      "name": "UPENN-GBM",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/upenn-gbm/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 34,
+        "images": 71,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/upenn-gbm/"
+      }
+    },
+    {
+      "release_id": "r-958ca127756c8fab",
+      "name": "TCGA-BLCA",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-blca/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue. The collection provides a tissue slide search link."
+    },
+    {
+      "release_id": "r-8c06ea0160237e9b",
+      "name": "TCGA-HNSC",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-hnsc/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue. The collection provides a tissue slide search link."
+    },
+    {
+      "release_id": "r-3c9adf4288697be3",
+      "name": "TCGA-KIRP",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-kirp/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-32c933172111f8f1",
+      "name": "TCGA-LIHC",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-lihc/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-a85ce49c221d3cc3",
+      "name": "TCGA-LUSC",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-lusc/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-a821b16c4c86afa8",
+      "name": "TCGA-PRAD",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-prad/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-3f3ebd2fc29327fb",
+      "name": "TCGA-UCEC",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-ucec/"
+      ],
+      "claims": [],
+      "note": "TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue."
+    },
+    {
+      "release_id": "r-f69661d44aa1e489",
+      "name": "CPTAC-LSCC",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-lscc/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 212,
+        "images": 1081,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-lscc/"
+      }
+    },
+    {
+      "release_id": "r-0520faa636cbb6ea",
+      "name": "CPTAC-LUAD",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-luad/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 243,
+        "images": 1137,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-luad/"
+      }
+    },
+    {
+      "release_id": "r-1e07f92ff325135c",
+      "name": "CPTAC-PDA",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-pda/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 168,
+        "images": 557,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-pda/"
+      }
+    },
+    {
+      "release_id": "r-a3839fd6b60e006c",
+      "name": "CPTAC-SAR",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-sar/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 177,
+        "images": 695,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-sar/"
+      }
+    },
+    {
+      "release_id": "r-bae9af2a8194a27e",
+      "name": "CPTAC-UCEC",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-ucec/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 250,
+        "images": 887,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-ucec/"
+      }
+    },
+    {
+      "release_id": "r-905f9c59450109bf",
+      "name": "CMB-CRC",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-crc/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 102,
+        "images": 206,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-crc/"
+      }
+    },
+    {
+      "release_id": "r-52092998783fa4c8",
+      "name": "CMB-GEC",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-gec/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 26,
+        "images": 32,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-gec/"
+      }
+    },
+    {
+      "release_id": "r-2dcffee0e51e10a0",
+      "name": "CMB-MEL",
+      "group": "pathology",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-mel/"
+      ],
+      "claims": [
+        "skin-a127fde59894e70b",
+        "skin-c06f12472ec10518"
+      ],
+      "note": "Previous field evidence retained.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 61,
+        "images": 143,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-mel/"
+      }
+    },
+    {
+      "release_id": "r-76f525c170609a04",
+      "name": "CMB-MML",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-mml/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 177,
+        "images": 1071,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-mml/"
+      }
+    },
+    {
+      "release_id": "r-38e8863f5ed9e587",
+      "name": "CMB-PCA",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-pca/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 76,
+        "images": 93,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-pca/"
+      }
+    },
+    {
+      "release_id": "r-1ae1ebc12cda026b",
+      "name": "CPTAC-PDA",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-pda/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 168,
+        "images": 557,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-pda/"
+      }
+    },
+    {
+      "release_id": "r-704135b7ac9e2642",
+      "name": "CPTAC-SAR",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-sar/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 177,
+        "images": 695,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-sar/"
+      }
+    },
+    {
+      "release_id": "r-f15203b3ac35329f",
+      "name": "CPTAC-UCEC",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-ucec/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 250,
+        "images": 887,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-ucec/"
+      }
+    },
+    {
+      "release_id": "r-fbb7d88e92c2f7c5",
+      "name": "CMB-CRC",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-crc/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 102,
+        "images": 206,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-crc/"
+      }
+    },
+    {
+      "release_id": "r-0d8a2af2113048b6",
+      "name": "CMB-LCA",
+      "group": "mixed",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-lca/"
+      ],
+      "claims": [],
+      "note": "Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 207,
+        "images": 316,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-lca/"
+      }
+    },
+    {
+      "release_id": "r-8c9ebddcff5f9693",
+      "name": "CMB-MEL",
+      "group": "pathology",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-mel/"
+      ],
+      "claims": [
+        "skin-f1c77cad51bbe50f",
+        "skin-06c3c67a39fce5a9"
+      ],
+      "note": "Previous field evidence retained.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 61,
+        "images": 143,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-mel/"
+      }
+    },
+    {
+      "release_id": "r-dce38389b6a88ff5",
+      "name": "Prostate-MR-US-Biopsy",
+      "group": "linked cohort",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/prostate-mri-us-biopsy/"
+      ],
+      "claims": [],
+      "note": "Biopsy or prostatectomy context. No independent digital slide count established for this MRI release."
+    },
+    {
+      "release_id": "r-1ffb6b0390e5d7ae",
+      "name": "MitoEM",
+      "group": "adjacent",
+      "tasks": [
+        {
+          "objective": "Mitochondrial segmentation",
+          "annotation": "instance masks",
+          "scope": null,
+          "evidence_url": "https://mitoem.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://mitoem.grand-challenge.org/"
+      ],
+      "claims": [
+        "ev-311f8802a2b4f30a"
+      ],
+      "note": "Research microscopy."
+    },
+    {
+      "release_id": "r-a66134ebe5b3f18d",
+      "name": "3D Platelet EM",
+      "group": "adjacent",
+      "tasks": [
+        {
+          "objective": "Cell segmentation",
+          "annotation": "instance masks",
+          "scope": null,
+          "evidence_url": "https://leapmanlab.github.io/dense-cell/"
+        }
+      ],
+      "sources": [
+        "https://leapmanlab.github.io/dense-cell/"
+      ],
+      "claims": [
+        "ev-750c570c1cf91bf7"
+      ],
+      "note": "Research microscopy."
+    },
+    {
+      "release_id": "r-2f7251be01f32590",
+      "name": "PCa Bx 3Dpathology",
+      "group": "pathology",
+      "tasks": [
+        {
+          "objective": "Gland segmentation",
+          "annotation": "Lumen, epithelium and stroma masks",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/pca_bx_3dpathology/"
+        },
+        {
+          "objective": "Risk stratification",
+          "annotation": "Biochemical recurrence",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/pca_bx_3dpathology/"
+        }
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/pca_bx_3dpathology/",
+        "https://doi.org/10.1158/0008-5472.can-21-2843"
+      ],
+      "claims": [
+        "ev-34ae25b1c431b298",
+        "ev-076698745e7063dc",
+        "ev-d7662cb31cdebeb2"
+      ],
+      "note": "50 patients studied with open-top light-sheet microscopy. H&E-like images and synthetic CK8 use twofold downsampling. Gland masks use fourfold downsampling. Online publication year and 2022 journal issue differ.",
+      "component": {
+        "scope": "First pathology download row",
+        "subjects": 50,
+        "images": 118,
+        "licence": "CC BY 4.0",
+        "access": "Public",
+        "url": "https://www.cancerimagingarchive.net/collection/pca_bx_3dpathology/"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from_release": "r-c2be547a7a5f499e",
+      "to_release": "r-6cf01016e29b4865",
+      "relation": "subset reuse",
+      "description": "150 human breast cases from MIDOG 2021 in the 2022 dataset.",
+      "source_url": "https://midog.deepmicroscopy.org/2022/the-dataset"
+    },
+    {
+      "from_release": "r-ae3b64904ee6a6b1",
+      "to_release": "r-ffdfa70019e66527",
+      "relation": "candidate",
+      "description": "Competition description references PCam. Exact duplicates unknown.",
+      "source_url": "https://github.com/science-machine/biomlbench/blob/main/biomlbench/tasks/kaggle/histopathologic-cancer-detection/description.md"
+    },
+    {
+      "from_release": "r-2265d168fde7d1e4",
+      "to_release": "r-ffdfa70019e66527",
+      "relation": "candidate",
+      "description": "Common PCam name. Mirror contents unverified.",
+      "source_url": "https://github.com/basveeling/pcam"
+    },
+    {
+      "from_release": "r-77dcbced177eae83",
+      "to_release": "r-cafde5da9e4f68bb",
+      "relation": "candidate",
+      "description": "Possible LC25000 mirror.",
+      "source_url": "https://arxiv.org/abs/1912.12142"
+    },
+    {
+      "from_release": "r-19f231ad2c131ab9",
+      "to_release": "r-32f32c78c7ac643d",
+      "relation": "candidate",
+      "description": "DLBCL morphology features and archive may describe the same cases.",
+      "source_url": "https://github.com/stanfordmlgroup/DLBCL-Morph"
+    },
+    {
+      "from_release": "r-a1a760d5bf342aa0",
+      "to_release": "r-81e9ada5473e7017",
+      "relation": "repackaging",
+      "description": "RationAI processing of PanNuke. Verify folds before pooling.",
+      "source_url": "https://warwick.ac.uk/fac/sci/dcs/research/tia/data/pannuke"
+    },
+    {
+      "from_release": "r-b274b74e613b9efc",
+      "to_release": "r-1eecd2a288b15686",
+      "relation": "candidate",
+      "description": "Potential C-NMC overlap.",
+      "source_url": "https://www.cancerimagingarchive.net/collection/c-nmc-2019/"
+    },
+    {
+      "from_release": "r-41687e65383529c4",
+      "to_release": "r-2c31ec27036ed0f1",
+      "relation": "candidate",
+      "description": "Kumar and MoNuSeg may share training fields.",
+      "source_url": "https://monuseg.grand-challenge.org/Data/"
+    },
+    {
+      "from_release": "r-bc851226e8f6ed4b",
+      "to_release": "r-63cffefd9c318070",
+      "relation": "candidate",
+      "description": "Warwick is insufficient to identify GlaS.",
+      "source_url": "https://tugraz.elsevierpure.com/ws/portalfiles/portal/46062262/1603.00275v2.pdf"
+    },
+    {
+      "from_release": "r-0f30c60d5a684c72",
+      "to_release": "r-abfe584424c7b92f",
+      "relation": "related view",
+      "description": "BCNB endpoints on one parent cohort.",
+      "source_url": "https://bcnb.grand-challenge.org/Home/"
+    },
+    {
+      "from_release": "r-bc03abe5cd710518",
+      "to_release": "r-abfe584424c7b92f",
+      "relation": "related view",
+      "description": "BCNB endpoints on one parent cohort.",
+      "source_url": "https://bcnb.grand-challenge.org/Home/"
+    },
+    {
+      "from_release": "r-161baf1d389be259",
+      "to_release": "r-abfe584424c7b92f",
+      "relation": "related view",
+      "description": "BCNB endpoints on one parent cohort.",
+      "source_url": "https://bcnb.grand-challenge.org/Home/"
+    },
+    {
+      "from_release": "r-5cb291ca653f45c7",
+      "to_release": "r-abfe584424c7b92f",
+      "relation": "related view",
+      "description": "BCNB endpoints on one parent cohort.",
+      "source_url": "https://bcnb.grand-challenge.org/Home/"
+    },
+    {
+      "from_release": "r-6d90040ef6f4d303",
+      "to_release": "r-abfe584424c7b92f",
+      "relation": "related view",
+      "description": "BCNB endpoints on one parent cohort.",
+      "source_url": "https://bcnb.grand-challenge.org/Home/"
+    },
+    {
+      "from_release": "r-06429531c69f0b8c",
+      "to_release": "r-d916067d97d9f684",
+      "relation": "related view",
+      "description": "BACH track or repeated listing. Patient intersection unknown.",
+      "source_url": "https://iciar2018-challenge.grand-challenge.org/Dataset/"
+    },
+    {
+      "from_release": "r-bb69cd5a2f4d89ef",
+      "to_release": "r-d916067d97d9f684",
+      "relation": "related view",
+      "description": "BACH track or repeated listing. Patient intersection unknown.",
+      "source_url": "https://iciar2018-challenge.grand-challenge.org/Dataset/"
+    },
+    {
+      "from_release": "r-b7911c648c9a1081",
+      "to_release": "r-fa98f62c1452bd5e",
+      "relation": "related view",
+      "description": "Magnification views. Avoid random image splits across the same case.",
+      "source_url": "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/"
+    },
+    {
+      "from_release": "r-3b3d4d57d9e2035e",
+      "to_release": "r-fa98f62c1452bd5e",
+      "relation": "related view",
+      "description": "Magnification views. Avoid random image splits across the same case.",
+      "source_url": "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/"
+    },
+    {
+      "from_release": "r-e6b666cb1cb61dbc",
+      "to_release": "r-fa98f62c1452bd5e",
+      "relation": "related view",
+      "description": "Magnification views. Avoid random image splits across the same case.",
+      "source_url": "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/"
+    },
+    {
+      "from_release": "r-3d64f68a9f3b876e",
+      "to_release": "r-478458e1329d7d4f",
+      "relation": "related view",
+      "description": "Different TIGER annotations. Shared sources do not establish exact overlap.",
+      "source_url": "https://tiger.grand-challenge.org/Data/"
+    },
+    {
+      "from_release": "r-1251eabf50b1a6ae",
+      "to_release": "r-478458e1329d7d4f",
+      "relation": "related view",
+      "description": "Different TIGER annotations. Shared sources do not establish exact overlap.",
+      "source_url": "https://tiger.grand-challenge.org/Data/"
+    },
+    {
+      "from_release": "r-ee0e4f5f82ac27ee",
+      "to_release": "r-f6673bc60a63464f",
+      "relation": "related view",
+      "description": "Shared PAIP challenge page.",
+      "source_url": "https://2023paip.grand-challenge.org/"
+    },
+    {
+      "from_release": "r-9aea25b7c7bc6fe3",
+      "to_release": "r-5f464bc1d2bd2192",
+      "relation": "related view",
+      "description": "Same CBC annotations, different objectives.",
+      "source_url": "https://github.com/MahmudulAlam/Complete-Blood-Cell-Count-Dataset"
+    },
+    {
+      "from_release": "r-47a239861c0b10f4",
+      "to_release": "r-6ad5b8f4e77bf507",
+      "relation": "related view",
+      "description": "Overlapping cervical cell challenge views.",
+      "source_url": "https://cs.adelaide.edu.au/~carneiro/isbi14_challenge/dataset.html"
+    },
+    {
+      "from_release": "r-ad7993f44212ef9a",
+      "to_release": "r-6ad5b8f4e77bf507",
+      "relation": "related view",
+      "description": "Overlapping cervical cell challenge views.",
+      "source_url": "https://cs.adelaide.edu.au/~carneiro/isbi14_challenge/dataset.html"
+    },
+    {
+      "from_release": "r-d3152a59596ee18a",
+      "to_release": "r-f3b9b0677507be9e",
+      "relation": "related view",
+      "description": "ACROBAT editions. No inferred sample identity.",
+      "source_url": "https://acrobat.grand-challenge.org/"
+    },
+    {
+      "from_release": "r-ffdfa70019e66527",
+      "to_release": null,
+      "source_collection": "CAMELYON16",
+      "relation": "derived",
+      "description": "Patch extraction from sentinel lymph node slides.",
+      "source_url": "https://github.com/basveeling/pcam"
+    },
+    {
+      "from_release": "r-46065efbb1802264",
+      "to_release": null,
+      "source_collection": "CAMELYON16",
+      "relation": "reuse",
+      "description": "Lesion-level training data reused.",
+      "source_url": "https://camelyon17.grand-challenge.org/Data/"
+    },
+    {
+      "from_release": "r-2c31ec27036ed0f1",
+      "to_release": null,
+      "source_collection": "TCGA",
+      "relation": "derived",
+      "description": "H&E fields annotated for nuclei.",
+      "source_url": "https://monuseg.grand-challenge.org/Data/"
+    },
+    {
+      "from_release": "r-bd0c4f252e0f15b8",
+      "to_release": null,
+      "source_collection": "Lizard",
+      "relation": "reuse",
+      "description": "Lizard supplemented with internal annotations.",
+      "source_url": "https://grand-challenge.org/blogs/conic-challenge/"
+    },
+    {
+      "from_release": "r-5c9891db22bc42b5",
+      "to_release": null,
+      "source_collection": "TCGA and GDPH",
+      "relation": "derived",
+      "description": "Training slides provide tissue patches.",
+      "source_url": "https://wsss4luad.grand-challenge.org"
+    },
+    {
+      "from_release": "r-86e10afb29d0e89e",
+      "to_release": null,
+      "source_collection": "TCGA",
+      "relation": "reannotation",
+      "description": "Breast nucleus annotations.",
+      "source_url": "https://nucls.grand-challenge.org/NuCLS/"
+    },
+    {
+      "from_release": "r-427448f3a93fa293",
+      "to_release": null,
+      "source_collection": "TCGA",
+      "relation": "reannotation",
+      "description": "Breast tissue regions.",
+      "source_url": "https://bcsegmentation.grand-challenge.org"
+    },
+    {
+      "from_release": "r-269826593d107029",
+      "to_release": null,
+      "source_collection": "TCGA",
+      "relation": "derived",
+      "description": "Downsampled patches with cell centers.",
+      "source_url": "https://github.com/TopoXLab/Dataset-BRCA-M2C/blob/main/readme.md"
+    },
+    {
+      "from_release": "r-6d883cd58fdd86c4",
+      "to_release": null,
+      "source_collection": "TCGA",
+      "relation": "derived",
+      "description": "Nucleus annotations and computed segmentations.",
+      "source_url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=64685083"
+    },
+    {
+      "from_release": "r-382cf8367373ec80",
+      "to_release": null,
+      "source_collection": "TCGA",
+      "relation": "derived",
+      "description": "Model-derived TIL maps.",
+      "source_url": "https://www.cancerimagingarchive.net/analysis-result/til-wsi-tcga/"
+    },
+    {
+      "from_release": "r-88e889b627f88d39",
+      "to_release": "r-27665052ef55a16d",
+      "relation": "subset_of",
+      "description": "Radboud development set. 1028 cases and 5160 biopsies. Excludes tuning and validation sets.",
+      "source_url": "https://www.wouterbulten.nl/thesis/panda-challenge/"
+    },
+    {
+      "from_release": "r-b49a1e5c6b6905e9",
+      "to_release": "r-27665052ef55a16d",
+      "relation": "subset_of",
+      "description": "Karolinska development set. 1085 cases and 5456 biopsies. Excludes tuning and validation sets.",
+      "source_url": "https://www.wouterbulten.nl/thesis/panda-challenge/"
+    },
+    {
+      "from_release": "r-3d64f68a9f3b876e",
+      "to_release": "r-427448f3a93fa293",
+      "relation": "derived_from",
+      "description": "BCSS tissue compartments used in TIGER regions.",
+      "source_url": "https://tiger.grand-challenge.org/Data/"
+    },
+    {
+      "from_release": "r-3d64f68a9f3b876e",
+      "to_release": "r-86e10afb29d0e89e",
+      "relation": "derived_from",
+      "description": "NuCLS annotations transformed to cell boxes for TIGER.",
+      "source_url": "https://tiger.grand-challenge.org/Data/"
+    }
+  ]
+}

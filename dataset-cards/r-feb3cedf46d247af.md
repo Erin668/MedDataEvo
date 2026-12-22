@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Pathology | inferred |
+| Medical specialty | Pathology | verified_present |
 | Reported anatomy | Lymphocyte | reported |
 | Organ | Unknown | unknown |
 | Reported condition | Lymphocytes | reported |
@@ -25,21 +25,21 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | Immunohistochemistry image | verified_present |
+| Output structure | cell locations | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Annotation type | cell locations | verified_present |
+| Annotation granularity | Object | verified_present |
 | Reported label | True | reported |
 | Reported task | Cls | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Lymphocyte detection | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | registration | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | unverified | inferred |
+| Verification status | partial | inferred |
 | Review notes | Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,5 +54,22 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-22
+
+[LYON19 — lyon19.grand-challenge.org](https://lyon19.grand-challenge.org/Data/) — Documented imaging_modality, input_structure, medical_specialty, anatomical_region, disease, original_tasks, annotation_type, output_structure, annotation_granularity
+
 - [src-2b4fb4d6307474b0](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L4178)
 - [src-4550cbe23c0f5e82](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L503)
+
+## Pathology screening
+
+Pathology · partial · [1](https://lyon19.grand-challenge.org/Data/)
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Lymphocyte detection | cell locations | Unknown |
+
+
+[Methods and open questions](../docs/pathology_verification_report.md)

@@ -56,3 +56,19 @@ No verified edge recorded.
 
 - [src-631f0f7f7771db8f](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L4754)
 - [src-2b20b2d564e88030](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L539)
+
+## Pathology screening
+
+Candidate · unresolved · [1](https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/)
+
+400x source table lists 1820 images. Mirror not reconciled.
+
+Reference only, pending identity review
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Tumor classification | benign or malignant | Unknown |
+
+- [related view](r-fa98f62c1452bd5e.md) — Magnification views. Avoid random image splits across the same case. [Source](https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/)
+
+[Methods and open questions](../docs/pathology_verification_report.md)

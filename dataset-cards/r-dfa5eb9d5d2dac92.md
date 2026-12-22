@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Pathology | inferred |
+| Medical specialty | Pathology | verified_present |
 | Reported anatomy | Breast | reported |
 | Organ | Breast | inferred |
 | Reported condition | Lesion | reported |
@@ -20,26 +20,26 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Reported modality | Histopathology (Patch) | reported |
 | Reported scale | 4.9k | reported |
 | Number of patients | Unknown | unknown |
-| Number of images | Unknown | unknown |
+| Number of images | 9746 | verified_present |
 | Number of volumes | Unknown | unknown |
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | H&E image | verified_present |
+| Output structure | paired target image | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Annotation type | paired target image | verified_present |
+| Annotation granularity | Pair | verified_present |
 | Reported label | True | reported |
 | Reported task | Gen | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Immunohistochemical stain generation | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | registration | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,5 +54,29 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-22
+
+[BCI — bci.grand-challenge.org](https://bci.grand-challenge.org/) — 3896 training and 977 test pairs. H&E input and HER2 IHC target.
+
 - [src-a088e62b5f1fee82](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L4050)
 - [src-2c5a94d376648136](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L495)
+
+## Pathology screening
+
+Pathology · partial · [1](https://bci.grand-challenge.org/)
+
+3896 training and 977 test pairs. H&E input and HER2 IHC target.
+
+| Reported subset | Unit | Count |
+|---|---|---|
+| Training | pairs | 3896 |
+| Test | pairs | 977 |
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Immunohistochemical stain generation | paired target image | 4873 pairs |
+
+
+[Methods and open questions](../docs/pathology_verification_report.md)

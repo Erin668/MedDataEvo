@@ -56,3 +56,14 @@ No verified edge recorded.
 
 - [src-3edd3855a39537d7](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L15778)
 - [src-8deb7317e8ca5402](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1338)
+
+## Pathology screening
+
+Mixed · component_only · [1](https://www.cancerimagingarchive.net/collection/cptac-luad/)
+
+Collection-level pathology component. The imported modality may refer to a different subset. No slide totals transferred to the radiology view.
+
+[First pathology download row](https://www.cancerimagingarchive.net/collection/cptac-luad/) — subjects 243, images 1137, licence CC BY 4.0, access Public
+
+
+[Methods and open questions](../docs/pathology_verification_report.md)

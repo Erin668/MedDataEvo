@@ -1,4 +1,4 @@
-# [CMB-GEC](../dataset-cards/r-db9ce831e9a2e83a.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=127665431)
+# [CMB-GEC](../dataset-cards/r-db9ce831e9a2e83a.md) [↗](https://www.cancerimagingarchive.net/collection/cmb-gec/)
 
 [Home](../README.md) · [Interpretation](../docs/methodology.md) · [Inventory](../browse/by-year/README.md)
 
@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Pathology | inferred |
+| Medical specialty | Oncology, Radiology, Pathology | verified_present |
 | Reported anatomy | Brain | reported |
 | Organ | Brain | inferred |
 | Reported condition | Melanoma | reported |
@@ -25,7 +25,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
+| Input structure | Whole-slide images and radiology studies | verified_present |
 | Output structure | Unknown | unknown |
 | Sample representation | Unknown | unknown |
 | Annotation type | Unknown | unknown |
@@ -39,7 +39,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Access type | open | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Shared name; Shared url; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,5 +54,20 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-22
+
+[CMB-GEC — www.cancerimagingarchive.net](https://www.cancerimagingarchive.net/collection/cmb-gec/) — Cancer Moonshot Biobank collection with whole-slide and radiology data. Current tissue subset shown separately.
+
 - [src-6ce8340ace4c811f](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L4434)
 - [src-70f6dfb7fb8c9fae](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L519)
+
+## Pathology screening
+
+Mixed · partial · [1](https://www.cancerimagingarchive.net/collection/cmb-gec/)
+
+Cancer Moonshot Biobank collection with whole-slide and radiology data. Current tissue subset shown separately.
+
+[First pathology download row](https://www.cancerimagingarchive.net/collection/cmb-gec/) — subjects 26, images 32, licence CC BY 4.0, access Public
+
+
+[Methods and open questions](../docs/pathology_verification_report.md)

@@ -4,18 +4,18 @@ Dermatology,C2,3
 Dermatology,C3,5
 Dermatology,C6,1
 Diabetic foot care,C2,1
-Oncology,C1,6
-Oncology,C3,4
+Oncology,C1,9
+Oncology,C3,6
 Ophthalmology,C1,53
 Ophthalmology,C2,6
 Ophthalmology,C3,43
-Pathology,C1,49
+Pathology,C1,56
 Pathology,C10,2
-Pathology,C2,7
-Pathology,C3,41
+Pathology,C2,9
+Pathology,C3,46
 Preclinical oncology,C1,1
-Radiology,C1,6
-Radiology,C3,4
+Radiology,C1,9
+Radiology,C3,6
 Surgery,C1,1
 Surgery,C2,1
 Surgery,C3,1

@@ -56,3 +56,13 @@ No verified edge recorded.
 
 - [src-581b9a45b6c1b637](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L4658)
 - [src-0efd21239922e2a0](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L533)
+
+## Pathology screening
+
+Candidate · unresolved · [1](https://arxiv.org/abs/1912.12142)
+
+Candidate LC25000 mirror. No file comparison.
+
+- [candidate](r-cafde5da9e4f68bb.md) — Possible LC25000 mirror. [Source](https://arxiv.org/abs/1912.12142)
+
+[Methods and open questions](../docs/pathology_verification_report.md)

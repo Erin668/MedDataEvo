@@ -178,5 +178,53 @@
     "evidence_description": "CaDIS frames from 25 CATARACTS training videos.",
     "verification_status": "verified",
     "newly_added_information": "CaDIS frames from 25 CATARACTS training videos."
+  },
+  {
+    "relationship_id": "edge-0c27d25404b30adc",
+    "source_release_id": "r-88e889b627f88d39",
+    "target_release_id": "r-27665052ef55a16d",
+    "source_dataset_id": "d-c659fb6d50bbbd31",
+    "target_dataset_id": "d-fd50fb3133d601b4",
+    "relationship_type": "subset_of",
+    "evidence_url": "https://www.wouterbulten.nl/thesis/panda-challenge/",
+    "evidence_description": "Radboud development set. 1028 cases and 5160 biopsies. Excludes tuning and validation sets.",
+    "verification_status": "verified",
+    "newly_added_information": "Radboud development set. 1028 cases and 5160 biopsies. Excludes tuning and validation sets."
+  },
+  {
+    "relationship_id": "edge-6d14e165a733234b",
+    "source_release_id": "r-b49a1e5c6b6905e9",
+    "target_release_id": "r-27665052ef55a16d",
+    "source_dataset_id": "d-c0b0e1f887566312",
+    "target_dataset_id": "d-fd50fb3133d601b4",
+    "relationship_type": "subset_of",
+    "evidence_url": "https://www.wouterbulten.nl/thesis/panda-challenge/",
+    "evidence_description": "Karolinska development set. 1085 cases and 5456 biopsies. Excludes tuning and validation sets.",
+    "verification_status": "verified",
+    "newly_added_information": "Karolinska development set. 1085 cases and 5456 biopsies. Excludes tuning and validation sets."
+  },
+  {
+    "relationship_id": "edge-4980974dbe7ad6eb",
+    "source_release_id": "r-3d64f68a9f3b876e",
+    "target_release_id": "r-427448f3a93fa293",
+    "source_dataset_id": "d-6d3e6a03b7d86017",
+    "target_dataset_id": "d-5b1040cd0f1a3f48",
+    "relationship_type": "derived_from",
+    "evidence_url": "https://tiger.grand-challenge.org/Data/",
+    "evidence_description": "BCSS tissue compartments used in TIGER regions.",
+    "verification_status": "verified",
+    "newly_added_information": "BCSS tissue compartments used in TIGER regions."
+  },
+  {
+    "relationship_id": "edge-d0c977246f43972d",
+    "source_release_id": "r-3d64f68a9f3b876e",
+    "target_release_id": "r-86e10afb29d0e89e",
+    "source_dataset_id": "d-6d3e6a03b7d86017",
+    "target_dataset_id": "d-b31b64bdae44e93f",
+    "relationship_type": "derived_from",
+    "evidence_url": "https://tiger.grand-challenge.org/Data/",
+    "evidence_description": "NuCLS annotations transformed to cell boxes for TIGER.",
+    "verification_status": "verified",
+    "newly_added_information": "NuCLS annotations transformed to cell boxes for TIGER."
   }
 ]

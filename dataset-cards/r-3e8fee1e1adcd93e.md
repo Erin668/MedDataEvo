@@ -56,3 +56,12 @@ No verified edge recorded.
 
 - [src-926e2fca11fe1e2f](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L6594)
 - [src-87c99923e612f05e](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L693)
+
+## Pathology screening
+
+Candidate · unresolved · [1](https://data.mendeley.com/datasets/tt3yj2pf38/2)
+
+Sperm image record located. Head crop correspondence unresolved.
+
+
+[Methods and open questions](../docs/pathology_verification_report.md)

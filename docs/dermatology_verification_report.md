@@ -59,7 +59,7 @@ An em dash means unverified at the release level. The publication date refers to
 | [MedMNIST](../dataset-cards/r-840eaf05fefececd.md) | fececd | mixed benchmark | 2020 | 2021 | — | — | partial |
 | [MedMNIST](../dataset-cards/r-2dcad31f54d1e268.md) | d1e268 | mixed benchmark | 2020 | 2021 | — | — | partial |
 | [PanNuke](../dataset-cards/r-81e9ada5473e7017.md) | 3e7017 | mixed pathology | — | 2020 | — | — | partial |
-| [PanNuke (Seg)](../dataset-cards/r-a1a760d5bf342aa0.md) | 342aa0 | mixed pathology | — | 2020 | — | — | partial |
+| [PanNuke (Seg)](../dataset-cards/r-a1a760d5bf342aa0.md) | 342aa0 | mixed pathology | — | 2020 | — | 7901 | partial |
 | [MIDOG2022](../dataset-cards/r-c2be547a7a5f499e.md) | 5f499e | comparative pathology | 2022 | — | — | — | partial |
 | [Pan-Cancer-Nuclei-Seg](../dataset-cards/r-6d883cd58fdd86c4.md) | dd86c4 | mixed pathology | 2020 | 2019 | — | — | partial |
 | [TIL-WSI-TCGA](../dataset-cards/r-382cf8367373ec80.md) | 73ec80 | mixed pathology | 2018 | 2018 | — | — | partial |

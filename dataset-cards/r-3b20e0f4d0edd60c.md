@@ -85,3 +85,14 @@ Current TCIA collection, version 12. This is a collection-level crosswalk. The i
 | subsequent tasks | Disease-free survival modelling from a 43-patient histology subset | [1](https://pmc.ncbi.nlm.nih.gov/articles/PMC9701687/) |
 
 - [Source](https://www.cancerimagingarchive.net/collection/cptac-cm/) TCIA lists melanoma radiology and histology. Imaging is not confined to skin. The data citation and update dates have different meanings. {"data_citation_year": 2018, "version_checked": 12, "collection_subjects": 182, "slide_images": 777, "public_radiology_instances": 52368, "controlled_radiology_instances": null, "updated": "2026-10-21"}
+
+## Pathology screening
+
+Pathology · partial · [1](https://www.cancerimagingarchive.net/collection/cptac-cm/) [2](https://pmc.ncbi.nlm.nih.gov/articles/PMC9701687/)
+
+Previous field evidence retained.
+
+[First pathology download row](https://www.cancerimagingarchive.net/collection/cptac-cm/) — subjects 182, images 777, licence CC BY 4.0, access Public
+
+
+[Methods and open questions](../docs/pathology_verification_report.md)

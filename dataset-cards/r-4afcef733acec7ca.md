@@ -85,3 +85,12 @@ Medical track only. DVDM is a dermatology modality class, not a diagnosis. No sk
 | subsequent tasks | Reuse of 2015 challenge partitions in the 2016 medical benchmark | [1](https://ceur-ws.org/Vol-1609/16090219.pdf) |
 
 - [Source](https://www.imageclef.org/2015/medical) Official schedule, proceedings citation, task list and DVDM taxonomy. Edition-level tasks are not all dermatology-specific. {"skin_class": "DVDM", "skin_images": null}
+
+## Pathology screening
+
+Mixed · unresolved · [1](https://www.imageclef.org/2015/medical)
+
+Medical figure benchmark contains microscopy categories. No pathology count inferred from the full benchmark.
+
+
+[Methods and open questions](../docs/pathology_verification_report.md)

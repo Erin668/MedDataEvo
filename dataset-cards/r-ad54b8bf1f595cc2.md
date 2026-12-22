@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Pathology | verified_present |
 | Reported anatomy | Breast | reported |
 | Organ | Breast | inferred |
 | Reported condition | Breast Cancer | reported |
@@ -25,21 +25,21 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | Histology image | verified_present |
+| Output structure | cell locations, atypia grade | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Annotation type | cell locations, atypia grade | verified_present |
+| Annotation granularity | Object, Image | verified_present |
 | Reported label | True | reported |
 | Reported task | Cls | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Mitotic figure detection, Nuclear atypia grading | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | registration | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | unverified | inferred |
+| Verification status | partial | inferred |
 | Review notes | Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,5 +54,23 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-22
+
+[MITOS-ATYPIA-14 — mitos-atypia-14.grand-challenge.org](https://mitos-atypia-14.grand-challenge.org/) — Documented imaging_modality, input_structure, medical_specialty, anatomical_region, disease, original_tasks, annotation_type, output_structure, annotation_granularity
+
 - [src-913dadc7c955ab73](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L7346)
 - [src-ac62ae1a43b94da3](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L766)
+
+## Pathology screening
+
+Pathology · partial · [1](https://mitos-atypia-14.grand-challenge.org/)
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Mitotic figure detection | cell locations | Unknown |
+| Nuclear atypia grading | atypia grade | Unknown |
+
+
+[Methods and open questions](../docs/pathology_verification_report.md)

@@ -1,0 +1,402 @@
+release_id,name,source_id,imported_field,original,reviewed_field,reviewed_value,source_url
+r-4bd021462dd58f28,CMB-CRC,src-3a4bf04b22b00496,diseases,Colorectal Cancer,disease,Colorectal cancer,https://www.cancerimagingarchive.net/collection/cmb-crc/
+r-4bd021462dd58f28,CMB-CRC,src-3a4bf04b22b00496,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93257955,homepage_url,https://www.cancerimagingarchive.net/collection/cmb-crc/,https://www.cancerimagingarchive.net/collection/cmb-crc/
+r-4bd021462dd58f28,CMB-CRC,src-0f4f4052ff4a817c,diseases,Colorectal Cancer,disease,Colorectal cancer,https://www.cancerimagingarchive.net/collection/cmb-crc/
+r-4bd021462dd58f28,CMB-CRC,src-0f4f4052ff4a817c,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93257955,homepage_url,https://www.cancerimagingarchive.net/collection/cmb-crc/,https://www.cancerimagingarchive.net/collection/cmb-crc/
+r-167cb56dc94cf9e4,CMB-MEL,src-140742442b09170b,modality,Multi,imaging_modality,"CT, MRI, PET, Histopathology (whole-slide), Ultrasound",https://www.cancerimagingarchive.net/collection/cmb-mel/
+r-167cb56dc94cf9e4,CMB-MEL,src-140742442b09170b,structure,Brain,anatomical_region,Various,https://www.cancerimagingarchive.net/collection/cmb-mel/
+r-167cb56dc94cf9e4,CMB-MEL,src-140742442b09170b,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93258432,homepage_url,https://www.cancerimagingarchive.net/collection/cmb-mel/,https://www.cancerimagingarchive.net/collection/cmb-mel/
+r-167cb56dc94cf9e4,CMB-MEL,src-2fd99607b9659537,modality,Multi,imaging_modality,"CT, MRI, PET, Histopathology (whole-slide), Ultrasound",https://www.cancerimagingarchive.net/collection/cmb-mel/
+r-167cb56dc94cf9e4,CMB-MEL,src-2fd99607b9659537,structure,Brain,anatomical_region,Various,https://www.cancerimagingarchive.net/collection/cmb-mel/
+r-167cb56dc94cf9e4,CMB-MEL,src-2fd99607b9659537,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93258432,homepage_url,https://www.cancerimagingarchive.net/collection/cmb-mel/,https://www.cancerimagingarchive.net/collection/cmb-mel/
+r-39745bf928fb82fb,CMB-MML,src-f4c387973f12ed18,structure,NA,anatomical_region,Blood and bone,https://www.cancerimagingarchive.net/collection/cmb-mml/
+r-39745bf928fb82fb,CMB-MML,src-f4c387973f12ed18,diseases,Multiple Myeloma,disease,Multiple myeloma,https://www.cancerimagingarchive.net/collection/cmb-mml/
+r-39745bf928fb82fb,CMB-MML,src-f4c387973f12ed18,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93258436,homepage_url,https://www.cancerimagingarchive.net/collection/cmb-mml/,https://www.cancerimagingarchive.net/collection/cmb-mml/
+r-39745bf928fb82fb,CMB-MML,src-e594783d3a4b5a1d,structure,NA,anatomical_region,Blood and bone,https://www.cancerimagingarchive.net/collection/cmb-mml/
+r-39745bf928fb82fb,CMB-MML,src-e594783d3a4b5a1d,diseases,Multiple Myeloma,disease,Multiple myeloma,https://www.cancerimagingarchive.net/collection/cmb-mml/
+r-39745bf928fb82fb,CMB-MML,src-e594783d3a4b5a1d,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93258436,homepage_url,https://www.cancerimagingarchive.net/collection/cmb-mml/,https://www.cancerimagingarchive.net/collection/cmb-mml/
+r-39745bf928fb82fb,CMB-MML,src-d54a99d69be301cd,structure,NA,anatomical_region,Blood and bone,https://www.cancerimagingarchive.net/collection/cmb-mml/
+r-39745bf928fb82fb,CMB-MML,src-d54a99d69be301cd,diseases,Multiple Myeloma,disease,Multiple myeloma,https://www.cancerimagingarchive.net/collection/cmb-mml/
+r-39745bf928fb82fb,CMB-MML,src-d54a99d69be301cd,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93258436,homepage_url,https://www.cancerimagingarchive.net/collection/cmb-mml/,https://www.cancerimagingarchive.net/collection/cmb-mml/
+r-88e889b627f88d39,PANDA_radboud,src-b9e1cca77dbc8879,modality,Histopathology (Patch),imaging_modality,Whole-slide histopathology,https://www.wouterbulten.nl/thesis/panda-challenge/
+r-88e889b627f88d39,PANDA_radboud,src-b9e1cca77dbc8879,diseases,Prostate Cancer,disease,Prostate cancer,https://www.wouterbulten.nl/thesis/panda-challenge/
+r-88e889b627f88d39,PANDA_radboud,src-b9e1cca77dbc8879,task,Seg,original_tasks,Gleason grading,https://www.wouterbulten.nl/thesis/panda-challenge/
+r-519ca2409418f42c,Gleason,src-6b51286baa8b7a68,modality,Histopathology (Patch),imaging_modality,Histopathology,https://gleason2019.grand-challenge.org/Home/
+r-519ca2409418f42c,Gleason,src-6b51286baa8b7a68,diseases,Prostate Cancer,disease,Prostate cancer,https://gleason2019.grand-challenge.org/Home/
+r-519ca2409418f42c,Gleason,src-6b51286baa8b7a68,task,Seg,original_tasks,Gleason grading,https://gleason2019.grand-challenge.org/Home/
+r-7f47348d590ed2d1,PathologyVQA,src-02f42920ac18ff19,task,VQA,original_tasks,Visual question answering,https://pathvqachallenge.grand-challenge.org
+r-7f47348d590ed2d1,PathologyVQA,src-02f42920ac18ff19,samples,5.0k,number_of_images,4998,https://pathvqachallenge.grand-challenge.org
+r-2b64ad84ab4f4303,SLN-Breast,src-f23c0830fe467b90,modality,Histopathology (WSI),imaging_modality,Whole-slide histopathology,https://www.cancerimagingarchive.net/collection/sln-breast/
+r-2b64ad84ab4f4303,SLN-Breast,src-f23c0830fe467b90,structure,Lymph,anatomical_region,Axillary lymph node,https://www.cancerimagingarchive.net/collection/sln-breast/
+r-2b64ad84ab4f4303,SLN-Breast,src-f23c0830fe467b90,diseases,Breast Lymph Node,disease,Breast cancer,https://www.cancerimagingarchive.net/collection/sln-breast/
+r-2b64ad84ab4f4303,SLN-Breast,src-f23c0830fe467b90,task,Cls,original_tasks,Metastasis detection,https://www.cancerimagingarchive.net/collection/sln-breast/
+r-2b64ad84ab4f4303,SLN-Breast,src-f23c0830fe467b90,samples,166,number_of_images,130,https://www.cancerimagingarchive.net/collection/sln-breast/
+r-2b64ad84ab4f4303,SLN-Breast,src-f23c0830fe467b90,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=52763339,homepage_url,https://www.cancerimagingarchive.net/collection/sln-breast/,https://www.cancerimagingarchive.net/collection/sln-breast/
+r-2c31ec27036ed0f1,MoNuSeg,src-cd6005aeb518ff7e,modality,Histopathology (Patch),imaging_modality,Histopathology,https://monuseg.grand-challenge.org/Data/
+r-2c31ec27036ed0f1,MoNuSeg,src-cd6005aeb518ff7e,diseases,NA,disease,cancer,https://monuseg.grand-challenge.org/Data/
+r-2c31ec27036ed0f1,MoNuSeg,src-cd6005aeb518ff7e,task,Seg,original_tasks,Nucleus segmentation,https://monuseg.grand-challenge.org/Data/
+r-2c31ec27036ed0f1,MoNuSeg,src-cd6005aeb518ff7e,samples,51,number_of_images,44,https://monuseg.grand-challenge.org/Data/
+r-2c31ec27036ed0f1,MoNuSeg,src-cd6005aeb518ff7e,url,https://monuseg.grand-challenge.org/Home/,homepage_url,https://monuseg.grand-challenge.org/Data/,https://monuseg.grand-challenge.org/Data/
+r-e6bb82ae8e7dcb16,MoNuSAC2020,src-74f8677e1d209ea6,modality,Histopathology (Patch),imaging_modality,Histopathology,https://monusac-2020.grand-challenge.org/
+r-e6bb82ae8e7dcb16,MoNuSAC2020,src-74f8677e1d209ea6,structure,"Lung, Prostate,",anatomical_region,"Lung, Prostate, Kidney, Breast",https://monusac-2020.grand-challenge.org/Data/
+r-e6bb82ae8e7dcb16,MoNuSAC2020,src-74f8677e1d209ea6,diseases,NA,disease,cancer,https://monusac-2020.grand-challenge.org/
+r-e6bb82ae8e7dcb16,MoNuSAC2020,src-74f8677e1d209ea6,task,Seg,original_tasks,"Nucleus segmentation, Nucleus classification",https://monusac-2020.grand-challenge.org/
+r-f0f241275a6ee0ec,DigestPath19,src-51ff44aa22cf0487,modality,Histopathology (WSI),imaging_modality,Histopathology,https://digestpath2019.grand-challenge.org/Home/
+r-f0f241275a6ee0ec,DigestPath19,src-51ff44aa22cf0487,structure,Colon,anatomical_region,Digestive,https://digestpath2019.grand-challenge.org/Home/
+r-f0f241275a6ee0ec,DigestPath19,src-51ff44aa22cf0487,diseases,Signet Ring Cell,disease,cancer,https://digestpath2019.grand-challenge.org/Home/
+r-f0f241275a6ee0ec,DigestPath19,src-51ff44aa22cf0487,task,Det,original_tasks,"Signet ring cell detection, Colorectal tissue screening",https://digestpath2019.grand-challenge.org/Home/
+r-46065efbb1802264,CAMELYON17,src-b5b3e25bfe0b0519,modality,Histopathology (WSI),imaging_modality,Whole-slide histopathology,https://camelyon17.grand-challenge.org/Data/
+r-46065efbb1802264,CAMELYON17,src-b5b3e25bfe0b0519,structure,Breast,anatomical_region,Axillary lymph node,https://camelyon17.grand-challenge.org/Data/
+r-46065efbb1802264,CAMELYON17,src-b5b3e25bfe0b0519,diseases,Breast Cancer,disease,Breast cancer,https://camelyon17.grand-challenge.org/Data/
+r-46065efbb1802264,CAMELYON17,src-b5b3e25bfe0b0519,task,Cls,original_tasks,"Metastasis staging, Lesion localization",https://camelyon17.grand-challenge.org/Data/
+r-d5e01803e55bb5f8,ANHIR,src-5e532dc391b9d3d0,modality,Histopathology (WSI),imaging_modality,Histopathology,https://anhir.grand-challenge.org/
+r-d5e01803e55bb5f8,ANHIR,src-5e532dc391b9d3d0,task,Reg,original_tasks,Histology registration,https://anhir.grand-challenge.org/
+r-6ad5b8f4e77bf507,Overlapping Cervical Cells,src-d7f1884250e9257f,modality,Histopathology (Patch),imaging_modality,Cytology,https://cs.adelaide.edu.au/~carneiro/isbi14_challenge/dataset.html
+r-6ad5b8f4e77bf507,Overlapping Cervical Cells,src-d7f1884250e9257f,task,Seg,original_tasks,Overlapping cell segmentation,https://cs.adelaide.edu.au/~carneiro/isbi14_challenge/dataset.html
+r-c2be547a7a5f499e,MIDOG2022,src-eb7d355ee8cbf693,modality,Histopathology (Patch),imaging_modality,Histopathology,https://midog.deepmicroscopy.org/2022/the-dataset
+r-c2be547a7a5f499e,MIDOG2022,src-eb7d355ee8cbf693,task,Det,original_tasks,Mitotic figure detection,https://midog.deepmicroscopy.org/2022/the-dataset
+r-f3b9b0677507be9e,ACROBAT,src-2668d4cb0c2b6ca3,modality,Histopathology (WSI),imaging_modality,Whole-slide histopathology,https://acrobat.grand-challenge.org/
+r-f3b9b0677507be9e,ACROBAT,src-2668d4cb0c2b6ca3,diseases,NA,disease,Breast cancer,https://acrobat.grand-challenge.org/
+r-f3b9b0677507be9e,ACROBAT,src-2668d4cb0c2b6ca3,task,Reg,original_tasks,Stain registration,https://acrobat.grand-challenge.org/
+r-46d486551aa2fe91,BRIGHT,src-cd181fd7327b6ca7,modality,Histopathology (Patch),imaging_modality,Whole-slide histopathology,https://rc.signalprocessingsociety.org/conferences/isbi-2022/spsisbi22vid0010
+r-46d486551aa2fe91,BRIGHT,src-cd181fd7327b6ca7,diseases,Pathological Benign,disease,Breast cancer,https://rc.signalprocessingsociety.org/conferences/isbi-2022/spsisbi22vid0010
+r-46d486551aa2fe91,BRIGHT,src-cd181fd7327b6ca7,task,Cls,original_tasks,"Cancer risk classification, Lesion subtyping",https://rc.signalprocessingsociety.org/conferences/isbi-2022/spsisbi22vid0010
+r-bd0c4f252e0f15b8,CoNIC2022,src-afb0086001e62b45,modality,Histopathology (Patch),imaging_modality,Histopathology,https://conic-challenge.grand-challenge.org/
+r-bd0c4f252e0f15b8,CoNIC2022,src-afb0086001e62b45,task,Seg,original_tasks,"Nucleus segmentation, Nucleus classification, Cell counting",https://conic-challenge.grand-challenge.org/
+r-81e9ada5473e7017,PanNuke,src-db77eeeb2f8bab62,modality,Histopathology (WSI),imaging_modality,Histopathology,https://arxiv.org/pdf/2003.10778
+r-81e9ada5473e7017,PanNuke,src-db77eeeb2f8bab62,task,"Seg, Cls",original_tasks,"Nucleus instance segmentation, Nucleus classification",https://warwick.ac.uk/fac/sci/dcs/research/tia/data/pannuke
+r-d70a9df6fdec1cd1,PAIP2021,src-84cad58bc98580a0,modality,Histopathology (WSI),imaging_modality,Whole-slide histopathology,https://paip2021.grand-challenge.org/
+r-d70a9df6fdec1cd1,PAIP2021,src-84cad58bc98580a0,diseases,Colon/Prostate Cancer,disease,cancer,https://paip2021.grand-challenge.org/
+r-d70a9df6fdec1cd1,PAIP2021,src-84cad58bc98580a0,task,Det,original_tasks,Perineural invasion detection,https://paip2021.grand-challenge.org/
+r-11bf79460ed4145c,HuBMAP,src-892096159d2a584c,modality,Histopathology (Patch),imaging_modality,Histopathology,https://www.nature.com/articles/s42003-023-04848-5
+r-11bf79460ed4145c,HuBMAP,src-892096159d2a584c,task,Seg,original_tasks,Glomerulus segmentation,https://www.nature.com/articles/s42003-023-04848-5
+r-683b0095675520a4,ACDC-LungHP,src-66fdf609178a7f28,modality,Histopathology (WSI),imaging_modality,Whole-slide histopathology,https://acdc-lunghp.grand-challenge.org/
+r-683b0095675520a4,ACDC-LungHP,src-66fdf609178a7f28,diseases,Lung Cancer,disease,lung cancer,https://acdc-lunghp.grand-challenge.org/
+r-683b0095675520a4,ACDC-LungHP,src-66fdf609178a7f28,task,Seg,original_tasks,"Tumor segmentation, Histologic subtyping",https://acdc-lunghp.grand-challenge.org/
+r-3ba0d3145f16d9f7,SegPC 2021,src-e083797485fff222,modality,Histopathology (Patch),imaging_modality,Light microscopy,https://segpc-2021.grand-challenge.org/SegPC-2021/
+r-3ba0d3145f16d9f7,SegPC 2021,src-e083797485fff222,structure,Blood,anatomical_region,Bone marrow,https://segpc-2021.grand-challenge.org/SegPC-2021/
+r-3ba0d3145f16d9f7,SegPC 2021,src-e083797485fff222,diseases,Plasma Cells,disease,Multiple myeloma,https://segpc-2021.grand-challenge.org/SegPC-2021/
+r-3ba0d3145f16d9f7,SegPC 2021,src-e083797485fff222,task,Seg,original_tasks,Plasma cell segmentation,https://segpc-2021.grand-challenge.org/SegPC-2021/
+r-6cf01016e29b4865,MIDOG2021,src-a130e7741f3dec0a,modality,Histopathology (Patch),imaging_modality,Histopathology,https://midog.deepmicroscopy.org/2021
+r-6cf01016e29b4865,MIDOG2021,src-a130e7741f3dec0a,structure,Full Body,anatomical_region,Breast,https://midog.deepmicroscopy.org/2021
+r-6cf01016e29b4865,MIDOG2021,src-a130e7741f3dec0a,diseases,Prostate Cancer,disease,Breast cancer,https://midog.deepmicroscopy.org/2021
+r-6cf01016e29b4865,MIDOG2021,src-a130e7741f3dec0a,task,Det,original_tasks,Mitotic figure detection,https://midog.deepmicroscopy.org/2021
+r-4a5cf284b1337f84,Weakly Supervised Cell Seg,src-414e687b8a8a1696,modality,Histopathology (Patch),imaging_modality,Light microscopy,https://neurips22-cellseg.grand-challenge.org/
+r-4a5cf284b1337f84,Weakly Supervised Cell Seg,src-414e687b8a8a1696,task,Seg,original_tasks,Cell segmentation,https://neurips22-cellseg.grand-challenge.org/
+r-478458e1329d7d4f,TIGER-wsibulk,src-7a62827b7ffc20a1,modality,Histopathology (WSI),imaging_modality,Whole-slide histopathology,https://tiger.grand-challenge.org/Data/
+r-478458e1329d7d4f,TIGER-wsibulk,src-7a62827b7ffc20a1,diseases,Pneumothorax,disease,Breast cancer,https://tiger.grand-challenge.org/Data/
+r-478458e1329d7d4f,TIGER-wsibulk,src-7a62827b7ffc20a1,task,Seg,original_tasks,Tumor bulk segmentation,https://tiger.grand-challenge.org/Data/
+r-dfa5eb9d5d2dac92,BCI,src-a088e62b5f1fee82,modality,Histopathology (Patch),imaging_modality,"Histopathology, Immunohistochemistry",https://bci.grand-challenge.org/
+r-dfa5eb9d5d2dac92,BCI,src-a088e62b5f1fee82,diseases,Lesion,disease,Breast cancer,https://bci.grand-challenge.org/
+r-dfa5eb9d5d2dac92,BCI,src-a088e62b5f1fee82,task,Gen,original_tasks,Immunohistochemical stain generation,https://bci.grand-challenge.org/
+r-dfa5eb9d5d2dac92,BCI,src-a088e62b5f1fee82,samples,4.9k,number_of_images,9746,https://bci.grand-challenge.org/
+r-5c9891db22bc42b5,WSSS4LUAD,src-e2009a81aab86ae0,modality,Histopathology (Patch),imaging_modality,Histopathology,https://wsss4luad.grand-challenge.org
+r-5c9891db22bc42b5,WSSS4LUAD,src-e2009a81aab86ae0,diseases,Coronary Artery,disease,Lung adenocarcinoma,https://wsss4luad.grand-challenge.org
+r-5c9891db22bc42b5,WSSS4LUAD,src-e2009a81aab86ae0,task,Seg,original_tasks,Weakly supervised tissue segmentation,https://wsss4luad.grand-challenge.org
+r-427448f3a93fa293,Breast Cancer Seg,src-2ba7f3f176b6110a,modality,Histopathology (Patch),imaging_modality,Histopathology,https://bcsegmentation.grand-challenge.org
+r-427448f3a93fa293,Breast Cancer Seg,src-2ba7f3f176b6110a,diseases,Neurons,disease,Breast cancer,https://bcsegmentation.grand-challenge.org
+r-427448f3a93fa293,Breast Cancer Seg,src-2ba7f3f176b6110a,task,Seg,original_tasks,Tissue segmentation,https://bcsegmentation.grand-challenge.org
+r-86e10afb29d0e89e,NuCLS,src-edf6fa6246c56d17,modality,Histopathology (Patch),imaging_modality,Histopathology,https://nucls.grand-challenge.org/NuCLS/
+r-86e10afb29d0e89e,NuCLS,src-edf6fa6246c56d17,structure,Nuclei,anatomical_region,Breast,https://nucls.grand-challenge.org/NuCLS/
+r-86e10afb29d0e89e,NuCLS,src-edf6fa6246c56d17,diseases,Kidney,disease,Breast cancer,https://nucls.grand-challenge.org/NuCLS/
+r-86e10afb29d0e89e,NuCLS,src-edf6fa6246c56d17,task,Seg,original_tasks,"Nucleus localization, Nucleus segmentation, Nucleus classification",https://nucls.grand-challenge.org/NuCLS/
+r-557e38ac7804b407,PAIP2020,src-9a8d5930ebc3cd2f,modality,Histopathology (WSI),imaging_modality,Whole-slide histopathology,https://paip2020.grand-challenge.org/Home/
+r-557e38ac7804b407,PAIP2020,src-9a8d5930ebc3cd2f,structure,Liver,anatomical_region,Colorectum,https://paip2020.grand-challenge.org/Home/
+r-557e38ac7804b407,PAIP2020,src-9a8d5930ebc3cd2f,diseases,Colorectal Cancer,disease,Colorectal cancer,https://paip2020.grand-challenge.org/Home/
+r-557e38ac7804b407,PAIP2020,src-9a8d5930ebc3cd2f,task,Cls,original_tasks,Molecular subtyping,https://paip2020.grand-challenge.org/Home/
+r-897005bf48b66d24,HEROHE,src-01bca4f7215f6a37,modality,Histopathology (WSI),imaging_modality,Whole-slide histopathology,https://ecdp2020.grand-challenge.org/Home/
+r-897005bf48b66d24,HEROHE,src-01bca4f7215f6a37,structure,Lung,anatomical_region,Breast,https://ecdp2020.grand-challenge.org/Home/
+r-897005bf48b66d24,HEROHE,src-01bca4f7215f6a37,diseases,GI diseases,disease,Breast cancer,https://ecdp2020.grand-challenge.org/Home/
+r-897005bf48b66d24,HEROHE,src-01bca4f7215f6a37,task,Cls,original_tasks,HER2 prediction,https://ecdp2020.grand-challenge.org/Home/
+r-85fdf6514c843c71,Lymphocyte Assessment,src-88de1e70806e4527,modality,Histopathology (Patch),imaging_modality,Immunohistochemistry,https://lysto.grand-challenge.org/
+r-85fdf6514c843c71,Lymphocyte Assessment,src-88de1e70806e4527,diseases,Lymphocyte Number,disease,cancer,https://lysto.grand-challenge.org/
+r-85fdf6514c843c71,Lymphocyte Assessment,src-88de1e70806e4527,task,Cls,original_tasks,Lymphocyte quantification,https://lysto.grand-challenge.org/
+r-feb3cedf46d247af,LYON19,src-2b4fb4d6307474b0,modality,Histopathology (Patch),imaging_modality,Immunohistochemistry,https://lyon19.grand-challenge.org/Data/
+r-feb3cedf46d247af,LYON19,src-2b4fb4d6307474b0,structure,Lymphocyte,anatomical_region,"Breast, Colon, Prostate",https://lyon19.grand-challenge.org/Data/
+r-feb3cedf46d247af,LYON19,src-2b4fb4d6307474b0,diseases,Lymphocytes,disease,cancer,https://lyon19.grand-challenge.org/Data/
+r-feb3cedf46d247af,LYON19,src-2b4fb4d6307474b0,task,Cls,original_tasks,Lymphocyte detection,https://lyon19.grand-challenge.org/Data/
+r-63cffefd9c318070,GlaS,src-17e7169a64fb5f64,modality,Histopathology (Patch),imaging_modality,Histopathology,https://tugraz.elsevierpure.com/ws/portalfiles/portal/46062262/1603.00275v2.pdf
+r-63cffefd9c318070,GlaS,src-17e7169a64fb5f64,structure,Cell,anatomical_region,Colorectum,https://tugraz.elsevierpure.com/ws/portalfiles/portal/46062262/1603.00275v2.pdf
+r-63cffefd9c318070,GlaS,src-17e7169a64fb5f64,diseases,Colorectal Adenocarcinoma,disease,Colorectal cancer,https://tugraz.elsevierpure.com/ws/portalfiles/portal/46062262/1603.00275v2.pdf
+r-63cffefd9c318070,GlaS,src-17e7169a64fb5f64,task,Seg,original_tasks,Gland segmentation,https://tugraz.elsevierpure.com/ws/portalfiles/portal/46062262/1603.00275v2.pdf
+r-84503767a2cab2cc,CoNSeP,src-fcf5a360cb2b4bd3,modality,Histopathology (Patch),imaging_modality,Histopathology,https://wrap.warwick.ac.uk/id/eprint/126044/1/WRAP-HoVer-Net-simultaneous-segmentation-classification-images-Graham-2019.pdf
+r-84503767a2cab2cc,CoNSeP,src-fcf5a360cb2b4bd3,structure,Colon,anatomical_region,Colorectum,https://wrap.warwick.ac.uk/id/eprint/126044/1/WRAP-HoVer-Net-simultaneous-segmentation-classification-images-Graham-2019.pdf
+r-84503767a2cab2cc,CoNSeP,src-fcf5a360cb2b4bd3,diseases,Colorectal Nuclei,disease,Colorectal adenocarcinoma,https://wrap.warwick.ac.uk/id/eprint/126044/1/WRAP-HoVer-Net-simultaneous-segmentation-classification-images-Graham-2019.pdf
+r-84503767a2cab2cc,CoNSeP,src-fcf5a360cb2b4bd3,task,Seg,original_tasks,"Nucleus segmentation, Nucleus classification",https://wrap.warwick.ac.uk/id/eprint/126044/1/WRAP-HoVer-Net-simultaneous-segmentation-classification-images-Graham-2019.pdf
+r-cafde5da9e4f68bb,LC25000,src-d1ef6c7b47b72539,modality,Histopathology (Patch),imaging_modality,Histopathology,https://arxiv.org/abs/1912.12142
+r-cafde5da9e4f68bb,LC25000,src-d1ef6c7b47b72539,structure,Colon,anatomical_region,"Lung, Colon",https://arxiv.org/abs/1912.12142
+r-cafde5da9e4f68bb,LC25000,src-d1ef6c7b47b72539,diseases,Lung and Colon Tissue,disease,cancer,https://arxiv.org/abs/1912.12142
+r-cafde5da9e4f68bb,LC25000,src-d1ef6c7b47b72539,task,Cls,original_tasks,Tissue classification,https://arxiv.org/abs/1912.12142
+r-cafde5da9e4f68bb,LC25000,src-d1ef6c7b47b72539,samples,25k,number_of_images,25000,https://arxiv.org/abs/1912.12142
+r-a1a760d5bf342aa0,PanNuke (Seg),src-5599091e9ca581f1,modality,Histopathology (Patch),imaging_modality,Histopathology,https://arxiv.org/pdf/2003.10778
+r-a1a760d5bf342aa0,PanNuke (Seg),src-5599091e9ca581f1,task,Seg,original_tasks,"Nucleus instance segmentation, Nucleus classification",https://warwick.ac.uk/fac/sci/dcs/research/tia/data/pannuke
+r-a1a760d5bf342aa0,PanNuke (Seg),src-5599091e9ca581f1,samples,7.9k,number_of_images,7901,https://huggingface.co/datasets/RationAI/PanNuke
+r-fa98f62c1452bd5e,BreakHis (40x),src-d4e360c050d811e3,modality,Histopathology (Patch),imaging_modality,Histopathology,https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/
+r-fa98f62c1452bd5e,BreakHis (40x),src-d4e360c050d811e3,diseases,Breast Tumors,disease,Breast tumor,https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/
+r-fa98f62c1452bd5e,BreakHis (40x),src-d4e360c050d811e3,task,Cls,original_tasks,Tumor classification,https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/
+r-818b2293d0e28d79,SICAPv2,src-78df53f8dd4fe331,modality,Histopathology (Patch),imaging_modality,Whole-slide histopathology,https://data.mendeley.com/datasets/9xxm58dvs3/2
+r-818b2293d0e28d79,SICAPv2,src-78df53f8dd4fe331,diseases,Prostate Cancer,disease,Prostate cancer,https://data.mendeley.com/datasets/9xxm58dvs3/2
+r-818b2293d0e28d79,SICAPv2,src-78df53f8dd4fe331,task,Cls,original_tasks,"Gleason grading, Region grading",https://data.mendeley.com/datasets/9xxm58dvs3/2
+r-7d8ba9a4bee1099f,CRC100K,src-e27e1c21a23d378f,modality,Histopathology (Patch),imaging_modality,Histopathology,https://api.datacite.org/dois/10.5281/zenodo.1214456
+r-7d8ba9a4bee1099f,CRC100K,src-e27e1c21a23d378f,structure,Colon,anatomical_region,Colorectum,https://api.datacite.org/dois/10.5281/zenodo.1214456
+r-7d8ba9a4bee1099f,CRC100K,src-e27e1c21a23d378f,diseases,Colorectal Cancer,disease,Colorectal cancer,https://api.datacite.org/dois/10.5281/zenodo.1214456
+r-7d8ba9a4bee1099f,CRC100K,src-e27e1c21a23d378f,task,Cls,original_tasks,Tissue classification,https://api.datacite.org/dois/10.5281/zenodo.1214456
+r-269826593d107029,BRCA-M2C,src-9c3ff6c8a58b8351,modality,Histopathology (Patch),imaging_modality,Histopathology,https://github.com/TopoXLab/Dataset-BRCA-M2C/blob/main/readme.md
+r-269826593d107029,BRCA-M2C,src-9c3ff6c8a58b8351,diseases,Breast Cancer,disease,Breast cancer,https://github.com/TopoXLab/Dataset-BRCA-M2C/blob/main/readme.md
+r-269826593d107029,BRCA-M2C,src-9c3ff6c8a58b8351,task,Seg,original_tasks,Multi-class cell detection,https://github.com/TopoXLab/Dataset-BRCA-M2C/blob/main/readme.md
+r-db9ce831e9a2e83a,CMB-GEC,src-6ce8340ace4c811f,structure,Brain,anatomical_region,Esophagus,https://www.cancerimagingarchive.net/collection/cmb-gec/
+r-db9ce831e9a2e83a,CMB-GEC,src-6ce8340ace4c811f,diseases,Melanoma,disease,Gastroesophageal cancer,https://www.cancerimagingarchive.net/collection/cmb-gec/
+r-db9ce831e9a2e83a,CMB-GEC,src-6ce8340ace4c811f,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=127665431,homepage_url,https://www.cancerimagingarchive.net/collection/cmb-gec/,https://www.cancerimagingarchive.net/collection/cmb-gec/
+r-fd0b544813ae6dc4,CMB-PCA,src-e237d608f7ec2602,diseases,Prostate Cancer,disease,Prostate cancer,https://www.cancerimagingarchive.net/collection/cmb-pca/
+r-fd0b544813ae6dc4,CMB-PCA,src-e237d608f7ec2602,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=95224082,homepage_url,https://www.cancerimagingarchive.net/collection/cmb-pca/,https://www.cancerimagingarchive.net/collection/cmb-pca/
+r-32015dafca29e581,AGGC22,src-4cefbc6287e6d0ee,modality,Histopathology (Patch),imaging_modality,Whole-slide histopathology,https://aggc22.grand-challenge.org/
+r-32015dafca29e581,AGGC22,src-4cefbc6287e6d0ee,structure,Gland,anatomical_region,Prostate,https://aggc22.grand-challenge.org/
+r-32015dafca29e581,AGGC22,src-4cefbc6287e6d0ee,diseases,Gland Segmentation,disease,Prostate cancer,https://aggc22.grand-challenge.org/
+r-32015dafca29e581,AGGC22,src-4cefbc6287e6d0ee,task,Seg,original_tasks,Gleason pattern segmentation,https://aggc22.grand-challenge.org/
+r-a12aa14c7e19fa8b,TUPAC,src-5d5780fb78bc7130,modality,Histopathology (Patch),imaging_modality,Whole-slide histopathology,https://tupac.grand-challenge.org/TUPAC/
+r-a12aa14c7e19fa8b,TUPAC,src-5d5780fb78bc7130,structure,Brain,anatomical_region,Breast,https://tupac.grand-challenge.org/TUPAC/
+r-a12aa14c7e19fa8b,TUPAC,src-5d5780fb78bc7130,diseases,Breast Cancer,disease,Breast cancer,https://tupac.grand-challenge.org/TUPAC/
+r-a12aa14c7e19fa8b,TUPAC,src-5d5780fb78bc7130,task,Reg,original_tasks,"Proliferation assessment, Mitotic figure detection",https://tupac.grand-challenge.org/TUPAC/
+r-c2dd53033641e637,Prostate Fused-MRI-Pathology,src-545b2c851fa07f8b,modality,"MR, Histopathology (WSI)",imaging_modality,"Whole-slide histopathology, MRI",https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/
+r-c2dd53033641e637,Prostate Fused-MRI-Pathology,src-545b2c851fa07f8b,diseases,Prostate Cancer,disease,Prostate cancer,https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/
+r-c2dd53033641e637,Prostate Fused-MRI-Pathology,src-545b2c851fa07f8b,task,NA,original_tasks,Radiology and pathology alignment,https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/
+r-530a30bb4b4893e1,Malaria Cell Image Dataset,src-db8e734a15e2f6b1,modality,Histopathology (Patch),imaging_modality,Light microscopy,https://lhncbc.nlm.nih.gov/LHC-downloads/downloads.html
+r-530a30bb4b4893e1,Malaria Cell Image Dataset,src-db8e734a15e2f6b1,structure,Cell,anatomical_region,Blood,https://lhncbc.nlm.nih.gov/LHC-downloads/downloads.html
+r-530a30bb4b4893e1,Malaria Cell Image Dataset,src-db8e734a15e2f6b1,task,Cls,original_tasks,Cell classification,https://lhncbc.nlm.nih.gov/LHC-downloads/downloads.html
+r-530a30bb4b4893e1,Malaria Cell Image Dataset,src-db8e734a15e2f6b1,samples,27.6k,number_of_images,27558,https://lhncbc.nlm.nih.gov/LHC-downloads/downloads.html
+r-3d64f68a9f3b876e,TIGER-wsirois,src-d5500aa312420f57,modality,Histopathology (Patch),imaging_modality,Whole-slide histopathology,https://tiger.grand-challenge.org/Data/
+r-3d64f68a9f3b876e,TIGER-wsirois,src-d5500aa312420f57,diseases,Breast Cancer,disease,Breast cancer,https://tiger.grand-challenge.org/Data/
+r-3d64f68a9f3b876e,TIGER-wsirois,src-d5500aa312420f57,task,Seg,original_tasks,"Tissue segmentation, Lymphocyte and plasma cell detection",https://tiger.grand-challenge.org/Data/
+r-3d64f68a9f3b876e,TIGER-wsirois,src-d5500aa312420f57,samples,2.0k,number_of_images,195,https://tiger.grand-challenge.org/Data/
+r-3d64f68a9f3b876e,TIGER-wsirois,src-d5500aa312420f57,url,https://tiger.grand-challenge.org/Home/,homepage_url,https://tiger.grand-challenge.org/Data/,https://tiger.grand-challenge.org/Data/
+r-1251eabf50b1a6ae,TIGER-wsitils,src-7cac227752a3f818,modality,Histopathology (Patch),imaging_modality,Whole-slide histopathology,https://tiger.grand-challenge.org/Data/
+r-1251eabf50b1a6ae,TIGER-wsitils,src-7cac227752a3f818,diseases,Breast Cancer,disease,Breast cancer,https://tiger.grand-challenge.org/Data/
+r-1251eabf50b1a6ae,TIGER-wsitils,src-7cac227752a3f818,task,Reg,original_tasks,Tumor-infiltrating lymphocyte scoring,https://tiger.grand-challenge.org/Data/
+r-ad678f3ead81b105,Colorectal Histology MNIST,src-0085ece53e0ebe2a,modality,Histopathology (Patch),imaging_modality,Histopathology,https://api.datacite.org/dois/10.5281/zenodo.53169
+r-ad678f3ead81b105,Colorectal Histology MNIST,src-0085ece53e0ebe2a,structure,Colon,anatomical_region,Colorectum,https://api.datacite.org/dois/10.5281/zenodo.53169
+r-ad678f3ead81b105,Colorectal Histology MNIST,src-0085ece53e0ebe2a,diseases,Colorectal Tissue,disease,Colorectal cancer,https://api.datacite.org/dois/10.5281/zenodo.53169
+r-ad678f3ead81b105,Colorectal Histology MNIST,src-0085ece53e0ebe2a,task,Cls,original_tasks,Tissue classification,https://api.datacite.org/dois/10.5281/zenodo.53169
+r-ad678f3ead81b105,Colorectal Histology MNIST,src-0085ece53e0ebe2a,samples,5.0k,number_of_images,5000,https://api.datacite.org/dois/10.5281/zenodo.53169
+r-abfe584424c7b92f,BCNB Task-1,src-74144847140adf18,modality,Histopathology (WSI),imaging_modality,Whole-slide histopathology,https://bcnb.grand-challenge.org/Home/
+r-abfe584424c7b92f,BCNB Task-1,src-74144847140adf18,diseases,Leukemia,disease,Breast cancer,https://bcnb.grand-challenge.org/Home/
+r-abfe584424c7b92f,BCNB Task-1,src-74144847140adf18,task,Cls,original_tasks,Axillary lymph node status,https://bcnb.grand-challenge.org/Home/
+r-0f30c60d5a684c72,BCNB Task-2,src-17ea8efe2c044707,modality,Histopathology (WSI),imaging_modality,Whole-slide histopathology,https://bcnb.grand-challenge.org/Home/
+r-0f30c60d5a684c72,BCNB Task-2,src-17ea8efe2c044707,diseases,Breast Cancer,disease,Breast cancer,https://bcnb.grand-challenge.org/Home/
+r-0f30c60d5a684c72,BCNB Task-2,src-17ea8efe2c044707,task,Cls,original_tasks,Histologic grading,https://bcnb.grand-challenge.org/Home/
+r-bc03abe5cd710518,BCNB Task-3,src-782005f410cbd01f,modality,Histopathology (WSI),imaging_modality,Whole-slide histopathology,https://bcnb.grand-challenge.org/Home/
+r-bc03abe5cd710518,BCNB Task-3,src-782005f410cbd01f,diseases,Breast Cancer,disease,Breast cancer,https://bcnb.grand-challenge.org/Home/
+r-bc03abe5cd710518,BCNB Task-3,src-782005f410cbd01f,task,Cls,original_tasks,Molecular subtyping,https://bcnb.grand-challenge.org/Home/
+r-161baf1d389be259,BCNB Task-4,src-100223553c351b2c,modality,Histopathology (WSI),imaging_modality,Whole-slide histopathology,https://bcnb.grand-challenge.org/Home/
+r-161baf1d389be259,BCNB Task-4,src-100223553c351b2c,diseases,Breast Cancer,disease,Breast cancer,https://bcnb.grand-challenge.org/Home/
+r-161baf1d389be259,BCNB Task-4,src-100223553c351b2c,task,Cls,original_tasks,HER2 prediction,https://bcnb.grand-challenge.org/Home/
+r-5cb291ca653f45c7,BCNB Task-5,src-916b3d1056384643,modality,Histopathology (WSI),imaging_modality,Whole-slide histopathology,https://bcnb.grand-challenge.org/Home/
+r-5cb291ca653f45c7,BCNB Task-5,src-916b3d1056384643,diseases,Breast Cancer,disease,Breast cancer,https://bcnb.grand-challenge.org/Home/
+r-5cb291ca653f45c7,BCNB Task-5,src-916b3d1056384643,task,Cls,original_tasks,ER prediction,https://bcnb.grand-challenge.org/Home/
+r-6d90040ef6f4d303,BCNB Task-6,src-0bf6460d409a6909,modality,Histopathology (WSI),imaging_modality,Whole-slide histopathology,https://bcnb.grand-challenge.org/Home/
+r-6d90040ef6f4d303,BCNB Task-6,src-0bf6460d409a6909,diseases,Breast Cancer,disease,Breast cancer,https://bcnb.grand-challenge.org/Home/
+r-6d90040ef6f4d303,BCNB Task-6,src-0bf6460d409a6909,task,Cls,original_tasks,PR prediction,https://bcnb.grand-challenge.org/Home/
+r-27665052ef55a16d,PANDA,src-bf144478bfd1f5ef,modality,Histopathology (Patch),imaging_modality,Whole-slide histopathology,https://www.nature.com/articles/s41591-021-01620-2
+r-27665052ef55a16d,PANDA,src-bf144478bfd1f5ef,diseases,Prostate Cancer,disease,Prostate cancer,https://www.nature.com/articles/s41591-021-01620-2
+r-27665052ef55a16d,PANDA,src-bf144478bfd1f5ef,task,Cls,original_tasks,Gleason grading,https://www.nature.com/articles/s41591-021-01620-2
+r-b49a1e5c6b6905e9,PANDA_karolinska,src-67e1dce4d5fdf8c5,modality,Histopathology (Patch),imaging_modality,Whole-slide histopathology,https://www.wouterbulten.nl/thesis/panda-challenge/
+r-b49a1e5c6b6905e9,PANDA_karolinska,src-67e1dce4d5fdf8c5,diseases,Prostate Cancer,disease,Prostate cancer,https://www.wouterbulten.nl/thesis/panda-challenge/
+r-b49a1e5c6b6905e9,PANDA_karolinska,src-67e1dce4d5fdf8c5,task,Seg,original_tasks,Gleason grading,https://www.wouterbulten.nl/thesis/panda-challenge/
+r-f6673bc60a63464f,PAIP 2023,src-49c0a23b37e33fe9,modality,Histopathology (Patch),imaging_modality,Whole-slide histopathology,https://2023paip.grand-challenge.org/
+r-f6673bc60a63464f,PAIP 2023,src-49c0a23b37e33fe9,structure,Pancreas,anatomical_region,"Pancreas, Colon",https://2023paip.grand-challenge.org/
+r-f6673bc60a63464f,PAIP 2023,src-49c0a23b37e33fe9,diseases,Liver Cancer,disease,cancer,https://2023paip.grand-challenge.org/
+r-f6673bc60a63464f,PAIP 2023,src-49c0a23b37e33fe9,task,Seg,original_tasks,"Pancreatic tumor cellularity estimation, Colon transfer evaluation",https://2023paip.grand-challenge.org/
+r-766d96a383e1f005,ATEC23,src-4eaee5dab11e29ab,modality,Histopathology (WSI),imaging_modality,Histopathology,https://github.com/cwwang1979/MICCAI_ATEC23challenge
+r-766d96a383e1f005,ATEC23,src-4eaee5dab11e29ab,diseases,Ovarian Cancer,disease,Ovarian cancer,https://github.com/cwwang1979/MICCAI_ATEC23challenge
+r-766d96a383e1f005,ATEC23,src-4eaee5dab11e29ab,task,Cls,original_tasks,Treatment response prediction,https://github.com/cwwang1979/MICCAI_ATEC23challenge
+r-d3152a59596ee18a,ACROBAT2023,src-fdfdaeaeeeaa4edf,modality,Histopathology (WSI),imaging_modality,Whole-slide histopathology,https://acrobat.grand-challenge.org/overview/
+r-d3152a59596ee18a,ACROBAT2023,src-fdfdaeaeeeaa4edf,diseases,Breast Cancer,disease,Breast cancer,https://acrobat.grand-challenge.org/overview/
+r-d3152a59596ee18a,ACROBAT2023,src-fdfdaeaeeeaa4edf,task,Reg,original_tasks,Stain registration,https://acrobat.grand-challenge.org/overview/
+r-790ccf3948ef4b6c,OCELOT2023,src-8348b16814cf0ae8,modality,Histopathology (WSI),imaging_modality,Histopathology,https://ocelot2023.grand-challenge.org/datasets/
+r-790ccf3948ef4b6c,OCELOT2023,src-8348b16814cf0ae8,diseases,Colon Cancer,disease,cancer,https://ocelot2023.grand-challenge.org/datasets/
+r-790ccf3948ef4b6c,OCELOT2023,src-8348b16814cf0ae8,task,Det,original_tasks,Cell detection,https://ocelot2023.grand-challenge.org/datasets/
+r-d75171538dcdf264,OCEAN,src-4e34e11402f9d696,modality,Histopathology (WSI),imaging_modality,Histopathology,https://api.datacite.org/dois/10.5281/zenodo.7844718
+r-d75171538dcdf264,OCEAN,src-4e34e11402f9d696,diseases,Ovarian Cancer,disease,Ovarian cancer,https://api.datacite.org/dois/10.5281/zenodo.7844718
+r-d75171538dcdf264,OCEAN,src-4e34e11402f9d696,task,Cls,original_tasks,"Ovarian cancer subtyping, Outlier detection",https://api.datacite.org/dois/10.5281/zenodo.7844718
+r-2f602d93a5187f10,Endo-Aid,src-b2d3fd6192f7145c,modality,Histopathology (WSI),imaging_modality,Whole-slide histopathology,https://endo-aid.grand-challenge.org/
+r-2f602d93a5187f10,Endo-Aid,src-b2d3fd6192f7145c,structure,GI Tract,anatomical_region,Endometrium,https://endo-aid.grand-challenge.org/
+r-2f602d93a5187f10,Endo-Aid,src-b2d3fd6192f7145c,diseases,GI Polyps,disease,Endometrial carcinoma,https://endo-aid.grand-challenge.org/
+r-2f602d93a5187f10,Endo-Aid,src-b2d3fd6192f7145c,task,Cls,original_tasks,Carcinoma detection,https://endo-aid.grand-challenge.org/
+r-ee0e4f5f82ac27ee,PAIP2023,src-a4288a36fa9cbd05,modality,Histopathology (Patch),imaging_modality,Whole-slide histopathology,https://2023paip.grand-challenge.org/
+r-ee0e4f5f82ac27ee,PAIP2023,src-a4288a36fa9cbd05,structure,Pancreas,anatomical_region,"Pancreas, Colon",https://2023paip.grand-challenge.org/
+r-ee0e4f5f82ac27ee,PAIP2023,src-a4288a36fa9cbd05,diseases,Pancreatic Cancer,disease,cancer,https://2023paip.grand-challenge.org/
+r-ee0e4f5f82ac27ee,PAIP2023,src-a4288a36fa9cbd05,task,Seg,original_tasks,"Pancreatic tumor cellularity estimation, Colon transfer evaluation",https://2023paip.grand-challenge.org/
+r-ffdfa70019e66527,PatchCamelyon,src-7cc1968b0aee9c43,modality,Histopathology (Patch),imaging_modality,Histopathology,https://github.com/basveeling/pcam
+r-ffdfa70019e66527,PatchCamelyon,src-7cc1968b0aee9c43,structure,Lymph Node,anatomical_region,Lymph node,https://github.com/basveeling/pcam
+r-ffdfa70019e66527,PatchCamelyon,src-7cc1968b0aee9c43,diseases,Metastatic Tissue,disease,Breast cancer,https://github.com/basveeling/pcam
+r-ffdfa70019e66527,PatchCamelyon,src-7cc1968b0aee9c43,task,Cls,original_tasks,Metastasis detection,https://github.com/basveeling/pcam
+r-ffdfa70019e66527,PatchCamelyon,src-7cc1968b0aee9c43,samples,295k,number_of_images,327680,https://github.com/basveeling/pcam
+r-ffdfa70019e66527,PatchCamelyon,src-7cc1968b0aee9c43,url,https://patchcamelyon.grand-challenge.org/,homepage_url,https://github.com/basveeling/pcam,https://github.com/basveeling/pcam
+r-65546ddf961991cf,Bone Marrow Cytomorphology,src-41a7f854c6a40186,modality,Histopathology (Patch),imaging_modality,Light microscopy,https://www.cancerimagingarchive.net/collection/bone-marrow-cytomorphology_mll_helmholtz_fraunhofer/
+r-65546ddf961991cf,Bone Marrow Cytomorphology,src-41a7f854c6a40186,structure,Bone Marrow,anatomical_region,Bone marrow,https://www.cancerimagingarchive.net/collection/bone-marrow-cytomorphology_mll_helmholtz_fraunhofer/
+r-65546ddf961991cf,Bone Marrow Cytomorphology,src-41a7f854c6a40186,diseases,Blood Cells,disease,Hematologic malignancies,https://www.cancerimagingarchive.net/collection/bone-marrow-cytomorphology_mll_helmholtz_fraunhofer/
+r-65546ddf961991cf,Bone Marrow Cytomorphology,src-41a7f854c6a40186,task,Cls,original_tasks,Cell classification,https://www.cancerimagingarchive.net/collection/bone-marrow-cytomorphology_mll_helmholtz_fraunhofer/
+r-65546ddf961991cf,Bone Marrow Cytomorphology,src-41a7f854c6a40186,samples,171k,number_of_images,171375,https://www.cancerimagingarchive.net/collection/bone-marrow-cytomorphology_mll_helmholtz_fraunhofer/
+r-65546ddf961991cf,Bone Marrow Cytomorphology,src-41a7f854c6a40186,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=101941770,homepage_url,https://www.cancerimagingarchive.net/collection/bone-marrow-cytomorphology_mll_helmholtz_fraunhofer/,https://www.cancerimagingarchive.net/collection/bone-marrow-cytomorphology_mll_helmholtz_fraunhofer/
+r-b8076fd8fd4ce949,Lung-Fused-CT-Pathology,src-b180583add54b3c7,modality,"CT, Histopathology (WSI)",imaging_modality,"Whole-slide histopathology, CT",https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/
+r-b8076fd8fd4ce949,Lung-Fused-CT-Pathology,src-b180583add54b3c7,diseases,Lung Cancer,disease,Lung adenocarcinoma,https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/
+r-b8076fd8fd4ce949,Lung-Fused-CT-Pathology,src-b180583add54b3c7,task,Seg,original_tasks,Radiology and pathology alignment,https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/
+r-b8076fd8fd4ce949,Lung-Fused-CT-Pathology,src-b180583add54b3c7,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=39878702,homepage_url,https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/,https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/
+r-7b6d560041fbeafe,HNSCC-mIF-mIHC,src-233115a634529885,modality,Histopathology (Patch),imaging_modality,"Immunofluorescence, Immunohistochemistry",https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/
+r-7b6d560041fbeafe,HNSCC-mIF-mIHC,src-233115a634529885,structure,Head,anatomical_region,Head and neck,https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/
+r-7b6d560041fbeafe,HNSCC-mIF-mIHC,src-233115a634529885,diseases,NA,disease,Head and neck squamous cell carcinoma,https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/
+r-7b6d560041fbeafe,HNSCC-mIF-mIHC,src-233115a634529885,task,No,original_tasks,"Lymphocyte quantification, Virtual staining, Cell phenotyping",https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/
+r-7b6d560041fbeafe,HNSCC-mIF-mIHC,src-233115a634529885,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70226184,homepage_url,https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/,https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/
+r-b8cb4ba17b9bfab1,SN-AM,src-af2504f7da995f47,modality,Histopathology (Patch),imaging_modality,Light microscopy,https://www.cancerimagingarchive.net/collection/sn-am/
+r-b8cb4ba17b9bfab1,SN-AM,src-af2504f7da995f47,structure,Lymph Node,anatomical_region,Bone marrow,https://www.cancerimagingarchive.net/collection/sn-am/
+r-b8cb4ba17b9bfab1,SN-AM,src-af2504f7da995f47,diseases,Melanoma,disease,"Leukemia, Multiple myeloma",https://www.cancerimagingarchive.net/collection/sn-am/
+r-b8cb4ba17b9bfab1,SN-AM,src-af2504f7da995f47,task,Seg,original_tasks,Stain normalization,https://www.cancerimagingarchive.net/collection/sn-am/
+r-b8cb4ba17b9bfab1,SN-AM,src-af2504f7da995f47,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=52757009,homepage_url,https://www.cancerimagingarchive.net/collection/sn-am/,https://www.cancerimagingarchive.net/collection/sn-am/
+r-88de31bfcf033761,Ovarian Bevacizumab Response,src-c38bedca44db9ab4,modality,Histopathology (WSI),imaging_modality,Whole-slide histopathology,https://www.cancerimagingarchive.net/collection/ovarian-bevacizumab-response/
+r-88de31bfcf033761,Ovarian Bevacizumab Response,src-c38bedca44db9ab4,diseases,Ovarian Cancer,disease,Ovarian cancer,https://www.cancerimagingarchive.net/collection/ovarian-bevacizumab-response/
+r-88de31bfcf033761,Ovarian Bevacizumab Response,src-c38bedca44db9ab4,task,NA,original_tasks,Bevacizumab response prediction,https://www.cancerimagingarchive.net/collection/ovarian-bevacizumab-response/
+r-88de31bfcf033761,Ovarian Bevacizumab Response,src-c38bedca44db9ab4,year,2023,release_year,2021,https://www.cancerimagingarchive.net/collection/ovarian-bevacizumab-response/
+r-88de31bfcf033761,Ovarian Bevacizumab Response,src-c38bedca44db9ab4,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=83593077,homepage_url,https://www.cancerimagingarchive.net/collection/ovarian-bevacizumab-response/,https://www.cancerimagingarchive.net/collection/ovarian-bevacizumab-response/
+r-c334e71e65bb40f7,CMB-LCA,src-4a3f21b9614ec01a,diseases,Lung Cancer,disease,Lung cancer,https://www.cancerimagingarchive.net/collection/cmb-lca/
+r-c334e71e65bb40f7,CMB-LCA,src-4a3f21b9614ec01a,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93258420,homepage_url,https://www.cancerimagingarchive.net/collection/cmb-lca/,https://www.cancerimagingarchive.net/collection/cmb-lca/
+r-e5ae432d93705d9f,CPTAC-COAD,src-448688b8a8549841,modality,Histopathology (WSI),imaging_modality,Whole-slide histopathology,https://www.cancerimagingarchive.net/collection/cptac-coad/
+r-e5ae432d93705d9f,CPTAC-COAD,src-448688b8a8549841,diseases,Colon Adenocarcinoma,disease,Colon cancer,https://www.cancerimagingarchive.net/collection/cptac-coad/
+r-e5ae432d93705d9f,CPTAC-COAD,src-448688b8a8549841,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70227852,homepage_url,https://www.cancerimagingarchive.net/collection/cptac-coad/,https://www.cancerimagingarchive.net/collection/cptac-coad/
+r-2f8a0007762a3123,Hungarian-Colorectal-Screening,src-f3c949a9e27181ae,modality,Histopathology (WSI),imaging_modality,Whole-slide histopathology,https://www.cancerimagingarchive.net/collection/hungarian-colorectal-screening/
+r-2f8a0007762a3123,Hungarian-Colorectal-Screening,src-f3c949a9e27181ae,structure,Colorectal,anatomical_region,Colon,https://www.cancerimagingarchive.net/collection/hungarian-colorectal-screening/
+r-2f8a0007762a3123,Hungarian-Colorectal-Screening,src-f3c949a9e27181ae,diseases,Colorectal Polyps,disease,Colorectal cancer,https://www.cancerimagingarchive.net/collection/hungarian-colorectal-screening/
+r-2f8a0007762a3123,Hungarian-Colorectal-Screening,src-f3c949a9e27181ae,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=91357370,homepage_url,https://www.cancerimagingarchive.net/collection/hungarian-colorectal-screening/,https://www.cancerimagingarchive.net/collection/hungarian-colorectal-screening/
+r-32f32c78c7ac643d,DLBCL-Morphology,src-c2aa4312c5f32b9d,modality,Histopathology (Patch),imaging_modality,Whole-slide histopathology,https://www.cancerimagingarchive.net/collection/dlbcl-morphology/
+r-32f32c78c7ac643d,DLBCL-Morphology,src-c2aa4312c5f32b9d,structure,Lymph Node,anatomical_region,Lymph node,https://www.cancerimagingarchive.net/collection/dlbcl-morphology/
+r-32f32c78c7ac643d,DLBCL-Morphology,src-c2aa4312c5f32b9d,diseases,DLBCL,disease,Diffuse large B-cell lymphoma,https://www.cancerimagingarchive.net/collection/dlbcl-morphology/
+r-32f32c78c7ac643d,DLBCL-Morphology,src-c2aa4312c5f32b9d,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=119702520,homepage_url,https://www.cancerimagingarchive.net/collection/dlbcl-morphology/,https://www.cancerimagingarchive.net/collection/dlbcl-morphology/
+r-1e4f7516055701a8,CPTAC-OV,src-82d528f067b7f7c7,modality,Histopathology (WSI),imaging_modality,Whole-slide histopathology,https://www.cancerimagingarchive.net/collection/cptac-ov/
+r-1e4f7516055701a8,CPTAC-OV,src-82d528f067b7f7c7,diseases,Ovarian Cancer,disease,Ovarian cancer,https://www.cancerimagingarchive.net/collection/cptac-ov/
+r-1e4f7516055701a8,CPTAC-OV,src-82d528f067b7f7c7,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70227856,homepage_url,https://www.cancerimagingarchive.net/collection/cptac-ov/,https://www.cancerimagingarchive.net/collection/cptac-ov/
+r-29706bfebe04ba57,CODEX imaging of HCC,src-c18493e1693530a7,modality,Histopathology (WSI),imaging_modality,CODEX multiplex imaging,https://www.cancerimagingarchive.net/collection/codex-imaging-of-hcc/
+r-29706bfebe04ba57,CODEX imaging of HCC,src-c18493e1693530a7,diseases,Liver HCC,disease,Hepatocellular carcinoma,https://www.cancerimagingarchive.net/collection/codex-imaging-of-hcc/
+r-29706bfebe04ba57,CODEX imaging of HCC,src-c18493e1693530a7,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=140313174,homepage_url,https://www.cancerimagingarchive.net/collection/codex-imaging-of-hcc/,https://www.cancerimagingarchive.net/collection/codex-imaging-of-hcc/
+r-8034158be86d7125,CPTAC-BRCA,src-d64ea91ecb6fc30a,modality,Histopathology (WSI),imaging_modality,Whole-slide histopathology,https://www.cancerimagingarchive.net/collection/cptac-brca/
+r-8034158be86d7125,CPTAC-BRCA,src-d64ea91ecb6fc30a,diseases,Breast Cancer,disease,Breast cancer,https://www.cancerimagingarchive.net/collection/cptac-brca/
+r-8034158be86d7125,CPTAC-BRCA,src-d64ea91ecb6fc30a,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70227748,homepage_url,https://www.cancerimagingarchive.net/collection/cptac-brca/,https://www.cancerimagingarchive.net/collection/cptac-brca/
+r-372c4fc48c9e073b,AML-Cytomorphology_LMU,src-dd44d82b48bce32d,modality,Histopathology (WSI),imaging_modality,Light microscopy,https://www.cancerimagingarchive.net/collection/aml-cytomorphology_lmu/
+r-372c4fc48c9e073b,AML-Cytomorphology_LMU,src-dd44d82b48bce32d,diseases,Acute Myeloid Leukemia,disease,Acute myeloid leukemia,https://www.cancerimagingarchive.net/collection/aml-cytomorphology_lmu/
+r-372c4fc48c9e073b,AML-Cytomorphology_LMU,src-dd44d82b48bce32d,task,Cls,original_tasks,Cell classification,https://www.cancerimagingarchive.net/collection/aml-cytomorphology_lmu/
+r-372c4fc48c9e073b,AML-Cytomorphology_LMU,src-dd44d82b48bce32d,samples,18.4k,number_of_images,18365,https://www.cancerimagingarchive.net/collection/aml-cytomorphology_lmu/
+r-372c4fc48c9e073b,AML-Cytomorphology_LMU,src-dd44d82b48bce32d,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=61080958,homepage_url,https://www.cancerimagingarchive.net/collection/aml-cytomorphology_lmu/,https://www.cancerimagingarchive.net/collection/aml-cytomorphology_lmu/
+r-13496275ecd4b64a,MiMM_SBILab,src-71e58ad0aa5ed042,modality,Histopathology (WSI),imaging_modality,Light microscopy,https://www.cancerimagingarchive.net/collection/mimm_sbilab/
+r-13496275ecd4b64a,MiMM_SBILab,src-71e58ad0aa5ed042,structure,Bone Marrow,anatomical_region,Bone marrow,https://www.cancerimagingarchive.net/collection/mimm_sbilab/
+r-13496275ecd4b64a,MiMM_SBILab,src-71e58ad0aa5ed042,diseases,Multiple Myeloma,disease,Multiple myeloma,https://www.cancerimagingarchive.net/collection/mimm_sbilab/
+r-13496275ecd4b64a,MiMM_SBILab,src-71e58ad0aa5ed042,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=52756988,homepage_url,https://www.cancerimagingarchive.net/collection/mimm_sbilab/,https://www.cancerimagingarchive.net/collection/mimm_sbilab/
+r-6d883cd58fdd86c4,Pan-Cancer-Nuclei-Seg,src-8c8087d3463801ab,modality,Histopathology (WSI),imaging_modality,Histopathology (whole-slide),https://www.cancerimagingarchive.net/analysis-result/pan-cancer-nuclei-seg/
+r-6d883cd58fdd86c4,Pan-Cancer-Nuclei-Seg,src-8c8087d3463801ab,task,Seg,original_tasks,Nucleus segmentation,https://www.cancerimagingarchive.net/analysis-result/pan-cancer-nuclei-seg/
+r-6d883cd58fdd86c4,Pan-Cancer-Nuclei-Seg,src-8c8087d3463801ab,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=64685083,homepage_url,https://www.cancerimagingarchive.net/analysis-result/pan-cancer-nuclei-seg/,https://www.cancerimagingarchive.net/analysis-result/pan-cancer-nuclei-seg/
+r-382cf8367373ec80,TIL-WSI-TCGA,src-a1118c2c4a9d11b6,modality,Histopathology (WSI),imaging_modality,Histopathology (whole-slide),https://www.cancerimagingarchive.net/analysis-result/til-wsi-tcga/
+r-382cf8367373ec80,TIL-WSI-TCGA,src-a1118c2c4a9d11b6,task,Cls,original_tasks,Tumour-infiltrating lymphocyte mapping,https://www.cancerimagingarchive.net/analysis-result/til-wsi-tcga/
+r-382cf8367373ec80,TIL-WSI-TCGA,src-a1118c2c4a9d11b6,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=33948919,homepage_url,https://www.cancerimagingarchive.net/analysis-result/til-wsi-tcga/,https://www.cancerimagingarchive.net/analysis-result/til-wsi-tcga/
+r-1eecd2a288b15686,C-NMC 2019,src-4d620491b1cd7aa0,modality,Histopathology (WSI),imaging_modality,Light microscopy,https://www.cancerimagingarchive.net/collection/c-nmc-2019/
+r-1eecd2a288b15686,C-NMC 2019,src-4d620491b1cd7aa0,task,Cls,original_tasks,Blast classification,https://www.cancerimagingarchive.net/collection/c-nmc-2019/
+r-1eecd2a288b15686,C-NMC 2019,src-4d620491b1cd7aa0,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=52758223,homepage_url,https://www.cancerimagingarchive.net/collection/c-nmc-2019/,https://www.cancerimagingarchive.net/collection/c-nmc-2019/
+r-680e2a575fcbc7e1,CPTAC-AML,src-040b7a36eefc69cb,modality,Histopathology (WSI),imaging_modality,Whole-slide histopathology,https://www.cancerimagingarchive.net/collection/cptac-aml/
+r-680e2a575fcbc7e1,CPTAC-AML,src-040b7a36eefc69cb,structure,Bone Marrow,anatomical_region,"Bone marrow, Blood",https://www.cancerimagingarchive.net/collection/cptac-aml/
+r-680e2a575fcbc7e1,CPTAC-AML,src-040b7a36eefc69cb,diseases,Acute Myeloid Leukemia,disease,Acute myeloid leukemia,https://www.cancerimagingarchive.net/collection/cptac-aml/
+r-680e2a575fcbc7e1,CPTAC-AML,src-040b7a36eefc69cb,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=47677483,homepage_url,https://www.cancerimagingarchive.net/collection/cptac-aml/,https://www.cancerimagingarchive.net/collection/cptac-aml/
+r-4a346a7aefd67746,CATCH,src-99d92863eb146196,modality,Histopathology (WSI),imaging_modality,Histopathology (whole-slide),https://www.cancerimagingarchive.net/collection/catch/
+r-4a346a7aefd67746,CATCH,src-99d92863eb146196,diseases,Skin Cancer,disease,Canine cutaneous tumours,https://www.cancerimagingarchive.net/collection/catch/
+r-4a346a7aefd67746,CATCH,src-99d92863eb146196,task,Seg,original_tasks,Tissue segmentation,https://www.cancerimagingarchive.net/collection/catch/
+r-4a346a7aefd67746,CATCH,src-99d92863eb146196,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=101941773,homepage_url,https://www.cancerimagingarchive.net/collection/catch/,https://www.cancerimagingarchive.net/collection/catch/
+r-ef58ceea47509d16,NADT-Prostate,src-750017c3f8775829,modality,Histopathology (WSI),imaging_modality,"Whole-slide histopathology, Immunohistochemistry",https://www.cancerimagingarchive.net/collection/nadt-prostate/
+r-ef58ceea47509d16,NADT-Prostate,src-750017c3f8775829,diseases,Prostate Cancer,disease,Prostate cancer,https://www.cancerimagingarchive.net/collection/nadt-prostate/
+r-ef58ceea47509d16,NADT-Prostate,src-750017c3f8775829,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=91357374,homepage_url,https://www.cancerimagingarchive.net/collection/nadt-prostate/,https://www.cancerimagingarchive.net/collection/nadt-prostate/
+r-c83a8a69df02243a,HER2 tumor ROIs,src-22cd641c1c544669,modality,Histopathology (WSI),imaging_modality,Whole-slide histopathology,https://www.cancerimagingarchive.net/collection/her2-tumor-rois/
+r-c83a8a69df02243a,HER2 tumor ROIs,src-22cd641c1c544669,diseases,HER2+ Breast Cancer,disease,Breast cancer,https://www.cancerimagingarchive.net/collection/her2-tumor-rois/
+r-c83a8a69df02243a,HER2 tumor ROIs,src-22cd641c1c544669,task,Seg,original_tasks,"HER2 status prediction, Trastuzumab response prediction",https://www.cancerimagingarchive.net/collection/her2-tumor-rois/
+r-c83a8a69df02243a,HER2 tumor ROIs,src-22cd641c1c544669,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=119702524,homepage_url,https://www.cancerimagingarchive.net/collection/her2-tumor-rois/,https://www.cancerimagingarchive.net/collection/her2-tumor-rois/
+r-09521edbf19ba24b,CRC_FFPE-CODEX_CellNeighs,src-fc30e604e6470af9,modality,Histopathology (WSI),imaging_modality,CODEX multiplex imaging,https://www.cancerimagingarchive.net/collection/crc_ffpe-codex_cellneighs/
+r-09521edbf19ba24b,CRC_FFPE-CODEX_CellNeighs,src-fc30e604e6470af9,structure,Colorectal,anatomical_region,Colon,https://www.cancerimagingarchive.net/collection/crc_ffpe-codex_cellneighs/
+r-09521edbf19ba24b,CRC_FFPE-CODEX_CellNeighs,src-fc30e604e6470af9,diseases,Colorectal Cancer,disease,Colorectal cancer,https://www.cancerimagingarchive.net/collection/crc_ffpe-codex_cellneighs/
+r-09521edbf19ba24b,CRC_FFPE-CODEX_CellNeighs,src-fc30e604e6470af9,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70227790,homepage_url,https://www.cancerimagingarchive.net/collection/crc_ffpe-codex_cellneighs/,https://www.cancerimagingarchive.net/collection/crc_ffpe-codex_cellneighs/
+r-a93b43a614cd22d2,Post-NAT-BRCA,src-22498a29b1d4ebbe,modality,Histopathology (WSI),imaging_modality,Whole-slide histopathology,https://www.cancerimagingarchive.net/collection/post-nat-brca/
+r-a93b43a614cd22d2,Post-NAT-BRCA,src-22498a29b1d4ebbe,diseases,Breast Cancer,disease,Breast cancer,https://www.cancerimagingarchive.net/collection/post-nat-brca/
+r-a93b43a614cd22d2,Post-NAT-BRCA,src-22498a29b1d4ebbe,task,Cls,original_tasks,"Tumor cellularity assessment, Cell classification",https://www.cancerimagingarchive.net/collection/post-nat-brca/
+r-a93b43a614cd22d2,Post-NAT-BRCA,src-22498a29b1d4ebbe,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=52758117,homepage_url,https://www.cancerimagingarchive.net/collection/post-nat-brca/,https://www.cancerimagingarchive.net/collection/post-nat-brca/
+r-b3a154d79f330577,Osteosarcoma Tumor Assessment,src-cb576c5dc0fdd1ef,modality,Histopathology (WSI),imaging_modality,Histopathology,https://www.cancerimagingarchive.net/collection/osteosarcoma-tumor-assessment/
+r-b3a154d79f330577,Osteosarcoma Tumor Assessment,src-cb576c5dc0fdd1ef,task,Cls,original_tasks,Tumor viability classification,https://www.cancerimagingarchive.net/collection/osteosarcoma-tumor-assessment/
+r-b3a154d79f330577,Osteosarcoma Tumor Assessment,src-cb576c5dc0fdd1ef,samples,1.1k,number_of_images,1144,https://www.cancerimagingarchive.net/collection/osteosarcoma-tumor-assessment/
+r-b3a154d79f330577,Osteosarcoma Tumor Assessment,src-cb576c5dc0fdd1ef,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=52756935,homepage_url,https://www.cancerimagingarchive.net/collection/osteosarcoma-tumor-assessment/,https://www.cancerimagingarchive.net/collection/osteosarcoma-tumor-assessment/
+r-a6b8aad437755f76,Quilt-1M,src-f981e54a3d8eec7e,modality,Histopathology (Patch),imaging_modality,Histopathology,https://github.com/wisdomikezogwo/quilt1m
+r-c12cfe1615bd875c,CMB-MEL,src-e243123db65d39f1,modality,Multi,imaging_modality,"CT, MRI, PET, Histopathology (whole-slide), Ultrasound",https://www.cancerimagingarchive.net/collection/cmb-mel/
+r-c12cfe1615bd875c,CMB-MEL,src-e243123db65d39f1,structure,Brain,anatomical_region,Various,https://www.cancerimagingarchive.net/collection/cmb-mel/
+r-c12cfe1615bd875c,CMB-MEL,src-e243123db65d39f1,diseases,"Melanoma, Cerebral microbleed",disease,Melanoma,https://www.cancerimagingarchive.net/collection/cmb-mel/
+r-71a035efaaab0612,CREMI,src-5f558ce086f615c3,modality,Microscopy,imaging_modality,Electron microscopy,https://cremi.org
+r-71a035efaaab0612,CREMI,src-5f558ce086f615c3,structure,Brain,anatomical_region,Neural tissue,https://cremi.org
+r-71a035efaaab0612,CREMI,src-5f558ce086f615c3,task,Seg,original_tasks,Neuron reconstruction,https://cremi.org
+r-a9fa68825b01fe8a,2018 Data Science Bowl,src-25858a38cd9982b5,modality,Microscopy,imaging_modality,Light microscopy,https://www.nature.com/articles/s41592-019-0612-7
+r-a9fa68825b01fe8a,2018 Data Science Bowl,src-25858a38cd9982b5,task,Seg,original_tasks,Nucleus segmentation,https://www.nature.com/articles/s41592-019-0612-7
+r-d916067d97d9f684,ICIAR 2018 (Microscopy),src-11986fbc59300e99,modality,Microscopy,imaging_modality,Histopathology (microscopy),https://iciar2018-challenge.grand-challenge.org/Dataset/
+r-d916067d97d9f684,ICIAR 2018 (Microscopy),src-11986fbc59300e99,diseases,Breast Cancer,disease,Breast cancer,https://iciar2018-challenge.grand-challenge.org/Dataset/
+r-d916067d97d9f684,ICIAR 2018 (Microscopy),src-11986fbc59300e99,task,Cls,original_tasks,Breast tissue classification,https://iciar2018-challenge.grand-challenge.org/Dataset/
+r-5f464bc1d2bd2192,CBC (Counting),src-c338f54bfea5a3e3,modality,Microscopy,imaging_modality,Light microscopy,https://github.com/MahmudulAlam/Complete-Blood-Cell-Count-Dataset
+r-5f464bc1d2bd2192,CBC (Counting),src-c338f54bfea5a3e3,structure,Full Body,anatomical_region,Blood,https://github.com/MahmudulAlam/Complete-Blood-Cell-Count-Dataset
+r-5f464bc1d2bd2192,CBC (Counting),src-c338f54bfea5a3e3,task,Reg,original_tasks,Blood cell counting,https://github.com/MahmudulAlam/Complete-Blood-Cell-Count-Dataset
+r-1df37d58c4a9b079,Kaggle-HPA,src-70a7d03d90c9548a,modality,Microscopy,imaging_modality,Fluorescence microscopy,https://www.proteinatlas.org/news/2023-01-04/a-crowd-sourced-competition-to-extract-single-cell-features-from-bioimages
+r-1df37d58c4a9b079,Kaggle-HPA,src-70a7d03d90c9548a,task,Seg,original_tasks,Subcellular localization,https://www.proteinatlas.org/news/2023-01-04/a-crowd-sourced-competition-to-extract-single-cell-features-from-bioimages
+r-f2c194829981d38d,Cervix93 Cytology,src-b86346c088bef81d,modality,Microscopy,imaging_modality,Cytology,https://github.com/parham-ap/cytology_dataset
+r-f2c194829981d38d,Cervix93 Cytology,src-b86346c088bef81d,diseases,Cervical Cancer,disease,Cervical lesions,https://github.com/parham-ap/cytology_dataset
+r-f2c194829981d38d,Cervix93 Cytology,src-b86346c088bef81d,task,Cls,original_tasks,"Cytology grading, Nucleus localization",https://github.com/parham-ap/cytology_dataset
+r-19f231ad2c131ab9,DLBCL-Morph,src-0faf0771a3665f04,modality,Microscopy,imaging_modality,Whole-slide histopathology,https://github.com/stanfordmlgroup/DLBCL-Morph
+r-19f231ad2c131ab9,DLBCL-Morph,src-0faf0771a3665f04,structure,Retina,anatomical_region,Lymph node,https://github.com/stanfordmlgroup/DLBCL-Morph
+r-19f231ad2c131ab9,DLBCL-Morph,src-0faf0771a3665f04,diseases,DLBCL Lymphoma,disease,Diffuse large B-cell lymphoma,https://github.com/stanfordmlgroup/DLBCL-Morph
+r-3c449d8b727788ae,BBBC041,src-938d119b1b2c8cce,modality,Microscopy,imaging_modality,Light microscopy,https://bbbc.broadinstitute.org/BBBC041
+r-3c449d8b727788ae,BBBC041,src-938d119b1b2c8cce,structure,Cell,anatomical_region,Blood,https://bbbc.broadinstitute.org/BBBC041
+r-3c449d8b727788ae,BBBC041,src-938d119b1b2c8cce,task,Seg,original_tasks,Cell identification,https://bbbc.broadinstitute.org/BBBC041
+r-3c449d8b727788ae,BBBC041,src-938d119b1b2c8cce,samples,1.3k,number_of_images,1364,https://bbbc.broadinstitute.org/BBBC041
+r-ce6e59b029a79ac9,FMD,src-40f2982952c9e071,modality,Microscopy,imaging_modality,Fluorescence microscopy,https://github.com/yinhaoz/denoising-fluorescence
+r-ce6e59b029a79ac9,FMD,src-40f2982952c9e071,task,"Cls, Seg",original_tasks,Denoising,https://github.com/yinhaoz/denoising-fluorescence
+r-ec94afe721b4094d,MHSMA,src-0f21d973e031b032,modality,Microscopy,imaging_modality,Light microscopy,https://github.com/soroushj/mhsma-dataset
+r-ec94afe721b4094d,MHSMA,src-0f21d973e031b032,structure,NA,anatomical_region,Sperm,https://github.com/soroushj/mhsma-dataset
+r-ec94afe721b4094d,MHSMA,src-0f21d973e031b032,diseases,NA,disease,Male infertility,https://github.com/soroushj/mhsma-dataset
+r-ec94afe721b4094d,MHSMA,src-0f21d973e031b032,task,Cls,original_tasks,Sperm morphology classification,https://github.com/soroushj/mhsma-dataset
+r-06429531c69f0b8c,ICIAR 2018 (Microscopy),src-d9bcec3effb997a4,modality,"Microscopy, WSI",imaging_modality,Histopathology (microscopy),https://iciar2018-challenge.grand-challenge.org/Dataset/
+r-06429531c69f0b8c,ICIAR 2018 (Microscopy),src-d9bcec3effb997a4,structure,NA,anatomical_region,Breast,https://iciar2018-challenge.grand-challenge.org/Dataset/
+r-06429531c69f0b8c,ICIAR 2018 (Microscopy),src-d9bcec3effb997a4,diseases,Breast Cancer,disease,Breast cancer,https://iciar2018-challenge.grand-challenge.org/Dataset/
+r-06429531c69f0b8c,ICIAR 2018 (Microscopy),src-d9bcec3effb997a4,task,Seg,original_tasks,Breast tissue classification,https://iciar2018-challenge.grand-challenge.org/Dataset/
+r-9aea25b7c7bc6fe3,CBC (Detection),src-b882948200779a0a,modality,Microscopy,imaging_modality,Light microscopy,https://github.com/MahmudulAlam/Complete-Blood-Cell-Count-Dataset
+r-9aea25b7c7bc6fe3,CBC (Detection),src-b882948200779a0a,structure,Full Body,anatomical_region,Blood,https://github.com/MahmudulAlam/Complete-Blood-Cell-Count-Dataset
+r-9aea25b7c7bc6fe3,CBC (Detection),src-b882948200779a0a,task,Det,original_tasks,Blood cell detection,https://github.com/MahmudulAlam/Complete-Blood-Cell-Count-Dataset
+r-bb69cd5a2f4d89ef,ICIAR 2018 (WSI),src-0f918ce3c5af6823,modality,"Microscopy, WSI",imaging_modality,Whole-slide histopathology,https://iciar2018-challenge.grand-challenge.org/Dataset/
+r-bb69cd5a2f4d89ef,ICIAR 2018 (WSI),src-0f918ce3c5af6823,structure,NA,anatomical_region,Breast,https://iciar2018-challenge.grand-challenge.org/Dataset/
+r-bb69cd5a2f4d89ef,ICIAR 2018 (WSI),src-0f918ce3c5af6823,diseases,Breast Cancer,disease,Breast cancer,https://iciar2018-challenge.grand-challenge.org/Dataset/
+r-bb69cd5a2f4d89ef,ICIAR 2018 (WSI),src-0f918ce3c5af6823,task,Seg,original_tasks,Breast tissue localization,https://iciar2018-challenge.grand-challenge.org/Dataset/
+r-bb69cd5a2f4d89ef,ICIAR 2018 (WSI),src-0f918ce3c5af6823,samples,400,number_of_images,30,https://www.sciencedirect.com/science/article/pii/S1361841518307941
+r-bb69cd5a2f4d89ef,ICIAR 2018 (WSI),src-0f918ce3c5af6823,url,https://iciar2018-challenge.grand-challenge.org/,homepage_url,https://iciar2018-challenge.grand-challenge.org/Dataset/,https://iciar2018-challenge.grand-challenge.org/Dataset/
+r-67bae33f394536a3,CMB-MEL,src-a972bd4e08d4a95c,modality,Multi,imaging_modality,"CT, MRI, PET, Histopathology (whole-slide), Ultrasound",https://www.cancerimagingarchive.net/collection/cmb-mel/
+r-67bae33f394536a3,CMB-MEL,src-a972bd4e08d4a95c,structure,Brain,anatomical_region,Various,https://www.cancerimagingarchive.net/collection/cmb-mel/
+r-67bae33f394536a3,CMB-MEL,src-a972bd4e08d4a95c,diseases,Melanoma (Cerebral microbleeds),disease,Melanoma,https://www.cancerimagingarchive.net/collection/cmb-mel/
+r-67bae33f394536a3,CMB-MEL,src-a972bd4e08d4a95c,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93258432,homepage_url,https://www.cancerimagingarchive.net/collection/cmb-mel/,https://www.cancerimagingarchive.net/collection/cmb-mel/
+r-ad54b8bf1f595cc2,MITOS-ATYPIA-14,src-913dadc7c955ab73,modality,Biopsy slides,imaging_modality,Histopathology,https://mitos-atypia-14.grand-challenge.org/
+r-ad54b8bf1f595cc2,MITOS-ATYPIA-14,src-913dadc7c955ab73,diseases,Breast Cancer,disease,Breast cancer,https://mitos-atypia-14.grand-challenge.org/
+r-ad54b8bf1f595cc2,MITOS-ATYPIA-14,src-913dadc7c955ab73,task,Cls,original_tasks,"Mitotic figure detection, Nuclear atypia grading",https://mitos-atypia-14.grand-challenge.org/
+r-426cddc8befdd39a,PBC_dataset_normal_DIB,src-6d4a5334cd21ff7e,modality,Microscopy,imaging_modality,Light microscopy,https://api.datacite.org/dois/10.17632/snkd93bnjr.1
+r-426cddc8befdd39a,PBC_dataset_normal_DIB,src-6d4a5334cd21ff7e,task,Cls,original_tasks,Peripheral blood cell classification,https://api.datacite.org/dois/10.17632/snkd93bnjr.1
+r-426cddc8befdd39a,PBC_dataset_normal_DIB,src-6d4a5334cd21ff7e,year,NA,release_year,2020,https://api.datacite.org/dois/10.17632/snkd93bnjr.1
+r-426cddc8befdd39a,PBC_dataset_normal_DIB,src-6d4a5334cd21ff7e,samples,0,number_of_images,17092,https://api.datacite.org/dois/10.17632/snkd93bnjr.1
+r-3b20e0f4d0edd60c,CPTAC-CM,src-de5c5f9c102067a2,modality,CT/ MR/ PT,imaging_modality,"CT, MRI, PET, Histopathology (whole-slide)",https://www.cancerimagingarchive.net/collection/cptac-cm/
+r-3b20e0f4d0edd60c,CPTAC-CM,src-de5c5f9c102067a2,diseases,Cutaneous Melanoma,disease,Cutaneous melanoma,https://www.cancerimagingarchive.net/collection/cptac-cm/
+r-3864d07a1bcfb66d,CMB-MEL,src-8ffe91d2cbb999b2,modality,CT/ PET/ US/ WSI,imaging_modality,"CT, MRI, PET, Histopathology (whole-slide), Ultrasound",https://www.cancerimagingarchive.net/collection/cmb-mel/
+r-3864d07a1bcfb66d,CMB-MEL,src-8ffe91d2cbb999b2,structure,Skin,anatomical_region,Various,https://www.cancerimagingarchive.net/collection/cmb-mel/
+r-3864d07a1bcfb66d,CMB-MEL,src-8ffe91d2cbb999b2,url,https://doi.org/10.7937/GWSP-WH72,homepage_url,https://www.cancerimagingarchive.net/collection/cmb-mel/,https://www.cancerimagingarchive.net/collection/cmb-mel/
+r-a9e61c2f00389070,National Lung Screening Trial (NLST) 2D-Pathology,src-179e3eb1b955992d,modality,CT/ MICROSCOPY,imaging_modality,Tissue microarray,https://www.cancerimagingarchive.net/collection/nlst/
+r-a9e61c2f00389070,National Lung Screening Trial (NLST) 2D-Pathology,src-179e3eb1b955992d,structure,Chest,anatomical_region,Lung,https://www.cancerimagingarchive.net/collection/nlst/
+r-2dcffee0e51e10a0,CMB-MEL,src-7c6a2df5414026bb,modality,PET/CT/ US/ WSI,imaging_modality,"CT, MRI, PET, Histopathology (whole-slide), Ultrasound",https://www.cancerimagingarchive.net/collection/cmb-mel/
+r-2dcffee0e51e10a0,CMB-MEL,src-7c6a2df5414026bb,structure,Skin,anatomical_region,Various,https://www.cancerimagingarchive.net/collection/cmb-mel/
+r-2dcffee0e51e10a0,CMB-MEL,src-7c6a2df5414026bb,url,https://doi.org/10.7937/GWSP-WH72,homepage_url,https://www.cancerimagingarchive.net/collection/cmb-mel/,https://www.cancerimagingarchive.net/collection/cmb-mel/
+r-8c9ebddcff5f9693,CMB-MEL,src-92bcbf2b739ae111,modality,US/ CT/ PET/ WSI,imaging_modality,"CT, MRI, PET, Histopathology (whole-slide), Ultrasound",https://www.cancerimagingarchive.net/collection/cmb-mel/
+r-8c9ebddcff5f9693,CMB-MEL,src-92bcbf2b739ae111,structure,Skin,anatomical_region,Various,https://www.cancerimagingarchive.net/collection/cmb-mel/
+r-8c9ebddcff5f9693,CMB-MEL,src-92bcbf2b739ae111,url,https://doi.org/10.7937/GWSP-WH72,homepage_url,https://www.cancerimagingarchive.net/collection/cmb-mel/,https://www.cancerimagingarchive.net/collection/cmb-mel/
+r-1ffb6b0390e5d7ae,MitoEM,src-ad46d44f54674961,modality,3D MICROSCOPY,imaging_modality,Electron microscopy,https://mitoem.grand-challenge.org/
+r-1ffb6b0390e5d7ae,MitoEM,src-ad46d44f54674961,task,Seg,original_tasks,Mitochondrial segmentation,https://mitoem.grand-challenge.org/
+r-a66134ebe5b3f18d,3D Platelet EM,src-ca041df79451dec8,modality,3D MICROSCOPY,imaging_modality,Electron microscopy,https://leapmanlab.github.io/dense-cell/
+r-a66134ebe5b3f18d,3D Platelet EM,src-ca041df79451dec8,structure,Platelet,anatomical_region,Blood,https://leapmanlab.github.io/dense-cell/
+r-a66134ebe5b3f18d,3D Platelet EM,src-ca041df79451dec8,task,Seg,original_tasks,Cell segmentation,https://leapmanlab.github.io/dense-cell/
+r-2f7251be01f32590,PCa Bx 3Dpathology,src-7aad766611bca63b,modality,3D MICROSCOPY,imaging_modality,3D light-sheet microscopy,https://www.cancerimagingarchive.net/collection/pca_bx_3dpathology/
+r-2f7251be01f32590,PCa Bx 3Dpathology,src-7aad766611bca63b,task,Seg/ Loc,original_tasks,"Gland segmentation, Risk stratification",https://www.cancerimagingarchive.net/collection/pca_bx_3dpathology/

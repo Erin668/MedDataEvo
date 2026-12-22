@@ -28,19 +28,23 @@ The existing inventory now supports scoped evidence, independent family membersh
 | documented corrections | 1 |
 | families | 990 |
 | releases | 1124 |
-| task assertions | 1504 |
+| task assertions | 1614 |
 | subsets | 2 |
-| verified edges | 15 |
+| verified edges | 19 |
 | fully verified | 0 |
-| partially verified | 134 |
-| provisional matches | 1 |
-| unresolved | 902 |
+| partially verified | 237 |
+| provisional matches | 0 |
+| unresolved | 900 |
 | manual review | 1124 |
 | inferred labels | 2637 |
 | releases with inference | 1106 |
 | provisional families | 989 |
-| release status counts | {'partial': 134, 'requires_manual_review': 801, 'unverified': 188, 'provisional': 1} |
+| release status counts | {'partial': 237, 'requires_manual_review': 726, 'unverified': 161} |
 
+
+## Pathology evidence review
+
+[Scope and source tables](docs/pathology_verification_report.md) · [Evolution](docs/pathology_evolution.md) · [Records](data/exports/pathology_verified.jsonl) · [Corrections](data/exports/pathology_corrections.csv) · [Lineage](data/exports/pathology_lineage.jsonl)
 
 ## Ophthalmology evidence review
 
@@ -48,4 +52,4 @@ The existing inventory now supports scoped evidence, independent family membersh
 
 ## Phase 2
 
-Run `python scripts/pipeline.py` and `python -m unittest discover -s tests -v` after installing requirements. Triage [unresolved records](data/review/queue.json) by identity, units and rights. Verify the PathologyVQA crosswalk, task boundaries, patient counts and study overlap before drawing clinical conclusions. Add independent catalogs through the [source registry](docs/adding_new_datasets.md). See the [dermatology review](docs/dermatology_verification_report.md) for field checks, unresolved identities and release-specific denominators.
+Run `python scripts/pipeline.py` and `python -m unittest discover -s tests -v` after installing requirements. Triage [unresolved records](data/review/queue.json) by identity, units and rights. Verify task boundaries, patient counts and study overlap before drawing clinical conclusions. Add independent catalogs through the [source registry](docs/adding_new_datasets.md). See the [dermatology review](docs/dermatology_verification_report.md) for field checks, unresolved identities and release-specific denominators.

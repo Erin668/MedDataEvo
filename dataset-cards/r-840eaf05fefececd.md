@@ -85,6 +85,21 @@ DermaMNIST component of MedMNIST v1 only. Other components are outside the scope
 
 - [Source](https://arxiv.org/pdf/2010.14925) The paper identifies HAM10000 and the seven-class resizing protocol. {"source": "HAM10000", "images": 10015, "imaging_modality": "Dermoscopy", "annotation_granularity": "Image", "annotation_type": "Diagnostic category", "sample_representation": "28 by 28 RGB dermoscopic image + One of seven labels", "preprint_year": 2020}
 
+## Pathology screening
+
+Mixed · unresolved · [1](https://medmnist.com/v1)
+
+PathMNIST subset only. Nine tissue classes with 89996 training, 10004 validation and 7180 test images. No benchmark-wide pathology total.
+
+Reference only, pending identity review
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Tissue classification | Nine classes | PathMNIST v1 |
+
+
+[Methods and open questions](../docs/pathology_verification_report.md)
+
 ## Ophthalmology screening
 
 Mixed · unresolved · [1](https://medmnist.com/v1)

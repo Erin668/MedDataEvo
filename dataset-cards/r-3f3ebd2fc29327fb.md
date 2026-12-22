@@ -56,3 +56,12 @@ No verified edge recorded.
 
 - [src-29697732dc51789a](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L15746)
 - [src-62d645fb3497fb17](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1336)
+
+## Pathology screening
+
+Linked Cohort · unresolved · [1](https://www.cancerimagingarchive.net/collection/tcga-ucec/)
+
+TCIA radiology or derived analysis. A TCGA project identifier does not prove that this download contains slides or that every subject has matching tissue.
+
+
+[Methods and open questions](../docs/pathology_verification_report.md)

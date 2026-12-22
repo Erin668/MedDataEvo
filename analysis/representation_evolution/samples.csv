@@ -11,6 +11,7 @@ release_year,sample_representation,release_count
 2019,"Dermoscopic image + Diagnostic category with out-of-training option | Dermoscopic image + Age, sex and site + Diagnostic category with out-of-training option",1
 2020,Dermoscopic image + Patient context + Malignant status,1
 2020,Foot photograph + Ulcer bounding boxes,1
+2020,Image + Question + Answer,1
 2020,Image + Segmentation mask,1
 2020,Smartphone photo + Up to 22 clinical features + Lesion diagnosis,1
 2021,Clinical atlas photograph + Condition and Fitzpatrick type,1
