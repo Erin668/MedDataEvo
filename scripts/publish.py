@@ -46,9 +46,11 @@ def show(x):
 
 def values(r, k):
     x = r[k]
+    if x is None:
+        return []
     if (
         k == "reported_task"
-        and r["field_level_provenance"][k]["status"] == "conflicting"
+        and r["field_level_provenance"].get(k, {}).get("status") == "conflicting"
     ):
         return []
     if k == "reported_task":
@@ -108,7 +110,7 @@ def analyse(rows, edges):
         reuse = [
             e["relationship_type"]
             for e in edges
-            if e["source_dataset_id"] == r["dataset_id"]
+            if e["source_release_id"] == r["release_id"]
         ]
         enriched.append(
             dict(r, reuse=reuse, origin="Derived" if r["parent_datasets"] else None)
@@ -204,9 +206,20 @@ def figures(rows):
 def publish(t, s):
     rows = t["release"]
     edges = t["relationship"]
-    byid = {r["dataset_id"]: r for r in rows}
+    import curation as cur
+
+    pages = {}
+    byid = {r["release_id"]: r for r in rows}
     sources = {x["upstream_record_id"]: x for x in t["evidence"]}
     claims = read("data/verified/claims.json")
+
+    evidence = defaultdict(list)
+    objectives = defaultdict(list)
+    for c in claims:
+        if c["verification_scope"] == "release":
+            evidence[c["target_id"]].append(c)
+    for tsk in t["task"]:
+        objectives[tsk["release_id"]].append(tsk["objective"])
 
     def link(r, prefix=""):
         u = sources[r["upstream_record_id"][0]]["original_metadata"]
@@ -221,7 +234,7 @@ def publish(t, s):
     relation_rows = []
     mermaid = "graph LR\n"
     for e in edges:
-        a, b = [byid[e[k + "_dataset_id"]] for k in ["source", "target"]]
+        a, b = [byid[e[k + "_release_id"]] for k in ["source", "target"]]
         relation_rows.append(
             [
                 link(a, "../"),
@@ -230,7 +243,7 @@ def publish(t, s):
                 f"[{e['newly_added_information']}]({e['evidence_url']})",
             ]
         )
-        mermaid += f"  {a['dataset_id'].replace('-','')}[\"{a['dataset_name']}\"] -->|{e['relationship_type']}| {b['dataset_id'].replace('-','')}[\"{b['dataset_name']}\"]\n"
+        mermaid += f"  {a['release_id'].replace('-','')}[\"{a['dataset_name']}\"] -->|{e['relationship_type']}| {b['release_id'].replace('-','')}[\"{b['dataset_name']}\"]\n"
     write("assets/diagrams/lineage.mmd", mermaid)
     write(
         "lineage/README.md",
@@ -270,7 +283,7 @@ def publish(t, s):
         related = [
             line
             for line, e in zip(relation_rows, edges)
-            if r["dataset_id"] in (e["source_dataset_id"], e["target_dataset_id"])
+            if r["release_id"] in (e["source_release_id"], e["target_release_id"])
         ]
         card += "\n## Lineage\n\n" + (
             table(["Source", "Relation", "Target", "Evidence"], related)
@@ -278,16 +291,21 @@ def publish(t, s):
             else "No verified edge recorded.\n"
         )
         card += "\n## Evidence\n\n"
-        if r["dataset_name"] in claims:
-            claim = claims[r["dataset_name"]]
-            card += f"[Primary evidence]({claim['url']}) — {claim['note']}\n\n"
+        if r["release_id"] in evidence:
+            card += f"Latest verified release field: {show(r['last_verified'])}\n\n"
+        for claim in evidence.get(r["release_id"], []):
+            card += f"[{show(claim['source_title'])}]({claim['source_url']}) — {show(claim['evidence_description'])}\n\n"
         for i in r["upstream_record_id"]:
             card += f"- [{i}]({sources[i]['upstream_url']})\n"
-        write("dataset-cards/" + r["release_id"] + ".md", card)
+        pages["dataset-cards/" + r["release_id"] + ".md"] = card
     for dim, key in dims.items():
         bins = defaultdict(list)
         for r in rows:
-            for val in values(r, key) or ["Unknown"]:
+            for val in (
+                sorted(set(objectives[r["release_id"]]))
+                if dim == "task"
+                else values(r, key)
+            ) or ["Unknown"]:
                 bins[str(val)].append(r)
         body = (
             "# Browse by "
@@ -303,14 +321,21 @@ def publish(t, s):
                         [
                             link(r, "../../"),
                             show(r["release_year"]),
-                            show(r["reported_task"]),
+                            (
+                                show(sorted(set(objectives[r["release_id"]])))
+                                if dim == "task"
+                                else show(r["reported_task"])
+                            ),
                         ]
                         for r in group
                     ],
                 )
                 + "\n"
             )
-        write(f"browse/by-{dim}/README.md", body)
+        pages[f"browse/by-{dim}/README.md"] = body
+    cur.reconcile_pages(
+        pages, "data/processed/generated.json", read("data/verified/redirects.json")
+    )
     analyse(rows, edges)
     figures(rows)
     keys = list(rows[0])
@@ -366,10 +391,28 @@ def publish(t, s):
                 for k, v in schema("release")["properties"].items()
             ],
         )
-        + "\nSee [methodology](methodology.md) for status and identity rules.\n",
+        + "\nSee [coverage](coverage.md), [verification rules](verification_workflow.md) and [identifier policy](identifier_policy.md). Join release.dataset_id to dataset and dataset.dataset_family_id to family.family_id. Join task.release_id and subsets.task_id for finer scopes. verified/claims.json contains dated source assertions. processed/assertions.json preserves active values and history at each scope. The release provenance baseline retains pre-correction values. A conflicting scalar is withheld, with an unknown code for an axis or the inventory title for display.\n",
+    )
+    cov = read("data/processed/coverage.json")
+    write(
+        "docs/coverage.md",
+        "# Release field coverage\n\nCount and percentage of all candidate releases.\n\n"
+        + table(
+            ["Field", *next(iter(cov.values())).keys()],
+            [
+                [
+                    k,
+                    *[
+                        str(x["count"]) + " (" + str(x["percent"]) + "%)"
+                        for x in v.values()
+                    ],
+                ]
+                for k, v in cov.items()
+            ],
+        ),
     )
     nav = " · ".join(f"[{d.title()}](browse/by-{d}/README.md)" for d in dims)
-    case = lambda name: link(next(r for r in rows if r["dataset_name"] == name))
+    case = lambda rid: link(byid[rid])
     for file in ["README", "PROJECT_STATUS"]:
         write(
             file + ".md",
@@ -377,9 +420,9 @@ def publish(t, s):
                 s=s,
                 nav=nav,
                 metrics=metrics,
-                frames=case("CholecSeg8k"),
-                vqa=case("PathologyVQA"),
-                video=case("Cholec80"),
+                frames=case("r-63b8064da6b410a6"),
+                vqa=case("r-7f47348d590ed2d1"),
+                video=case("r-7852b0f4972c46f4"),
             ),
         )
 

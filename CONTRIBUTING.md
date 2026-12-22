@@ -1,5 +1,7 @@
-# Contributing
+# Contributing evidence
 
-Start with a release ID and consult the [annotation guide](docs/annotation_guidelines.md). Submit precise evidence in data/verified/claims.json for a unique inventory name. For ambiguous names, submit an issue with the release ID first. Keep suspected links in data/review/suspected.json. Never include patient data, download credentials or restricted samples.
+Start with the [identifier policy](docs/identifier_policy.md) and [annotation protocol](docs/annotation_guidelines.md). Use the [verification workflow](docs/verification_workflow.md) for release corrections, conflict resolution and task definitions. Never match claims by title. Submit new sources through the [registry](docs/adding_new_datasets.md). Review [family assignments](docs/dataset_family_model.md) independently of release fields.
 
-Edit templates under scripts for generated front matter. Run `make all` and inspect the migration counts, evidence changes and documentation diff. For a new snapshot audit the upstream Git tree, schema and row formats before changing the pinned manifest. Keep earlier IDs in a crosswalk whenever a key changes.
+Keep source files, evidence IDs and historical dates immutable. Append superseding evidence for corrections. Include public citations and precise field scope. Do not include restricted records, credentials or patient data.
+
+Run `make setup` once, then `make all`. On Windows use `python -m pip install -r requirements.txt`, `python scripts/pipeline.py` and `python -m unittest discover -s tests -v`. Inspect the review queue, coverage and generated diff. Edit scripts/*.in and renderer code for generated content. Include the updated page manifest and redirects where appropriate.

@@ -1,0 +1,1916 @@
+{
+  "dataset_id": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 1124,
+      "percent": 100.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 0,
+      "percent": 0.0
+    }
+  },
+  "dataset_name": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 1124,
+      "percent": 100.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 0,
+      "percent": 0.0
+    }
+  },
+  "aliases": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "dataset_family_id": {
+    "verified": {
+      "count": 5,
+      "percent": 0.44
+    },
+    "inferred": {
+      "count": 1119,
+      "percent": 99.56
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 0,
+      "percent": 0.0
+    }
+  },
+  "release_id": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 1124,
+      "percent": 100.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 0,
+      "percent": 0.0
+    }
+  },
+  "version": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "release_year": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 1093,
+      "percent": 97.24
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 31,
+      "percent": 2.76
+    }
+  },
+  "data_collection_period": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "institution": {
+    "verified": {
+      "count": 1,
+      "percent": 0.09
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1123,
+      "percent": 99.91
+    }
+  },
+  "country": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "homepage_url": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "paper_url": {
+    "verified": {
+      "count": 3,
+      "percent": 0.27
+    },
+    "inferred": {
+      "count": 1,
+      "percent": 0.09
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1120,
+      "percent": 99.64
+    }
+  },
+  "doi": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "download_url": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "medical_specialty": {
+    "verified": {
+      "count": 3,
+      "percent": 0.27
+    },
+    "inferred": {
+      "count": 192,
+      "percent": 17.08
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 929,
+      "percent": 82.65
+    }
+  },
+  "anatomical_region": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "organ": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 514,
+      "percent": 45.73
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 610,
+      "percent": 54.27
+    }
+  },
+  "disease": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "clinical_procedure": {
+    "verified": {
+      "count": 1,
+      "percent": 0.09
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1123,
+      "percent": 99.91
+    }
+  },
+  "imaging_modality": {
+    "verified": {
+      "count": 1,
+      "percent": 0.09
+    },
+    "inferred": {
+      "count": 697,
+      "percent": 62.01
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 426,
+      "percent": 37.9
+    }
+  },
+  "acquisition_method": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "input_structure": {
+    "verified": {
+      "count": 7,
+      "percent": 0.62
+    },
+    "inferred": {
+      "count": 1,
+      "percent": 0.09
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1116,
+      "percent": 99.29
+    }
+  },
+  "output_structure": {
+    "verified": {
+      "count": 6,
+      "percent": 0.53
+    },
+    "inferred": {
+      "count": 1,
+      "percent": 0.09
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1117,
+      "percent": 99.38
+    }
+  },
+  "sample_representation": {
+    "verified": {
+      "count": 6,
+      "percent": 0.53
+    },
+    "inferred": {
+      "count": 1,
+      "percent": 0.09
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1117,
+      "percent": 99.38
+    }
+  },
+  "dimensionality": {
+    "verified": {
+      "count": 1,
+      "percent": 0.09
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 1123,
+      "percent": 99.91
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 0,
+      "percent": 0.0
+    }
+  },
+  "data_format": {
+    "verified": {
+      "count": 2,
+      "percent": 0.18
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1122,
+      "percent": 99.82
+    }
+  },
+  "paired_modalities": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "temporal_information": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "longitudinal_information": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "number_of_patients": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "number_of_studies": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "number_of_images": {
+    "verified": {
+      "count": 1,
+      "percent": 0.09
+    },
+    "inferred": {
+      "count": 1,
+      "percent": 0.09
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1122,
+      "percent": 99.82
+    }
+  },
+  "number_of_volumes": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "number_of_videos": {
+    "verified": {
+      "count": 2,
+      "percent": 0.18
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1122,
+      "percent": 99.82
+    }
+  },
+  "number_of_frames": {
+    "verified": {
+      "count": 1,
+      "percent": 0.09
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1123,
+      "percent": 99.91
+    }
+  },
+  "number_of_qa_pairs": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 1,
+      "percent": 0.09
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1123,
+      "percent": 99.91
+    }
+  },
+  "duration_hours": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "image_resolution": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "video_fps": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "annotation_type": {
+    "verified": {
+      "count": 6,
+      "percent": 0.53
+    },
+    "inferred": {
+      "count": 1,
+      "percent": 0.09
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1117,
+      "percent": 99.38
+    }
+  },
+  "annotation_granularity": {
+    "verified": {
+      "count": 5,
+      "percent": 0.44
+    },
+    "inferred": {
+      "count": 1,
+      "percent": 0.09
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1118,
+      "percent": 99.47
+    }
+  },
+  "annotation_source": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "annotation_method": {
+    "verified": {
+      "count": 2,
+      "percent": 0.18
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1122,
+      "percent": 99.82
+    }
+  },
+  "expert_verified": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "number_of_annotators": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "inter_annotator_agreement": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "reasoning_available": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "evidence_available": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "original_tasks": {
+    "verified": {
+      "count": 3,
+      "percent": 0.27
+    },
+    "inferred": {
+      "count": 1,
+      "percent": 0.09
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1120,
+      "percent": 99.64
+    }
+  },
+  "subsequent_tasks": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "potential_applications": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "target_capabilities": {
+    "verified": {
+      "count": 3,
+      "percent": 0.27
+    },
+    "inferred": {
+      "count": 964,
+      "percent": 85.77
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 157,
+      "percent": 13.97
+    }
+  },
+  "learning_paradigms": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "representative_models": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "parent_datasets": {
+    "verified": {
+      "count": 3,
+      "percent": 0.27
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1121,
+      "percent": 99.73
+    }
+  },
+  "derived_datasets": {
+    "verified": {
+      "count": 3,
+      "percent": 0.27
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1121,
+      "percent": 99.73
+    }
+  },
+  "newly_added_information": {
+    "verified": {
+      "count": 4,
+      "percent": 0.36
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1120,
+      "percent": 99.64
+    }
+  },
+  "dataset_evolution_type": {
+    "verified": {
+      "count": 4,
+      "percent": 0.36
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1120,
+      "percent": 99.64
+    }
+  },
+  "original_data_source": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "historical_significance": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "first_documented_model_usage": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "official_split": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "patient_level_split": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "multi_center": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "external_test_set": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "overlap_status": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "access_type": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 824,
+      "percent": 73.31
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 300,
+      "percent": 26.69
+    }
+  },
+  "licence": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "licence_url": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1124,
+      "percent": 100.0
+    }
+  },
+  "last_verified": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 8,
+      "percent": 0.71
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1116,
+      "percent": 99.29
+    }
+  },
+  "verification_status": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 1124,
+      "percent": 100.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 0,
+      "percent": 0.0
+    }
+  },
+  "upstream_record_id": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 1124,
+      "percent": 100.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 0,
+      "percent": 0.0
+    }
+  },
+  "upstream_url": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 1124,
+      "percent": 100.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 0,
+      "percent": 0.0
+    }
+  },
+  "original_metadata": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 1124,
+      "percent": 100.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 0,
+      "percent": 0.0
+    }
+  },
+  "evidence_sources": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 1124,
+      "percent": 100.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 0,
+      "percent": 0.0
+    }
+  },
+  "field_level_provenance": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 1124,
+      "percent": 100.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 0,
+      "percent": 0.0
+    }
+  },
+  "extraction_method": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 1124,
+      "percent": 100.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 0,
+      "percent": 0.0
+    }
+  },
+  "confidence": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 1124,
+      "percent": 100.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 0,
+      "percent": 0.0
+    }
+  },
+  "review_notes": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 1124,
+      "percent": 100.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 0,
+      "percent": 0.0
+    }
+  },
+  "representation": {
+    "verified": {
+      "count": 8,
+      "percent": 0.71
+    },
+    "inferred": {
+      "count": 1115,
+      "percent": 99.2
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1,
+      "percent": 0.09
+    }
+  },
+  "supervision": {
+    "verified": {
+      "count": 5,
+      "percent": 0.44
+    },
+    "inferred": {
+      "count": 339,
+      "percent": 30.16
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 780,
+      "percent": 69.4
+    }
+  },
+  "reported_scale": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 1121,
+      "percent": 99.73
+    },
+    "conflicting": {
+      "count": 1,
+      "percent": 0.09
+    },
+    "unknown": {
+      "count": 2,
+      "percent": 0.18
+    }
+  },
+  "reported_task": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 1080,
+      "percent": 96.09
+    },
+    "conflicting": {
+      "count": 1,
+      "percent": 0.09
+    },
+    "unknown": {
+      "count": 43,
+      "percent": 3.83
+    }
+  },
+  "reported_anatomy": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 1039,
+      "percent": 92.44
+    },
+    "conflicting": {
+      "count": 1,
+      "percent": 0.09
+    },
+    "unknown": {
+      "count": 84,
+      "percent": 7.47
+    }
+  },
+  "reported_condition": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 999,
+      "percent": 88.88
+    },
+    "conflicting": {
+      "count": 1,
+      "percent": 0.09
+    },
+    "unknown": {
+      "count": 124,
+      "percent": 11.03
+    }
+  },
+  "reported_label": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 1123,
+      "percent": 99.91
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1,
+      "percent": 0.09
+    }
+  },
+  "reported_modality": {
+    "verified": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 1123,
+      "percent": 99.91
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1,
+      "percent": 0.09
+    }
+  }
+}

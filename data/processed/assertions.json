@@ -1,0 +1,1512 @@
+[
+  {
+    "scope": "family",
+    "target_id": "f-isic-challenges",
+    "fields": {
+      "members": {
+        "evidence_id": "ev-isic-series",
+        "value": [
+          "d-7fe4a6efe6822f7b",
+          "d-5d08118bc37e149e",
+          "d-c54b18b7fff40dd9",
+          "d-7e56e7f8494c5160",
+          "d-18fc32591089f4e7"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://challenge.isic-archive.com/data/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-isic-series",
+            "value": [
+              "d-7fe4a6efe6822f7b",
+              "d-5d08118bc37e149e",
+              "d-c54b18b7fff40dd9",
+              "d-7e56e7f8494c5160",
+              "d-18fc32591089f4e7"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://challenge.isic-archive.com/data/",
+            "status": "verified_present"
+          }
+        ]
+      }
+    },
+    "last_verified": "2026-12-22"
+  },
+  {
+    "scope": "release",
+    "target_id": "r-5a98265b01a2128f",
+    "fields": {
+      "number_of_videos": {
+        "evidence_id": "ev-b6d744f0c626fa44",
+        "value": 50,
+        "verified_at": "2026-12-22",
+        "source": "https://cataracts.grand-challenge.org/Data/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-b6d744f0c626fa44",
+            "value": 50,
+            "verified_at": "2026-12-22",
+            "source": "https://cataracts.grand-challenge.org/Data/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "representation": {
+        "evidence_id": "ev-b6d744f0c626fa44",
+        "value": [
+          "A4"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://cataracts.grand-challenge.org/Data/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-b6d744f0c626fa44",
+            "value": [
+              "A4"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://cataracts.grand-challenge.org/Data/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "clinical_procedure": {
+        "evidence_id": "ev-b6d744f0c626fa44",
+        "value": [
+          "Cataract surgery"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://cataracts.grand-challenge.org/Data/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-b6d744f0c626fa44",
+            "value": [
+              "Cataract surgery"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://cataracts.grand-challenge.org/Data/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "medical_specialty": {
+        "evidence_id": "ev-b6d744f0c626fa44",
+        "value": [
+          "Ophthalmology"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://cataracts.grand-challenge.org/Data/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-b6d744f0c626fa44",
+            "value": [
+              "Ophthalmology"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://cataracts.grand-challenge.org/Data/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "institution": {
+        "evidence_id": "ev-b6d744f0c626fa44",
+        "value": "Brest University Hospital",
+        "verified_at": "2026-12-22",
+        "source": "https://cataracts.grand-challenge.org/Data/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-b6d744f0c626fa44",
+            "value": "Brest University Hospital",
+            "verified_at": "2026-12-22",
+            "source": "https://cataracts.grand-challenge.org/Data/",
+            "status": "verified_present"
+          }
+        ]
+      }
+    },
+    "last_verified": "2026-12-22"
+  },
+  {
+    "scope": "release",
+    "target_id": "r-63b8064da6b410a6",
+    "fields": {
+      "paper_url": {
+        "evidence_id": "ev-44ed5e3a02c1f412",
+        "value": "https://arxiv.org/abs/2012.12453",
+        "verified_at": "2026-12-22",
+        "source": "https://arxiv.org/abs/2012.12453",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-44ed5e3a02c1f412",
+            "value": "https://arxiv.org/abs/2012.12453",
+            "verified_at": "2026-12-22",
+            "source": "https://arxiv.org/abs/2012.12453",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "number_of_frames": {
+        "evidence_id": "ev-44ed5e3a02c1f412",
+        "value": 8080,
+        "verified_at": "2026-12-22",
+        "source": "https://arxiv.org/abs/2012.12453",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-44ed5e3a02c1f412",
+            "value": 8080,
+            "verified_at": "2026-12-22",
+            "source": "https://arxiv.org/abs/2012.12453",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "dimensionality": {
+        "evidence_id": "ev-44ed5e3a02c1f412",
+        "value": "2D",
+        "verified_at": "2026-12-22",
+        "source": "https://arxiv.org/abs/2012.12453",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-44ed5e3a02c1f412",
+            "value": "2D",
+            "verified_at": "2026-12-22",
+            "source": "https://arxiv.org/abs/2012.12453",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "representation": {
+        "evidence_id": "ev-44ed5e3a02c1f412",
+        "value": [
+          "A2"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://arxiv.org/abs/2012.12453",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-44ed5e3a02c1f412",
+            "value": [
+              "A2"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://arxiv.org/abs/2012.12453",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "ev-44ed5e3a02c1f412",
+        "value": [
+          "B4"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://arxiv.org/abs/2012.12453",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-44ed5e3a02c1f412",
+            "value": [
+              "B4"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://arxiv.org/abs/2012.12453",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "ev-44ed5e3a02c1f412",
+        "value": [
+          "C3"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://arxiv.org/abs/2012.12453",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-44ed5e3a02c1f412",
+            "value": [
+              "C3"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://arxiv.org/abs/2012.12453",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "input_structure": {
+        "evidence_id": "ev-44ed5e3a02c1f412",
+        "value": "Image",
+        "verified_at": "2026-12-22",
+        "source": "https://arxiv.org/abs/2012.12453",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-44ed5e3a02c1f412",
+            "value": "Image",
+            "verified_at": "2026-12-22",
+            "source": "https://arxiv.org/abs/2012.12453",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "output_structure": {
+        "evidence_id": "ev-44ed5e3a02c1f412",
+        "value": "Segmentation mask",
+        "verified_at": "2026-12-22",
+        "source": "https://arxiv.org/abs/2012.12453",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-44ed5e3a02c1f412",
+            "value": "Segmentation mask",
+            "verified_at": "2026-12-22",
+            "source": "https://arxiv.org/abs/2012.12453",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "annotation_type": {
+        "evidence_id": "ev-44ed5e3a02c1f412",
+        "value": [
+          "Semantic segmentation"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://arxiv.org/abs/2012.12453",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-44ed5e3a02c1f412",
+            "value": [
+              "Semantic segmentation"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://arxiv.org/abs/2012.12453",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "annotation_granularity": {
+        "evidence_id": "ev-44ed5e3a02c1f412",
+        "value": "Pixel",
+        "verified_at": "2026-12-22",
+        "source": "https://arxiv.org/abs/2012.12453",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-44ed5e3a02c1f412",
+            "value": "Pixel",
+            "verified_at": "2026-12-22",
+            "source": "https://arxiv.org/abs/2012.12453",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "original_tasks": {
+        "evidence_id": "ev-44ed5e3a02c1f412",
+        "value": [
+          "Semantic segmentation"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://arxiv.org/abs/2012.12453",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-44ed5e3a02c1f412",
+            "value": [
+              "Semantic segmentation"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://arxiv.org/abs/2012.12453",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "medical_specialty": {
+        "evidence_id": "ev-44ed5e3a02c1f412",
+        "value": [
+          "Surgery"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://arxiv.org/abs/2012.12453",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-44ed5e3a02c1f412",
+            "value": [
+              "Surgery"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://arxiv.org/abs/2012.12453",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "sample_representation": {
+        "evidence_id": "ev-44ed5e3a02c1f412",
+        "value": "Image + Segmentation mask",
+        "verified_at": "2026-12-22",
+        "source": "https://arxiv.org/abs/2012.12453",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-44ed5e3a02c1f412",
+            "value": "Image + Segmentation mask",
+            "verified_at": "2026-12-22",
+            "source": "https://arxiv.org/abs/2012.12453",
+            "status": "verified_present"
+          }
+        ]
+      }
+    },
+    "last_verified": "2026-12-22"
+  },
+  {
+    "scope": "release",
+    "target_id": "r-743de744bac02da8",
+    "fields": {
+      "paper_url": {
+        "evidence_id": "ev-9604ff4d9935ebe6",
+        "value": "https://www.nature.com/articles/s41467-022-30695-9",
+        "verified_at": "2026-12-22",
+        "source": "https://www.nature.com/articles/s41467-022-30695-9",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-9604ff4d9935ebe6",
+            "value": "https://www.nature.com/articles/s41467-022-30695-9",
+            "verified_at": "2026-12-22",
+            "source": "https://www.nature.com/articles/s41467-022-30695-9",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "original_tasks": {
+        "evidence_id": "ev-9604ff4d9935ebe6",
+        "value": [
+          "Brain tumour segmentation"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://www.nature.com/articles/s41467-022-30695-9",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-9604ff4d9935ebe6",
+            "value": [
+              "Brain tumour segmentation"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://www.nature.com/articles/s41467-022-30695-9",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "ev-9604ff4d9935ebe6",
+        "value": [
+          "C3"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://www.nature.com/articles/s41467-022-30695-9",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-9604ff4d9935ebe6",
+            "value": [
+              "C3"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://www.nature.com/articles/s41467-022-30695-9",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "representation": {
+        "evidence_id": "ev-9604ff4d9935ebe6",
+        "value": [
+          "A3",
+          "A6"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://www.nature.com/articles/s41467-022-30695-9",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-9604ff4d9935ebe6",
+            "value": [
+              "A3",
+              "A6"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://www.nature.com/articles/s41467-022-30695-9",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "ev-9604ff4d9935ebe6",
+        "value": [
+          "B4"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://www.nature.com/articles/s41467-022-30695-9",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-9604ff4d9935ebe6",
+            "value": [
+              "B4"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://www.nature.com/articles/s41467-022-30695-9",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "input_structure": {
+        "evidence_id": "ev-9604ff4d9935ebe6",
+        "value": "Multi-sequence volume",
+        "verified_at": "2026-12-22",
+        "source": "https://www.nature.com/articles/s41467-022-30695-9",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-9604ff4d9935ebe6",
+            "value": "Multi-sequence volume",
+            "verified_at": "2026-12-22",
+            "source": "https://www.nature.com/articles/s41467-022-30695-9",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "output_structure": {
+        "evidence_id": "ev-9604ff4d9935ebe6",
+        "value": "Voxel mask",
+        "verified_at": "2026-12-22",
+        "source": "https://www.nature.com/articles/s41467-022-30695-9",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-9604ff4d9935ebe6",
+            "value": "Voxel mask",
+            "verified_at": "2026-12-22",
+            "source": "https://www.nature.com/articles/s41467-022-30695-9",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "annotation_granularity": {
+        "evidence_id": "ev-9604ff4d9935ebe6",
+        "value": "Voxel",
+        "verified_at": "2026-12-22",
+        "source": "https://www.nature.com/articles/s41467-022-30695-9",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-9604ff4d9935ebe6",
+            "value": "Voxel",
+            "verified_at": "2026-12-22",
+            "source": "https://www.nature.com/articles/s41467-022-30695-9",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "annotation_type": {
+        "evidence_id": "ev-9604ff4d9935ebe6",
+        "value": [
+          "Segmentation"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://www.nature.com/articles/s41467-022-30695-9",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-9604ff4d9935ebe6",
+            "value": [
+              "Segmentation"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://www.nature.com/articles/s41467-022-30695-9",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "sample_representation": {
+        "evidence_id": "ev-9604ff4d9935ebe6",
+        "value": "Multi-sequence volume + Voxel mask",
+        "verified_at": "2026-12-22",
+        "source": "https://www.nature.com/articles/s41467-022-30695-9",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-9604ff4d9935ebe6",
+            "value": "Multi-sequence volume + Voxel mask",
+            "verified_at": "2026-12-22",
+            "source": "https://www.nature.com/articles/s41467-022-30695-9",
+            "status": "verified_present"
+          }
+        ]
+      }
+    },
+    "last_verified": "2026-12-22"
+  },
+  {
+    "scope": "release",
+    "target_id": "r-7e148077144fc00c",
+    "fields": {
+      "representation": {
+        "evidence_id": "ev-57ae1ae3071cbf77",
+        "value": [
+          "A2"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://challenge.isic-archive.com/data/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-57ae1ae3071cbf77",
+            "value": [
+              "A2"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://challenge.isic-archive.com/data/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "ev-57ae1ae3071cbf77",
+        "value": [
+          "B4"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://challenge.isic-archive.com/data/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-57ae1ae3071cbf77",
+            "value": [
+              "B4"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://challenge.isic-archive.com/data/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "ev-57ae1ae3071cbf77",
+        "value": [
+          "C3"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://challenge.isic-archive.com/data/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-57ae1ae3071cbf77",
+            "value": [
+              "C3"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://challenge.isic-archive.com/data/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "original_tasks": {
+        "evidence_id": "ev-57ae1ae3071cbf77",
+        "value": [
+          "Lesion segmentation"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://challenge.isic-archive.com/data/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-57ae1ae3071cbf77",
+            "value": [
+              "Lesion segmentation"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://challenge.isic-archive.com/data/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "input_structure": {
+        "evidence_id": "ev-57ae1ae3071cbf77",
+        "value": "Image",
+        "verified_at": "2026-12-22",
+        "source": "https://challenge.isic-archive.com/data/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-57ae1ae3071cbf77",
+            "value": "Image",
+            "verified_at": "2026-12-22",
+            "source": "https://challenge.isic-archive.com/data/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "output_structure": {
+        "evidence_id": "ev-57ae1ae3071cbf77",
+        "value": "Segmentation mask",
+        "verified_at": "2026-12-22",
+        "source": "https://challenge.isic-archive.com/data/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-57ae1ae3071cbf77",
+            "value": "Segmentation mask",
+            "verified_at": "2026-12-22",
+            "source": "https://challenge.isic-archive.com/data/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "annotation_type": {
+        "evidence_id": "ev-57ae1ae3071cbf77",
+        "value": [
+          "Binary mask"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://challenge.isic-archive.com/data/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-57ae1ae3071cbf77",
+            "value": [
+              "Binary mask"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://challenge.isic-archive.com/data/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "annotation_granularity": {
+        "evidence_id": "ev-57ae1ae3071cbf77",
+        "value": "Pixel",
+        "verified_at": "2026-12-22",
+        "source": "https://challenge.isic-archive.com/data/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-57ae1ae3071cbf77",
+            "value": "Pixel",
+            "verified_at": "2026-12-22",
+            "source": "https://challenge.isic-archive.com/data/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "sample_representation": {
+        "evidence_id": "ev-57ae1ae3071cbf77",
+        "value": "Image + Segmentation mask",
+        "verified_at": "2026-12-22",
+        "source": "https://challenge.isic-archive.com/data/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-57ae1ae3071cbf77",
+            "value": "Image + Segmentation mask",
+            "verified_at": "2026-12-22",
+            "source": "https://challenge.isic-archive.com/data/",
+            "status": "verified_present"
+          }
+        ]
+      }
+    },
+    "last_verified": "2026-12-22"
+  },
+  {
+    "scope": "release",
+    "target_id": "r-7f47348d590ed2d1",
+    "fields": {
+      "paper_url": {
+        "evidence_id": "ev-cef37b1c5a3cad0c",
+        "value": "https://arxiv.org/abs/2003.10286",
+        "verified_at": null,
+        "source": "https://arxiv.org/abs/2003.10286",
+        "status": "inferred",
+        "history": [
+          {
+            "evidence_id": "ev-cef37b1c5a3cad0c",
+            "value": "https://arxiv.org/abs/2003.10286",
+            "verified_at": null,
+            "source": "https://arxiv.org/abs/2003.10286",
+            "status": "inferred"
+          }
+        ]
+      },
+      "number_of_images": {
+        "evidence_id": "ev-cef37b1c5a3cad0c",
+        "value": 4998,
+        "verified_at": null,
+        "source": "https://arxiv.org/abs/2003.10286",
+        "status": "inferred",
+        "history": [
+          {
+            "evidence_id": "ev-cef37b1c5a3cad0c",
+            "value": 4998,
+            "verified_at": null,
+            "source": "https://arxiv.org/abs/2003.10286",
+            "status": "inferred"
+          }
+        ]
+      },
+      "number_of_qa_pairs": {
+        "evidence_id": "ev-cef37b1c5a3cad0c",
+        "value": 32799,
+        "verified_at": null,
+        "source": "https://arxiv.org/abs/2003.10286",
+        "status": "inferred",
+        "history": [
+          {
+            "evidence_id": "ev-cef37b1c5a3cad0c",
+            "value": 32799,
+            "verified_at": null,
+            "source": "https://arxiv.org/abs/2003.10286",
+            "status": "inferred"
+          }
+        ]
+      },
+      "representation": {
+        "evidence_id": "ev-cef37b1c5a3cad0c",
+        "value": [
+          "A2",
+          "A8"
+        ],
+        "verified_at": null,
+        "source": "https://arxiv.org/abs/2003.10286",
+        "status": "inferred",
+        "history": [
+          {
+            "evidence_id": "ev-cef37b1c5a3cad0c",
+            "value": [
+              "A2",
+              "A8"
+            ],
+            "verified_at": null,
+            "source": "https://arxiv.org/abs/2003.10286",
+            "status": "inferred"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "ev-cef37b1c5a3cad0c",
+        "value": [
+          "B10"
+        ],
+        "verified_at": null,
+        "source": "https://arxiv.org/abs/2003.10286",
+        "status": "inferred",
+        "history": [
+          {
+            "evidence_id": "ev-cef37b1c5a3cad0c",
+            "value": [
+              "B10"
+            ],
+            "verified_at": null,
+            "source": "https://arxiv.org/abs/2003.10286",
+            "status": "inferred"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "ev-cef37b1c5a3cad0c",
+        "value": [
+          "C10"
+        ],
+        "verified_at": null,
+        "source": "https://arxiv.org/abs/2003.10286",
+        "status": "inferred",
+        "history": [
+          {
+            "evidence_id": "ev-cef37b1c5a3cad0c",
+            "value": [
+              "C10"
+            ],
+            "verified_at": null,
+            "source": "https://arxiv.org/abs/2003.10286",
+            "status": "inferred"
+          }
+        ]
+      },
+      "input_structure": {
+        "evidence_id": "ev-cef37b1c5a3cad0c",
+        "value": "Image + Question",
+        "verified_at": null,
+        "source": "https://arxiv.org/abs/2003.10286",
+        "status": "inferred",
+        "history": [
+          {
+            "evidence_id": "ev-cef37b1c5a3cad0c",
+            "value": "Image + Question",
+            "verified_at": null,
+            "source": "https://arxiv.org/abs/2003.10286",
+            "status": "inferred"
+          }
+        ]
+      },
+      "output_structure": {
+        "evidence_id": "ev-cef37b1c5a3cad0c",
+        "value": "Answer",
+        "verified_at": null,
+        "source": "https://arxiv.org/abs/2003.10286",
+        "status": "inferred",
+        "history": [
+          {
+            "evidence_id": "ev-cef37b1c5a3cad0c",
+            "value": "Answer",
+            "verified_at": null,
+            "source": "https://arxiv.org/abs/2003.10286",
+            "status": "inferred"
+          }
+        ]
+      },
+      "original_tasks": {
+        "evidence_id": "ev-cef37b1c5a3cad0c",
+        "value": [
+          "Visual question answering"
+        ],
+        "verified_at": null,
+        "source": "https://arxiv.org/abs/2003.10286",
+        "status": "inferred",
+        "history": [
+          {
+            "evidence_id": "ev-cef37b1c5a3cad0c",
+            "value": [
+              "Visual question answering"
+            ],
+            "verified_at": null,
+            "source": "https://arxiv.org/abs/2003.10286",
+            "status": "inferred"
+          }
+        ]
+      },
+      "annotation_type": {
+        "evidence_id": "ev-cef37b1c5a3cad0c",
+        "value": [
+          "Question-answer pairs"
+        ],
+        "verified_at": null,
+        "source": "https://arxiv.org/abs/2003.10286",
+        "status": "inferred",
+        "history": [
+          {
+            "evidence_id": "ev-cef37b1c5a3cad0c",
+            "value": [
+              "Question-answer pairs"
+            ],
+            "verified_at": null,
+            "source": "https://arxiv.org/abs/2003.10286",
+            "status": "inferred"
+          }
+        ]
+      },
+      "annotation_granularity": {
+        "evidence_id": "ev-cef37b1c5a3cad0c",
+        "value": "Question",
+        "verified_at": null,
+        "source": "https://arxiv.org/abs/2003.10286",
+        "status": "inferred",
+        "history": [
+          {
+            "evidence_id": "ev-cef37b1c5a3cad0c",
+            "value": "Question",
+            "verified_at": null,
+            "source": "https://arxiv.org/abs/2003.10286",
+            "status": "inferred"
+          }
+        ]
+      },
+      "sample_representation": {
+        "evidence_id": "ev-cef37b1c5a3cad0c",
+        "value": "Image + Question + Answer",
+        "verified_at": null,
+        "source": "https://arxiv.org/abs/2003.10286",
+        "status": "inferred",
+        "history": [
+          {
+            "evidence_id": "ev-cef37b1c5a3cad0c",
+            "value": "Image + Question + Answer",
+            "verified_at": null,
+            "source": "https://arxiv.org/abs/2003.10286",
+            "status": "inferred"
+          }
+        ]
+      }
+    },
+    "last_verified": null
+  },
+  {
+    "scope": "release",
+    "target_id": "r-850fdab39ba5d432",
+    "fields": {
+      "representation": {
+        "evidence_id": "ev-c6160ae35e8fc448",
+        "value": [
+          "A3",
+          "A6"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-c6160ae35e8fc448",
+            "value": [
+              "A3",
+              "A6"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "ev-c6160ae35e8fc448",
+        "value": [
+          "B4"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-c6160ae35e8fc448",
+            "value": [
+              "B4"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "input_structure": {
+        "evidence_id": "ev-c6160ae35e8fc448",
+        "value": "Multi-sequence volume",
+        "verified_at": "2026-12-22",
+        "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-c6160ae35e8fc448",
+            "value": "Multi-sequence volume",
+            "verified_at": "2026-12-22",
+            "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "output_structure": {
+        "evidence_id": "ev-c6160ae35e8fc448",
+        "value": "Voxel mask and radiomic features",
+        "verified_at": "2026-12-22",
+        "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-c6160ae35e8fc448",
+            "value": "Voxel mask and radiomic features",
+            "verified_at": "2026-12-22",
+            "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "annotation_granularity": {
+        "evidence_id": "ev-c6160ae35e8fc448",
+        "value": "Voxel",
+        "verified_at": "2026-12-22",
+        "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-c6160ae35e8fc448",
+            "value": "Voxel",
+            "verified_at": "2026-12-22",
+            "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "annotation_method": {
+        "evidence_id": "ev-c6160ae35e8fc448",
+        "value": "Computer-aided with manual correction",
+        "verified_at": "2026-12-22",
+        "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-c6160ae35e8fc448",
+            "value": "Computer-aided with manual correction",
+            "verified_at": "2026-12-22",
+            "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "annotation_type": {
+        "evidence_id": "ev-c6160ae35e8fc448",
+        "value": [
+          "Segmentation"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-c6160ae35e8fc448",
+            "value": [
+              "Segmentation"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "data_format": {
+        "evidence_id": "ev-c6160ae35e8fc448",
+        "value": "NIfTI",
+        "verified_at": "2026-12-22",
+        "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-c6160ae35e8fc448",
+            "value": "NIfTI",
+            "verified_at": "2026-12-22",
+            "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "sample_representation": {
+        "evidence_id": "ev-c6160ae35e8fc448",
+        "value": "Multi-sequence volume + Voxel mask and radiomic features",
+        "verified_at": "2026-12-22",
+        "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-c6160ae35e8fc448",
+            "value": "Multi-sequence volume + Voxel mask and radiomic features",
+            "verified_at": "2026-12-22",
+            "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/",
+            "status": "verified_present"
+          }
+        ]
+      }
+    },
+    "last_verified": "2026-12-22"
+  },
+  {
+    "scope": "release",
+    "target_id": "r-cec623fed2d14156",
+    "fields": {
+      "number_of_videos": {
+        "evidence_id": "ev-46c63f6cb8bcaaed",
+        "value": 50,
+        "verified_at": "2026-12-22",
+        "source": "https://github.com/CAMMA-public/cholect50",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-46c63f6cb8bcaaed",
+            "value": 50,
+            "verified_at": "2026-12-22",
+            "source": "https://github.com/CAMMA-public/cholect50",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "input_structure": {
+        "evidence_id": "ev-46c63f6cb8bcaaed",
+        "value": "Video",
+        "verified_at": "2026-12-22",
+        "source": "https://github.com/CAMMA-public/cholect50",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-46c63f6cb8bcaaed",
+            "value": "Video",
+            "verified_at": "2026-12-22",
+            "source": "https://github.com/CAMMA-public/cholect50",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "output_structure": {
+        "evidence_id": "ev-46c63f6cb8bcaaed",
+        "value": "Surgical action triplets",
+        "verified_at": "2026-12-22",
+        "source": "https://github.com/CAMMA-public/cholect50",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-46c63f6cb8bcaaed",
+            "value": "Surgical action triplets",
+            "verified_at": "2026-12-22",
+            "source": "https://github.com/CAMMA-public/cholect50",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "representation": {
+        "evidence_id": "ev-46c63f6cb8bcaaed",
+        "value": [
+          "A4"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://github.com/CAMMA-public/cholect50",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-46c63f6cb8bcaaed",
+            "value": [
+              "A4"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://github.com/CAMMA-public/cholect50",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "annotation_type": {
+        "evidence_id": "ev-46c63f6cb8bcaaed",
+        "value": [
+          "Action triplets"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://github.com/CAMMA-public/cholect50",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-46c63f6cb8bcaaed",
+            "value": [
+              "Action triplets"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://github.com/CAMMA-public/cholect50",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "medical_specialty": {
+        "evidence_id": "ev-46c63f6cb8bcaaed",
+        "value": [
+          "Surgery"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://github.com/CAMMA-public/cholect50",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-46c63f6cb8bcaaed",
+            "value": [
+              "Surgery"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://github.com/CAMMA-public/cholect50",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "sample_representation": {
+        "evidence_id": "ev-46c63f6cb8bcaaed",
+        "value": "Video + Surgical action triplets",
+        "verified_at": "2026-12-22",
+        "source": "https://github.com/CAMMA-public/cholect50",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-46c63f6cb8bcaaed",
+            "value": "Video + Surgical action triplets",
+            "verified_at": "2026-12-22",
+            "source": "https://github.com/CAMMA-public/cholect50",
+            "status": "verified_present"
+          }
+        ]
+      }
+    },
+    "last_verified": "2026-12-22"
+  },
+  {
+    "scope": "release",
+    "target_id": "r-e1007e75608c624f",
+    "fields": {
+      "representation": {
+        "evidence_id": "ev-eab28f7ab933bcb2",
+        "value": [
+          "A3",
+          "A6"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-eab28f7ab933bcb2",
+            "value": [
+              "A3",
+              "A6"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "ev-eab28f7ab933bcb2",
+        "value": [
+          "B4"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-eab28f7ab933bcb2",
+            "value": [
+              "B4"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "input_structure": {
+        "evidence_id": "ev-eab28f7ab933bcb2",
+        "value": "Multi-sequence volume",
+        "verified_at": "2026-12-22",
+        "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-eab28f7ab933bcb2",
+            "value": "Multi-sequence volume",
+            "verified_at": "2026-12-22",
+            "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "output_structure": {
+        "evidence_id": "ev-eab28f7ab933bcb2",
+        "value": "Voxel mask and radiomic features",
+        "verified_at": "2026-12-22",
+        "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-eab28f7ab933bcb2",
+            "value": "Voxel mask and radiomic features",
+            "verified_at": "2026-12-22",
+            "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "annotation_granularity": {
+        "evidence_id": "ev-eab28f7ab933bcb2",
+        "value": "Voxel",
+        "verified_at": "2026-12-22",
+        "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-eab28f7ab933bcb2",
+            "value": "Voxel",
+            "verified_at": "2026-12-22",
+            "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "annotation_method": {
+        "evidence_id": "ev-eab28f7ab933bcb2",
+        "value": "Computer-aided with manual correction",
+        "verified_at": "2026-12-22",
+        "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-eab28f7ab933bcb2",
+            "value": "Computer-aided with manual correction",
+            "verified_at": "2026-12-22",
+            "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "annotation_type": {
+        "evidence_id": "ev-eab28f7ab933bcb2",
+        "value": [
+          "Segmentation"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-eab28f7ab933bcb2",
+            "value": [
+              "Segmentation"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "data_format": {
+        "evidence_id": "ev-eab28f7ab933bcb2",
+        "value": "NIfTI",
+        "verified_at": "2026-12-22",
+        "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-eab28f7ab933bcb2",
+            "value": "NIfTI",
+            "verified_at": "2026-12-22",
+            "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "sample_representation": {
+        "evidence_id": "ev-eab28f7ab933bcb2",
+        "value": "Multi-sequence volume + Voxel mask and radiomic features",
+        "verified_at": "2026-12-22",
+        "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-eab28f7ab933bcb2",
+            "value": "Multi-sequence volume + Voxel mask and radiomic features",
+            "verified_at": "2026-12-22",
+            "source": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/",
+            "status": "verified_present"
+          }
+        ]
+      }
+    },
+    "last_verified": "2026-12-22"
+  },
+  {
+    "scope": "release",
+    "target_id": "r-e7871498b90e77aa",
+    "fields": {
+      "number_of_images": {
+        "evidence_id": "ev-3abda46bfac39c7b",
+        "value": 10015,
+        "verified_at": "2026-12-22",
+        "source": "https://arxiv.org/abs/1803.10417",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-3abda46bfac39c7b",
+            "value": 10015,
+            "verified_at": "2026-12-22",
+            "source": "https://arxiv.org/abs/1803.10417",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "paper_url": {
+        "evidence_id": "ev-3abda46bfac39c7b",
+        "value": "https://arxiv.org/abs/1803.10417",
+        "verified_at": "2026-12-22",
+        "source": "https://arxiv.org/abs/1803.10417",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-3abda46bfac39c7b",
+            "value": "https://arxiv.org/abs/1803.10417",
+            "verified_at": "2026-12-22",
+            "source": "https://arxiv.org/abs/1803.10417",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "representation": {
+        "evidence_id": "ev-3abda46bfac39c7b",
+        "value": [
+          "A2"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://arxiv.org/abs/1803.10417",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-3abda46bfac39c7b",
+            "value": [
+              "A2"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://arxiv.org/abs/1803.10417",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "imaging_modality": {
+        "evidence_id": "ev-3abda46bfac39c7b",
+        "value": [
+          "Dermoscopy"
+        ],
+        "verified_at": "2026-12-22",
+        "source": "https://arxiv.org/abs/1803.10417",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-3abda46bfac39c7b",
+            "value": [
+              "Dermoscopy"
+            ],
+            "verified_at": "2026-12-22",
+            "source": "https://arxiv.org/abs/1803.10417",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "input_structure": {
+        "evidence_id": "ev-3abda46bfac39c7b",
+        "value": "Image",
+        "verified_at": "2026-12-22",
+        "source": "https://arxiv.org/abs/1803.10417",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "ev-3abda46bfac39c7b",
+            "value": "Image",
+            "verified_at": "2026-12-22",
+            "source": "https://arxiv.org/abs/1803.10417",
+            "status": "verified_present"
+          }
+        ]
+      }
+    },
+    "last_verified": "2026-12-22"
+  }
+]

@@ -5,7 +5,13 @@ How has the evolution of medical datasets reflected and shaped the development o
 
 This research inventory follows changes in what a model observes, what supervision accompanies each sample and which capabilities researchers evaluate. It supports survey screening and evidence review. It contains metadata only.
 
-**1,124 candidate releases** · **994 provisional families** · **8 partially checked records** · [Migration audit](docs/migration.md)
+**1,124 candidate releases** · **990 families (1 verified)** · **8 partially checked records** · [Migration audit](docs/migration.md)
+
+## Phase 1.5 · Evidence and identity
+
+[Verification workflow](docs/verification_workflow.md) · [Family model](docs/dataset_family_model.md) · [Independent sources](docs/adding_new_datasets.md) · [Field coverage](docs/coverage.md) · [Quality report](QUALITY_REPORT.md)
+
+The inventory distinguishes 994 datasets from releases and families. There are 1124 original candidates and 0 independently registered candidates. Claims target explicit IDs at five levels. A family assignment does not verify release metadata.
 
 ## Explore the inventory
 

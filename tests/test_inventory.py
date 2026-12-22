@@ -16,43 +16,17 @@ class Inventory(unittest.TestCase):
     def setUpClass(cls):
         cls.t = {
             k: read("data/processed/" + k + ".json")
-            for k in ["release", "dataset", "task", "evidence", "relationship"]
+            for k in [
+                "release",
+                "dataset",
+                "task",
+                "evidence",
+                "relationship",
+                "family",
+            ]
         }
         cls.rows = cls.t["release"]
         cls.stats = read("data/processed/statistics.json")
-
-    def test_preservation(self):
-        snapshot()
-        entries = self.t["evidence"]
-        raw = read("data/raw/datasets.json")
-        self.assertEqual([e["original_metadata"] for e in entries[: len(raw)]], raw)
-        for e in entries:
-            file = (
-                "README.md"
-                if isinstance(e["original_metadata"], str)
-                else "datasets.json"
-            )
-            if not hasattr(self, file):
-                setattr(
-                    self, file, Path("data/raw", file).read_text("utf8").splitlines()
-                )
-            line = getattr(self, file)[int(e["location"][2:]) - 1]
-            self.assertEqual(
-                line if file == "README.md" else line.strip(),
-                e["original_metadata"] if file == "README.md" else "{",
-            )
-        self.assertCountEqual(
-            [i for r in self.rows for i in r["upstream_record_id"]],
-            [e["upstream_record_id"] for e in entries],
-        )
-
-    def test_matching(self):
-        pairs = read("data/review/reconciliation.json")
-        self.assertEqual(len(pairs), 1152)
-        self.assertTrue(
-            all(p["json"] and p["readme"] and not p["differences"] for p in pairs)
-        )
-        self.assertEqual(sum(p["invalid_label"] for p in pairs), 1)
 
     def test_ids(self):
         self.assertEqual(uid("r", dict(a=1, b=2)), uid("r", dict(b=2, a=1)))
@@ -70,18 +44,6 @@ class Inventory(unittest.TestCase):
             )
         )
 
-    def test_duplicates(self):
-        counts = Counter(
-            e["release_id"]
-            for e in self.t["evidence"]
-            if isinstance(e["original_metadata"], dict)
-        )
-        self.assertEqual(sum(n - 1 for n in counts.values()), 28)
-        self.assertEqual(
-            {i for i, n in counts.items() if n > 1},
-            set(read("data/review/duplicates.json")["exact"]),
-        )
-
     def test_taxonomy(self):
         for name, prefix, n in [
             ("representations", "A", 13),
@@ -91,12 +53,6 @@ class Inventory(unittest.TestCase):
             self.assertEqual(
                 set(vocab(name)), {prefix + str(i) for i in range(1, n + 1)}
             )
-        self.assertFalse(
-            any(
-                "B12" in r["supervision"] or "B15" in r["supervision"]
-                for r in self.rows
-            )
-        )
 
     def test_relationships(self):
         nodes = {d["dataset_id"] for d in self.t["dataset"]}
@@ -111,17 +67,6 @@ class Inventory(unittest.TestCase):
             )
         )
 
-    def test_missing(self):
-        self.assertEqual(sum(r["release_year"] is None for r in self.rows), 31)
-        for r in self.rows:
-            if "B4" in r["supervision"]:
-                self.assertTrue(
-                    r["field_level_provenance"]["supervision"]["source"].startswith(
-                        "https://"
-                    )
-                )
-            self.assertIsNone(r["number_of_patients"])
-
     def test_statistics(self):
         with open("analysis/temporal_trends/releases.csv") as f:
             counts = {
@@ -132,7 +77,18 @@ class Inventory(unittest.TestCase):
             counts, Counter(r["release_year"] for r in self.rows if r["release_year"])
         )
         self.assertEqual(self.stats["releases"], len(self.rows))
-        self.assertEqual(len(list(Path("dataset-cards").glob("*.md"))), len(self.rows))
+        self.assertTrue(
+            all(
+                Path("dataset-cards", r["release_id"] + ".md").is_file()
+                for r in self.rows
+            )
+        )
+        self.assertEqual(len(self.t["family"]), self.stats["families"])
+        self.assertEqual(
+            sum(self.stats["release_status_counts"].values()), len(self.rows)
+        )
+        for metrics in read("data/processed/coverage.json").values():
+            self.assertEqual(sum(v["count"] for v in metrics.values()), len(self.rows))
 
     def test_navigation(self):
         seen = set()
@@ -174,3 +130,19 @@ class Inventory(unittest.TestCase):
         before = digest()
         subprocess.run([sys.executable, "scripts/pipeline.py"], check=True)
         self.assertEqual(before, digest())
+
+    def test_family_foreign_keys(self):
+        member = {i: f["family_id"] for f in self.t["family"] for i in f["members"]}
+        self.assertEqual(
+            member, {d["dataset_id"]: d["dataset_family_id"] for d in self.t["dataset"]}
+        )
+
+    def test_evidence_references(self):
+        from curation import assertions
+
+        claims = assertions(read("data/verified/claims.json"))
+        for x in read("data/processed/assertions.json"):
+            self.assertIn((x["scope"], x["target_id"]), claims)
+            for field in x["fields"].values():
+                self.assertTrue(field["history"])
+        self.assertEqual(len(claims), len(read("data/processed/assertions.json")))

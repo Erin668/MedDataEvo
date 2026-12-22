@@ -28,6 +28,13 @@
     },
     "source": {
       "type": "string"
+    },
+    "subset_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
     }
   },
   "required": [

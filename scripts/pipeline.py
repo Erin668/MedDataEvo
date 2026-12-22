@@ -130,17 +130,23 @@ def migrate():
         audit.append(
             dict(readme=None, json=ids[j], differences=columns, invalid_label=False)
         )
-    write("data/processed/evidence.json", sources)
     write("data/review/reconciliation.json", audit)
     return sources, audit, grouped
 
 
 def build():
+    import curation as cur
+
     sources, audit, groups = migrate()
+    initial = len(sources)
+    original = len(groups)
+    independent = cur.register(read("data/sources/registry.json"), sources, groups)
+
     lookup = {s["upstream_record_id"]: s for s in sources}
     bad = {x["readme"] for x in audit if x["invalid_label"]}
     diff = {x[k] for x in audit if x["differences"] for k in ["json", "readme"]}
     claims = read("data/verified/claims.json")
+    scoped = cur.assertions(claims)
     fields = schema("release")["properties"]
     datasets, releases, tasks, edges, subsets = {}, {}, [], [], []
     names, urls = defaultdict(list), defaultdict(list)
@@ -150,9 +156,11 @@ def build():
         x = source["original_metadata"]
         if isinstance(x, str):
             x = parse_row(x)[0]
+        if rid in independent:
+            x = cur.normalize(x)
         name, url = x["name"], x["url"]
         norm = re.sub(r"\s+", " ", name.casefold()).strip()
-        did = uid("d", norm, url)
+        did = independent.get(rid, uid("d", norm, url))
         fid = uid("f", norm, url)
         datasets.setdefault(
             did,
@@ -224,7 +232,7 @@ def build():
         mods = [
             vocab("modalities").get(s.strip()) for s in re.split("[,/+]", x["modality"])
         ]
-        if all(mods):
+        if mods and all(mods):
             setfield("imaging_modality", sorted(set(mods)), "Exact modality lexicon")
         a = [
             code
@@ -250,37 +258,18 @@ def build():
         setfield("representation", a or ["A13"], "dim tokens")
         setfield("supervision", b or ["B18"], "Cls with Yes or explicit VQA")
         setfield("target_capabilities", caps or ["C21"], "Exact task lexicon")
-        claim = claims.get(name, {})
-        sub = None
-        if claim:
-            evidence = claim["url"]
-            r.update(last_verified="2026-12-22", verification_status="partial")
-            r["evidence_sources"].append(evidence)
-            state = "inferred" if claim.get("provisional") else "verified_present"
-            if claim.get("provisional"):
-                issues.append("Verify inventory-to-paper match")
-                r.update(verification_status="provisional", last_verified=None)
-            for k, v in claim["fields"].items():
-                setfield(k, v, evidence, state)
-            if r["output_structure"]:
-                setfield(
-                    "sample_representation",
-                    r["input_structure"] + " + " + r["output_structure"],
-                    evidence,
-                    state,
-                )
-            if r["dimensionality"] != x["dim"]:
-                issues.append("Documented dimensionality correction")
-            if "subset" in claim:
-                sub = uid("sub", rid, claim["subset"])
-                subsets.append(
-                    dict(
-                        subset_id=sub,
-                        release_id=rid,
-                        name=claim["subset"],
-                        evidence_url=evidence,
-                    )
-                )
+        if rid in independent:
+            r["extraction_method"] = "Registered source transcription"
+            for k in (
+                "reported_task",
+                "reported_scale",
+                "reported_anatomy",
+                "reported_condition",
+                "reported_modality",
+                "dimensionality",
+            ):
+                if r[k] in ("", "NA"):
+                    r[k] = None
         for status, labels in [
             ("reported", tokens),
             ("original", r["original_tasks"] or []),
@@ -292,10 +281,10 @@ def build():
                     dict(
                         task_id=uid("t", rid, status, t),
                         release_id=rid,
-                        subset_id=sub,
+                        subset_id=None,
                         objective=t,
                         status=status,
-                        source=claim["url"] if status != "reported" else ids[0],
+                        source=ids[0],
                     )
                 )
         for k, v in r.items():
@@ -326,21 +315,44 @@ def build():
         ):
             issues.append("Incomplete axis coverage")
 
-    for name, claim in claims.items():
-        (child,) = names[name.casefold()]
-        if "edge" not in claim or claim.get("provisional"):
+    families, cross = cur.families(
+        datasets,
+        read("data/verified/families.json"),
+        scoped,
+        read("data/verified/legacy_families.json"),
+    )
+    write("data/processed/family_crosswalk.json", cross)
+    for rid, r in releases.items():
+        fid = datasets[r["dataset_id"]]["dataset_family_id"]
+        f = families[fid]
+        r["dataset_family_id"] = fid
+        r["field_level_provenance"]["dataset_family_id"] = dict(
+            source=f["evidence_id"] or "Provisional identity registry",
+            confidence="high" if f["evidence_id"] else "low",
+            status="verified_present" if f["evidence_id"] else "inferred",
+        )
+    for claim in claims:
+        if "relationship" not in claim:
             continue
-        kind, parent, addition = claim["edge"]
-        (parent_id,) = names[parent.casefold()]
+        edge = claim["relationship"]
+        child = claim["target_id"]
+        parent_id = edge["target_release_id"]
+        cur.require(
+            child in releases and parent_id in releases and child != parent_id,
+            "Unknown or circular lineage endpoint",
+        )
+        kind, addition = edge["relationship_type"], edge["newly_added_information"]
         c, p = releases[child], releases[parent_id]
         edges.append(
             dict(
                 relationship_id=uid("edge", child, parent_id, kind),
+                source_release_id=child,
+                target_release_id=parent_id,
                 source_dataset_id=c["dataset_id"],
                 target_dataset_id=p["dataset_id"],
                 relationship_type=kind,
-                evidence_url=claim["url"],
-                evidence_description=claim["note"],
+                evidence_url=claim["source_url"],
+                evidence_description=claim["evidence_description"],
                 verification_status="verified",
                 newly_added_information=addition,
             )
@@ -356,9 +368,13 @@ def build():
             if kind != "overlaps_with"
             else []
         ):
-            obj[key] = value
+            obj[key] = (
+                sorted(set((obj[key] or []) + value))
+                if isinstance(value, list)
+                else value
+            )
             obj["field_level_provenance"][key] = dict(
-                source=claim["url"], confidence="high", status="verified_present"
+                source=claim["source_url"], confidence="high", status="verified_present"
             )
     duplicates = []
     for label, index in [("name", names), ("url", urls)]:
@@ -368,7 +384,12 @@ def build():
             changes = [
                 k
                 for k in columns
-                if len({lookup[groups[m][0]]["original_metadata"][k] for m in members})
+                if len(
+                    {
+                        str(lookup[groups[m][0]]["original_metadata"].get(k))
+                        for m in members
+                    }
+                )
                 > 1
             ]
             duplicates.append(
@@ -379,14 +400,85 @@ def build():
     exact = {k: v for k, v in groups.items() if len(v) > 2}
     write("data/review/duplicates.json", dict(exact=exact, candidates=duplicates))
     for rid, r in releases.items():
+        cur.enrich(r, scoped.get(("release", rid), []), queue[rid])
+        for status, key in [
+            ("original", "original_tasks"),
+            ("subsequent", "subsequent_tasks"),
+            ("potential", "potential_applications"),
+        ]:
+            for objective in sorted(set(r[key] or [])):
+                tasks.append(
+                    dict(
+                        task_id=uid("t", rid, status, objective),
+                        release_id=rid,
+                        subset_id=None,
+                        objective=objective,
+                        status=status,
+                        source=r["field_level_provenance"][key]["source"],
+                    )
+                )
         r["review_notes"] = "; ".join(
             queue[rid] + ["Check identity, dates, units, task scope and rights"]
         )
         r["field_level_provenance"]["review_notes"] = dict(
             source="Review rules", confidence="low", status="inferred"
         )
-    write("data/review/queue.json", {k: v["review_notes"] for k, v in releases.items()})
+    subsets = read("data/verified/subsets.json")
+    taskmap = cur.attach_tasks(
+        tasks,
+        subsets,
+        releases,
+        read("data/verified/tasks.json"),
+        cur.index(claims, "evidence_id"),
+    )
+    targets = dict(
+        family=families,
+        dataset=datasets,
+        release=releases,
+        task=taskmap,
+        subset=cur.index(subsets, "subset_id"),
+    )
+    assertions = []
+    for (scope, key), cs in sorted(scoped.items()):
+        cur.require(key in targets[scope], "Unknown " + scope + " ID: " + key)
+        effective = cur.resolve(cs)
+        dates = [
+            x["verified_at"]
+            for x in effective.values()
+            if x["status"] == "verified_present"
+        ]
+        assertions.append(
+            dict(
+                scope=scope,
+                target_id=key,
+                fields=effective,
+                last_verified=max(dates, default=None),
+            )
+        )
+    conflicts = [
+        dict(
+            scope=a["scope"],
+            target_id=a["target_id"],
+            field=k,
+            evidence=[
+                v["evidence_id"] for v in x["history"] if v["status"] != "superseded"
+            ],
+        )
+        for a in assertions
+        for k, x in a["fields"].items()
+        if x["status"] == "conflicting"
+    ]
+    write("data/review/conflicts.json", conflicts)
+    write("data/processed/assertions.json", assertions)
+    write("data/processed/coverage.json", cur.coverage(list(releases.values())))
+    review = {
+        k: v["review_notes"]
+        for k, v in releases.items()
+        if v["verification_status"] != "verified"
+    }
+    write("data/review/queue.json", review)
     tables = dict(
+        family=list(families.values()),
         dataset=list(datasets.values()),
         release=list(releases.values()),
         task=tasks,
@@ -400,7 +492,20 @@ def build():
     stats = dict(
         readme_rows=sum(bool(x["readme"]) for x in audit),
         json_rows=sum(bool(x["json"]) for x in audit),
-        imported_source_occurrences=len(sources),
+        imported_source_occurrences=initial,
+        combined_occurrences=len(sources),
+        conflicting_assertions=len(conflicts),
+        original_releases=original,
+        independent_releases=len(independent),
+        independent_datasets=len(set(independent.values())),
+        datasets=len(datasets),
+        verified_families=sum(
+            f["verification_status"] == "verified" for f in families.values()
+        ),
+        conflicting_releases=sum(
+            r["verification_status"] == "conflicting" for r in releases.values()
+        ),
+        repeated_names=sum(len(v) > 1 for v in names.values()),
         paired=sum(bool(x["readme"] and x["json"]) for x in audit),
         malformed_rows=len(bad),
         missing_links=sum(not x["url"] for x in read("data/raw/datasets.json")),
@@ -415,7 +520,7 @@ def build():
         documented_corrections=sum(
             "Documented dimensionality correction" in q for q in queue.values()
         ),
-        families=len(datasets),
+        families=len(families),
         releases=len(releases),
         task_assertions=len(tasks),
         subsets=len(subsets),
@@ -430,7 +535,7 @@ def build():
             r["verification_status"] == "provisional" for r in releases.values()
         ),
         unresolved=sum(bool(q) for q in queue.values()),
-        manual_review=len(queue),
+        manual_review=len(review),
         inferred_labels=sum(
             len(r[k])
             for r in releases.values()
@@ -446,6 +551,10 @@ def build():
             )
             for r in releases.values()
         ),
+    )
+    stats["provisional_families"] = stats["families"] - stats["verified_families"]
+    stats["release_status_counts"] = dict(
+        Counter(r["verification_status"] for r in releases.values())
     )
     write("data/processed/statistics.json", stats)
     print(stats)
@@ -470,11 +579,38 @@ def validate(tables):
     for r in tables["release"]:
         for k, v in axes.items():
             assert set(r[k]) <= vocab(v).keys()
+    releases = {r["release_id"]: r for r in tables["release"]}
+    assert Counter(i for d in tables["dataset"] for i in d["releases"]) == Counter(
+        releases.keys()
+    )
+    assert Counter(
+        i for r in releases.values() for i in r["upstream_record_id"]
+    ) == Counter(x["upstream_record_id"] for x in tables["evidence"])
+    assert all(t["release_id"] in releases for t in tables["task"])
+    assert all(
+        x["upstream_record_id"] in releases[x["release_id"]]["upstream_record_id"]
+        for x in tables["evidence"]
+    )
+    for d in tables["dataset"]:
+        assert all(
+            releases[i]["dataset_id"] == d["dataset_id"]
+            and releases[i]["dataset_family_id"] == d["dataset_family_id"]
+            for i in d["releases"]
+        )
     nodes = {d["dataset_id"] for d in tables["dataset"]}
+    assert Counter(i for f in tables["family"] for i in f["members"]) == Counter(nodes)
+    for e in tables["relationship"]:
+        for side in ["source", "target"]:
+            assert (
+                releases[e[side + "_release_id"]]["dataset_id"]
+                == e[side + "_dataset_id"]
+            )
     for e in tables["relationship"] + read("data/review/suspected.json"):
         Draft202012Validator(schema("relationship")).validate(e)
         assert {e["source_dataset_id"], e["target_dataset_id"]} <= nodes
-        assert e["source_dataset_id"] != e["target_dataset_id"]
+        assert e.get("source_release_id", e["source_dataset_id"]) != e.get(
+            "target_release_id", e["target_dataset_id"]
+        )
 
 
 if __name__ == "__main__":

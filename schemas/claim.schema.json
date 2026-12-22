@@ -1,0 +1,99 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "evidence_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verification_scope": {
+      "enum": [
+        "family",
+        "dataset",
+        "release",
+        "task",
+        "subset"
+      ]
+    },
+    "target_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verified_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "source_url": {
+      "type": "string",
+      "pattern": "^https?://[^\\s]+$"
+    },
+    "source_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verification_method": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verified_fields": {
+      "type": "object"
+    },
+    "evidence_description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "provisional": {
+      "type": "boolean"
+    },
+    "supersedes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "relationship": {
+      "type": "object",
+      "properties": {
+        "relationship_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "target_release_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "newly_added_information": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "relationship_type",
+        "target_release_id",
+        "newly_added_information"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "evidence_id",
+    "verification_scope",
+    "target_id",
+    "verified_at",
+    "source_url",
+    "source_type",
+    "source_title",
+    "verification_method",
+    "verified_fields",
+    "evidence_description"
+  ]
+}

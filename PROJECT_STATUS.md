@@ -1,12 +1,21 @@
-# Project status
+# Phase 1.5 · Engineering audit
 
-The pinned import, reconciliation, schema checks, multi-label mapping, evidence graph, cards, browsing pages, exports and descriptive analyses are implemented.
+The existing inventory now supports scoped evidence, independent family membership, source registration, page ownership checks and per-field coverage. Review the [quality report](QUALITY_REPORT.md) and [verification workflow](docs/verification_workflow.md).
 
 | Indicator | Count |
 |---|---|
 | readme rows | 1152 |
 | json rows | 1152 |
 | imported source occurrences | 2304 |
+| combined occurrences | 2304 |
+| conflicting assertions | 0 |
+| original releases | 1124 |
+| independent releases | 0 |
+| independent datasets | 0 |
+| datasets | 994 |
+| verified families | 1 |
+| conflicting releases | 0 |
+| repeated names | 106 |
 | paired | 1152 |
 | malformed rows | 1 |
 | missing links | 3 |
@@ -17,7 +26,7 @@ The pinned import, reconciliation, schema checks, multi-label mapping, evidence 
 | candidate releases | 378 |
 | conflicting identity groups | 108 |
 | documented corrections | 1 |
-| families | 994 |
+| families | 990 |
 | releases | 1124 |
 | task assertions | 1281 |
 | subsets | 2 |
@@ -29,8 +38,10 @@ The pinned import, reconciliation, schema checks, multi-label mapping, evidence 
 | manual review | 1124 |
 | inferred labels | 2696 |
 | releases with inference | 1120 |
+| provisional families | 989 |
+| release status counts | {'partial': 8, 'unverified': 229, 'requires_manual_review': 886, 'provisional': 1} |
 
 
-## Resume
+## Phase 2
 
-Install requirements and run `python scripts/pipeline.py` then `python -m unittest discover -s tests`. Review [flagged rows](data/review/queue.json) against original documentation, update [claims](data/verified/claims.json), and rebuild. Prioritize identity conflicts and ambiguous units. Confirm the pathology challenge crosswalk. Investigate ISIC task-specific overlap, Decathlon source cohorts, cataract workflow variants and external VQA source collections. MIMIC and MIMIC-CXR have no explicit named inventory rows. Additional sources require a separately pinned expansion. Full release curation and independent cohort counts remain open.
+Run `python scripts/pipeline.py` and `python -m unittest discover -s tests -v` after installing requirements. Triage [unresolved records](data/review/queue.json) by identity, units and rights. Verify the PathologyVQA crosswalk, task boundaries, patient counts and study overlap before drawing clinical conclusions. Add independent catalogs through the [source registry](docs/adding_new_datasets.md). No population-level verification was attempted in this phase.

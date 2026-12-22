@@ -517,16 +517,28 @@
       }
     },
     "reported_scale": {
-      "type": "string"
+      "type": [
+        "string",
+        "null"
+      ]
     },
     "reported_task": {
-      "type": "string"
+      "type": [
+        "string",
+        "null"
+      ]
     },
     "reported_anatomy": {
-      "type": "string"
+      "type": [
+        "string",
+        "null"
+      ]
     },
     "reported_condition": {
-      "type": "string"
+      "type": [
+        "string",
+        "null"
+      ]
     },
     "reported_label": {
       "type": [
@@ -535,7 +547,10 @@
       ]
     },
     "reported_modality": {
-      "type": "string"
+      "type": [
+        "string",
+        "null"
+      ]
     }
   },
   "required": [

@@ -7,7 +7,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Field | Value | Status |
 |---|---|---|
 | Release id | r-be073cdac7b1d809 | inferred |
-| Dataset family id | f-7fe4a6efe6822f7b | inferred |
+| Dataset family id | f-isic-challenges | verified_present |
 | Release year | 2016 | inferred |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
@@ -39,7 +39,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Access type | Unknown | unknown |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | unverified | inferred |
+| Verification status | requires_manual_review | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes

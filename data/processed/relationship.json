@@ -1,6 +1,8 @@
 [
   {
     "relationship_id": "edge-7dc5390be61cd063",
+    "source_release_id": "r-63b8064da6b410a6",
+    "target_release_id": "r-7852b0f4972c46f4",
     "source_dataset_id": "d-389c11dd39785c23",
     "target_dataset_id": "d-c80fbb9cf8f1f258",
     "relationship_type": "extracted_from",
@@ -11,6 +13,8 @@
   },
   {
     "relationship_id": "edge-abdf827e30789f90",
+    "source_release_id": "r-cec623fed2d14156",
+    "target_release_id": "r-7852b0f4972c46f4",
     "source_dataset_id": "d-0ffc8bc4205ed516",
     "target_dataset_id": "d-c80fbb9cf8f1f258",
     "relationship_type": "overlaps_with",
@@ -21,6 +25,8 @@
   },
   {
     "relationship_id": "edge-aa022c1cdd41b10c",
+    "source_release_id": "r-e1007e75608c624f",
+    "target_release_id": "r-6a5c5043b2dacf21",
     "source_dataset_id": "d-a90b4a623eea8052",
     "target_dataset_id": "d-a4461dbde16a5a42",
     "relationship_type": "reannotated_from",
@@ -31,6 +37,8 @@
   },
   {
     "relationship_id": "edge-8dcf3f7a98d34ac5",
+    "source_release_id": "r-850fdab39ba5d432",
+    "target_release_id": "r-b2a7d156d7b0a104",
     "source_dataset_id": "d-8e4d5f608789f9eb",
     "target_dataset_id": "d-93e184661ed6d2cc",
     "relationship_type": "reannotated_from",

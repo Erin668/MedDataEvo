@@ -1,13 +1,14 @@
-{
-  "CholecSeg8k": {
-    "url": "https://arxiv.org/abs/2012.12453",
-    "note": "Hong et al. describe 8,080 annotated frames extracted from 17 Cholec80 clips.",
-    "edge": [
-      "extracted_from",
-      "Cholec80",
-      "Frame-level semantic segmentation"
-    ],
-    "fields": {
+[
+  {
+    "evidence_id": "ev-44ed5e3a02c1f412",
+    "verification_scope": "release",
+    "target_id": "r-63b8064da6b410a6",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/abs/2012.12453",
+    "source_type": "publication",
+    "source_title": "CholecSeg8k — arxiv.org",
+    "verification_method": "Legacy field review",
+    "verified_fields": {
       "paper_url": "https://arxiv.org/abs/2012.12453",
       "number_of_frames": 8080,
       "dimensionality": "2D",
@@ -31,18 +32,27 @@
       ],
       "medical_specialty": [
         "Surgery"
-      ]
+      ],
+      "sample_representation": "Image + Segmentation mask"
+    },
+    "evidence_description": "Hong et al. describe 8,080 annotated frames extracted from 17 Cholec80 clips.",
+    "provisional": false,
+    "relationship": {
+      "relationship_type": "extracted_from",
+      "target_release_id": "r-7852b0f4972c46f4",
+      "newly_added_information": "Frame-level semantic segmentation"
     }
   },
-  "CholecT50": {
-    "url": "https://github.com/CAMMA-public/cholect50",
-    "note": "The authors identify 45 of the 50 videos as Cholec80 videos.",
-    "edge": [
-      "overlaps_with",
-      "Cholec80",
-      "Instrument, verb and target triplets"
-    ],
-    "fields": {
+  {
+    "evidence_id": "ev-46c63f6cb8bcaaed",
+    "verification_scope": "release",
+    "target_id": "r-cec623fed2d14156",
+    "verified_at": "2026-12-22",
+    "source_url": "https://github.com/CAMMA-public/cholect50",
+    "source_type": "author_repository",
+    "source_title": "CholecT50 — github.com",
+    "verification_method": "Legacy field review",
+    "verified_fields": {
       "number_of_videos": 50,
       "input_structure": "Video",
       "output_structure": "Surgical action triplets",
@@ -54,13 +64,27 @@
       ],
       "medical_specialty": [
         "Surgery"
-      ]
+      ],
+      "sample_representation": "Video + Surgical action triplets"
+    },
+    "evidence_description": "The authors identify 45 of the 50 videos as Cholec80 videos.",
+    "provisional": false,
+    "relationship": {
+      "relationship_type": "overlaps_with",
+      "target_release_id": "r-7852b0f4972c46f4",
+      "newly_added_information": "Instrument, verb and target triplets"
     }
   },
-  "CATARACTS": {
-    "url": "https://cataracts.grand-challenge.org/Data/",
-    "note": "The challenge describes 50 cataract surgery videos from Brest.",
-    "fields": {
+  {
+    "evidence_id": "ev-b6d744f0c626fa44",
+    "verification_scope": "release",
+    "target_id": "r-5a98265b01a2128f",
+    "verified_at": "2026-12-22",
+    "source_url": "https://cataracts.grand-challenge.org/Data/",
+    "source_type": "official_documentation",
+    "source_title": "CATARACTS — cataracts.grand-challenge.org",
+    "verification_method": "Legacy field review",
+    "verified_fields": {
       "number_of_videos": 50,
       "representation": [
         "A4"
@@ -72,13 +96,20 @@
         "Ophthalmology"
       ],
       "institution": "Brest University Hospital"
-    }
+    },
+    "evidence_description": "The challenge describes 50 cataract surgery videos from Brest.",
+    "provisional": false
   },
-  "ISIC18": {
-    "url": "https://challenge.isic-archive.com/data/",
-    "note": "Scope restricted to the 2018 lesion segmentation task. Training images have corresponding binary masks.",
-    "subset": "Task 1",
-    "fields": {
+  {
+    "evidence_id": "ev-57ae1ae3071cbf77",
+    "verification_scope": "release",
+    "target_id": "r-7e148077144fc00c",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC18 — challenge.isic-archive.com",
+    "verification_method": "Legacy field review",
+    "verified_fields": {
       "representation": [
         "A2"
       ],
@@ -96,18 +127,22 @@
       "annotation_type": [
         "Binary mask"
       ],
-      "annotation_granularity": "Pixel"
-    }
+      "annotation_granularity": "Pixel",
+      "sample_representation": "Image + Segmentation mask"
+    },
+    "evidence_description": "Scope restricted to the 2018 lesion segmentation task. Training images have corresponding binary masks.",
+    "provisional": false
   },
-  "BraTS-TCGA-GBM": {
-    "url": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/",
-    "note": "TCIA documents corrected segmentation labels and radiomics for preoperative TCGA-GBM scans.",
-    "edge": [
-      "reannotated_from",
-      "TCGA-GBM",
-      "Corrected segmentations and radiomic features"
-    ],
-    "fields": {
+  {
+    "evidence_id": "ev-eab28f7ab933bcb2",
+    "verification_scope": "release",
+    "target_id": "r-e1007e75608c624f",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/",
+    "source_type": "official_documentation",
+    "source_title": "BraTS-TCGA-GBM — www.cancerimagingarchive.net",
+    "verification_method": "Legacy field review",
+    "verified_fields": {
       "representation": [
         "A3",
         "A6"
@@ -122,18 +157,27 @@
       "annotation_type": [
         "Segmentation"
       ],
-      "data_format": "NIfTI"
+      "data_format": "NIfTI",
+      "sample_representation": "Multi-sequence volume + Voxel mask and radiomic features"
+    },
+    "evidence_description": "TCIA documents corrected segmentation labels and radiomics for preoperative TCGA-GBM scans.",
+    "provisional": false,
+    "relationship": {
+      "relationship_type": "reannotated_from",
+      "target_release_id": "r-6a5c5043b2dacf21",
+      "newly_added_information": "Corrected segmentations and radiomic features"
     }
   },
-  "BraTS-TCGA-LGG": {
-    "url": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/",
-    "note": "TCIA documents corrected segmentation labels and radiomics for preoperative TCGA-LGG scans.",
-    "edge": [
-      "reannotated_from",
-      "TCGA-LGG",
-      "Corrected segmentations and radiomic features"
-    ],
-    "fields": {
+  {
+    "evidence_id": "ev-c6160ae35e8fc448",
+    "verification_scope": "release",
+    "target_id": "r-850fdab39ba5d432",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/",
+    "source_type": "official_documentation",
+    "source_title": "BraTS-TCGA-LGG — www.cancerimagingarchive.net",
+    "verification_method": "Legacy field review",
+    "verified_fields": {
       "representation": [
         "A3",
         "A6"
@@ -148,13 +192,27 @@
       "annotation_type": [
         "Segmentation"
       ],
-      "data_format": "NIfTI"
+      "data_format": "NIfTI",
+      "sample_representation": "Multi-sequence volume + Voxel mask and radiomic features"
+    },
+    "evidence_description": "TCIA documents corrected segmentation labels and radiomics for preoperative TCGA-LGG scans.",
+    "provisional": false,
+    "relationship": {
+      "relationship_type": "reannotated_from",
+      "target_release_id": "r-b2a7d156d7b0a104",
+      "newly_added_information": "Corrected segmentations and radiomic features"
     }
   },
-  "PathologyVQA": {
-    "url": "https://arxiv.org/abs/2003.10286",
-    "note": "The PathVQA paper reports 32,799 questions on 4,998 pathology images. The inventory-to-paper crosswalk remains provisional.",
-    "fields": {
+  {
+    "evidence_id": "ev-cef37b1c5a3cad0c",
+    "verification_scope": "release",
+    "target_id": "r-7f47348d590ed2d1",
+    "verified_at": null,
+    "source_url": "https://arxiv.org/abs/2003.10286",
+    "source_type": "publication",
+    "source_title": "PathologyVQA — arxiv.org",
+    "verification_method": "Legacy field review",
+    "verified_fields": {
       "paper_url": "https://arxiv.org/abs/2003.10286",
       "number_of_images": 4998,
       "number_of_qa_pairs": 32799,
@@ -176,15 +234,22 @@
       "annotation_type": [
         "Question-answer pairs"
       ],
-      "annotation_granularity": "Question"
+      "annotation_granularity": "Question",
+      "sample_representation": "Image + Question + Answer"
     },
+    "evidence_description": "The PathVQA paper reports 32,799 questions on 4,998 pathology images. The inventory-to-paper crosswalk remains provisional.",
     "provisional": true
   },
-  "MSD01 BrainTumour": {
-    "url": "https://www.nature.com/articles/s41467-022-30695-9",
-    "note": "The Decathlon publication describes a brain tumour segmentation task within a multi-task challenge.",
-    "subset": "Task 01",
-    "fields": {
+  {
+    "evidence_id": "ev-9604ff4d9935ebe6",
+    "verification_scope": "release",
+    "target_id": "r-743de744bac02da8",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.nature.com/articles/s41467-022-30695-9",
+    "source_type": "publication",
+    "source_title": "MSD01 BrainTumour — www.nature.com",
+    "verification_method": "Legacy field review",
+    "verified_fields": {
       "paper_url": "https://www.nature.com/articles/s41467-022-30695-9",
       "original_tasks": [
         "Brain tumour segmentation"
@@ -204,13 +269,22 @@
       "annotation_granularity": "Voxel",
       "annotation_type": [
         "Segmentation"
-      ]
-    }
+      ],
+      "sample_representation": "Multi-sequence volume + Voxel mask"
+    },
+    "evidence_description": "The Decathlon publication describes a brain tumour segmentation task within a multi-task challenge.",
+    "provisional": false
   },
-  "HAM10000": {
-    "url": "https://arxiv.org/abs/1803.10417",
-    "note": "The authors report 10,015 dermatoscopic images released through ISIC. Hosting alone cannot establish overlap with an individual challenge task.",
-    "fields": {
+  {
+    "evidence_id": "ev-3abda46bfac39c7b",
+    "verification_scope": "release",
+    "target_id": "r-e7871498b90e77aa",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/abs/1803.10417",
+    "source_type": "publication",
+    "source_title": "HAM10000 — arxiv.org",
+    "verification_method": "Legacy field review",
+    "verified_fields": {
       "number_of_images": 10015,
       "paper_url": "https://arxiv.org/abs/1803.10417",
       "representation": [
@@ -220,6 +294,28 @@
         "Dermoscopy"
       ],
       "input_structure": "Image"
-    }
+    },
+    "evidence_description": "The authors report 10,015 dermatoscopic images released through ISIC. Hosting alone cannot establish overlap with an individual challenge task.",
+    "provisional": false
+  },
+  {
+    "evidence_id": "ev-isic-series",
+    "verification_scope": "family",
+    "target_id": "f-isic-challenges",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC Challenge Data",
+    "verification_method": "Compare edition links with annual challenge sections",
+    "verified_fields": {
+      "members": [
+        "d-7fe4a6efe6822f7b",
+        "d-5d08118bc37e149e",
+        "d-c54b18b7fff40dd9",
+        "d-7e56e7f8494c5160",
+        "d-18fc32591089f4e7"
+      ]
+    },
+    "evidence_description": "ISIC lists annual datasets for 2016 through 2020. This grouping concerns the series only."
   }
-}
+]

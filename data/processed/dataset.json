@@ -2,7 +2,7 @@
   {
     "dataset_id": "d-c54b18b7fff40dd9",
     "dataset_name": "ISIC18",
-    "dataset_family_id": "f-c54b18b7fff40dd9",
+    "dataset_family_id": "f-isic-challenges",
     "releases": [
       "r-7e148077144fc00c"
     ]
@@ -10,7 +10,7 @@
   {
     "dataset_id": "d-18fc32591089f4e7",
     "dataset_name": "ISIC20",
-    "dataset_family_id": "f-18fc32591089f4e7",
+    "dataset_family_id": "f-isic-challenges",
     "releases": [
       "r-e4864bdc0c75448f"
     ]
@@ -18,7 +18,7 @@
   {
     "dataset_id": "d-7fe4a6efe6822f7b",
     "dataset_name": "ISIC16",
-    "dataset_family_id": "f-7fe4a6efe6822f7b",
+    "dataset_family_id": "f-isic-challenges",
     "releases": [
       "r-be073cdac7b1d809"
     ]
@@ -26,7 +26,7 @@
   {
     "dataset_id": "d-5d08118bc37e149e",
     "dataset_name": "ISIC17",
-    "dataset_family_id": "f-5d08118bc37e149e",
+    "dataset_family_id": "f-isic-challenges",
     "releases": [
       "r-bd2df1377d736f92"
     ]
@@ -42,7 +42,7 @@
   {
     "dataset_id": "d-7e56e7f8494c5160",
     "dataset_name": "ISIC19",
-    "dataset_family_id": "f-7e56e7f8494c5160",
+    "dataset_family_id": "f-isic-challenges",
     "releases": [
       "r-5d23b94c459411cd"
     ]

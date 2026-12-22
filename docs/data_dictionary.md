@@ -83,11 +83,11 @@
 | review_notes | string, null | 1124 |
 | representation | array | 1124 |
 | supervision | array | 1124 |
-| reported_scale | string | 1124 |
-| reported_task | string | 1124 |
-| reported_anatomy | string | 1124 |
-| reported_condition | string | 1124 |
+| reported_scale | string, null | 1124 |
+| reported_task | string, null | 1124 |
+| reported_anatomy | string, null | 1124 |
+| reported_condition | string, null | 1124 |
 | reported_label | boolean, null | 1123 |
-| reported_modality | string | 1124 |
+| reported_modality | string, null | 1124 |
 
-See [methodology](methodology.md) for status and identity rules.
+See [coverage](coverage.md), [verification rules](verification_workflow.md) and [identifier policy](identifier_policy.md). Join release.dataset_id to dataset and dataset.dataset_family_id to family.family_id. Join task.release_id and subsets.task_id for finer scopes. verified/claims.json contains dated source assertions. processed/assertions.json preserves active values and history at each scope. The release provenance baseline retains pre-correction values. A conflicting scalar is withheld, with an unknown code for an axis or the inventory title for display.

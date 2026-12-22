@@ -1,0 +1,18 @@
+[
+  {
+    "subset_id": "sub-6930e51b9b9eafd6",
+    "release_id": "r-7e148077144fc00c",
+    "name": "Task 1",
+    "evidence_url": "https://challenge.isic-archive.com/data/",
+    "task_id": "t-e917d6e1790b197e",
+    "evidence_id": "ev-57ae1ae3071cbf77"
+  },
+  {
+    "subset_id": "sub-a6233766c4ea3cda",
+    "release_id": "r-743de744bac02da8",
+    "name": "Task 01",
+    "evidence_url": "https://www.nature.com/articles/s41467-022-30695-9",
+    "task_id": "t-b00631b39cc32fde",
+    "evidence_id": "ev-9604ff4d9935ebe6"
+  }
+]

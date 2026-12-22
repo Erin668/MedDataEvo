@@ -44,6 +44,12 @@
         "string",
         "null"
       ]
+    },
+    "source_release_id": {
+      "type": "string"
+    },
+    "target_release_id": {
+      "type": "string"
     }
   },
   "required": [

@@ -1,0 +1,14 @@
+[
+  {
+    "family_id": "f-isic-challenges",
+    "name": "ISIC Challenge",
+    "members": [
+      "d-7fe4a6efe6822f7b",
+      "d-5d08118bc37e149e",
+      "d-c54b18b7fff40dd9",
+      "d-7e56e7f8494c5160",
+      "d-18fc32591089f4e7"
+    ],
+    "evidence_id": "ev-isic-series"
+  }
+]

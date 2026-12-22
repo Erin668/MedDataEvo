@@ -39,7 +39,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Access type | Unknown | unknown |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | unverified | inferred |
+| Verification status | requires_manual_review | inferred |
 | Review notes | Missing or unescaped link; Unknown year; Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
