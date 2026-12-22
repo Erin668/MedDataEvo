@@ -5,9 +5,15 @@ How has the evolution of medical datasets reflected and shaped the development o
 
 This research inventory follows changes in what a model observes, what supervision accompanies each sample and which capabilities researchers evaluate. It supports survey screening and evidence review. It contains metadata only.
 
-**1,124 candidate releases** · **990 families (1 verified)** · **8 partially checked records** · [Migration audit](docs/migration.md)
+**1,124 candidate releases** · **990 families (1 verified)** · **48 partially checked records** · [Migration audit](docs/migration.md)
 
-## Phase 1.5 · Evidence and identity
+## Dermatology evidence review
+
+[Screening and ISIC task tables](docs/dermatology_verification_report.md) · [Historical analysis](docs/dermatology_evolution.md) · [Field corrections](data/exports/dermatology_corrections.csv) · [Records](data/exports/dermatology_verified.jsonl) · [Lineage](data/exports/dermatology_lineage.jsonl)
+
+Compare clinical photographs, dermoscopic images and histology separately. The classification audit matches public image identifiers across challenge years. Counts in different tracks may refer to the same observations.
+
+## Evidence and identity
 
 [Verification workflow](docs/verification_workflow.md) · [Family model](docs/dataset_family_model.md) · [Independent sources](docs/adding_new_datasets.md) · [Field coverage](docs/coverage.md) · [Quality report](QUALITY_REPORT.md)
 

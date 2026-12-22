@@ -1,6 +1,20 @@
 release_year,sample_representation,release_count
+2013,"Dermoscopic image + Manual segmentation, diagnosis and structure descriptors",1
+2015,Non-dermoscopic photograph + Melanoma or naevus,1
+2016,Dermoscopic image + Binary lesion mask | Dermoscopic image + Superpixels + Globule and streak indicators | Dermoscopic image + Globule and streak masks | Dermoscopic image + Malignancy label | Dermoscopic image + Lesion mask + Malignancy label,1
+2017,Dermoscopic image + Binary lesion mask | Dermoscopic image + Superpixels + Four feature indicators | Dermoscopic image + Lesion diagnosis,1
 2017,Multi-sequence volume + Voxel mask and radiomic features,2
-2018,Image + Segmentation mask,1
+2018,Clinical and dermoscopic images + Metadata + Checklist criteria and diagnosis,1
+2018,Dermoscopic image + Binary lesion mask | Dermoscopic image + Five attribute masks | Dermoscopic image + Seven-class diagnosis,1
+2018,Image + Seven-class diagnosis,1
 2018,Multi-sequence volume + Voxel mask,1
+2019,"Dermoscopic image + Diagnostic category with out-of-training option | Dermoscopic image + Age, sex and site + Diagnostic category with out-of-training option",1
+2020,Dermoscopic image + Patient context + Malignant status,1
+2020,Foot photograph + Ulcer bounding boxes,1
 2020,Image + Segmentation mask,1
+2020,Smartphone photo + Up to 22 clinical features + Lesion diagnosis,1
+2021,Clinical atlas photograph + Condition and Fitzpatrick type,1
+2021,Clinical photograph + Disease category,1
+2021,Colour lesion image + Class label and lesion mask,1
+2022,Canine histology slide + Tissue polygons,1
 2023,Video + Surgical action triplets,1

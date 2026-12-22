@@ -1,0 +1,403 @@
+{
+  "manifests": {
+    "2016-train": {
+      "url": "https://isic-archive.s3.amazonaws.com/challenges/2016/ISBI2016_ISIC_Part3_Training_GroundTruth.csv",
+      "sha256": "0ffadd63b7cec650cddfbe5df54d1d3167453fe6004c2bbf05824184b0c4d405",
+      "rows": 900,
+      "distinct": 900
+    },
+    "2016-test": {
+      "url": "https://isic-archive.s3.amazonaws.com/challenges/2016/ISBI2016_ISIC_Part3_Test_GroundTruth.csv",
+      "sha256": "8f7718bfe5ed110e0235b0d9afc40fe89e52610c5687cc9cd7dd0c23352b82ce",
+      "rows": 379,
+      "distinct": 379
+    },
+    "2017-train": {
+      "url": "https://isic-archive.s3.amazonaws.com/challenges/2017/ISIC-2017_Training_Part3_GroundTruth.csv",
+      "sha256": "b3ae90972e0a072083d3aa4a972b19aedcfa2b0216875bfe5e5691fd15fe9db3",
+      "rows": 2000,
+      "distinct": 2000
+    },
+    "2017-validation": {
+      "url": "https://isic-archive.s3.amazonaws.com/challenges/2017/ISIC-2017_Validation_Part3_GroundTruth.csv",
+      "sha256": "161117bf8d8ca600163df88e9b06981313ddc08273d5109486ac9fc81869f413",
+      "rows": 150,
+      "distinct": 150
+    },
+    "2017-test": {
+      "url": "https://isic-archive.s3.amazonaws.com/challenges/2017/ISIC-2017_Test_v2_Part3_GroundTruth.csv",
+      "sha256": "06ec5a85a29fb6b99d691a7d8c3f53fb2fe69d39d4d0c25f54503c8c279066ec",
+      "rows": 600,
+      "distinct": 600
+    },
+    "2018-train": {
+      "distinct_lesion_ids": 7470,
+      "url": "https://isic-archive.s3.amazonaws.com/challenges/2018/ISIC2018_Task3_Training_LesionGroupings.csv",
+      "sha256": "b0352393dc54843e39a7c108781c54cc8a0ef282240330ac239a88c46ea0cc0f",
+      "rows": 10015,
+      "distinct": 10015
+    },
+    "2018-test": {
+      "url": "https://isic-archive.s3.amazonaws.com/challenges/2018/ISIC2018_Task3_Test_Supplement.csv",
+      "sha256": "a64317b08f64f29daadde9431cb6cb64215ffa6ce31106243d076a8199b87428",
+      "rows": 1512,
+      "distinct": 1512
+    },
+    "2019-train": {
+      "url": "https://isic-archive.s3.amazonaws.com/challenges/2019/ISIC_2019_Training_GroundTruth.csv",
+      "sha256": "aa88e9638fe4df9ef330dc4ba22fa4bd475c44af692fffb870c73091ab25cdcd",
+      "rows": 25331,
+      "distinct": 25331
+    },
+    "2019-test": {
+      "url": "https://isic-archive.s3.amazonaws.com/challenges/2019/ISIC_2019_Test_GroundTruth.csv",
+      "sha256": "2efa18419283a388080c97a02d2341de4fcb7fd696cf8d966f1534eed90155fe",
+      "rows": 8238,
+      "distinct": 8238
+    },
+    "2020-train": {
+      "url": "https://isic-archive.s3.amazonaws.com/challenges/2020/ISIC_2020_Training_GroundTruth.csv",
+      "sha256": "98c68a10eb669215e3458ad193a24a582c974a4401e539dbbf099b318584264b",
+      "rows": 33126,
+      "distinct": 33126
+    },
+    "2020-test": {
+      "url": "https://isic-archive.s3.amazonaws.com/challenges/2020/ISIC_2020_Test_Metadata.csv",
+      "sha256": "6ab30cf2499dd60e6928bb3277f3a763ca26f9a46eb21ab9db61a92b2aba0e72",
+      "rows": 10982,
+      "distinct": 10982
+    }
+  },
+  "intersections": [
+    {
+      "left": "2016-train",
+      "right": "2016-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2016-train",
+      "right": "2017-train",
+      "common": 746,
+      "normalized": 746
+    },
+    {
+      "left": "2016-train",
+      "right": "2017-validation",
+      "common": 3,
+      "normalized": 3
+    },
+    {
+      "left": "2016-train",
+      "right": "2017-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2016-train",
+      "right": "2018-train",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2016-train",
+      "right": "2018-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2016-train",
+      "right": "2019-train",
+      "common": 568,
+      "normalized": 859
+    },
+    {
+      "left": "2016-train",
+      "right": "2019-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2016-train",
+      "right": "2020-train",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2016-train",
+      "right": "2020-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2016-test",
+      "right": "2017-train",
+      "common": 305,
+      "normalized": 305
+    },
+    {
+      "left": "2016-test",
+      "right": "2017-validation",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2016-test",
+      "right": "2017-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2016-test",
+      "right": "2018-train",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2016-test",
+      "right": "2018-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2016-test",
+      "right": "2019-train",
+      "common": 258,
+      "normalized": 353
+    },
+    {
+      "left": "2016-test",
+      "right": "2019-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2016-test",
+      "right": "2020-train",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2016-test",
+      "right": "2020-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2017-train",
+      "right": "2017-validation",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2017-train",
+      "right": "2017-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2017-train",
+      "right": "2018-train",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2017-train",
+      "right": "2018-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2017-train",
+      "right": "2019-train",
+      "common": 717,
+      "normalized": 2000
+    },
+    {
+      "left": "2017-train",
+      "right": "2019-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2017-train",
+      "right": "2020-train",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2017-train",
+      "right": "2020-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2017-validation",
+      "right": "2017-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2017-validation",
+      "right": "2018-train",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2017-validation",
+      "right": "2018-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2017-validation",
+      "right": "2019-train",
+      "common": 2,
+      "normalized": 150
+    },
+    {
+      "left": "2017-validation",
+      "right": "2019-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2017-validation",
+      "right": "2020-train",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2017-validation",
+      "right": "2020-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2017-test",
+      "right": "2018-train",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2017-test",
+      "right": "2018-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2017-test",
+      "right": "2019-train",
+      "common": 1,
+      "normalized": 595
+    },
+    {
+      "left": "2017-test",
+      "right": "2019-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2017-test",
+      "right": "2020-train",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2017-test",
+      "right": "2020-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2018-train",
+      "right": "2018-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2018-train",
+      "right": "2019-train",
+      "common": 10015,
+      "normalized": 10015
+    },
+    {
+      "left": "2018-train",
+      "right": "2019-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2018-train",
+      "right": "2020-train",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2018-train",
+      "right": "2020-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2018-test",
+      "right": "2019-train",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2018-test",
+      "right": "2019-test",
+      "common": 1512,
+      "normalized": 1512
+    },
+    {
+      "left": "2018-test",
+      "right": "2020-train",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2018-test",
+      "right": "2020-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2019-train",
+      "right": "2019-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2019-train",
+      "right": "2020-train",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2019-train",
+      "right": "2020-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2019-test",
+      "right": "2020-train",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2019-test",
+      "right": "2020-test",
+      "common": 0,
+      "normalized": 0
+    },
+    {
+      "left": "2020-train",
+      "right": "2020-test",
+      "common": 0,
+      "normalized": 0
+    }
+  ]
+}

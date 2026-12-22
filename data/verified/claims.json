@@ -317,5 +317,3750 @@
       ]
     },
     "evidence_description": "ISIC lists annual datasets for 2016 through 2020. This grouping concerns the series only."
+  },
+  {
+    "evidence_id": "ev-fa2fed55ec4d1a86",
+    "target_id": "t-74eaef3d1dbce4d0",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC16 task 1",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "code": "1",
+      "training_images": 900,
+      "training_annotations": 900,
+      "annotation_unit": "masks",
+      "image_pool": "16-main",
+      "licence": "CC0"
+    },
+    "evidence_description": "Lesion segmentation. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "ev-35ce945f56946459",
+    "target_id": "t-74eaef3d1dbce4d0",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/pdf/1605.01397",
+    "source_type": "publication",
+    "source_title": "ISIC16 task 1",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "objective": "Lesion segmentation",
+      "input_structure": "Dermoscopic image",
+      "output_structure": "Binary lesion mask",
+      "annotation_granularity": "Pixel",
+      "training_images": 900,
+      "test_images": 379
+    },
+    "evidence_description": "Lesion segmentation. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "ev-e0f329419927b5a3",
+    "target_id": "t-bd3586abd811aad9",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC16 task 2",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "code": "2",
+      "training_images": 807,
+      "training_annotations": 807,
+      "annotation_unit": "feature files",
+      "image_pool": "16-features",
+      "licence": "CC0"
+    },
+    "evidence_description": "Dermoscopic feature localization. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "ev-a47df73cceb0ecaf",
+    "target_id": "t-bd3586abd811aad9",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/pdf/1605.01397",
+    "source_type": "publication",
+    "source_title": "ISIC16 task 2",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "objective": "Dermoscopic feature localization",
+      "input_structure": "Dermoscopic image + Superpixels",
+      "output_structure": "Globule and streak indicators",
+      "annotation_granularity": "Superpixel",
+      "training_images": 807,
+      "test_images": 335
+    },
+    "evidence_description": "Dermoscopic feature localization. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "ev-b3722c754fb37adc",
+    "target_id": "t-2a73d8cd24500847",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC16 task 2B",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "code": "2B",
+      "training_images": 807,
+      "training_annotations": 1614,
+      "annotation_unit": "masks",
+      "image_pool": "16-features",
+      "licence": "CC0"
+    },
+    "evidence_description": "Dermoscopic feature segmentation. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "ev-3a6446ae9a5cb3d3",
+    "target_id": "t-2a73d8cd24500847",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/pdf/1605.01397",
+    "source_type": "publication",
+    "source_title": "ISIC16 task 2B",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "objective": "Dermoscopic feature segmentation",
+      "input_structure": "Dermoscopic image",
+      "output_structure": "Globule and streak masks",
+      "annotation_granularity": "Pixel",
+      "training_images": 807,
+      "test_images": 335
+    },
+    "evidence_description": "Dermoscopic feature segmentation. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "ev-fad4d15eacc1f25f",
+    "target_id": "t-39f76ed7130723c5",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC16 task 3",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "code": "3",
+      "training_images": 900,
+      "training_annotations": 900,
+      "annotation_unit": "labels",
+      "image_pool": "16-main",
+      "licence": "CC0"
+    },
+    "evidence_description": "Disease classification. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "ev-01eceed9455ba273",
+    "target_id": "t-39f76ed7130723c5",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/pdf/1605.01397",
+    "source_type": "publication",
+    "source_title": "ISIC16 task 3",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "objective": "Disease classification",
+      "input_structure": "Dermoscopic image",
+      "output_structure": "Malignancy label",
+      "annotation_granularity": "Image",
+      "training_images": 900,
+      "test_images": 379
+    },
+    "evidence_description": "Disease classification. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "ev-a6a77267411242f7",
+    "target_id": "t-00953d8ebf0d38c6",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC16 task 3B",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "code": "3B",
+      "training_images": 900,
+      "training_annotations": 900,
+      "annotation_unit": "labels",
+      "image_pool": "16-main",
+      "licence": "CC0"
+    },
+    "evidence_description": "Mask-assisted disease classification. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "ev-3f84d73e9780562e",
+    "target_id": "t-00953d8ebf0d38c6",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/pdf/1605.01397",
+    "source_type": "publication",
+    "source_title": "ISIC16 task 3B",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "objective": "Mask-assisted disease classification",
+      "input_structure": "Dermoscopic image + Lesion mask",
+      "output_structure": "Malignancy label",
+      "annotation_granularity": "Image",
+      "training_images": 900,
+      "test_images": 379
+    },
+    "evidence_description": "Mask-assisted disease classification. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "skin-911282a2e2a497d2",
+    "target_id": "r-be073cdac7b1d809",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC16 | Annual download table",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "medical_specialty": [
+        "Dermatology"
+      ],
+      "anatomical_region": [
+        "Skin"
+      ],
+      "organ": [
+        "Skin"
+      ],
+      "disease": [
+        "Melanoma",
+        "Melanocytic nevus"
+      ],
+      "imaging_modality": [
+        "Dermoscopy"
+      ],
+      "original_tasks": [
+        "Lesion segmentation",
+        "Dermoscopic feature localization",
+        "Dermoscopic feature segmentation",
+        "Disease classification",
+        "Mask-assisted disease classification"
+      ],
+      "input_structure": "Track-specific dermoscopic image inputs",
+      "output_structure": "Binary lesion mask / Globule and streak indicators / Globule and streak masks / Malignancy label",
+      "sample_representation": "Dermoscopic image + Binary lesion mask | Dermoscopic image + Superpixels + Globule and streak indicators | Dermoscopic image + Globule and streak masks | Dermoscopic image + Malignancy label | Dermoscopic image + Lesion mask + Malignancy label",
+      "annotation_type": [
+        "Binary lesion mask",
+        "Globule and streak indicators",
+        "Globule and streak masks",
+        "Malignancy label"
+      ],
+      "annotation_granularity": "Pixel, Superpixel, Image",
+      "representation": [
+        "A2"
+      ],
+      "supervision": [
+        "B4",
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "release_year": 2016,
+      "access_type": "Public challenge files; ground truth availability varies",
+      "licence": "CC0",
+      "official_split": true,
+      "homepage_url": "https://challenge.isic-archive.com/landing/2016/"
+    },
+    "evidence_description": "Annual download table. Ground truth files, metadata, shared inputs and terms are scoped by track. See task-specific sources in the dermatology ledger for protocols."
+  },
+  {
+    "evidence_id": "skin-7d0db255e3d5fef0",
+    "target_id": "r-be073cdac7b1d809",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/abs/1605.01397",
+    "source_type": "publication",
+    "source_title": "ISIC16 | Challenge reference",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "paper_url": "https://arxiv.org/abs/1605.01397",
+      "publication_year": 2016,
+      "disease": [
+        "Melanoma",
+        "Melanocytic nevus"
+      ],
+      "original_tasks": [
+        "Lesion segmentation",
+        "Dermoscopic feature localization",
+        "Dermoscopic feature segmentation",
+        "Disease classification",
+        "Mask-assisted disease classification"
+      ],
+      "input_structure": "Track-specific dermoscopic image inputs",
+      "output_structure": "Binary lesion mask / Globule and streak indicators / Globule and streak masks / Malignancy label",
+      "sample_representation": "Dermoscopic image + Binary lesion mask | Dermoscopic image + Superpixels + Globule and streak indicators | Dermoscopic image + Globule and streak masks | Dermoscopic image + Malignancy label | Dermoscopic image + Lesion mask + Malignancy label",
+      "annotation_type": [
+        "Binary lesion mask",
+        "Globule and streak indicators",
+        "Globule and streak masks",
+        "Malignancy label"
+      ],
+      "annotation_granularity": "Pixel, Superpixel, Image",
+      "target_capabilities": [
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    "evidence_description": "Challenge reference. The publication date is distinct from the edition year."
+  },
+  {
+    "evidence_id": "ev-7212f1eb194a3463",
+    "target_id": "t-0ba8201a2cd0ea9a",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC17 task 1",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "code": "1",
+      "training_images": 2000,
+      "training_annotations": 2000,
+      "annotation_unit": "masks",
+      "image_pool": "17-main",
+      "licence": "CC0"
+    },
+    "evidence_description": "Lesion segmentation. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "ev-4e3163c81e73c18e",
+    "target_id": "t-0ba8201a2cd0ea9a",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/pdf/1710.05006",
+    "source_type": "publication",
+    "source_title": "ISIC17 task 1",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "objective": "Lesion segmentation",
+      "input_structure": "Dermoscopic image",
+      "output_structure": "Binary lesion mask",
+      "annotation_granularity": "Pixel",
+      "training_images": 2000,
+      "validation_images": 150,
+      "test_images": 600
+    },
+    "evidence_description": "Lesion segmentation. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "ev-e06353b9d203a84c",
+    "target_id": "t-b5c1c570cbc5dfce",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC17 task 2",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "code": "2",
+      "training_images": 2000,
+      "training_annotations": 2000,
+      "annotation_unit": "feature files",
+      "image_pool": "17-main",
+      "licence": "CC0"
+    },
+    "evidence_description": "Dermoscopic feature localization. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "ev-e290a50592d89ddb",
+    "target_id": "t-b5c1c570cbc5dfce",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/pdf/1710.05006",
+    "source_type": "publication",
+    "source_title": "ISIC17 task 2",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "objective": "Dermoscopic feature localization",
+      "input_structure": "Dermoscopic image + Superpixels",
+      "output_structure": "Four feature indicators",
+      "annotation_granularity": "Superpixel",
+      "training_images": 2000,
+      "validation_images": 150,
+      "test_images": 600
+    },
+    "evidence_description": "Dermoscopic feature localization. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "ev-8c766bbf3fb04c2c",
+    "target_id": "t-65e8f113e0b59d1d",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC17 task 3",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "code": "3",
+      "training_images": 2000,
+      "training_annotations": 2000,
+      "annotation_unit": "diagnostic rows",
+      "image_pool": "17-main",
+      "licence": "CC0"
+    },
+    "evidence_description": "Disease classification. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "ev-a0cf6471c944ecc5",
+    "target_id": "t-65e8f113e0b59d1d",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/pdf/1710.05006",
+    "source_type": "publication",
+    "source_title": "ISIC17 task 3",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "objective": "Disease classification",
+      "input_structure": "Dermoscopic image",
+      "output_structure": "Lesion diagnosis",
+      "annotation_granularity": "Image",
+      "training_images": 2000,
+      "validation_images": 150,
+      "test_images": 600
+    },
+    "evidence_description": "Disease classification. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "skin-c1752e8f99b07916",
+    "target_id": "r-bd2df1377d736f92",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC17 | Annual download table",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "medical_specialty": [
+        "Dermatology"
+      ],
+      "anatomical_region": [
+        "Skin"
+      ],
+      "organ": [
+        "Skin"
+      ],
+      "disease": [
+        "Melanoma",
+        "Melanocytic nevus",
+        "Seborrheic keratosis"
+      ],
+      "imaging_modality": [
+        "Dermoscopy"
+      ],
+      "original_tasks": [
+        "Lesion segmentation",
+        "Dermoscopic feature localization",
+        "Disease classification"
+      ],
+      "input_structure": "Track-specific dermoscopic image inputs",
+      "output_structure": "Binary lesion mask / Four feature indicators / Lesion diagnosis",
+      "sample_representation": "Dermoscopic image + Binary lesion mask | Dermoscopic image + Superpixels + Four feature indicators | Dermoscopic image + Lesion diagnosis",
+      "annotation_type": [
+        "Binary lesion mask",
+        "Four feature indicators",
+        "Lesion diagnosis"
+      ],
+      "annotation_granularity": "Pixel, Superpixel, Image",
+      "representation": [
+        "A2",
+        "A10"
+      ],
+      "supervision": [
+        "B4",
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "release_year": 2017,
+      "access_type": "Public challenge files; ground truth availability varies",
+      "licence": "CC0",
+      "official_split": true,
+      "homepage_url": "https://challenge.isic-archive.com/landing/2017/"
+    },
+    "evidence_description": "Annual download table. Ground truth files, metadata, shared inputs and terms are scoped by track. See task-specific sources in the dermatology ledger for protocols."
+  },
+  {
+    "evidence_id": "skin-91bb8c4a29263282",
+    "target_id": "r-bd2df1377d736f92",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/abs/1710.05006",
+    "source_type": "publication",
+    "source_title": "ISIC17 | Challenge reference",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "paper_url": "https://arxiv.org/abs/1710.05006",
+      "publication_year": 2017,
+      "disease": [
+        "Melanoma",
+        "Melanocytic nevus",
+        "Seborrheic keratosis"
+      ],
+      "representation": [
+        "A2",
+        "A10"
+      ],
+      "original_tasks": [
+        "Lesion segmentation",
+        "Dermoscopic feature localization",
+        "Disease classification"
+      ],
+      "input_structure": "Track-specific dermoscopic image inputs",
+      "output_structure": "Binary lesion mask / Four feature indicators / Lesion diagnosis",
+      "sample_representation": "Dermoscopic image + Binary lesion mask | Dermoscopic image + Superpixels + Four feature indicators | Dermoscopic image + Lesion diagnosis",
+      "annotation_type": [
+        "Binary lesion mask",
+        "Four feature indicators",
+        "Lesion diagnosis"
+      ],
+      "annotation_granularity": "Pixel, Superpixel, Image",
+      "target_capabilities": [
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    "evidence_description": "Challenge reference. The publication date is distinct from the edition year."
+  },
+  {
+    "evidence_id": "ev-fabcd0c9ac3a61db",
+    "target_id": "t-e917d6e1790b197e",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC18 task 1",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "code": "1",
+      "training_images": 2594,
+      "training_annotations": 2594,
+      "annotation_unit": "masks",
+      "image_pool": "18-spatial",
+      "licence": "CC0"
+    },
+    "evidence_description": "Lesion segmentation. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "ev-d0958f6c8fb0cd96",
+    "target_id": "t-e917d6e1790b197e",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/pdf/1902.03368",
+    "source_type": "publication",
+    "source_title": "ISIC18 task 1",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "objective": "Lesion segmentation",
+      "input_structure": "Dermoscopic image",
+      "output_structure": "Binary lesion mask",
+      "annotation_granularity": "Pixel",
+      "training_images": 2594,
+      "validation_images": 100,
+      "test_images": 1000
+    },
+    "evidence_description": "Lesion segmentation. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "ev-1bf549f2369731a6",
+    "target_id": "t-deadebfc8bb49431",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC18 task 2",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "code": "2",
+      "training_images": 2594,
+      "training_annotations": 12970,
+      "annotation_unit": "masks",
+      "image_pool": "18-spatial",
+      "licence": "CC0"
+    },
+    "evidence_description": "Lesion attribute detection. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "ev-1395415f61469825",
+    "target_id": "t-deadebfc8bb49431",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/pdf/1902.03368",
+    "source_type": "publication",
+    "source_title": "ISIC18 task 2",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "objective": "Lesion attribute detection",
+      "input_structure": "Dermoscopic image",
+      "output_structure": "Five attribute masks",
+      "annotation_granularity": "Pixel",
+      "training_images": 2594,
+      "validation_images": 100,
+      "test_images": 1000
+    },
+    "evidence_description": "Lesion attribute detection. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "ev-e47668b7c8aacfb9",
+    "target_id": "t-e3d288f28e9a935d",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC18 task 3",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "code": "3",
+      "training_images": 10015,
+      "training_annotations": 10015,
+      "annotation_unit": "diagnostic rows",
+      "image_pool": "18-diagnosis",
+      "licence": "CC BY-NC (training)"
+    },
+    "evidence_description": "Disease classification. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "ev-b8478d181176bfbe",
+    "target_id": "t-e3d288f28e9a935d",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/pdf/1902.03368",
+    "source_type": "publication",
+    "source_title": "ISIC18 task 3",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "objective": "Disease classification",
+      "input_structure": "Dermoscopic image",
+      "output_structure": "Seven-class diagnosis",
+      "annotation_granularity": "Image",
+      "training_images": 10015,
+      "validation_images": 193,
+      "test_images": 1512
+    },
+    "evidence_description": "Disease classification. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "skin-11d2ced05cf10079",
+    "target_id": "r-7e148077144fc00c",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC18 | Annual download table",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "medical_specialty": [
+        "Dermatology"
+      ],
+      "anatomical_region": [
+        "Skin"
+      ],
+      "organ": [
+        "Skin"
+      ],
+      "disease": [
+        "Actinic keratosis / intraepithelial carcinoma",
+        "Basal cell carcinoma",
+        "Benign keratosis",
+        "Dermatofibroma",
+        "Melanoma",
+        "Melanocytic nevus",
+        "Vascular lesions"
+      ],
+      "imaging_modality": [
+        "Dermoscopy"
+      ],
+      "original_tasks": [
+        "Lesion segmentation",
+        "Lesion attribute detection",
+        "Disease classification"
+      ],
+      "input_structure": "Track-specific dermoscopic image inputs",
+      "output_structure": "Binary lesion mask / Five attribute masks / Seven-class diagnosis",
+      "sample_representation": "Dermoscopic image + Binary lesion mask | Dermoscopic image + Five attribute masks | Dermoscopic image + Seven-class diagnosis",
+      "annotation_type": [
+        "Binary lesion mask",
+        "Five attribute masks",
+        "Seven-class diagnosis"
+      ],
+      "annotation_granularity": "Pixel, Image",
+      "representation": [
+        "A2"
+      ],
+      "supervision": [
+        "B4",
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "release_year": 2018,
+      "access_type": "Public challenge files; ground truth availability varies",
+      "licence": "Task-specific: CC0 for spatial tracks; CC BY-NC for classification training",
+      "official_split": true,
+      "homepage_url": "https://challenge.isic-archive.com/landing/2018/"
+    },
+    "evidence_description": "Annual download table. Ground truth files, metadata, shared inputs and terms are scoped by track. See task-specific sources in the dermatology ledger for protocols.",
+    "supersedes": [
+      "ev-57ae1ae3071cbf77"
+    ]
+  },
+  {
+    "evidence_id": "skin-92b9ace8a3fb7c4f",
+    "target_id": "r-7e148077144fc00c",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/abs/1902.03368",
+    "source_type": "publication",
+    "source_title": "ISIC18 | Challenge reference",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "paper_url": "https://arxiv.org/abs/1902.03368",
+      "publication_year": 2019,
+      "disease": [
+        "Actinic keratosis / intraepithelial carcinoma",
+        "Basal cell carcinoma",
+        "Benign keratosis",
+        "Dermatofibroma",
+        "Melanoma",
+        "Melanocytic nevus",
+        "Vascular lesions"
+      ],
+      "original_tasks": [
+        "Lesion segmentation",
+        "Lesion attribute detection",
+        "Disease classification"
+      ],
+      "input_structure": "Track-specific dermoscopic image inputs",
+      "output_structure": "Binary lesion mask / Five attribute masks / Seven-class diagnosis",
+      "sample_representation": "Dermoscopic image + Binary lesion mask | Dermoscopic image + Five attribute masks | Dermoscopic image + Seven-class diagnosis",
+      "annotation_type": [
+        "Binary lesion mask",
+        "Five attribute masks",
+        "Seven-class diagnosis"
+      ],
+      "annotation_granularity": "Pixel, Image",
+      "target_capabilities": [
+        "C1",
+        "C2",
+        "C3"
+      ]
+    },
+    "evidence_description": "Challenge reference. The publication date is distinct from the edition year."
+  },
+  {
+    "evidence_id": "ev-36bd6ea818554813",
+    "target_id": "t-494e19cc8b4966cd",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC19 task 1",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "code": "1",
+      "training_images": 25331,
+      "training_annotations": 25331,
+      "annotation_unit": "diagnostic rows",
+      "image_pool": "19-main",
+      "licence": "CC BY-NC",
+      "test_images": 8238
+    },
+    "evidence_description": "Image-only classification. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "ev-37e4ad2757602af7",
+    "target_id": "t-494e19cc8b4966cd",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/landing/2019/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC19 task 1",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "objective": "Image-only classification",
+      "input_structure": "Dermoscopic image",
+      "output_structure": "Diagnostic category with out-of-training option",
+      "annotation_granularity": "Image"
+    },
+    "evidence_description": "Image-only classification. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "ev-c1ef4683c5cd0184",
+    "target_id": "t-f7db767f4a3f9444",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC19 task 2",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "code": "2",
+      "training_images": 25331,
+      "training_annotations": 25331,
+      "annotation_unit": "diagnostic rows",
+      "image_pool": "19-main",
+      "licence": "CC BY-NC",
+      "test_images": 8238
+    },
+    "evidence_description": "Metadata-assisted classification. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "ev-d69b1c4caaa7c921",
+    "target_id": "t-f7db767f4a3f9444",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/landing/2019/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC19 task 2",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "objective": "Metadata-assisted classification",
+      "input_structure": "Dermoscopic image + Age, sex and site",
+      "output_structure": "Diagnostic category with out-of-training option",
+      "annotation_granularity": "Image"
+    },
+    "evidence_description": "Metadata-assisted classification. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "skin-b013412d29df2b0d",
+    "target_id": "r-5d23b94c459411cd",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC19 | Annual download table",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "medical_specialty": [
+        "Dermatology"
+      ],
+      "anatomical_region": [
+        "Skin"
+      ],
+      "organ": [
+        "Skin"
+      ],
+      "disease": [
+        "Melanoma",
+        "Melanocytic nevus",
+        "Basal cell carcinoma",
+        "Actinic keratosis",
+        "Benign keratosis",
+        "Dermatofibroma",
+        "Vascular lesion",
+        "Squamous cell carcinoma"
+      ],
+      "imaging_modality": [
+        "Dermoscopy"
+      ],
+      "original_tasks": [
+        "Image-only classification",
+        "Metadata-assisted classification"
+      ],
+      "input_structure": "Track-specific dermoscopic image inputs",
+      "output_structure": "Diagnostic category with out-of-training option",
+      "sample_representation": "Dermoscopic image + Diagnostic category with out-of-training option | Dermoscopic image + Age, sex and site + Diagnostic category with out-of-training option",
+      "annotation_type": [
+        "Diagnostic category with out-of-training option"
+      ],
+      "annotation_granularity": "Image",
+      "representation": [
+        "A2",
+        "A10"
+      ],
+      "supervision": [
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1"
+      ],
+      "release_year": 2019,
+      "access_type": "Public challenge files; ground truth availability varies",
+      "licence": "CC BY-NC",
+      "official_split": true,
+      "homepage_url": "https://challenge.isic-archive.com/landing/2019/"
+    },
+    "evidence_description": "Annual download table. Ground truth files, metadata, shared inputs and terms are scoped by track. See task-specific sources in the dermatology ledger for protocols."
+  },
+  {
+    "evidence_id": "skin-77126ddf886cd38f",
+    "target_id": "r-5d23b94c459411cd",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/35461690/",
+    "source_type": "publication",
+    "source_title": "ISIC19 | Challenge reference",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "paper_url": "https://pubmed.ncbi.nlm.nih.gov/35461690/",
+      "publication_year": 2022
+    },
+    "evidence_description": "Challenge reference. The publication date is distinct from the edition year."
+  },
+  {
+    "evidence_id": "ev-780790625fbb907b",
+    "target_id": "t-61da3075d9366ef6",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC20 task 1",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "code": "1",
+      "training_images": 33126,
+      "training_annotations": 33126,
+      "annotation_unit": "training targets",
+      "image_pool": "20-main",
+      "licence": "CC BY-NC 4.0",
+      "test_images": 10982
+    },
+    "evidence_description": "Melanoma classification. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "ev-42a8006cc1ac14f3",
+    "target_id": "t-61da3075d9366ef6",
+    "verification_scope": "task",
+    "verified_at": "2026-12-22",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/33510154/",
+    "source_type": "publication",
+    "source_title": "ISIC20 task 1",
+    "verification_method": "Check task definition and split units",
+    "verified_fields": {
+      "objective": "Melanoma classification",
+      "input_structure": "Dermoscopic image + Patient context",
+      "output_structure": "Malignant status",
+      "annotation_granularity": "Image"
+    },
+    "evidence_description": "Melanoma classification. Counts belong to the named partition and may recur across tracks."
+  },
+  {
+    "evidence_id": "skin-706462799874379f",
+    "target_id": "r-e4864bdc0c75448f",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC20 | Annual download table",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "medical_specialty": [
+        "Dermatology"
+      ],
+      "anatomical_region": [
+        "Skin"
+      ],
+      "organ": [
+        "Skin"
+      ],
+      "disease": [
+        "Melanoma"
+      ],
+      "imaging_modality": [
+        "Dermoscopy"
+      ],
+      "original_tasks": [
+        "Melanoma classification"
+      ],
+      "input_structure": "Dermoscopic image + Patient context",
+      "output_structure": "Malignant status",
+      "sample_representation": "Dermoscopic image + Patient context + Malignant status",
+      "annotation_type": [
+        "Malignant status"
+      ],
+      "annotation_granularity": "Image",
+      "representation": [
+        "A2",
+        "A10"
+      ],
+      "supervision": [
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1"
+      ],
+      "release_year": 2020,
+      "access_type": "Public challenge files; ground truth availability varies",
+      "licence": "CC BY-NC 4.0",
+      "official_split": true,
+      "homepage_url": "https://challenge.isic-archive.com/data/",
+      "data_format": "JPEG and DICOM encodings of the same image inventory"
+    },
+    "evidence_description": "Annual download table. Ground truth files, metadata, shared inputs and terms are scoped by track. See task-specific sources in the dermatology ledger for protocols."
+  },
+  {
+    "evidence_id": "skin-270f9e51ebd7a642",
+    "target_id": "r-e4864bdc0c75448f",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/33510154/",
+    "source_type": "publication",
+    "source_title": "ISIC20 | Challenge reference",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "paper_url": "https://pubmed.ncbi.nlm.nih.gov/33510154/",
+      "publication_year": 2021,
+      "disease": [
+        "Melanoma"
+      ],
+      "original_tasks": [
+        "Melanoma classification"
+      ],
+      "input_structure": "Dermoscopic image + Patient context",
+      "output_structure": "Malignant status",
+      "sample_representation": "Dermoscopic image + Patient context + Malignant status",
+      "annotation_type": [
+        "Malignant status"
+      ],
+      "annotation_granularity": "Image",
+      "target_capabilities": [
+        "C1"
+      ]
+    },
+    "evidence_description": "Challenge reference. The publication date is distinct from the edition year."
+  },
+  {
+    "evidence_id": "skin-eed5408480109fda",
+    "target_id": "r-e7871498b90e77aa",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/pdf/1803.10417",
+    "source_type": "publication",
+    "source_title": "HAM10000 | Tables and data records describe seven groups, repeated views, distinct acquisition sources and the image licence",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "medical_specialty": [
+        "Dermatology"
+      ],
+      "anatomical_region": [
+        "Skin"
+      ],
+      "organ": [
+        "Skin"
+      ],
+      "disease": [
+        "Actinic keratosis / intraepithelial carcinoma",
+        "Basal cell carcinoma",
+        "Benign keratosis",
+        "Dermatofibroma",
+        "Melanoma",
+        "Melanocytic nevus",
+        "Vascular lesions"
+      ],
+      "imaging_modality": [
+        "Dermoscopy"
+      ],
+      "original_tasks": [
+        "Diagnostic classification"
+      ],
+      "input_structure": "Image",
+      "output_structure": "Seven-class diagnosis",
+      "sample_representation": "Image + Seven-class diagnosis",
+      "annotation_type": [
+        "Diagnostic category"
+      ],
+      "annotation_granularity": "Image",
+      "representation": [
+        "A2"
+      ],
+      "supervision": [
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1"
+      ],
+      "access_type": "Public through ISIC and Harvard Dataverse",
+      "licence": "CC BY-NC 4.0",
+      "annotation_method": "Histology, follow-up, expert consensus or confocal microscopy",
+      "original_data_source": "Vienna and Queensland clinical collections",
+      "publication_year": 2018
+    },
+    "evidence_description": "Tables and data records describe seven groups, repeated views, distinct acquisition sources and the image licence."
+  },
+  {
+    "evidence_id": "skin-edge-e9dfaed321bdc01c",
+    "target_id": "r-7e148077144fc00c",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC18 and HAM10000",
+    "verification_method": "Check source acknowledgements",
+    "verified_fields": {},
+    "evidence_description": "The classification training attribution identifies HAM10000. This does not cover segmentation inputs.",
+    "relationship": {
+      "relationship_type": "derived_from",
+      "target_release_id": "r-e7871498b90e77aa",
+      "newly_added_information": "Challenge classification partition"
+    }
+  },
+  {
+    "evidence_id": "skin-edge-d7cca622ad0563b9",
+    "target_id": "r-5d23b94c459411cd",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC19 and HAM10000",
+    "verification_method": "Check source acknowledgements",
+    "verified_fields": {},
+    "evidence_description": "HAM10000 is a cited component of 2019 training. The classification ID comparison measures 10,015 exact matches with 2018 training.",
+    "relationship": {
+      "relationship_type": "merged_from",
+      "target_release_id": "r-e7871498b90e77aa",
+      "newly_added_information": "Expanded sources and diagnostic benchmark"
+    }
+  },
+  {
+    "evidence_id": "skin-3487b8c76789f508",
+    "target_id": "r-30b635347767076e",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://derm.cs.sfu.ca/Welcome.html",
+    "source_type": "official_documentation",
+    "source_title": "Derm7pt | Database overview describes more than 2,000 colour images and metadata",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "homepage_url": "https://derm.cs.sfu.ca/Welcome.html"
+    },
+    "evidence_description": "Database overview describes more than 2,000 colour images and metadata."
+  },
+  {
+    "evidence_id": "skin-f099153b2139de6e",
+    "target_id": "r-30b635347767076e",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/29993994/",
+    "source_type": "publication",
+    "source_title": "Derm7pt | First online publication",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "paper_url": "https://pubmed.ncbi.nlm.nih.gov/29993994/",
+      "medical_specialty": [
+        "Dermatology"
+      ],
+      "anatomical_region": [
+        "Skin"
+      ],
+      "organ": [
+        "Skin"
+      ],
+      "disease": [
+        "Melanoma",
+        "Other skin lesions"
+      ],
+      "imaging_modality": [
+        "Dermoscopy",
+        "Clinical photography"
+      ],
+      "original_tasks": [
+        "Seven-point checklist prediction",
+        "Lesion diagnosis"
+      ],
+      "input_structure": "Clinical and dermoscopic images + Metadata",
+      "output_structure": "Checklist criteria and diagnosis",
+      "sample_representation": "Clinical and dermoscopic images + Metadata + Checklist criteria and diagnosis",
+      "annotation_type": [
+        "Seven criteria",
+        "Diagnosis"
+      ],
+      "annotation_granularity": "Lesion case",
+      "representation": [
+        "A2",
+        "A10"
+      ],
+      "supervision": [
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1",
+        "C6"
+      ],
+      "paired_modalities": [
+        "Dermoscopy",
+        "Clinical photography"
+      ],
+      "publication_year": 2018
+    },
+    "evidence_description": "First online publication. The authors benchmark 1,011 lesion cases. The later journal issue is a separate bibliographic date."
+  },
+  {
+    "evidence_id": "skin-c829f55817160c8e",
+    "target_id": "r-30b635347767076e",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://derm.cs.sfu.ca/Download.html",
+    "source_type": "official_documentation",
+    "source_title": "Derm7pt | Credential form and database-specific terms",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "access_type": "Password request",
+      "licence": "CC BY-NC-ND 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    "evidence_description": "Credential form and database-specific terms."
+  },
+  {
+    "evidence_id": "skin-a32e074c2612dba2",
+    "target_id": "r-0b045b0aa82c8765",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://github.com/mattgroh/fitzpatrick17k",
+    "source_type": "author_repository",
+    "source_title": "Fizpatrick 17k | The authors report 16,577 clinical photographs across 114 conditions",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "dataset_name": "Fitzpatrick17k",
+      "aliases": [
+        "Fizpatrick 17k"
+      ],
+      "medical_specialty": [
+        "Dermatology"
+      ],
+      "anatomical_region": [
+        "Skin"
+      ],
+      "organ": [
+        "Skin"
+      ],
+      "disease": [
+        "114 skin conditions"
+      ],
+      "imaging_modality": [
+        "Clinical photography"
+      ],
+      "original_tasks": [
+        "Skin condition classification",
+        "Performance assessment across skin types"
+      ],
+      "input_structure": "Clinical atlas photograph",
+      "output_structure": "Condition and Fitzpatrick type",
+      "sample_representation": "Clinical atlas photograph + Condition and Fitzpatrick type",
+      "annotation_type": [
+        "Skin type",
+        "Condition"
+      ],
+      "annotation_granularity": "Image",
+      "representation": [
+        "A2"
+      ],
+      "supervision": [
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1"
+      ],
+      "annotation_source": "Scale AI and Centaur Labs for skin type",
+      "number_of_images": 16577,
+      "original_data_source": "DermaAmin and Atlas Dermatologico",
+      "access_type": "Annotation CSV with original image URLs"
+    },
+    "evidence_description": "The authors report 16,577 clinical photographs across 114 conditions. Repository terms must not be applied to underlying atlas photos."
+  },
+  {
+    "evidence_id": "skin-c8c3d12a6339854f",
+    "target_id": "r-0b045b0aa82c8765",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://openaccess.thecvf.com/content/CVPR2021W/ISIC/papers/Groh_Evaluating_Deep_Neural_Networks_Trained_on_Clinical_Images_in_Dermatology_CVPRW_2021_paper.pdf",
+    "source_type": "publication",
+    "source_title": "Fizpatrick 17k | CVPR workshop publication introducing the clinical image benchmark",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "paper_url": "https://openaccess.thecvf.com/content/CVPR2021W/ISIC/papers/Groh_Evaluating_Deep_Neural_Networks_Trained_on_Clinical_Images_in_Dermatology_CVPRW_2021_paper.pdf",
+      "publication_year": 2021
+    },
+    "evidence_description": "CVPR workshop publication introducing the clinical image benchmark."
+  },
+  {
+    "evidence_id": "skin-510dfc387ed9fdbf",
+    "target_id": "r-70132a8bbaa7b2fc",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cs.rug.nl/~imaging/databases/melanoma_naevi/",
+    "source_type": "official_documentation",
+    "source_title": "MED-NODE | Groningen describes 70 melanoma and 100 naevus images",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "homepage_url": "https://www.cs.rug.nl/~imaging/databases/melanoma_naevi/",
+      "number_of_images": 170,
+      "medical_specialty": [
+        "Dermatology"
+      ],
+      "anatomical_region": [
+        "Skin"
+      ],
+      "organ": [
+        "Skin"
+      ],
+      "disease": [
+        "Melanoma",
+        "Melanocytic nevus"
+      ],
+      "imaging_modality": [
+        "Clinical photography"
+      ],
+      "original_tasks": [
+        "Diagnostic classification"
+      ],
+      "input_structure": "Non-dermoscopic photograph",
+      "output_structure": "Melanoma or naevus",
+      "sample_representation": "Non-dermoscopic photograph + Melanoma or naevus",
+      "annotation_type": [
+        "Diagnostic category"
+      ],
+      "annotation_granularity": "Image",
+      "representation": [
+        "A2"
+      ],
+      "supervision": [
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1"
+      ],
+      "institution": "University Medical Center Groningen",
+      "access_type": "Public archive with requested paper attribution"
+    },
+    "evidence_description": "Groningen describes 70 melanoma and 100 naevus images."
+  },
+  {
+    "evidence_id": "skin-bb039820cb311258",
+    "target_id": "r-70132a8bbaa7b2fc",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://doi.org/10.1016/j.eswa.2015.04.034",
+    "source_type": "publication",
+    "source_title": "MED-NODE | Giotis et al",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.1016/j.eswa.2015.04.034",
+      "publication_year": 2015
+    },
+    "evidence_description": "Giotis et al. describe computer-assisted diagnosis using non-dermoscopic photographs."
+  },
+  {
+    "evidence_id": "skin-f2f8cc50fe593d0e",
+    "target_id": "r-687e96b78d9cd121",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://data.mendeley.com/datasets/zr7vgbcyr2/1",
+    "source_type": "official_documentation",
+    "source_title": "PAD-UFES-20 | The v1 deposit records PNG smartphone images, clinical features and six diagnostic categories",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "medical_specialty": [
+        "Dermatology"
+      ],
+      "anatomical_region": [
+        "Skin"
+      ],
+      "organ": [
+        "Skin"
+      ],
+      "disease": [
+        "Basal cell carcinoma",
+        "Melanoma",
+        "Squamous cell carcinoma",
+        "Actinic keratosis",
+        "Melanocytic nevus",
+        "Seborrheic keratosis"
+      ],
+      "imaging_modality": [
+        "Smartphone clinical photography"
+      ],
+      "original_tasks": [
+        "Skin lesion classification"
+      ],
+      "input_structure": "Smartphone photo + Up to 22 clinical features",
+      "output_structure": "Lesion diagnosis",
+      "sample_representation": "Smartphone photo + Up to 22 clinical features + Lesion diagnosis",
+      "annotation_type": [
+        "Diagnosis",
+        "Clinical metadata"
+      ],
+      "annotation_granularity": "Lesion linked to images",
+      "representation": [
+        "A2",
+        "A10"
+      ],
+      "supervision": [
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1"
+      ],
+      "release_year": 2020,
+      "version": "1",
+      "data_format": "PNG",
+      "number_of_images": 2298,
+      "licence": "CC BY 4.0",
+      "access_type": "Public download",
+      "homepage_url": "https://data.mendeley.com/datasets/zr7vgbcyr2/1",
+      "doi": "10.17632/zr7vgbcyr2.1"
+    },
+    "evidence_description": "The v1 deposit records PNG smartphone images, clinical features and six diagnostic categories."
+  },
+  {
+    "evidence_id": "skin-17a31067f516c401",
+    "target_id": "r-687e96b78d9cd121",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7479321/",
+    "source_type": "publication",
+    "source_title": "PAD-UFES-20 | The data descriptor separates people, lesions and image observations",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7479321/",
+      "number_of_patients": 1373,
+      "publication_year": 2020
+    },
+    "evidence_description": "The data descriptor separates people, lesions and image observations."
+  },
+  {
+    "evidence_id": "skin-1d594aa23f5b8c67",
+    "target_id": "r-18f7f6bc494e0a35",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/24110966/",
+    "source_type": "publication",
+    "source_title": "PH2 | Mendonça et al",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "paper_url": "https://pubmed.ncbi.nlm.nih.gov/24110966/",
+      "number_of_images": 200,
+      "medical_specialty": [
+        "Dermatology"
+      ],
+      "anatomical_region": [
+        "Skin"
+      ],
+      "organ": [
+        "Skin"
+      ],
+      "disease": [
+        "Melanoma",
+        "Melanocytic nevus"
+      ],
+      "imaging_modality": [
+        "Dermoscopy"
+      ],
+      "original_tasks": [
+        "Lesion segmentation",
+        "Lesion diagnosis",
+        "Dermoscopic structure identification"
+      ],
+      "input_structure": "Dermoscopic image",
+      "output_structure": "Manual segmentation, diagnosis and structure descriptors",
+      "sample_representation": "Dermoscopic image + Manual segmentation, diagnosis and structure descriptors",
+      "annotation_type": [
+        "Manual lesion segmentation",
+        "Clinical diagnosis",
+        "Structure findings"
+      ],
+      "annotation_granularity": "Lesion boundary and image",
+      "representation": [
+        "A2"
+      ],
+      "supervision": [
+        "B4",
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1",
+        "C3"
+      ],
+      "annotation_source": "Expert dermatologists",
+      "publication_year": 2013
+    },
+    "evidence_description": "Mendonça et al. describe manual segmentation, structural findings and diagnoses in 200 dermoscopic images."
+  },
+  {
+    "evidence_id": "skin-c0c7cfb401b6a20c",
+    "target_id": "r-18f7f6bc494e0a35",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/pdf/1803.10417",
+    "source_type": "publication",
+    "source_title": "PH2 | The published comparison dates PH2 availability to 2013 and reports 160 nevi and 40 melanomas",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2013,
+      "access_type": "Research and education"
+    },
+    "evidence_description": "The published comparison dates PH2 availability to 2013 and reports 160 nevi and 40 melanomas. The use condition is historical."
+  },
+  {
+    "evidence_id": "skin-0ef059a6bf7f9752",
+    "target_id": "r-298e2764196826f8",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://dfu-challenge.github.io/dfuc2020.html",
+    "source_type": "official_documentation",
+    "source_title": "DFUC 2020 | The organizers date all three challenge stages to 2020 and document requests for access",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2020,
+      "access_type": "Request through challenge organizers",
+      "homepage_url": "https://dfu-challenge.github.io/dfuc2020.html"
+    },
+    "evidence_description": "The organizers date all three challenge stages to 2020 and document requests for access."
+  },
+  {
+    "evidence_id": "skin-a8aa45b4b9f005ba",
+    "target_id": "r-298e2764196826f8",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8320006/",
+    "source_type": "publication",
+    "source_title": "DFUC 2020 | Published dataset analysis",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8320006/",
+      "medical_specialty": [
+        "Diabetic foot care"
+      ],
+      "anatomical_region": [
+        "Foot"
+      ],
+      "organ": [
+        "Skin"
+      ],
+      "disease": [
+        "Diabetic foot ulcer"
+      ],
+      "imaging_modality": [
+        "Clinical foot photography"
+      ],
+      "original_tasks": [
+        "Diabetic foot ulcer detection"
+      ],
+      "input_structure": "Foot photograph",
+      "output_structure": "Ulcer bounding boxes",
+      "sample_representation": "Foot photograph + Ulcer bounding boxes",
+      "annotation_type": [
+        "Bounding box"
+      ],
+      "annotation_granularity": "Ulcer instance",
+      "representation": [
+        "A2"
+      ],
+      "supervision": [
+        "B3"
+      ],
+      "target_capabilities": [
+        "C2"
+      ],
+      "number_of_images": 4000,
+      "official_split": true,
+      "publication_year": 2021
+    },
+    "evidence_description": "Published dataset analysis. Training has 2,496 ulcers in 2,000 images. The test set includes healthy feet and other conditions."
+  },
+  {
+    "evidence_id": "skin-a91461e6969b1164",
+    "target_id": "r-3f4fddb6f6f1ff18",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://xiaoxiaosun.com/docs/2016-eccv-sd198.pdf",
+    "source_type": "publication",
+    "source_title": "SD-128 / SD-198 / SD-260 | SD-198 was collected from DermQuest",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "medical_specialty": [
+        "Dermatology"
+      ],
+      "anatomical_region": [
+        "Skin"
+      ],
+      "organ": [
+        "Skin"
+      ],
+      "disease": [
+        "Eczema",
+        "Acne",
+        "Cutaneous neoplasms"
+      ],
+      "imaging_modality": [
+        "Clinical photography"
+      ],
+      "original_tasks": [
+        "Skin disease recognition"
+      ],
+      "input_structure": "Clinical photograph",
+      "output_structure": "Disease category",
+      "sample_representation": "Clinical photograph + Disease category",
+      "annotation_type": [
+        "Diagnostic category"
+      ],
+      "annotation_granularity": "Image",
+      "representation": [
+        "A2"
+      ],
+      "supervision": [
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1"
+      ]
+    },
+    "evidence_description": "SD-198 was collected from DermQuest. SD-128 is its subset of classes with more than 20 images. Table 2 distinguishes the two benchmarks."
+  },
+  {
+    "evidence_id": "skin-fa3ef0f0ecc16d1e",
+    "target_id": "r-3f4fddb6f6f1ff18",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://github.com/xpwu95/SPBL_Pytorch",
+    "source_type": "author_repository",
+    "source_title": "SD-128 / SD-198 / SD-260 | Authors provide a contact for SD-198 and SD-260",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "access_type": "Author request for SD-198 and SD-260"
+    },
+    "evidence_description": "Authors provide a contact for SD-198 and SD-260."
+  },
+  {
+    "evidence_id": "skin-c4cb294d353e674d",
+    "target_id": "r-cdfdf508bc5f1b34",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://licensing.edinburgh-innovations.ed.ac.uk/product/dermofit-image-library",
+    "source_type": "official_documentation",
+    "source_title": "Dermofit Image Library | University licensing catalogue",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "homepage_url": "https://licensing.edinburgh-innovations.ed.ac.uk/product/dermofit-image-library",
+      "number_of_images": 1300,
+      "medical_specialty": [
+        "Dermatology"
+      ],
+      "anatomical_region": [
+        "Skin"
+      ],
+      "organ": [
+        "Skin"
+      ],
+      "disease": [
+        "Actinic keratosis",
+        "Basal cell carcinoma",
+        "Melanocytic nevus",
+        "Seborrhoeic keratosis",
+        "Squamous cell carcinoma",
+        "Intraepithelial carcinoma",
+        "Pyogenic granuloma",
+        "Haemangioma",
+        "Dermatofibroma",
+        "Melanoma"
+      ],
+      "imaging_modality": [
+        "Clinical photography"
+      ],
+      "original_tasks": [
+        "Skin lesion classification",
+        "Lesion segmentation"
+      ],
+      "input_structure": "Colour lesion image",
+      "output_structure": "Class label and lesion mask",
+      "sample_representation": "Colour lesion image + Class label and lesion mask",
+      "annotation_type": [
+        "Diagnosis",
+        "Binary lesion mask"
+      ],
+      "annotation_granularity": "Image and pixel",
+      "representation": [
+        "A2"
+      ],
+      "supervision": [
+        "B2",
+        "B4"
+      ],
+      "target_capabilities": [
+        "C1",
+        "C3"
+      ],
+      "licence": "University of Edinburgh academic licence",
+      "licence_url": "https://licensing.edinburgh-innovations.ed.ac.uk/product/dermofit-image-library",
+      "access_type": "Paid research licence"
+    },
+    "evidence_description": "University licensing catalogue. A lesion mask accompanies each image; academic access is fee-based."
+  },
+  {
+    "evidence_id": "skin-8add85ad371cd2b3",
+    "target_id": "r-cdfdf508bc5f1b34",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://homepages.inf.ed.ac.uk/rbf/DERMOFIT/datasets.htm",
+    "source_type": "official_documentation",
+    "source_title": "Dermofit Image Library | The project describes conventional RGB acquisition with a single-lens reflex camera",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "acquisition_method": "SLR camera with ring flash under controlled lighting",
+      "imaging_modality": [
+        "Clinical photography"
+      ]
+    },
+    "evidence_description": "The project describes conventional RGB acquisition with a single-lens reflex camera."
+  },
+  {
+    "evidence_id": "skin-e36a2e118e3707ce",
+    "target_id": "r-298e2764196826f8",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/abs/2010.03341",
+    "source_type": "subsequent_publication",
+    "source_title": "DFUC 2020 | Comparative evaluation of ulcer object detectors",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Comparative evaluation of ulcer object detectors"
+      ]
+    },
+    "evidence_description": "Comparative evaluation of ulcer object detectors"
+  },
+  {
+    "evidence_id": "skin-1379e479a48604eb",
+    "target_id": "r-3f4fddb6f6f1ff18",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://mmcheng.net/spbl/",
+    "source_type": "subsequent_publication",
+    "source_title": "SD-128 / SD-198 / SD-260 | Self-paced class balancing on SD-198 and SD-260",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Self-paced class balancing on SD-198 and SD-260"
+      ]
+    },
+    "evidence_description": "Self-paced class balancing on SD-198 and SD-260"
+  },
+  {
+    "evidence_id": "skin-35e79dc544a93ecf",
+    "target_id": "r-70132a8bbaa7b2fc",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8921379/",
+    "source_type": "subsequent_publication",
+    "source_title": "MED-NODE | Residual convolutional network classification benchmark",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Residual convolutional network classification benchmark"
+      ]
+    },
+    "evidence_description": "Residual convolutional network classification benchmark"
+  },
+  {
+    "evidence_id": "skin-cd80b575a30c921e",
+    "target_id": "r-18f7f6bc494e0a35",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8921379/",
+    "source_type": "subsequent_publication",
+    "source_title": "PH2 | Residual convolutional network classification benchmark",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Residual convolutional network classification benchmark"
+      ]
+    },
+    "evidence_description": "Residual convolutional network classification benchmark"
+  },
+  {
+    "evidence_id": "skin-11298550660adc7a",
+    "target_id": "r-30b635347767076e",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.nature.com/articles/s41598-026-84440-z",
+    "source_type": "subsequent_publication",
+    "source_title": "Derm7pt | Few-shot transfer evaluation with a frozen dermatology model",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Few-shot transfer evaluation with a frozen dermatology model"
+      ]
+    },
+    "evidence_description": "Few-shot transfer evaluation with a frozen dermatology model"
+  },
+  {
+    "evidence_id": "skin-da800a865ca14d9e",
+    "target_id": "r-687e96b78d9cd121",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.nature.com/articles/s41598-026-84440-z",
+    "source_type": "subsequent_publication",
+    "source_title": "PAD-UFES-20 | Few-shot transfer evaluation with a frozen dermatology model",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Few-shot transfer evaluation with a frozen dermatology model"
+      ]
+    },
+    "evidence_description": "Few-shot transfer evaluation with a frozen dermatology model"
+  },
+  {
+    "evidence_id": "skin-47ae6c0ae68e9053",
+    "target_id": "r-0b045b0aa82c8765",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.nature.com/articles/s41597-025-04382-5",
+    "source_type": "subsequent_publication",
+    "source_title": "Fizpatrick 17k | Image quality and near-duplicate audit",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Image quality and near-duplicate audit"
+      ]
+    },
+    "evidence_description": "Image quality and near-duplicate audit"
+  },
+  {
+    "evidence_id": "skin-9d39d678f68926c2",
+    "target_id": "r-be073cdac7b1d809",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/pdf/2512.21472",
+    "source_type": "subsequent_publication",
+    "source_title": "ISIC16 | Comparison of segmentation datasets and source overlap in IMA++ figure 5",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Comparison of segmentation datasets and source overlap in IMA++ figure 5"
+      ]
+    },
+    "evidence_description": "Comparison of segmentation datasets and source overlap in IMA++ figure 5"
+  },
+  {
+    "evidence_id": "skin-da421d8dff745285",
+    "target_id": "r-bd2df1377d736f92",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/pdf/2512.21472",
+    "source_type": "subsequent_publication",
+    "source_title": "ISIC17 | Comparison of segmentation datasets and source overlap in IMA++ figure 5",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Comparison of segmentation datasets and source overlap in IMA++ figure 5"
+      ]
+    },
+    "evidence_description": "Comparison of segmentation datasets and source overlap in IMA++ figure 5"
+  },
+  {
+    "evidence_id": "skin-f213d3f1c465cd7b",
+    "target_id": "r-7e148077144fc00c",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/pdf/2512.21472",
+    "source_type": "subsequent_publication",
+    "source_title": "ISIC18 | Comparison of segmentation datasets and source overlap in IMA++ figure 5",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Comparison of segmentation datasets and source overlap in IMA++ figure 5"
+      ]
+    },
+    "evidence_description": "Comparison of segmentation datasets and source overlap in IMA++ figure 5"
+  },
+  {
+    "evidence_id": "skin-cbc39e6aa9740c56",
+    "target_id": "r-cdfdf508bc5f1b34",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/pdf/2512.21472",
+    "source_type": "subsequent_publication",
+    "source_title": "Dermofit Image Library | Comparison of segmentation datasets and source overlap in IMA++ figure 5",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Comparison of segmentation datasets and source overlap in IMA++ figure 5"
+      ]
+    },
+    "evidence_description": "Comparison of segmentation datasets and source overlap in IMA++ figure 5"
+  },
+  {
+    "evidence_id": "skin-fc62ebcdec731081",
+    "target_id": "r-e7871498b90e77aa",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/pdf/2512.21472",
+    "source_type": "subsequent_publication",
+    "source_title": "HAM10000 | Comparison of segmentation datasets and source overlap in IMA++ figure 5",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Comparison of segmentation datasets and source overlap in IMA++ figure 5"
+      ]
+    },
+    "evidence_description": "Comparison of segmentation datasets and source overlap in IMA++ figure 5"
+  },
+  {
+    "evidence_id": "skin-48b26c255c03f268",
+    "target_id": "r-5d23b94c459411cd",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/35461690/",
+    "source_type": "subsequent_publication",
+    "source_title": "ISIC19 | Cross-source evaluation of diagnostic accuracy and out-of-distribution categories",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Cross-source evaluation of diagnostic accuracy and out-of-distribution categories"
+      ]
+    },
+    "evidence_description": "Cross-source evaluation of diagnostic accuracy and out-of-distribution categories"
+  },
+  {
+    "evidence_id": "skin-edge-0923baaf1d8fbb9b",
+    "target_id": "r-bd2df1377d736f92",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC17 and ISIC16",
+    "verification_method": "Check source acknowledgements",
+    "verified_fields": {},
+    "evidence_description": "Exact identifier intersections measured from public CSVs; see the partition audit.",
+    "relationship": {
+      "relationship_type": "overlaps_with",
+      "target_release_id": "r-be073cdac7b1d809",
+      "newly_added_information": "Different challenge protocols"
+    }
+  },
+  {
+    "evidence_id": "skin-edge-823adfb26c0241fa",
+    "target_id": "r-5d23b94c459411cd",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC19 and ISIC16",
+    "verification_method": "Check source acknowledgements",
+    "verified_fields": {},
+    "evidence_description": "Exact identifier intersections measured from public CSVs; see the partition audit.",
+    "relationship": {
+      "relationship_type": "overlaps_with",
+      "target_release_id": "r-be073cdac7b1d809",
+      "newly_added_information": "Different challenge protocols"
+    }
+  },
+  {
+    "evidence_id": "skin-edge-25aef062746995be",
+    "target_id": "r-5d23b94c459411cd",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC19 and ISIC17",
+    "verification_method": "Check source acknowledgements",
+    "verified_fields": {},
+    "evidence_description": "Exact identifier intersections measured from public CSVs; see the partition audit.",
+    "relationship": {
+      "relationship_type": "overlaps_with",
+      "target_release_id": "r-bd2df1377d736f92",
+      "newly_added_information": "Different challenge protocols"
+    }
+  },
+  {
+    "evidence_id": "skin-da00161158eeb927",
+    "target_id": "r-7f07cbbfb3b510e5",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.imageclef.org/2016/medical",
+    "source_type": "official_documentation",
+    "source_title": "ImageCLEF 2016 | Official schedule, proceedings citation, task list and DVDM taxonomy",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2016,
+      "homepage_url": "https://www.imageclef.org/2016/medical",
+      "original_tasks": [
+        "Compound figure detection",
+        "Multi-label classification",
+        "Figure separation",
+        "Subfigure classification",
+        "Caption prediction"
+      ],
+      "imaging_modality": [
+        "Mixed publication figures including dermatology"
+      ],
+      "input_structure": "Biomedical figure or subfigure",
+      "output_structure": "Compound status, modality labels, panels or caption",
+      "annotation_type": [
+        "Figure status",
+        "Modality tags",
+        "Panel locations",
+        "Caption"
+      ],
+      "annotation_granularity": "Figure and subfigure",
+      "target_capabilities": [
+        "C1",
+        "C2",
+        "C9"
+      ],
+      "supervision": [
+        "B2",
+        "B9"
+      ],
+      "access_type": "Historical challenge registration",
+      "original_data_source": "Biomedical literature",
+      "publication_year": 2016
+    },
+    "evidence_description": "Official schedule, proceedings citation, task list and DVDM taxonomy. Edition-level tasks are not all dermatology-specific."
+  },
+  {
+    "evidence_id": "skin-f8b1fb29871edfb7",
+    "target_id": "r-5c13abbf631884c7",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.imageclef.org/2016/medical",
+    "source_type": "official_documentation",
+    "source_title": "ImageCLEF 2016 | Official schedule, proceedings citation, task list and DVDM taxonomy",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2016,
+      "homepage_url": "https://www.imageclef.org/2016/medical",
+      "original_tasks": [
+        "Compound figure detection",
+        "Multi-label classification",
+        "Figure separation",
+        "Subfigure classification",
+        "Caption prediction"
+      ],
+      "imaging_modality": [
+        "Mixed publication figures including dermatology"
+      ],
+      "input_structure": "Biomedical figure or subfigure",
+      "output_structure": "Compound status, modality labels, panels or caption",
+      "annotation_type": [
+        "Figure status",
+        "Modality tags",
+        "Panel locations",
+        "Caption"
+      ],
+      "annotation_granularity": "Figure and subfigure",
+      "target_capabilities": [
+        "C1",
+        "C2",
+        "C9"
+      ],
+      "supervision": [
+        "B2",
+        "B9"
+      ],
+      "access_type": "Historical challenge registration",
+      "original_data_source": "Biomedical literature",
+      "publication_year": 2016
+    },
+    "evidence_description": "Official schedule, proceedings citation, task list and DVDM taxonomy. Edition-level tasks are not all dermatology-specific."
+  },
+  {
+    "evidence_id": "skin-673e3692894440db",
+    "target_id": "r-ee13fa1cbc9fd28d",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.imageclef.org/2016/medical",
+    "source_type": "official_documentation",
+    "source_title": "ImageCLEF 2016 (Duplicate) | Official schedule, proceedings citation, task list and DVDM taxonomy",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2016,
+      "homepage_url": "https://www.imageclef.org/2016/medical",
+      "original_tasks": [
+        "Compound figure detection",
+        "Multi-label classification",
+        "Figure separation",
+        "Subfigure classification",
+        "Caption prediction"
+      ],
+      "imaging_modality": [
+        "Mixed publication figures including dermatology"
+      ],
+      "input_structure": "Biomedical figure or subfigure",
+      "output_structure": "Compound status, modality labels, panels or caption",
+      "annotation_type": [
+        "Figure status",
+        "Modality tags",
+        "Panel locations",
+        "Caption"
+      ],
+      "annotation_granularity": "Figure and subfigure",
+      "target_capabilities": [
+        "C1",
+        "C2",
+        "C9"
+      ],
+      "supervision": [
+        "B2",
+        "B9"
+      ],
+      "access_type": "Historical challenge registration",
+      "original_data_source": "Biomedical literature",
+      "publication_year": 2016
+    },
+    "evidence_description": "Official schedule, proceedings citation, task list and DVDM taxonomy. Edition-level tasks are not all dermatology-specific."
+  },
+  {
+    "evidence_id": "skin-7e5c0c82e69e89f5",
+    "target_id": "r-8199174b7886c34a",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.imageclef.org/2016/medical",
+    "source_type": "official_documentation",
+    "source_title": "ImageCLEF 2016 | Official schedule, proceedings citation, task list and DVDM taxonomy",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2016,
+      "homepage_url": "https://www.imageclef.org/2016/medical",
+      "original_tasks": [
+        "Compound figure detection",
+        "Multi-label classification",
+        "Figure separation",
+        "Subfigure classification",
+        "Caption prediction"
+      ],
+      "imaging_modality": [
+        "Mixed publication figures including dermatology"
+      ],
+      "input_structure": "Biomedical figure or subfigure",
+      "output_structure": "Compound status, modality labels, panels or caption",
+      "annotation_type": [
+        "Figure status",
+        "Modality tags",
+        "Panel locations",
+        "Caption"
+      ],
+      "annotation_granularity": "Figure and subfigure",
+      "target_capabilities": [
+        "C1",
+        "C2",
+        "C9"
+      ],
+      "supervision": [
+        "B2",
+        "B9"
+      ],
+      "access_type": "Historical challenge registration",
+      "original_data_source": "Biomedical literature",
+      "publication_year": 2016
+    },
+    "evidence_description": "Official schedule, proceedings citation, task list and DVDM taxonomy. Edition-level tasks are not all dermatology-specific."
+  },
+  {
+    "evidence_id": "skin-13b7ee8a33818818",
+    "target_id": "r-1c11c51bb44eb5d8",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.imageclef.org/2016/medical",
+    "source_type": "official_documentation",
+    "source_title": "ImageCLEF 2016 | Official schedule, proceedings citation, task list and DVDM taxonomy",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2016,
+      "homepage_url": "https://www.imageclef.org/2016/medical",
+      "original_tasks": [
+        "Compound figure detection",
+        "Multi-label classification",
+        "Figure separation",
+        "Subfigure classification",
+        "Caption prediction"
+      ],
+      "imaging_modality": [
+        "Mixed publication figures including dermatology"
+      ],
+      "input_structure": "Biomedical figure or subfigure",
+      "output_structure": "Compound status, modality labels, panels or caption",
+      "annotation_type": [
+        "Figure status",
+        "Modality tags",
+        "Panel locations",
+        "Caption"
+      ],
+      "annotation_granularity": "Figure and subfigure",
+      "target_capabilities": [
+        "C1",
+        "C2",
+        "C9"
+      ],
+      "supervision": [
+        "B2",
+        "B9"
+      ],
+      "access_type": "Historical challenge registration",
+      "original_data_source": "Biomedical literature",
+      "publication_year": 2016
+    },
+    "evidence_description": "Official schedule, proceedings citation, task list and DVDM taxonomy. Edition-level tasks are not all dermatology-specific."
+  },
+  {
+    "evidence_id": "skin-24eb2ba707bc51da",
+    "target_id": "r-1bf989677a87e175",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.imageclef.org/2016/medical",
+    "source_type": "official_documentation",
+    "source_title": "ImageCLEF 2016 | Official schedule, proceedings citation, task list and DVDM taxonomy",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2016,
+      "homepage_url": "https://www.imageclef.org/2016/medical",
+      "original_tasks": [
+        "Compound figure detection",
+        "Multi-label classification",
+        "Figure separation",
+        "Subfigure classification",
+        "Caption prediction"
+      ],
+      "imaging_modality": [
+        "Mixed publication figures including dermatology"
+      ],
+      "input_structure": "Biomedical figure or subfigure",
+      "output_structure": "Compound status, modality labels, panels or caption",
+      "annotation_type": [
+        "Figure status",
+        "Modality tags",
+        "Panel locations",
+        "Caption"
+      ],
+      "annotation_granularity": "Figure and subfigure",
+      "target_capabilities": [
+        "C1",
+        "C2",
+        "C9"
+      ],
+      "supervision": [
+        "B2",
+        "B9"
+      ],
+      "access_type": "Historical challenge registration",
+      "original_data_source": "Biomedical literature",
+      "publication_year": 2016
+    },
+    "evidence_description": "Official schedule, proceedings citation, task list and DVDM taxonomy. Edition-level tasks are not all dermatology-specific."
+  },
+  {
+    "evidence_id": "skin-a676b96555abf3b5",
+    "target_id": "r-ce3e446857e69adf",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.imageclef.org/2016/medical",
+    "source_type": "official_documentation",
+    "source_title": "ImageCLEF 2016 | Official schedule, proceedings citation, task list and DVDM taxonomy",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2016,
+      "homepage_url": "https://www.imageclef.org/2016/medical",
+      "original_tasks": [
+        "Compound figure detection",
+        "Multi-label classification",
+        "Figure separation",
+        "Subfigure classification",
+        "Caption prediction"
+      ],
+      "imaging_modality": [
+        "Mixed publication figures including dermatology"
+      ],
+      "input_structure": "Biomedical figure or subfigure",
+      "output_structure": "Compound status, modality labels, panels or caption",
+      "annotation_type": [
+        "Figure status",
+        "Modality tags",
+        "Panel locations",
+        "Caption"
+      ],
+      "annotation_granularity": "Figure and subfigure",
+      "target_capabilities": [
+        "C1",
+        "C2",
+        "C9"
+      ],
+      "supervision": [
+        "B2",
+        "B9"
+      ],
+      "access_type": "Historical challenge registration",
+      "original_data_source": "Biomedical literature",
+      "publication_year": 2016
+    },
+    "evidence_description": "Official schedule, proceedings citation, task list and DVDM taxonomy. Edition-level tasks are not all dermatology-specific."
+  },
+  {
+    "evidence_id": "skin-13938d5927f446e1",
+    "target_id": "r-042358a366fe1ce8",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.imageclef.org/2015/medical",
+    "source_type": "official_documentation",
+    "source_title": "ImageCLEF 2015 | Official schedule, proceedings citation, task list and DVDM taxonomy",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2015,
+      "homepage_url": "https://www.imageclef.org/2015/medical",
+      "original_tasks": [
+        "Compound figure detection",
+        "Multi-label classification",
+        "Figure separation",
+        "Subfigure classification"
+      ],
+      "imaging_modality": [
+        "Mixed publication figures including dermatology"
+      ],
+      "input_structure": "Biomedical figure or subfigure",
+      "output_structure": "Compound status, modality labels, panels",
+      "annotation_type": [
+        "Figure status",
+        "Modality tags",
+        "Panel locations"
+      ],
+      "annotation_granularity": "Figure and subfigure",
+      "target_capabilities": [
+        "C1",
+        "C2"
+      ],
+      "supervision": [
+        "B2"
+      ],
+      "access_type": "Historical challenge registration",
+      "original_data_source": "Biomedical literature",
+      "publication_year": 2015
+    },
+    "evidence_description": "Official schedule, proceedings citation, task list and DVDM taxonomy. Edition-level tasks are not all dermatology-specific."
+  },
+  {
+    "evidence_id": "skin-929d4f846a7e691d",
+    "target_id": "r-4afcef733acec7ca",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.imageclef.org/2015/medical",
+    "source_type": "official_documentation",
+    "source_title": "ImageCLEF 2015 | Official schedule, proceedings citation, task list and DVDM taxonomy",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2015,
+      "homepage_url": "https://www.imageclef.org/2015/medical",
+      "original_tasks": [
+        "Compound figure detection",
+        "Multi-label classification",
+        "Figure separation",
+        "Subfigure classification"
+      ],
+      "imaging_modality": [
+        "Mixed publication figures including dermatology"
+      ],
+      "input_structure": "Biomedical figure or subfigure",
+      "output_structure": "Compound status, modality labels, panels",
+      "annotation_type": [
+        "Figure status",
+        "Modality tags",
+        "Panel locations"
+      ],
+      "annotation_granularity": "Figure and subfigure",
+      "target_capabilities": [
+        "C1",
+        "C2"
+      ],
+      "supervision": [
+        "B2"
+      ],
+      "access_type": "Historical challenge registration",
+      "original_data_source": "Biomedical literature",
+      "publication_year": 2015
+    },
+    "evidence_description": "Official schedule, proceedings citation, task list and DVDM taxonomy. Edition-level tasks are not all dermatology-specific."
+  },
+  {
+    "evidence_id": "skin-7c3b21a9cbf3625a",
+    "target_id": "r-5b581482ff4244e1",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://medmnist.com/v1",
+    "source_type": "official_documentation",
+    "source_title": "MedMNIST | The v1 benchmark documents multiclass classification of the DermaMNIST component",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "homepage_url": "https://medmnist.com/v1",
+      "original_tasks": [
+        "Medical image classification"
+      ],
+      "publication_year": 2021
+    },
+    "evidence_description": "The v1 benchmark documents multiclass classification of the DermaMNIST component."
+  },
+  {
+    "evidence_id": "skin-9abc1f7ee0a5f2f3",
+    "target_id": "r-5b581482ff4244e1",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.nature.com/articles/s41597-025-04382-5",
+    "source_type": "subsequent_publication",
+    "source_title": "MedMNIST | DermaMNIST split leakage and duplicate analysis",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "DermaMNIST split leakage and duplicate analysis"
+      ]
+    },
+    "evidence_description": "DermaMNIST split leakage and duplicate analysis"
+  },
+  {
+    "evidence_id": "skin-bbf8d66e3e687890",
+    "target_id": "r-840eaf05fefececd",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://medmnist.com/v1",
+    "source_type": "official_documentation",
+    "source_title": "MedMNIST | The v1 benchmark documents multiclass classification of the DermaMNIST component",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "homepage_url": "https://medmnist.com/v1",
+      "original_tasks": [
+        "Medical image classification"
+      ],
+      "publication_year": 2021
+    },
+    "evidence_description": "The v1 benchmark documents multiclass classification of the DermaMNIST component."
+  },
+  {
+    "evidence_id": "skin-bc504481f204c82e",
+    "target_id": "r-840eaf05fefececd",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.nature.com/articles/s41597-025-04382-5",
+    "source_type": "subsequent_publication",
+    "source_title": "MedMNIST | DermaMNIST split leakage and duplicate analysis",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "DermaMNIST split leakage and duplicate analysis"
+      ]
+    },
+    "evidence_description": "DermaMNIST split leakage and duplicate analysis"
+  },
+  {
+    "evidence_id": "skin-3de0d5dbd744df3b",
+    "target_id": "r-2dcad31f54d1e268",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://medmnist.com/v1",
+    "source_type": "official_documentation",
+    "source_title": "MedMNIST | The v1 benchmark documents multiclass classification of the DermaMNIST component",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "homepage_url": "https://medmnist.com/v1",
+      "original_tasks": [
+        "Medical image classification"
+      ],
+      "publication_year": 2021
+    },
+    "evidence_description": "The v1 benchmark documents multiclass classification of the DermaMNIST component."
+  },
+  {
+    "evidence_id": "skin-66a1077060bad7ad",
+    "target_id": "r-2dcad31f54d1e268",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.nature.com/articles/s41597-025-04382-5",
+    "source_type": "subsequent_publication",
+    "source_title": "MedMNIST | DermaMNIST split leakage and duplicate analysis",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "DermaMNIST split leakage and duplicate analysis"
+      ]
+    },
+    "evidence_description": "DermaMNIST split leakage and duplicate analysis"
+  },
+  {
+    "evidence_id": "skin-fcbbc617474707ec",
+    "target_id": "r-81e9ada5473e7017",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://warwick.ac.uk/fac/sci/dcs/research/tia/data/pannuke",
+    "source_type": "official_documentation",
+    "source_title": "PanNuke | Warwick describes nucleus instance segmentation and classification",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "original_tasks": [
+        "Nucleus instance segmentation",
+        "Nucleus classification"
+      ],
+      "target_capabilities": [
+        "C1",
+        "C3"
+      ]
+    },
+    "evidence_description": "Warwick describes nucleus instance segmentation and classification."
+  },
+  {
+    "evidence_id": "skin-c244a906c69f2bbd",
+    "target_id": "r-81e9ada5473e7017",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/pdf/2003.10778",
+    "source_type": "publication",
+    "source_title": "PanNuke | The extended PanNuke report lists skin in its tissue table",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "input_structure": "Histology patch",
+      "output_structure": "Nucleus instances and categories",
+      "annotation_type": [
+        "Instance mask",
+        "Nucleus class"
+      ],
+      "annotation_granularity": "Nucleus"
+    },
+    "evidence_description": "The extended PanNuke report lists skin in its tissue table."
+  },
+  {
+    "evidence_id": "skin-a450a711eb5a8435",
+    "target_id": "r-a1a760d5bf342aa0",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://warwick.ac.uk/fac/sci/dcs/research/tia/data/pannuke",
+    "source_type": "official_documentation",
+    "source_title": "PanNuke (Seg) | Warwick describes nucleus instance segmentation and classification",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "original_tasks": [
+        "Nucleus instance segmentation",
+        "Nucleus classification"
+      ],
+      "target_capabilities": [
+        "C1",
+        "C3"
+      ]
+    },
+    "evidence_description": "Warwick describes nucleus instance segmentation and classification."
+  },
+  {
+    "evidence_id": "skin-fb00f8dd36fbfa63",
+    "target_id": "r-a1a760d5bf342aa0",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/pdf/2003.10778",
+    "source_type": "publication",
+    "source_title": "PanNuke (Seg) | The extended PanNuke report lists skin in its tissue table",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "input_structure": "Histology patch",
+      "output_structure": "Nucleus instances and categories",
+      "annotation_type": [
+        "Instance mask",
+        "Nucleus class"
+      ],
+      "annotation_granularity": "Nucleus"
+    },
+    "evidence_description": "The extended PanNuke report lists skin in its tissue table."
+  },
+  {
+    "evidence_id": "skin-29cf10006f419f79",
+    "target_id": "r-c2be547a7a5f499e",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://midog.deepmicroscopy.org/2022/the-dataset",
+    "source_type": "official_documentation",
+    "source_title": "MIDOG2022 | Organizers list 50 canine cutaneous mast cell tumour cases in training",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "imaging_modality": [
+        "Histopathology"
+      ],
+      "original_tasks": [
+        "Mitotic figure detection"
+      ],
+      "input_structure": "Histology region of interest",
+      "output_structure": "Mitotic figure locations",
+      "annotation_type": [
+        "Mitotic figure location"
+      ],
+      "annotation_granularity": "Cell",
+      "target_capabilities": [
+        "C2"
+      ]
+    },
+    "evidence_description": "Organizers list 50 canine cutaneous mast cell tumour cases in training. Counts exclude other domains."
+  },
+  {
+    "evidence_id": "skin-54468bf27ffbafdc",
+    "target_id": "r-6d883cd58fdd86c4",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/pan-cancer-nuclei-seg/",
+    "source_type": "official_documentation",
+    "source_title": "Pan-Cancer-Nuclei-Seg | TCIA version 1 table, SKCM disease list and analysis method",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2020,
+      "original_data_source": "TCGA histopathology slides",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "imaging_modality": [
+        "Histopathology (whole-slide)"
+      ],
+      "input_structure": "H&E whole slide",
+      "output_structure": "Nucleus segmentations",
+      "annotation_type": [
+        "Nucleus segmentations"
+      ],
+      "annotation_granularity": "Nucleus",
+      "original_tasks": [
+        "Nucleus segmentation"
+      ],
+      "licence": "CC BY 3.0",
+      "access_type": "Public analysis outputs",
+      "homepage_url": "https://www.cancerimagingarchive.net/analysis-result/pan-cancer-nuclei-seg/"
+    },
+    "evidence_description": "TCIA version 1 table, SKCM disease list and analysis method. Counts are for all tumour types."
+  },
+  {
+    "evidence_id": "skin-1fa39856493a777b",
+    "target_id": "r-382cf8367373ec80",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/til-wsi-tcga/",
+    "source_type": "official_documentation",
+    "source_title": "TIL-WSI-TCGA | TCIA version 1 table, SKCM disease list and analysis method",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2018,
+      "original_data_source": "TCGA histopathology slides",
+      "medical_specialty": [
+        "Pathology"
+      ],
+      "imaging_modality": [
+        "Histopathology (whole-slide)"
+      ],
+      "input_structure": "H&E whole slide",
+      "output_structure": "CNN-derived lymphocyte maps",
+      "annotation_type": [
+        "CNN-derived lymphocyte maps"
+      ],
+      "annotation_granularity": "Patch",
+      "original_tasks": [
+        "Tumour-infiltrating lymphocyte mapping"
+      ],
+      "licence": "CC BY 3.0",
+      "access_type": "Public analysis outputs",
+      "homepage_url": "https://www.cancerimagingarchive.net/analysis-result/til-wsi-tcga/"
+    },
+    "evidence_description": "TCIA version 1 table, SKCM disease list and analysis method. Counts are for all tumour types."
+  },
+  {
+    "evidence_id": "skin-2bc3656b687cad2d",
+    "target_id": "r-167cb56dc94cf9e4",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cmb-mel/",
+    "source_type": "official_documentation",
+    "source_title": "CMB-MEL | TCIA lists melanoma radiology and histology",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "medical_specialty": [
+        "Oncology",
+        "Radiology",
+        "Pathology"
+      ],
+      "disease": [
+        "Melanoma"
+      ],
+      "imaging_modality": [
+        "CT",
+        "MRI",
+        "PET",
+        "Histopathology (whole-slide)",
+        "Ultrasound"
+      ],
+      "anatomical_region": [
+        "Various"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/cmb-mel/",
+      "input_structure": "Clinical radiology and whole-slide pathology collections",
+      "access_type": "Public and controlled components",
+      "licence": "CC BY 4.0 for public components; controlled head imaging excluded"
+    },
+    "evidence_description": "TCIA lists melanoma radiology and histology. Imaging is not confined to skin. The data citation and update dates have different meanings."
+  },
+  {
+    "evidence_id": "skin-e21620d1f3d6cba1",
+    "target_id": "r-c12cfe1615bd875c",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cmb-mel/",
+    "source_type": "official_documentation",
+    "source_title": "CMB-MEL | TCIA lists melanoma radiology and histology",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "medical_specialty": [
+        "Oncology",
+        "Radiology",
+        "Pathology"
+      ],
+      "disease": [
+        "Melanoma"
+      ],
+      "imaging_modality": [
+        "CT",
+        "MRI",
+        "PET",
+        "Histopathology (whole-slide)",
+        "Ultrasound"
+      ],
+      "anatomical_region": [
+        "Various"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/cmb-mel/",
+      "input_structure": "Clinical radiology and whole-slide pathology collections",
+      "access_type": "Public and controlled components",
+      "licence": "CC BY 4.0 for public components; controlled head imaging excluded"
+    },
+    "evidence_description": "TCIA lists melanoma radiology and histology. Imaging is not confined to skin. The data citation and update dates have different meanings."
+  },
+  {
+    "evidence_id": "skin-32c8faac9f46ed77",
+    "target_id": "r-67bae33f394536a3",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cmb-mel/",
+    "source_type": "official_documentation",
+    "source_title": "CMB-MEL | TCIA lists melanoma radiology and histology",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "medical_specialty": [
+        "Oncology",
+        "Radiology",
+        "Pathology"
+      ],
+      "disease": [
+        "Melanoma"
+      ],
+      "imaging_modality": [
+        "CT",
+        "MRI",
+        "PET",
+        "Histopathology (whole-slide)",
+        "Ultrasound"
+      ],
+      "anatomical_region": [
+        "Various"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/cmb-mel/",
+      "input_structure": "Clinical radiology and whole-slide pathology collections",
+      "access_type": "Public and controlled components",
+      "licence": "CC BY 4.0 for public components; controlled head imaging excluded"
+    },
+    "evidence_description": "TCIA lists melanoma radiology and histology. Imaging is not confined to skin. The data citation and update dates have different meanings."
+  },
+  {
+    "evidence_id": "skin-edb1ec0c179f3b29",
+    "target_id": "r-3864d07a1bcfb66d",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cmb-mel/",
+    "source_type": "official_documentation",
+    "source_title": "CMB-MEL | TCIA lists melanoma radiology and histology",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "medical_specialty": [
+        "Oncology",
+        "Radiology",
+        "Pathology"
+      ],
+      "disease": [
+        "Melanoma"
+      ],
+      "imaging_modality": [
+        "CT",
+        "MRI",
+        "PET",
+        "Histopathology (whole-slide)",
+        "Ultrasound"
+      ],
+      "anatomical_region": [
+        "Various"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/cmb-mel/",
+      "input_structure": "Clinical radiology and whole-slide pathology collections",
+      "access_type": "Public and controlled components",
+      "licence": "CC BY 4.0 for public components; controlled head imaging excluded"
+    },
+    "evidence_description": "TCIA lists melanoma radiology and histology. Imaging is not confined to skin. The data citation and update dates have different meanings."
+  },
+  {
+    "evidence_id": "skin-a127fde59894e70b",
+    "target_id": "r-2dcffee0e51e10a0",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cmb-mel/",
+    "source_type": "official_documentation",
+    "source_title": "CMB-MEL | TCIA lists melanoma radiology and histology",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "medical_specialty": [
+        "Oncology",
+        "Radiology",
+        "Pathology"
+      ],
+      "disease": [
+        "Melanoma"
+      ],
+      "imaging_modality": [
+        "CT",
+        "MRI",
+        "PET",
+        "Histopathology (whole-slide)",
+        "Ultrasound"
+      ],
+      "anatomical_region": [
+        "Various"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/cmb-mel/",
+      "input_structure": "Clinical radiology and whole-slide pathology collections",
+      "access_type": "Public and controlled components",
+      "licence": "CC BY 4.0 for public components; controlled head imaging excluded"
+    },
+    "evidence_description": "TCIA lists melanoma radiology and histology. Imaging is not confined to skin. The data citation and update dates have different meanings."
+  },
+  {
+    "evidence_id": "skin-f1c77cad51bbe50f",
+    "target_id": "r-8c9ebddcff5f9693",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cmb-mel/",
+    "source_type": "official_documentation",
+    "source_title": "CMB-MEL | TCIA lists melanoma radiology and histology",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "medical_specialty": [
+        "Oncology",
+        "Radiology",
+        "Pathology"
+      ],
+      "disease": [
+        "Melanoma"
+      ],
+      "imaging_modality": [
+        "CT",
+        "MRI",
+        "PET",
+        "Histopathology (whole-slide)",
+        "Ultrasound"
+      ],
+      "anatomical_region": [
+        "Various"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/cmb-mel/",
+      "input_structure": "Clinical radiology and whole-slide pathology collections",
+      "access_type": "Public and controlled components",
+      "licence": "CC BY 4.0 for public components; controlled head imaging excluded"
+    },
+    "evidence_description": "TCIA lists melanoma radiology and histology. Imaging is not confined to skin. The data citation and update dates have different meanings."
+  },
+  {
+    "evidence_id": "skin-4ee127d8bc544445",
+    "target_id": "r-3b20e0f4d0edd60c",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cptac-cm/",
+    "source_type": "official_documentation",
+    "source_title": "CPTAC-CM | TCIA lists melanoma radiology and histology",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "medical_specialty": [
+        "Oncology",
+        "Radiology",
+        "Pathology"
+      ],
+      "disease": [
+        "Cutaneous melanoma"
+      ],
+      "imaging_modality": [
+        "CT",
+        "MRI",
+        "PET",
+        "Histopathology (whole-slide)"
+      ],
+      "anatomical_region": [
+        "Skin"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/cptac-cm/",
+      "input_structure": "Clinical radiology and whole-slide pathology collections",
+      "access_type": "Public TCIA downloads for listed v12 components",
+      "licence": "CC BY 4.0 for listed v12 images"
+    },
+    "evidence_description": "TCIA lists melanoma radiology and histology. Imaging is not confined to skin. The data citation and update dates have different meanings."
+  },
+  {
+    "evidence_id": "skin-1b3929bbdf30da72",
+    "target_id": "r-cc0433994b86efce",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/anti-pd-1_melanoma/",
+    "source_type": "official_documentation",
+    "source_title": "Anti-PD-1 Immunotherapy Melanoma | TCIA separates the 2018 version date from the 2019 dataset citation",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/anti-pd-1_melanoma/",
+      "release_year": 2018,
+      "version": "1",
+      "number_of_patients": 47,
+      "number_of_studies": 179,
+      "number_of_images": 234113,
+      "disease": [
+        "Melanoma"
+      ],
+      "anatomical_region": [
+        "Skin"
+      ],
+      "medical_specialty": [
+        "Oncology",
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "MRI",
+        "CT",
+        "PET"
+      ],
+      "input_structure": "Pretreatment and follow-up imaging",
+      "longitudinal_information": "At least one follow-up per case",
+      "access_type": "Controlled access",
+      "licence": "NIH Controlled Data Access Policy"
+    },
+    "evidence_description": "TCIA separates the 2018 version date from the 2019 dataset citation. Imaging follows treatment in 47 cases."
+  },
+  {
+    "evidence_id": "skin-46539c788544f2d1",
+    "target_id": "r-edf3c44f416c270c",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/anti-pd-1_melanoma/",
+    "source_type": "official_documentation",
+    "source_title": "Anti-PD-1 Immunotherapy Melanoma | TCIA separates the 2018 version date from the 2019 dataset citation",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/anti-pd-1_melanoma/",
+      "release_year": 2018,
+      "version": "1",
+      "number_of_patients": 47,
+      "number_of_studies": 179,
+      "number_of_images": 234113,
+      "disease": [
+        "Melanoma"
+      ],
+      "anatomical_region": [
+        "Skin"
+      ],
+      "medical_specialty": [
+        "Oncology",
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "MRI",
+        "CT",
+        "PET"
+      ],
+      "input_structure": "Pretreatment and follow-up imaging",
+      "longitudinal_information": "At least one follow-up per case",
+      "access_type": "Controlled access",
+      "licence": "NIH Controlled Data Access Policy"
+    },
+    "evidence_description": "TCIA separates the 2018 version date from the 2019 dataset citation. Imaging follows treatment in 47 cases."
+  },
+  {
+    "evidence_id": "skin-2be3388600e00cc4",
+    "target_id": "r-4a346a7aefd67746",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/catch/",
+    "source_type": "official_documentation",
+    "source_title": "CATCH | Version 1 of the canine histology collection",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "medical_specialty": [
+        "Veterinary pathology"
+      ],
+      "anatomical_region": [
+        "Skin"
+      ],
+      "organ": [
+        "Skin"
+      ],
+      "disease": [
+        "Canine cutaneous tumours"
+      ],
+      "imaging_modality": [
+        "Histopathology (whole-slide)"
+      ],
+      "original_tasks": [
+        "Tissue segmentation"
+      ],
+      "input_structure": "Canine histology slide",
+      "output_structure": "Tissue polygons",
+      "sample_representation": "Canine histology slide + Tissue polygons",
+      "annotation_type": [
+        "Tissue polygon"
+      ],
+      "annotation_granularity": "Tissue region",
+      "representation": [
+        "A2"
+      ],
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ],
+      "release_year": 2022,
+      "number_of_images": 350,
+      "access_type": "Public TCIA downloads",
+      "licence": "CC BY 4.0"
+    },
+    "evidence_description": "Version 1 of the canine histology collection. TCIA records 282 dogs, 350 slides and 12,424 polygons."
+  },
+  {
+    "evidence_id": "skin-442bf6f293f93d88",
+    "target_id": "r-4a346a7aefd67746",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36167846/",
+    "source_type": "publication",
+    "source_title": "CATCH | Original canine cutaneous histology data publication",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "paper_url": "https://pubmed.ncbi.nlm.nih.gov/36167846/",
+      "publication_year": 2022
+    },
+    "evidence_description": "Original canine cutaneous histology data publication."
+  },
+  {
+    "evidence_id": "skin-ca6ac031c83e7c1e",
+    "target_id": "r-2bafd39c2f0c44e9",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/",
+    "source_type": "official_documentation",
+    "source_title": "PDMR-425362-245-T | TCIA describes abdominal MRI of a patient-derived melanoma model with pathologic assessment",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "medical_specialty": [
+        "Preclinical oncology"
+      ],
+      "anatomical_region": [
+        "Abdomen"
+      ],
+      "imaging_modality": [
+        "MRI"
+      ],
+      "disease": [
+        "Metastatic melanoma"
+      ],
+      "input_structure": "Mouse MRI with associated reports",
+      "access_type": "TCIA Data Retriever",
+      "licence": "CC BY 4.0"
+    },
+    "evidence_description": "TCIA describes abdominal MRI of a patient-derived melanoma model with pathologic assessment."
+  },
+  {
+    "evidence_id": "skin-771c920b3cd7cb90",
+    "target_id": "r-18f7f6bc494e0a35",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.fc.up.pt/addi/ph2%20database.html",
+    "source_type": "official_documentation",
+    "source_title": "PH2 | Indexed ADDI documentation lists 80 common and 80 atypical nevi plus 40 melanomas",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "licence": "Research and education only. No redistribution or commercial use.",
+      "licence_url": "https://www.fc.up.pt/addi/ph2%20database.html",
+      "country": "Portugal",
+      "institution": "Hospital Pedro Hispano",
+      "acquisition_method": "Tuebinger Mole Analyzer at 20x",
+      "image_resolution": "768 x 560"
+    },
+    "evidence_description": "Indexed ADDI documentation lists 80 common and 80 atypical nevi plus 40 melanomas. All images have a clinician lesion outline. Direct URL currently returns 404."
+  },
+  {
+    "evidence_id": "skin-7cce270929285e22",
+    "target_id": "r-c2be547a7a5f499e",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://zenodo.org/records/6547151",
+    "source_type": "official_documentation",
+    "source_title": "MIDOG2022 | The PNG training data deposit is dated 2022",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2022,
+      "access_type": "Public training deposit",
+      "licence": "CC BY-NC-ND 4.0 (training only)"
+    },
+    "evidence_description": "The PNG training data deposit is dated 2022. Terms apply only to training."
+  },
+  {
+    "evidence_id": "skin-86a4684495510bf7",
+    "target_id": "r-167cb56dc94cf9e4",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cmb-mel/",
+    "source_type": "official_documentation",
+    "source_title": "CMB-MEL | The version history gives the initial collection date",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2022
+    },
+    "evidence_description": "The version history gives the initial collection date. Current counts belong to version 12 only."
+  },
+  {
+    "evidence_id": "skin-6ee71621d41ef8a8",
+    "target_id": "r-c12cfe1615bd875c",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cmb-mel/",
+    "source_type": "official_documentation",
+    "source_title": "CMB-MEL | The version history gives the initial collection date",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2022
+    },
+    "evidence_description": "The version history gives the initial collection date. Current counts belong to version 12 only."
+  },
+  {
+    "evidence_id": "skin-9186b7982ccda36d",
+    "target_id": "r-67bae33f394536a3",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cmb-mel/",
+    "source_type": "official_documentation",
+    "source_title": "CMB-MEL | The version history gives the initial collection date",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2022
+    },
+    "evidence_description": "The version history gives the initial collection date. Current counts belong to version 12 only."
+  },
+  {
+    "evidence_id": "skin-98b5d5348be4f557",
+    "target_id": "r-3864d07a1bcfb66d",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cmb-mel/",
+    "source_type": "official_documentation",
+    "source_title": "CMB-MEL | The version history gives the initial collection date",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2022
+    },
+    "evidence_description": "The version history gives the initial collection date. Current counts belong to version 12 only."
+  },
+  {
+    "evidence_id": "skin-c06f12472ec10518",
+    "target_id": "r-2dcffee0e51e10a0",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cmb-mel/",
+    "source_type": "official_documentation",
+    "source_title": "CMB-MEL | The version history gives the initial collection date",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2022
+    },
+    "evidence_description": "The version history gives the initial collection date. Current counts belong to version 12 only."
+  },
+  {
+    "evidence_id": "skin-06c3c67a39fce5a9",
+    "target_id": "r-8c9ebddcff5f9693",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cmb-mel/",
+    "source_type": "official_documentation",
+    "source_title": "CMB-MEL | The version history gives the initial collection date",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2022
+    },
+    "evidence_description": "The version history gives the initial collection date. Current counts belong to version 12 only."
+  },
+  {
+    "evidence_id": "skin-01325afef545e661",
+    "target_id": "r-3b20e0f4d0edd60c",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cptac-cm/",
+    "source_type": "official_documentation",
+    "source_title": "CPTAC-CM | The version history gives the initial collection date",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2018
+    },
+    "evidence_description": "The version history gives the initial collection date. Current counts belong to version 12 only."
+  },
+  {
+    "evidence_id": "skin-85708a3363bfee4a",
+    "target_id": "r-3b20e0f4d0edd60c",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9701687/",
+    "source_type": "subsequent_publication",
+    "source_title": "CPTAC-CM | Disease-free survival modelling from a 43-patient histology subset",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Disease-free survival modelling from a 43-patient histology subset"
+      ]
+    },
+    "evidence_description": "Disease-free survival modelling from a 43-patient histology subset"
+  },
+  {
+    "evidence_id": "skin-02aa1d08ef55f3bd",
+    "target_id": "r-cc0433994b86efce",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11901343/",
+    "source_type": "subsequent_publication",
+    "source_title": "Anti-PD-1 Immunotherapy Melanoma | Longitudinal CT analysis of subcutaneous fat and tumour volumes",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Longitudinal CT analysis of subcutaneous fat and tumour volumes"
+      ]
+    },
+    "evidence_description": "Longitudinal CT analysis of subcutaneous fat and tumour volumes"
+  },
+  {
+    "evidence_id": "skin-9df6808c07931d62",
+    "target_id": "r-edf3c44f416c270c",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11901343/",
+    "source_type": "subsequent_publication",
+    "source_title": "Anti-PD-1 Immunotherapy Melanoma | Longitudinal CT analysis of subcutaneous fat and tumour volumes",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Longitudinal CT analysis of subcutaneous fat and tumour volumes"
+      ]
+    },
+    "evidence_description": "Longitudinal CT analysis of subcutaneous fat and tumour volumes"
+  },
+  {
+    "evidence_id": "skin-592df70825cf45b5",
+    "target_id": "r-e7871498b90e77aa",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://api.datacite.org/dois/10.7910/DVN/DBW86T",
+    "source_type": "official_documentation",
+    "source_title": "HAM10000 | DataCite records Harvard Dataverse availability on 4 June 2018",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2018,
+      "doi": "10.7910/DVN/DBW86T",
+      "homepage_url": "https://doi.org/10.7910/DVN/DBW86T"
+    },
+    "evidence_description": "DataCite records Harvard Dataverse availability on 4 June 2018."
+  },
+  {
+    "evidence_id": "skin-ff222a125cec2367",
+    "target_id": "r-0b045b0aa82c8765",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://github.com/mattgroh/fitzpatrick17k/commit/bb8c35f893156c4fb24dee14f48d404675738dfd",
+    "source_type": "author_repository",
+    "source_title": "Fizpatrick 17k | First tracked annotation CSV added on 16 April 2021",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2021
+    },
+    "evidence_description": "First tracked annotation CSV added on 16 April 2021. This date covers the annotation file only."
+  },
+  {
+    "evidence_id": "skin-dac41bba625ebef6",
+    "target_id": "r-30b635347767076e",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://github.com/jeremykawahara/derm7pt/blob/77953d8a0701608d6177f1d19e6790d65a1ed1b1/README.md",
+    "source_type": "author_repository",
+    "source_title": "Derm7pt | The December 2018 author instructions explicitly describe downloadable images and metadata",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2018
+    },
+    "evidence_description": "The December 2018 author instructions explicitly describe downloadable images and metadata. Year denotes documented availability, not the exact launch day."
+  },
+  {
+    "evidence_id": "skin-8619a1c2570b78cc",
+    "target_id": "r-70132a8bbaa7b2fc",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cs.rug.nl/~imaging/databases/melanoma_naevi/",
+    "source_type": "official_documentation",
+    "source_title": "MED-NODE | Download and paper citation on a page dated July 2015",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2015
+    },
+    "evidence_description": "Download and paper citation on a page dated July 2015. This is documented availability rather than the exact launch date."
+  },
+  {
+    "evidence_id": "skin-a31c1149d8f6ca56",
+    "target_id": "r-5b581482ff4244e1",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://zenodo.org/records/4269852",
+    "source_type": "official_documentation",
+    "source_title": "MedMNIST | The v1",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2020
+    },
+    "evidence_description": "The v1.0 deposit was published on 12 November 2020."
+  },
+  {
+    "evidence_id": "skin-a1c428702e8f0672",
+    "target_id": "r-840eaf05fefececd",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://zenodo.org/records/4269852",
+    "source_type": "official_documentation",
+    "source_title": "MedMNIST | The v1",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2020
+    },
+    "evidence_description": "The v1.0 deposit was published on 12 November 2020."
+  },
+  {
+    "evidence_id": "skin-596dca52f9d1a242",
+    "target_id": "r-2dcad31f54d1e268",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://zenodo.org/records/4269852",
+    "source_type": "official_documentation",
+    "source_title": "MedMNIST | The v1",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "release_year": 2020
+    },
+    "evidence_description": "The v1.0 deposit was published on 12 November 2020."
+  },
+  {
+    "evidence_id": "skin-ad75c34f30139ef6",
+    "target_id": "r-cdfdf508bc5f1b34",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://licensing.edinburgh-innovations.ed.ac.uk/product/dermofit-image-library",
+    "source_type": "official_documentation",
+    "source_title": "Dermofit Image Library | The licensing catalogue cites a 2013 classification chapter",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "publication_year": 2013
+    },
+    "evidence_description": "The licensing catalogue cites a 2013 classification chapter. It does not date the full commercial release."
+  },
+  {
+    "evidence_id": "skin-c035a1c72655434a",
+    "target_id": "r-6d883cd58fdd86c4",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/pan-cancer-nuclei-seg/",
+    "source_type": "official_documentation",
+    "source_title": "Pan-Cancer-Nuclei-Seg | The companion segmentation methods paper is cited as CVPR 2019",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "publication_year": 2019
+    },
+    "evidence_description": "The companion segmentation methods paper is cited as CVPR 2019."
+  },
+  {
+    "evidence_id": "skin-25d3d2e3d217c522",
+    "target_id": "r-382cf8367373ec80",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/til-wsi-tcga/",
+    "source_type": "official_documentation",
+    "source_title": "TIL-WSI-TCGA | The companion Cell Reports article is dated 2018",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "publication_year": 2018,
+      "paper_url": "https://doi.org/10.1016/j.celrep.2018.03.086"
+    },
+    "evidence_description": "The companion Cell Reports article is dated 2018."
+  },
+  {
+    "evidence_id": "skin-bf88bb73e5de80d1",
+    "target_id": "r-81e9ada5473e7017",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/pdf/2003.10778",
+    "source_type": "publication",
+    "source_title": "PanNuke | The extended benchmark paper appeared in 2020",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "publication_year": 2020,
+      "paper_url": "https://arxiv.org/abs/2003.10778"
+    },
+    "evidence_description": "The extended benchmark paper appeared in 2020. This dates the extension only."
+  },
+  {
+    "evidence_id": "skin-e6f6517a928adc7a",
+    "target_id": "r-a1a760d5bf342aa0",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://arxiv.org/pdf/2003.10778",
+    "source_type": "publication",
+    "source_title": "PanNuke (Seg) | The extended benchmark paper appeared in 2020",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "publication_year": 2020,
+      "paper_url": "https://arxiv.org/abs/2003.10778"
+    },
+    "evidence_description": "The extended benchmark paper appeared in 2020. This dates the extension only."
+  },
+  {
+    "evidence_id": "skin-a958d0d34d09693f",
+    "target_id": "r-e4864bdc0c75448f",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10334907/",
+    "source_type": "subsequent_publication",
+    "source_title": "ISIC20 | External evaluation of generalization across clinical capture settings",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "External evaluation of generalization across clinical capture settings"
+      ]
+    },
+    "evidence_description": "External evaluation of generalization across clinical capture settings"
+  },
+  {
+    "evidence_id": "skin-bb5e7875f29512ba",
+    "target_id": "r-a1a760d5bf342aa0",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://huggingface.co/datasets/RationAI/PanNuke",
+    "source_type": "official_documentation",
+    "source_title": "PanNuke (Seg) | The repackaged dataset card reports patch and nucleus counts across all tissues",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "access_type": "Hugging Face dataset",
+      "licence": "CC BY-NC-SA 4.0 (RationAI distribution)"
+    },
+    "evidence_description": "The repackaged dataset card reports patch and nucleus counts across all tissues. Terms apply to this distribution only."
+  },
+  {
+    "evidence_id": "skin-062666283b1f8b02",
+    "target_id": "r-7f07cbbfb3b510e5",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://ceur-ws.org/Vol-1609/16090219.pdf",
+    "source_type": "publication",
+    "source_title": "ImageCLEF 2016 | Section 2",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "paper_url": "https://ceur-ws.org/Vol-1609/16090219.pdf",
+      "original_data_source": "Biomedical literature"
+    },
+    "evidence_description": "Section 2.2 reports reuse of the 2015 training and test material and task-specific denominators. No count below is skin-specific."
+  },
+  {
+    "evidence_id": "skin-ac50bdbb745c712e",
+    "target_id": "r-7f07cbbfb3b510e5",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://ceur-ws.org/Vol-1609/16090304.pdf",
+    "source_type": "subsequent_publication",
+    "source_title": "ImageCLEF 2016 | Participant evaluation of modality classification using engineered features and convolutional networks",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Participant evaluation of modality classification using engineered features and convolutional networks"
+      ]
+    },
+    "evidence_description": "Participant evaluation of modality classification using engineered features and convolutional networks"
+  },
+  {
+    "evidence_id": "skin-e1472dba30e993c1",
+    "target_id": "r-5c13abbf631884c7",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://ceur-ws.org/Vol-1609/16090219.pdf",
+    "source_type": "publication",
+    "source_title": "ImageCLEF 2016 | Section 2",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "paper_url": "https://ceur-ws.org/Vol-1609/16090219.pdf",
+      "original_data_source": "Biomedical literature"
+    },
+    "evidence_description": "Section 2.2 reports reuse of the 2015 training and test material and task-specific denominators. No count below is skin-specific."
+  },
+  {
+    "evidence_id": "skin-640951a9c25d8d83",
+    "target_id": "r-5c13abbf631884c7",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://ceur-ws.org/Vol-1609/16090304.pdf",
+    "source_type": "subsequent_publication",
+    "source_title": "ImageCLEF 2016 | Participant evaluation of modality classification using engineered features and convolutional networks",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Participant evaluation of modality classification using engineered features and convolutional networks"
+      ]
+    },
+    "evidence_description": "Participant evaluation of modality classification using engineered features and convolutional networks"
+  },
+  {
+    "evidence_id": "skin-60ce61d494fe3419",
+    "target_id": "r-ee13fa1cbc9fd28d",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://ceur-ws.org/Vol-1609/16090219.pdf",
+    "source_type": "publication",
+    "source_title": "ImageCLEF 2016 (Duplicate) | Section 2",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "paper_url": "https://ceur-ws.org/Vol-1609/16090219.pdf",
+      "original_data_source": "Biomedical literature"
+    },
+    "evidence_description": "Section 2.2 reports reuse of the 2015 training and test material and task-specific denominators. No count below is skin-specific."
+  },
+  {
+    "evidence_id": "skin-1f2ea64c712157a3",
+    "target_id": "r-ee13fa1cbc9fd28d",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://ceur-ws.org/Vol-1609/16090304.pdf",
+    "source_type": "subsequent_publication",
+    "source_title": "ImageCLEF 2016 (Duplicate) | Participant evaluation of modality classification using engineered features and convolutional networks",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Participant evaluation of modality classification using engineered features and convolutional networks"
+      ]
+    },
+    "evidence_description": "Participant evaluation of modality classification using engineered features and convolutional networks"
+  },
+  {
+    "evidence_id": "skin-e95edf2cc9806117",
+    "target_id": "r-8199174b7886c34a",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://ceur-ws.org/Vol-1609/16090219.pdf",
+    "source_type": "publication",
+    "source_title": "ImageCLEF 2016 | Section 2",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "paper_url": "https://ceur-ws.org/Vol-1609/16090219.pdf",
+      "original_data_source": "Biomedical literature"
+    },
+    "evidence_description": "Section 2.2 reports reuse of the 2015 training and test material and task-specific denominators. No count below is skin-specific."
+  },
+  {
+    "evidence_id": "skin-71bde933644c50af",
+    "target_id": "r-8199174b7886c34a",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://ceur-ws.org/Vol-1609/16090304.pdf",
+    "source_type": "subsequent_publication",
+    "source_title": "ImageCLEF 2016 | Participant evaluation of modality classification using engineered features and convolutional networks",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Participant evaluation of modality classification using engineered features and convolutional networks"
+      ]
+    },
+    "evidence_description": "Participant evaluation of modality classification using engineered features and convolutional networks"
+  },
+  {
+    "evidence_id": "skin-4597a92526bbb8d6",
+    "target_id": "r-1c11c51bb44eb5d8",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://ceur-ws.org/Vol-1609/16090219.pdf",
+    "source_type": "publication",
+    "source_title": "ImageCLEF 2016 | Section 2",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "paper_url": "https://ceur-ws.org/Vol-1609/16090219.pdf",
+      "original_data_source": "Biomedical literature"
+    },
+    "evidence_description": "Section 2.2 reports reuse of the 2015 training and test material and task-specific denominators. No count below is skin-specific."
+  },
+  {
+    "evidence_id": "skin-ecadcf95a3379bcb",
+    "target_id": "r-1c11c51bb44eb5d8",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://ceur-ws.org/Vol-1609/16090304.pdf",
+    "source_type": "subsequent_publication",
+    "source_title": "ImageCLEF 2016 | Participant evaluation of modality classification using engineered features and convolutional networks",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Participant evaluation of modality classification using engineered features and convolutional networks"
+      ]
+    },
+    "evidence_description": "Participant evaluation of modality classification using engineered features and convolutional networks"
+  },
+  {
+    "evidence_id": "skin-7c0ef4cb811d8814",
+    "target_id": "r-1bf989677a87e175",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://ceur-ws.org/Vol-1609/16090219.pdf",
+    "source_type": "publication",
+    "source_title": "ImageCLEF 2016 | Section 2",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "paper_url": "https://ceur-ws.org/Vol-1609/16090219.pdf",
+      "original_data_source": "Biomedical literature"
+    },
+    "evidence_description": "Section 2.2 reports reuse of the 2015 training and test material and task-specific denominators. No count below is skin-specific."
+  },
+  {
+    "evidence_id": "skin-e534f3d00257bd6d",
+    "target_id": "r-1bf989677a87e175",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://ceur-ws.org/Vol-1609/16090304.pdf",
+    "source_type": "subsequent_publication",
+    "source_title": "ImageCLEF 2016 | Participant evaluation of modality classification using engineered features and convolutional networks",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Participant evaluation of modality classification using engineered features and convolutional networks"
+      ]
+    },
+    "evidence_description": "Participant evaluation of modality classification using engineered features and convolutional networks"
+  },
+  {
+    "evidence_id": "skin-ea3cb3789b377012",
+    "target_id": "r-ce3e446857e69adf",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://ceur-ws.org/Vol-1609/16090219.pdf",
+    "source_type": "publication",
+    "source_title": "ImageCLEF 2016 | Section 2",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "paper_url": "https://ceur-ws.org/Vol-1609/16090219.pdf",
+      "original_data_source": "Biomedical literature"
+    },
+    "evidence_description": "Section 2.2 reports reuse of the 2015 training and test material and task-specific denominators. No count below is skin-specific."
+  },
+  {
+    "evidence_id": "skin-c87d931719cbe176",
+    "target_id": "r-ce3e446857e69adf",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://ceur-ws.org/Vol-1609/16090304.pdf",
+    "source_type": "subsequent_publication",
+    "source_title": "ImageCLEF 2016 | Participant evaluation of modality classification using engineered features and convolutional networks",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Participant evaluation of modality classification using engineered features and convolutional networks"
+      ]
+    },
+    "evidence_description": "Participant evaluation of modality classification using engineered features and convolutional networks"
+  },
+  {
+    "evidence_id": "skin-62a633c94fa2a557",
+    "target_id": "r-042358a366fe1ce8",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://ceur-ws.org/Vol-1609/16090219.pdf",
+    "source_type": "subsequent_publication",
+    "source_title": "ImageCLEF 2015 | Reuse of 2015 challenge partitions in the 2016 medical benchmark",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Reuse of 2015 challenge partitions in the 2016 medical benchmark"
+      ]
+    },
+    "evidence_description": "Reuse of 2015 challenge partitions in the 2016 medical benchmark"
+  },
+  {
+    "evidence_id": "skin-0b32a11fe3c3d7a2",
+    "target_id": "r-4afcef733acec7ca",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://ceur-ws.org/Vol-1609/16090219.pdf",
+    "source_type": "subsequent_publication",
+    "source_title": "ImageCLEF 2015 | Reuse of 2015 challenge partitions in the 2016 medical benchmark",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Reuse of 2015 challenge partitions in the 2016 medical benchmark"
+      ]
+    },
+    "evidence_description": "Reuse of 2015 challenge partitions in the 2016 medical benchmark"
+  },
+  {
+    "evidence_id": "skin-edge-0997b3088e316873",
+    "target_id": "r-5d23b94c459411cd",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC19 and ISIC18",
+    "verification_method": "Check source acknowledgements",
+    "verified_fields": {},
+    "evidence_description": "10,015 training IDs and 1,512 test IDs match exactly across classification editions.",
+    "relationship": {
+      "relationship_type": "overlaps_with",
+      "target_release_id": "r-7e148077144fc00c",
+      "newly_added_information": "Shared classification examples"
+    }
+  },
+  {
+    "evidence_id": "skin-4dbb11ec1f844851",
+    "target_id": "r-5d23b94c459411cd",
+    "verification_scope": "release",
+    "verified_at": "2026-12-22",
+    "source_url": "https://challenge.isic-archive.com/landing/2019/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC19 | The challenge lists the eight named training categories and the untrained test option",
+    "verification_method": "Manual inspection of documentation with edition and denominator checks",
+    "verified_fields": {
+      "disease": [
+        "Melanoma",
+        "Melanocytic nevus",
+        "Basal cell carcinoma",
+        "Actinic keratosis",
+        "Benign keratosis",
+        "Dermatofibroma",
+        "Vascular lesion",
+        "Squamous cell carcinoma"
+      ]
+    },
+    "evidence_description": "The challenge lists the eight named training categories and the untrained test option."
   }
 ]

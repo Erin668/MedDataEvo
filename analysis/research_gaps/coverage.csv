@@ -1,7 +1,9 @@
 medical_specialty,supervision,release_count
-Dermatology,B2,10
-Dermatology,B4,1
-Ophthalmology,B2,35
+Dermatology,B2,13
+Dermatology,B4,5
+Diabetic foot care,B3,1
+Ophthalmology,B2,34
 Pathology,B10,2
-Pathology,B2,42
+Pathology,B2,41
 Surgery,B4,1
+Veterinary pathology,B4,1

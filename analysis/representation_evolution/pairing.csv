@@ -1,7 +1,11 @@
 representation,supervision,release_count
+A10,B2,5
+A10,B4,1
 A2,B10,4
-A2,B2,192
-A2,B4,2
+A2,B2,195
+A2,B3,1
+A2,B4,7
+A2,B9,7
 A3,B2,121
 A3,B4,3
 A4,B10,2

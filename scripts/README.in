@@ -7,7 +7,13 @@ This research inventory follows changes in what a model observes, what supervisi
 
 **{s[releases]:,} candidate releases** · **{s[families]:,} families ({s[verified_families]} verified)** · **{s[partially_verified]} partially checked records** · [Migration audit](docs/migration.md)
 
-## Phase 1.5 · Evidence and identity
+## Dermatology evidence review
+
+[Screening and ISIC task tables](docs/dermatology_verification_report.md) · [Historical analysis](docs/dermatology_evolution.md) · [Field corrections](data/exports/dermatology_corrections.csv) · [Records](data/exports/dermatology_verified.jsonl) · [Lineage](data/exports/dermatology_lineage.jsonl)
+
+Compare clinical photographs, dermoscopic images and histology separately. The classification audit matches public image identifiers across challenge years. Counts in different tracks may refer to the same observations.
+
+## Evidence and identity
 
 [Verification workflow](docs/verification_workflow.md) · [Family model](docs/dataset_family_model.md) · [Independent sources](docs/adding_new_datasets.md) · [Field coverage](docs/coverage.md) · [Quality report](QUALITY_REPORT.md)
 

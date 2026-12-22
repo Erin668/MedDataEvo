@@ -1,6 +1,25 @@
 release_year,annotation_granularity,release_count
+2013,Lesion boundary and image,1
+2015,Figure and subfigure,2
+2015,Image,1
+2016,Figure and subfigure,7
+2016,"Pixel, Superpixel, Image",1
+2017,"Pixel, Superpixel, Image",1
 2017,Voxel,2
-2018,Pixel,1
+2018,Image,1
+2018,Lesion case,1
+2018,Patch,1
+2018,"Pixel, Image",1
 2018,Voxel,1
+2019,Image,1
+2020,Image,1
+2020,Lesion linked to images,1
+2020,Nucleus,1
 2020,Pixel,1
 2020,Question,1
+2020,Ulcer instance,1
+2021,Image,2
+2021,Image and pixel,1
+2021,Nucleus,2
+2022,Cell,1
+2022,Tissue region,1

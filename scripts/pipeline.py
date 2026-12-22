@@ -146,6 +146,12 @@ def build():
     bad = {x["readme"] for x in audit if x["invalid_label"]}
     diff = {x[k] for x in audit if x["differences"] for k in ["json", "readme"]}
     claims = read("data/verified/claims.json")
+    skin_path = Path("data/verified/dermatology.json")
+    skin = (
+        {x["release_id"]: x for x in read(skin_path)["records"]}
+        if skin_path.exists()
+        else {}
+    )
     scoped = cur.assertions(claims)
     fields = schema("release")["properties"]
     datasets, releases, tasks, edges, subsets = {}, {}, [], [], []
@@ -357,24 +363,40 @@ def build():
                 newly_added_information=addition,
             )
         )
-        for obj, key, value in [
-            (c, "newly_added_information", addition),
-            (c, "dataset_evolution_type", kind),
-        ] + (
-            [
-                (c, "parent_datasets", [p["dataset_id"]]),
-                (p, "derived_datasets", [c["dataset_id"]]),
+        for obj, key, value in (
+            [(c, "overlap_status", "Documented reuse; inspect relationship scope")]
+            if kind == "overlaps_with"
+            else [
+                (c, "newly_added_information", addition),
+                (c, "dataset_evolution_type", kind),
             ]
-            if kind != "overlaps_with"
-            else []
+            + (
+                [
+                    (c, "parent_datasets", [p["dataset_id"]]),
+                    (p, "derived_datasets", [c["dataset_id"]]),
+                ]
+            )
         ):
             obj[key] = (
                 sorted(set((obj[key] or []) + value))
                 if isinstance(value, list)
                 else value
             )
+            prior = obj["field_level_provenance"].get(key, {}).get("history", [])
             obj["field_level_provenance"][key] = dict(
-                source=claim["source_url"], confidence="high", status="verified_present"
+                source=claim["source_url"],
+                confidence="high",
+                status="verified_present",
+                history=prior
+                + [
+                    dict(
+                        evidence_id=claim["evidence_id"],
+                        source=claim["source_url"],
+                        status="verified_present",
+                        value=value,
+                        verified_at=claim["verified_at"],
+                    )
+                ],
             )
     duplicates = []
     for label, index in [("name", names), ("url", urls)]:
@@ -400,6 +422,17 @@ def build():
     exact = {k: v for k, v in groups.items() if len(v) > 2}
     write("data/review/duplicates.json", dict(exact=exact, candidates=duplicates))
     for rid, r in releases.items():
+        if rid in skin:
+            audit_row = skin[rid]
+            queue[rid].append(audit_row["limitations"])
+            if audit_row["group"] in ["mixed benchmark", "unresolved identity"]:
+                for field in (
+                    ["medical_specialty", "imaging_modality"]
+                    if audit_row["group"] == "unresolved identity"
+                    else ["medical_specialty"]
+                ):
+                    r[field] = None
+                    r["field_level_provenance"].pop(field, None)
         cur.enrich(r, scoped.get(("release", rid), []), queue[rid])
         for status, key in [
             ("original", "original_tasks"),

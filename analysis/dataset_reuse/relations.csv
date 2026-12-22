@@ -1,4 +1,6 @@
 reuse,release_count
+derived_from,1
 extracted_from,1
-overlaps_with,1
+merged_from,1
+overlaps_with,5
 reannotated_from,2

@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Preclinical oncology | verified_present |
 | Reported anatomy | Abdomen | reported |
 | Organ | Unknown | unknown |
 | Reported condition | Melanoma | reported |
@@ -25,7 +25,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
+| Input structure | Mouse MRI with associated reports | verified_present |
 | Output structure | Unknown | unknown |
 | Sample representation | Unknown | unknown |
 | Annotation type | Unknown | unknown |
@@ -36,11 +36,11 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
-| Access type | open | inferred |
-| Licence | Unknown | unknown |
+| Access type | TCIA Data Retriever | verified_present |
+| Licence | CC BY 4.0 | verified_present |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
-| Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
+| Verification status | partial | inferred |
+| Review notes | Incomplete axis coverage; Twenty mouse subjects are not twenty patients. The archive distinguishes raw MR storage objects.; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
 
@@ -54,5 +54,29 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-22
+
+[PDMR-425362-245-T &#124; TCIA describes abdominal MRI of a patient-derived melanoma model with pathologic assessment](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) — TCIA describes abdominal MRI of a patient-derived melanoma model with pathologic assessment.
+
 - [src-3f52c1b70f0248ff](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L14674)
 - [src-9886ff90c7d055ad](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1256)
+
+## Dermatology review
+
+Metastatic melanoma xenograft imaging. Twenty mouse subjects are not twenty patients. The archive distinguishes raw MR storage objects.
+
+[Review and counting rules](../docs/dermatology_verification_report.md) · [Evidence ledger](../data/exports/dermatology_verified.jsonl)
+
+| Checked field | Value | Evidence |
+|---|---|---|
+| access type | TCIA Data Retriever | [1](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) |
+| medical specialty | Preclinical oncology | [1](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) |
+| anatomical region | Abdomen | [1](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) |
+| imaging modality | MRI | [1](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) |
+| disease | Metastatic melanoma | [1](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) |
+| input structure | Mouse MRI with associated reports | [1](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) |
+| licence | CC BY 4.0 | [1](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) |
+
+- [Source](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) TCIA describes abdominal MRI of a patient-derived melanoma model with pathologic assessment. {"animal_subjects": 20, "species": "Mouse", "data_citation_year": 2020, "updated": "2021-02-17"}
+
+- [Source](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) Version 1 appeared in May 2020. Version 2 contains MR and structured report objects. The row year also matches the update, so the edition remains ambiguous. {"first_release_year": 2020, "v2_dicom_objects": 3509, "v2_studies": 115}

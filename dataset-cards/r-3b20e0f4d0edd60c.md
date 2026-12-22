@@ -8,11 +8,11 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-3b20e0f4d0edd60c | inferred |
 | Dataset family id | f-6ab01691af317135 | inferred |
-| Release year | 2018 | inferred |
+| Release year | 2018 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Oncology, Radiology, Pathology | verified_present |
 | Reported anatomy | Skin | reported |
 | Organ | Skin | inferred |
 | Reported condition | Cutaneous Melanoma | reported |
@@ -25,7 +25,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
+| Input structure | Clinical radiology and whole-slide pathology collections | verified_present |
 | Output structure | Unknown | unknown |
 | Sample representation | Unknown | unknown |
 | Annotation type | Unknown | unknown |
@@ -33,14 +33,14 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Reported label | False | reported |
 | Reported task | Cls/ Seg | reported |
 | Original tasks | Unknown | unknown |
-| Subsequent tasks | Unknown | unknown |
+| Subsequent tasks | Disease-free survival modelling from a 43-patient histology subset | verified_present |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
-| Access type | open | inferred |
-| Licence | Unknown | unknown |
+| Access type | Public TCIA downloads for listed v12 components | verified_present |
+| Licence | CC BY 4.0 for listed v12 images | verified_present |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
-| Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
+| Verification status | partial | inferred |
+| Review notes | Incomplete axis coverage; The imported row has no version identifier. Version 12 counts cannot be backfilled as historical counts. Do not add modality-specific subjects. Release year refers to the first collection version.; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
 
@@ -54,5 +54,34 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-22
+
+[CPTAC-CM &#124; TCIA lists melanoma radiology and histology](https://www.cancerimagingarchive.net/collection/cptac-cm/) — TCIA lists melanoma radiology and histology. Imaging is not confined to skin. The data citation and update dates have different meanings.
+
+[CPTAC-CM &#124; The version history gives the initial collection date](https://www.cancerimagingarchive.net/collection/cptac-cm/) — The version history gives the initial collection date. Current counts belong to version 12 only.
+
+[CPTAC-CM &#124; Disease-free survival modelling from a 43-patient histology subset](https://pmc.ncbi.nlm.nih.gov/articles/PMC9701687/) — Disease-free survival modelling from a 43-patient histology subset
+
 - [src-de5c5f9c102067a2](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L9442)
 - [src-a221713fc20faad9](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L916)
+
+## Dermatology review
+
+Current TCIA collection, version 12. This is a collection-level crosswalk. The imported row has no version identifier. Version 12 counts cannot be backfilled as historical counts. Do not add modality-specific subjects. Release year refers to the first collection version.
+
+[Review and counting rules](../docs/dermatology_verification_report.md) · [Evidence ledger](../data/exports/dermatology_verified.jsonl)
+
+| Checked field | Value | Evidence |
+|---|---|---|
+| release year | 2018 | [1](https://www.cancerimagingarchive.net/collection/cptac-cm/) |
+| access type | Public TCIA downloads for listed v12 components | [1](https://www.cancerimagingarchive.net/collection/cptac-cm/) |
+| medical specialty | Oncology, Radiology, Pathology | [1](https://www.cancerimagingarchive.net/collection/cptac-cm/) |
+| disease | Cutaneous melanoma | [1](https://www.cancerimagingarchive.net/collection/cptac-cm/) |
+| imaging modality | CT, MRI, PET, Histopathology (whole-slide) | [1](https://www.cancerimagingarchive.net/collection/cptac-cm/) |
+| anatomical region | Skin | [1](https://www.cancerimagingarchive.net/collection/cptac-cm/) |
+| homepage url | https://www.cancerimagingarchive.net/collection/cptac-cm/ | [1](https://www.cancerimagingarchive.net/collection/cptac-cm/) |
+| input structure | Clinical radiology and whole-slide pathology collections | [1](https://www.cancerimagingarchive.net/collection/cptac-cm/) |
+| licence | CC BY 4.0 for listed v12 images | [1](https://www.cancerimagingarchive.net/collection/cptac-cm/) |
+| subsequent tasks | Disease-free survival modelling from a 43-patient histology subset | [1](https://pmc.ncbi.nlm.nih.gov/articles/PMC9701687/) |
+
+- [Source](https://www.cancerimagingarchive.net/collection/cptac-cm/) TCIA lists melanoma radiology and histology. Imaging is not confined to skin. The data citation and update dates have different meanings. {"data_citation_year": 2018, "version_checked": 12, "collection_subjects": 182, "slide_images": 777, "public_radiology_instances": 52368, "controlled_radiology_instances": null, "updated": "2026-10-21"}

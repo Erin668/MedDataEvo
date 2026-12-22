@@ -11493,15 +11493,708 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-e3d288f28e9a935d",
+    "release_id": "r-7e148077144fc00c",
+    "subset_id": null,
+    "objective": "Disease classification",
+    "status": "original",
+    "source": "https://arxiv.org/abs/1902.03368",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-deadebfc8bb49431",
+    "release_id": "r-7e148077144fc00c",
+    "subset_id": null,
+    "objective": "Lesion attribute detection",
+    "status": "original",
+    "source": "https://arxiv.org/abs/1902.03368",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-e917d6e1790b197e",
     "release_id": "r-7e148077144fc00c",
     "subset_id": "sub-6930e51b9b9eafd6",
     "objective": "Lesion segmentation",
     "status": "original",
-    "source": "https://challenge.isic-archive.com/data/",
+    "source": "https://arxiv.org/abs/1902.03368",
     "subset_ids": [
       "sub-6930e51b9b9eafd6"
     ]
+  },
+  {
+    "task_id": "t-c2c50947ecc669f3",
+    "release_id": "r-7e148077144fc00c",
+    "subset_id": null,
+    "objective": "Comparison of segmentation datasets and source overlap in IMA++ figure 5",
+    "status": "subsequent",
+    "source": "https://arxiv.org/pdf/2512.21472",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-61da3075d9366ef6",
+    "release_id": "r-e4864bdc0c75448f",
+    "subset_id": null,
+    "objective": "Melanoma classification",
+    "status": "original",
+    "source": "https://challenge.isic-archive.com/data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-21674f2578d096aa",
+    "release_id": "r-e4864bdc0c75448f",
+    "subset_id": null,
+    "objective": "External evaluation of generalization across clinical capture settings",
+    "status": "subsequent",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10334907/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-bd3586abd811aad9",
+    "release_id": "r-be073cdac7b1d809",
+    "subset_id": null,
+    "objective": "Dermoscopic feature localization",
+    "status": "original",
+    "source": "https://challenge.isic-archive.com/data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2a73d8cd24500847",
+    "release_id": "r-be073cdac7b1d809",
+    "subset_id": null,
+    "objective": "Dermoscopic feature segmentation",
+    "status": "original",
+    "source": "https://challenge.isic-archive.com/data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-39f76ed7130723c5",
+    "release_id": "r-be073cdac7b1d809",
+    "subset_id": null,
+    "objective": "Disease classification",
+    "status": "original",
+    "source": "https://challenge.isic-archive.com/data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-74eaef3d1dbce4d0",
+    "release_id": "r-be073cdac7b1d809",
+    "subset_id": null,
+    "objective": "Lesion segmentation",
+    "status": "original",
+    "source": "https://challenge.isic-archive.com/data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-00953d8ebf0d38c6",
+    "release_id": "r-be073cdac7b1d809",
+    "subset_id": null,
+    "objective": "Mask-assisted disease classification",
+    "status": "original",
+    "source": "https://challenge.isic-archive.com/data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-70c0701ce18eebcf",
+    "release_id": "r-be073cdac7b1d809",
+    "subset_id": null,
+    "objective": "Comparison of segmentation datasets and source overlap in IMA++ figure 5",
+    "status": "subsequent",
+    "source": "https://arxiv.org/pdf/2512.21472",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b5c1c570cbc5dfce",
+    "release_id": "r-bd2df1377d736f92",
+    "subset_id": null,
+    "objective": "Dermoscopic feature localization",
+    "status": "original",
+    "source": "https://challenge.isic-archive.com/data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-65e8f113e0b59d1d",
+    "release_id": "r-bd2df1377d736f92",
+    "subset_id": null,
+    "objective": "Disease classification",
+    "status": "original",
+    "source": "https://challenge.isic-archive.com/data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-0ba8201a2cd0ea9a",
+    "release_id": "r-bd2df1377d736f92",
+    "subset_id": null,
+    "objective": "Lesion segmentation",
+    "status": "original",
+    "source": "https://challenge.isic-archive.com/data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-fe6804bc977f4888",
+    "release_id": "r-bd2df1377d736f92",
+    "subset_id": null,
+    "objective": "Comparison of segmentation datasets and source overlap in IMA++ figure 5",
+    "status": "subsequent",
+    "source": "https://arxiv.org/pdf/2512.21472",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-8deebb856dc60415",
+    "release_id": "r-30b635347767076e",
+    "subset_id": null,
+    "objective": "Lesion diagnosis",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29993994/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-dc70d882c4674956",
+    "release_id": "r-30b635347767076e",
+    "subset_id": null,
+    "objective": "Seven-point checklist prediction",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/29993994/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ec1a22b111f6e9f2",
+    "release_id": "r-30b635347767076e",
+    "subset_id": null,
+    "objective": "Few-shot transfer evaluation with a frozen dermatology model",
+    "status": "subsequent",
+    "source": "https://www.nature.com/articles/s41598-026-84440-z",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-494e19cc8b4966cd",
+    "release_id": "r-5d23b94c459411cd",
+    "subset_id": null,
+    "objective": "Image-only classification",
+    "status": "original",
+    "source": "https://challenge.isic-archive.com/data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f7db767f4a3f9444",
+    "release_id": "r-5d23b94c459411cd",
+    "subset_id": null,
+    "objective": "Metadata-assisted classification",
+    "status": "original",
+    "source": "https://challenge.isic-archive.com/data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e8f4e6bccd1b03c4",
+    "release_id": "r-5d23b94c459411cd",
+    "subset_id": null,
+    "objective": "Cross-source evaluation of diagnostic accuracy and out-of-distribution categories",
+    "status": "subsequent",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/35461690/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-a7d3e6a9c000e421",
+    "release_id": "r-0b045b0aa82c8765",
+    "subset_id": null,
+    "objective": "Performance assessment across skin types",
+    "status": "original",
+    "source": "https://github.com/mattgroh/fitzpatrick17k",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c75c8402efcda89e",
+    "release_id": "r-0b045b0aa82c8765",
+    "subset_id": null,
+    "objective": "Skin condition classification",
+    "status": "original",
+    "source": "https://github.com/mattgroh/fitzpatrick17k",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-04a91db5c34e227f",
+    "release_id": "r-0b045b0aa82c8765",
+    "subset_id": null,
+    "objective": "Image quality and near-duplicate audit",
+    "status": "subsequent",
+    "source": "https://www.nature.com/articles/s41597-025-04382-5",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-0e6070e3880ec171",
+    "release_id": "r-70132a8bbaa7b2fc",
+    "subset_id": null,
+    "objective": "Diagnostic classification",
+    "status": "original",
+    "source": "https://www.cs.rug.nl/~imaging/databases/melanoma_naevi/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3b2bc0094c5976db",
+    "release_id": "r-70132a8bbaa7b2fc",
+    "subset_id": null,
+    "objective": "Residual convolutional network classification benchmark",
+    "status": "subsequent",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8921379/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c0a8e403bce4461c",
+    "release_id": "r-687e96b78d9cd121",
+    "subset_id": null,
+    "objective": "Skin lesion classification",
+    "status": "original",
+    "source": "https://data.mendeley.com/datasets/zr7vgbcyr2/1",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-4bd7a9836741d6e0",
+    "release_id": "r-687e96b78d9cd121",
+    "subset_id": null,
+    "objective": "Few-shot transfer evaluation with a frozen dermatology model",
+    "status": "subsequent",
+    "source": "https://www.nature.com/articles/s41598-026-84440-z",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-d254453013c81891",
+    "release_id": "r-18f7f6bc494e0a35",
+    "subset_id": null,
+    "objective": "Dermoscopic structure identification",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24110966/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f3c461d2f632c110",
+    "release_id": "r-18f7f6bc494e0a35",
+    "subset_id": null,
+    "objective": "Lesion diagnosis",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24110966/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-17317248cf25f4f5",
+    "release_id": "r-18f7f6bc494e0a35",
+    "subset_id": null,
+    "objective": "Lesion segmentation",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24110966/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2d5cfdfa97e01932",
+    "release_id": "r-18f7f6bc494e0a35",
+    "subset_id": null,
+    "objective": "Residual convolutional network classification benchmark",
+    "status": "subsequent",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8921379/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f1b86ece2d187183",
+    "release_id": "r-298e2764196826f8",
+    "subset_id": null,
+    "objective": "Diabetic foot ulcer detection",
+    "status": "original",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8320006/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-abd9fa604ffcb5cf",
+    "release_id": "r-298e2764196826f8",
+    "subset_id": null,
+    "objective": "Comparative evaluation of ulcer object detectors",
+    "status": "subsequent",
+    "source": "https://arxiv.org/abs/2010.03341",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-47d7ffe77d8f31c4",
+    "release_id": "r-3f4fddb6f6f1ff18",
+    "subset_id": null,
+    "objective": "Skin disease recognition",
+    "status": "original",
+    "source": "https://xiaoxiaosun.com/docs/2016-eccv-sd198.pdf",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2f5a9fc87fa83160",
+    "release_id": "r-3f4fddb6f6f1ff18",
+    "subset_id": null,
+    "objective": "Self-paced class balancing on SD-198 and SD-260",
+    "status": "subsequent",
+    "source": "https://mmcheng.net/spbl/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ec4400340cba9bba",
+    "release_id": "r-7f07cbbfb3b510e5",
+    "subset_id": null,
+    "objective": "Caption prediction",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2f95180b88173bcc",
+    "release_id": "r-7f07cbbfb3b510e5",
+    "subset_id": null,
+    "objective": "Compound figure detection",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c90d0b7a8d45da94",
+    "release_id": "r-7f07cbbfb3b510e5",
+    "subset_id": null,
+    "objective": "Figure separation",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-69470f7312580209",
+    "release_id": "r-7f07cbbfb3b510e5",
+    "subset_id": null,
+    "objective": "Multi-label classification",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-5bd5f4287ad7336c",
+    "release_id": "r-7f07cbbfb3b510e5",
+    "subset_id": null,
+    "objective": "Subfigure classification",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-83594e290293d2a9",
+    "release_id": "r-7f07cbbfb3b510e5",
+    "subset_id": null,
+    "objective": "Participant evaluation of modality classification using engineered features and convolutional networks",
+    "status": "subsequent",
+    "source": "https://ceur-ws.org/Vol-1609/16090304.pdf",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-9360bca9cb45b300",
+    "release_id": "r-5c13abbf631884c7",
+    "subset_id": null,
+    "objective": "Caption prediction",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-5c78b5b91352adab",
+    "release_id": "r-5c13abbf631884c7",
+    "subset_id": null,
+    "objective": "Compound figure detection",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-6739c47978a35f90",
+    "release_id": "r-5c13abbf631884c7",
+    "subset_id": null,
+    "objective": "Figure separation",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1ad8cf632f5769fe",
+    "release_id": "r-5c13abbf631884c7",
+    "subset_id": null,
+    "objective": "Multi-label classification",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-68da5e8e79ee19b8",
+    "release_id": "r-5c13abbf631884c7",
+    "subset_id": null,
+    "objective": "Subfigure classification",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-91934e70c01d5763",
+    "release_id": "r-5c13abbf631884c7",
+    "subset_id": null,
+    "objective": "Participant evaluation of modality classification using engineered features and convolutional networks",
+    "status": "subsequent",
+    "source": "https://ceur-ws.org/Vol-1609/16090304.pdf",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-807df6ddc1802ada",
+    "release_id": "r-5b581482ff4244e1",
+    "subset_id": null,
+    "objective": "Medical image classification",
+    "status": "original",
+    "source": "https://medmnist.com/v1",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c64909daf4673964",
+    "release_id": "r-5b581482ff4244e1",
+    "subset_id": null,
+    "objective": "DermaMNIST split leakage and duplicate analysis",
+    "status": "subsequent",
+    "source": "https://www.nature.com/articles/s41597-025-04382-5",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-243deeb4efc9cbb8",
+    "release_id": "r-840eaf05fefececd",
+    "subset_id": null,
+    "objective": "Medical image classification",
+    "status": "original",
+    "source": "https://medmnist.com/v1",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-4f7468cbc3462fd7",
+    "release_id": "r-840eaf05fefececd",
+    "subset_id": null,
+    "objective": "DermaMNIST split leakage and duplicate analysis",
+    "status": "subsequent",
+    "source": "https://www.nature.com/articles/s41597-025-04382-5",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-bf0260e60a2078f9",
+    "release_id": "r-ee13fa1cbc9fd28d",
+    "subset_id": null,
+    "objective": "Caption prediction",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-7b723e7c8d9bb25b",
+    "release_id": "r-ee13fa1cbc9fd28d",
+    "subset_id": null,
+    "objective": "Compound figure detection",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e79659c898f42f50",
+    "release_id": "r-ee13fa1cbc9fd28d",
+    "subset_id": null,
+    "objective": "Figure separation",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-7da9db251431e6f6",
+    "release_id": "r-ee13fa1cbc9fd28d",
+    "subset_id": null,
+    "objective": "Multi-label classification",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-619aa87adaa4c61a",
+    "release_id": "r-ee13fa1cbc9fd28d",
+    "subset_id": null,
+    "objective": "Subfigure classification",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-d95655bfa8088e60",
+    "release_id": "r-ee13fa1cbc9fd28d",
+    "subset_id": null,
+    "objective": "Participant evaluation of modality classification using engineered features and convolutional networks",
+    "status": "subsequent",
+    "source": "https://ceur-ws.org/Vol-1609/16090304.pdf",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-80b4915c6319659d",
+    "release_id": "r-2dcad31f54d1e268",
+    "subset_id": null,
+    "objective": "Medical image classification",
+    "status": "original",
+    "source": "https://medmnist.com/v1",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ea1d622fb5a1dbff",
+    "release_id": "r-2dcad31f54d1e268",
+    "subset_id": null,
+    "objective": "DermaMNIST split leakage and duplicate analysis",
+    "status": "subsequent",
+    "source": "https://www.nature.com/articles/s41597-025-04382-5",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-fe8f32b5c3d03b9e",
+    "release_id": "r-8199174b7886c34a",
+    "subset_id": null,
+    "objective": "Caption prediction",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-503a3175b39fb0e4",
+    "release_id": "r-8199174b7886c34a",
+    "subset_id": null,
+    "objective": "Compound figure detection",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-01add8c815181cc5",
+    "release_id": "r-8199174b7886c34a",
+    "subset_id": null,
+    "objective": "Figure separation",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-a620d020e681f018",
+    "release_id": "r-8199174b7886c34a",
+    "subset_id": null,
+    "objective": "Multi-label classification",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-6aebdfa7a065212c",
+    "release_id": "r-8199174b7886c34a",
+    "subset_id": null,
+    "objective": "Subfigure classification",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1c3d987562720e7a",
+    "release_id": "r-8199174b7886c34a",
+    "subset_id": null,
+    "objective": "Participant evaluation of modality classification using engineered features and convolutional networks",
+    "status": "subsequent",
+    "source": "https://ceur-ws.org/Vol-1609/16090304.pdf",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-66072de924933832",
+    "release_id": "r-1c11c51bb44eb5d8",
+    "subset_id": null,
+    "objective": "Caption prediction",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-740f54f25f7f4156",
+    "release_id": "r-1c11c51bb44eb5d8",
+    "subset_id": null,
+    "objective": "Compound figure detection",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3833b6f325cf8120",
+    "release_id": "r-1c11c51bb44eb5d8",
+    "subset_id": null,
+    "objective": "Figure separation",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1de0828ab950b83f",
+    "release_id": "r-1c11c51bb44eb5d8",
+    "subset_id": null,
+    "objective": "Multi-label classification",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ddd0fac8cf1ed123",
+    "release_id": "r-1c11c51bb44eb5d8",
+    "subset_id": null,
+    "objective": "Subfigure classification",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ba73c99a9609a985",
+    "release_id": "r-1c11c51bb44eb5d8",
+    "subset_id": null,
+    "objective": "Participant evaluation of modality classification using engineered features and convolutional networks",
+    "status": "subsequent",
+    "source": "https://ceur-ws.org/Vol-1609/16090304.pdf",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-91d233e7dd8760c3",
+    "release_id": "r-042358a366fe1ce8",
+    "subset_id": null,
+    "objective": "Compound figure detection",
+    "status": "original",
+    "source": "https://www.imageclef.org/2015/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2e8ef22ae775c31f",
+    "release_id": "r-042358a366fe1ce8",
+    "subset_id": null,
+    "objective": "Figure separation",
+    "status": "original",
+    "source": "https://www.imageclef.org/2015/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-34d2f53401916419",
+    "release_id": "r-042358a366fe1ce8",
+    "subset_id": null,
+    "objective": "Multi-label classification",
+    "status": "original",
+    "source": "https://www.imageclef.org/2015/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e876f98fbda093c0",
+    "release_id": "r-042358a366fe1ce8",
+    "subset_id": null,
+    "objective": "Subfigure classification",
+    "status": "original",
+    "source": "https://www.imageclef.org/2015/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-91309dac57f97359",
+    "release_id": "r-042358a366fe1ce8",
+    "subset_id": null,
+    "objective": "Reuse of 2015 challenge partitions in the 2016 medical benchmark",
+    "status": "subsequent",
+    "source": "https://ceur-ws.org/Vol-1609/16090219.pdf",
+    "subset_ids": []
   },
   {
     "task_id": "t-9f41796c3f53e207",
@@ -11510,6 +12203,294 @@
     "objective": "Visual question answering",
     "status": "original",
     "source": "https://arxiv.org/abs/2003.10286",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1c4a8fc5b27557d0",
+    "release_id": "r-c2be547a7a5f499e",
+    "subset_id": null,
+    "objective": "Mitotic figure detection",
+    "status": "original",
+    "source": "https://midog.deepmicroscopy.org/2022/the-dataset",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-217200e8ab3c30aa",
+    "release_id": "r-81e9ada5473e7017",
+    "subset_id": null,
+    "objective": "Nucleus classification",
+    "status": "original",
+    "source": "https://warwick.ac.uk/fac/sci/dcs/research/tia/data/pannuke",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e049776569537087",
+    "release_id": "r-81e9ada5473e7017",
+    "subset_id": null,
+    "objective": "Nucleus instance segmentation",
+    "status": "original",
+    "source": "https://warwick.ac.uk/fac/sci/dcs/research/tia/data/pannuke",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-158373f5fe97a0db",
+    "release_id": "r-cdfdf508bc5f1b34",
+    "subset_id": null,
+    "objective": "Lesion segmentation",
+    "status": "original",
+    "source": "https://licensing.edinburgh-innovations.ed.ac.uk/product/dermofit-image-library",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b3d1b1c0daff34b4",
+    "release_id": "r-cdfdf508bc5f1b34",
+    "subset_id": null,
+    "objective": "Skin lesion classification",
+    "status": "original",
+    "source": "https://licensing.edinburgh-innovations.ed.ac.uk/product/dermofit-image-library",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-159ea9f1a734a917",
+    "release_id": "r-cdfdf508bc5f1b34",
+    "subset_id": null,
+    "objective": "Comparison of segmentation datasets and source overlap in IMA++ figure 5",
+    "status": "subsequent",
+    "source": "https://arxiv.org/pdf/2512.21472",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-97769c144a2f27c7",
+    "release_id": "r-a1a760d5bf342aa0",
+    "subset_id": null,
+    "objective": "Nucleus classification",
+    "status": "original",
+    "source": "https://warwick.ac.uk/fac/sci/dcs/research/tia/data/pannuke",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f0c9531d3ce50301",
+    "release_id": "r-a1a760d5bf342aa0",
+    "subset_id": null,
+    "objective": "Nucleus instance segmentation",
+    "status": "original",
+    "source": "https://warwick.ac.uk/fac/sci/dcs/research/tia/data/pannuke",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-fa981c69a9fdca3a",
+    "release_id": "r-6d883cd58fdd86c4",
+    "subset_id": null,
+    "objective": "Nucleus segmentation",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/analysis-result/pan-cancer-nuclei-seg/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-698bbdc1d3a4227f",
+    "release_id": "r-382cf8367373ec80",
+    "subset_id": null,
+    "objective": "Tumour-infiltrating lymphocyte mapping",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/analysis-result/til-wsi-tcga/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ee0778c62e637220",
+    "release_id": "r-4a346a7aefd67746",
+    "subset_id": null,
+    "objective": "Tissue segmentation",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/catch/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c90e156f40474b9c",
+    "release_id": "r-4afcef733acec7ca",
+    "subset_id": null,
+    "objective": "Compound figure detection",
+    "status": "original",
+    "source": "https://www.imageclef.org/2015/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-937606b5dd21ba56",
+    "release_id": "r-4afcef733acec7ca",
+    "subset_id": null,
+    "objective": "Figure separation",
+    "status": "original",
+    "source": "https://www.imageclef.org/2015/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-77d6263ef0aea005",
+    "release_id": "r-4afcef733acec7ca",
+    "subset_id": null,
+    "objective": "Multi-label classification",
+    "status": "original",
+    "source": "https://www.imageclef.org/2015/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-34eef651f225d821",
+    "release_id": "r-4afcef733acec7ca",
+    "subset_id": null,
+    "objective": "Subfigure classification",
+    "status": "original",
+    "source": "https://www.imageclef.org/2015/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b274a14b41575eea",
+    "release_id": "r-4afcef733acec7ca",
+    "subset_id": null,
+    "objective": "Reuse of 2015 challenge partitions in the 2016 medical benchmark",
+    "status": "subsequent",
+    "source": "https://ceur-ws.org/Vol-1609/16090219.pdf",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-98e53a0db7c40fb2",
+    "release_id": "r-1bf989677a87e175",
+    "subset_id": null,
+    "objective": "Caption prediction",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-72b965fc830efd0d",
+    "release_id": "r-1bf989677a87e175",
+    "subset_id": null,
+    "objective": "Compound figure detection",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2f0f57243ed76cd9",
+    "release_id": "r-1bf989677a87e175",
+    "subset_id": null,
+    "objective": "Figure separation",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-d67bc371218db470",
+    "release_id": "r-1bf989677a87e175",
+    "subset_id": null,
+    "objective": "Multi-label classification",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-7fd4a207c4f1938b",
+    "release_id": "r-1bf989677a87e175",
+    "subset_id": null,
+    "objective": "Subfigure classification",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2477fff4b616c6cd",
+    "release_id": "r-1bf989677a87e175",
+    "subset_id": null,
+    "objective": "Participant evaluation of modality classification using engineered features and convolutional networks",
+    "status": "subsequent",
+    "source": "https://ceur-ws.org/Vol-1609/16090304.pdf",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-abeec9617eb8c851",
+    "release_id": "r-ce3e446857e69adf",
+    "subset_id": null,
+    "objective": "Caption prediction",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-82e4f048762e7af2",
+    "release_id": "r-ce3e446857e69adf",
+    "subset_id": null,
+    "objective": "Compound figure detection",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-eb0ad0205ab5a018",
+    "release_id": "r-ce3e446857e69adf",
+    "subset_id": null,
+    "objective": "Figure separation",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-845e0dcc4c388ab3",
+    "release_id": "r-ce3e446857e69adf",
+    "subset_id": null,
+    "objective": "Multi-label classification",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-856486314a82a21c",
+    "release_id": "r-ce3e446857e69adf",
+    "subset_id": null,
+    "objective": "Subfigure classification",
+    "status": "original",
+    "source": "https://www.imageclef.org/2016/medical",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-43a344ad8da8b4ef",
+    "release_id": "r-ce3e446857e69adf",
+    "subset_id": null,
+    "objective": "Participant evaluation of modality classification using engineered features and convolutional networks",
+    "status": "subsequent",
+    "source": "https://ceur-ws.org/Vol-1609/16090304.pdf",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3110c0206cd5cdaf",
+    "release_id": "r-e7871498b90e77aa",
+    "subset_id": null,
+    "objective": "Diagnostic classification",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/1803.10417",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-401149fa2f9f041d",
+    "release_id": "r-e7871498b90e77aa",
+    "subset_id": null,
+    "objective": "Comparison of segmentation datasets and source overlap in IMA++ figure 5",
+    "status": "subsequent",
+    "source": "https://arxiv.org/pdf/2512.21472",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b02b07be415df34e",
+    "release_id": "r-3b20e0f4d0edd60c",
+    "subset_id": null,
+    "objective": "Disease-free survival modelling from a 43-patient histology subset",
+    "status": "subsequent",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9701687/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-d05546a506cc353e",
+    "release_id": "r-cc0433994b86efce",
+    "subset_id": null,
+    "objective": "Longitudinal CT analysis of subcutaneous fat and tumour volumes",
+    "status": "subsequent",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11901343/",
     "subset_ids": []
   },
   {
@@ -11522,6 +12503,15 @@
     "subset_ids": [
       "sub-a6233766c4ea3cda"
     ]
+  },
+  {
+    "task_id": "t-345c2425b3fffc1f",
+    "release_id": "r-edf3c44f416c270c",
+    "subset_id": null,
+    "objective": "Longitudinal CT analysis of subcutaneous fat and tumour volumes",
+    "status": "subsequent",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11901343/",
+    "subset_ids": []
   },
   {
     "task_id": "t-e000c1546e1320ee",

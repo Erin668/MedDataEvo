@@ -208,6 +208,9 @@ def publish(t, s):
     edges = t["relationship"]
     import curation as cur
 
+    from dermatology import render
+
+    skin_cards = render(t, table, show, export)
     pages = {}
     byid = {r["release_id"]: r for r in rows}
     sources = {x["upstream_record_id"]: x for x in t["evidence"]}
@@ -223,7 +226,7 @@ def publish(t, s):
 
     def link(r, prefix=""):
         u = sources[r["upstream_record_id"][0]]["original_metadata"]
-        url = u.get("url", "") if isinstance(u, dict) else ""
+        url = r.get("homepage_url") or (u.get("url", "") if isinstance(u, dict) else "")
         target = (
             quote(url, safe=":/?=&%#+,;@~")
             if re.match("https?://", url)
@@ -240,7 +243,7 @@ def publish(t, s):
                 link(a, "../"),
                 e["relationship_type"],
                 link(b, "../"),
-                f"[{e['newly_added_information']}]({e['evidence_url']})",
+                f"[{e['newly_added_information']}]({e['evidence_url']}) — {show(e['evidence_description'])}",
             ]
         )
         mermaid += f"  {a['release_id'].replace('-','')}[\"{a['dataset_name']}\"] -->|{e['relationship_type']}| {b['release_id'].replace('-','')}[\"{b['dataset_name']}\"]\n"
@@ -297,7 +300,9 @@ def publish(t, s):
             card += f"[{show(claim['source_title'])}]({claim['source_url']}) — {show(claim['evidence_description'])}\n\n"
         for i in r["upstream_record_id"]:
             card += f"- [{i}]({sources[i]['upstream_url']})\n"
-        pages["dataset-cards/" + r["release_id"] + ".md"] = card
+        pages["dataset-cards/" + r["release_id"] + ".md"] = card + skin_cards.get(
+            r["release_id"], ""
+        )
     for dim, key in dims.items():
         bins = defaultdict(list)
         for r in rows:

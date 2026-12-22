@@ -46,5 +46,77 @@
     "evidence_description": "TCIA documents corrected segmentation labels and radiomics for preoperative TCGA-LGG scans.",
     "verification_status": "verified",
     "newly_added_information": "Corrected segmentations and radiomic features"
+  },
+  {
+    "relationship_id": "edge-e9dfaed321bdc01c",
+    "source_release_id": "r-7e148077144fc00c",
+    "target_release_id": "r-e7871498b90e77aa",
+    "source_dataset_id": "d-c54b18b7fff40dd9",
+    "target_dataset_id": "d-9c80fb54af6121ea",
+    "relationship_type": "derived_from",
+    "evidence_url": "https://challenge.isic-archive.com/data/",
+    "evidence_description": "The classification training attribution identifies HAM10000. This does not cover segmentation inputs.",
+    "verification_status": "verified",
+    "newly_added_information": "Challenge classification partition"
+  },
+  {
+    "relationship_id": "edge-d7cca622ad0563b9",
+    "source_release_id": "r-5d23b94c459411cd",
+    "target_release_id": "r-e7871498b90e77aa",
+    "source_dataset_id": "d-7e56e7f8494c5160",
+    "target_dataset_id": "d-9c80fb54af6121ea",
+    "relationship_type": "merged_from",
+    "evidence_url": "https://challenge.isic-archive.com/data/",
+    "evidence_description": "HAM10000 is a cited component of 2019 training. The classification ID comparison measures 10,015 exact matches with 2018 training.",
+    "verification_status": "verified",
+    "newly_added_information": "Expanded sources and diagnostic benchmark"
+  },
+  {
+    "relationship_id": "edge-0923baaf1d8fbb9b",
+    "source_release_id": "r-bd2df1377d736f92",
+    "target_release_id": "r-be073cdac7b1d809",
+    "source_dataset_id": "d-5d08118bc37e149e",
+    "target_dataset_id": "d-7fe4a6efe6822f7b",
+    "relationship_type": "overlaps_with",
+    "evidence_url": "https://challenge.isic-archive.com/data/",
+    "evidence_description": "Exact identifier intersections measured from public CSVs; see the partition audit.",
+    "verification_status": "verified",
+    "newly_added_information": "Different challenge protocols"
+  },
+  {
+    "relationship_id": "edge-823adfb26c0241fa",
+    "source_release_id": "r-5d23b94c459411cd",
+    "target_release_id": "r-be073cdac7b1d809",
+    "source_dataset_id": "d-7e56e7f8494c5160",
+    "target_dataset_id": "d-7fe4a6efe6822f7b",
+    "relationship_type": "overlaps_with",
+    "evidence_url": "https://challenge.isic-archive.com/data/",
+    "evidence_description": "Exact identifier intersections measured from public CSVs; see the partition audit.",
+    "verification_status": "verified",
+    "newly_added_information": "Different challenge protocols"
+  },
+  {
+    "relationship_id": "edge-25aef062746995be",
+    "source_release_id": "r-5d23b94c459411cd",
+    "target_release_id": "r-bd2df1377d736f92",
+    "source_dataset_id": "d-7e56e7f8494c5160",
+    "target_dataset_id": "d-5d08118bc37e149e",
+    "relationship_type": "overlaps_with",
+    "evidence_url": "https://challenge.isic-archive.com/data/",
+    "evidence_description": "Exact identifier intersections measured from public CSVs; see the partition audit.",
+    "verification_status": "verified",
+    "newly_added_information": "Different challenge protocols"
+  },
+  {
+    "relationship_id": "edge-0997b3088e316873",
+    "source_release_id": "r-5d23b94c459411cd",
+    "target_release_id": "r-7e148077144fc00c",
+    "source_dataset_id": "d-7e56e7f8494c5160",
+    "target_dataset_id": "d-c54b18b7fff40dd9",
+    "relationship_type": "overlaps_with",
+    "evidence_url": "https://challenge.isic-archive.com/data/",
+    "evidence_description": "10,015 training IDs and 1,512 test IDs match exactly across classification editions.",
+    "verification_status": "verified",
+    "newly_added_information": "Shared classification examples"
   }
 ]

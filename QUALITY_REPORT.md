@@ -1,3 +1,9 @@
+# Dermatology review qualification
+
+The [current audit](docs/dermatology_verification_report.md) and [statistics](analysis/dermatology/statistics.json) describe the evidence pass following Phase 1.5. The local build and 28 tests passed. Checks include all original Dermoscopy rows, field provenance, correction traceability, species and subset boundaries, ISIC task IDs and denominators, manifest intersections, internal navigation and deterministic offline regeneration. No clinical media were acquired. The original source files are unchanged. Partial verification does not imply a complete metadata record.
+
+The historical audit below describes the earlier engineering baseline.
+
 # Phase 1.5 · Before-and-after audit
 
 Baseline [9484905](https://github.com/Erin668/MedDataEvo/commit/94849053c3c50e5755fee139703939fc1b99b5a3) was compared with the local Phase 1.5 build on Windows using Python 3.9. The [baseline](docs/phase1_baseline.json) preserves counts and sorted identifier fingerprints. This report records the qualification run. See [current statistics](data/processed/statistics.json) for later builds.

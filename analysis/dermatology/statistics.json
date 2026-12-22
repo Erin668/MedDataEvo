@@ -1,0 +1,26 @@
+{
+  "screened": 47,
+  "source_rows": 56,
+  "dataset_ids": 36,
+  "partially_verified": 42,
+  "fully_verified": 0,
+  "unresolved_identity": 5,
+  "corrected": 32,
+  "correction_rows": 63,
+  "split_editions": 4,
+  "isic_tasks": 14,
+  "merged": 0,
+  "groups": {
+    "challenge": 5,
+    "skin imaging": 9,
+    "unresolved identity": 5,
+    "mixed benchmark": 12,
+    "mixed pathology": 4,
+    "comparative pathology": 2,
+    "melanoma oncology": 9,
+    "preclinical melanoma": 1
+  },
+  "verified_release_dates": 37,
+  "verified_publication_dates": 30,
+  "documented_subsequent_uses": 29
+}

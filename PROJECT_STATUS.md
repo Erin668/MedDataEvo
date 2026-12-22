@@ -1,4 +1,4 @@
-# Phase 1.5 · Engineering audit
+# Dermatology review and engineering status
 
 The existing inventory now supports scoped evidence, independent family membership, source registration, page ownership checks and per-field coverage. Review the [quality report](QUALITY_REPORT.md) and [verification workflow](docs/verification_workflow.md).
 
@@ -28,20 +28,20 @@ The existing inventory now supports scoped evidence, independent family membersh
 | documented corrections | 1 |
 | families | 990 |
 | releases | 1124 |
-| task assertions | 1281 |
+| task assertions | 1391 |
 | subsets | 2 |
-| verified edges | 4 |
+| verified edges | 10 |
 | fully verified | 0 |
-| partially verified | 8 |
+| partially verified | 48 |
 | provisional matches | 1 |
-| unresolved | 891 |
+| unresolved | 903 |
 | manual review | 1124 |
-| inferred labels | 2696 |
-| releases with inference | 1120 |
+| inferred labels | 2637 |
+| releases with inference | 1106 |
 | provisional families | 989 |
-| release status counts | {'partial': 8, 'unverified': 229, 'requires_manual_review': 886, 'provisional': 1} |
+| release status counts | {'partial': 48, 'requires_manual_review': 857, 'unverified': 218, 'provisional': 1} |
 
 
 ## Phase 2
 
-Run `python scripts/pipeline.py` and `python -m unittest discover -s tests -v` after installing requirements. Triage [unresolved records](data/review/queue.json) by identity, units and rights. Verify the PathologyVQA crosswalk, task boundaries, patient counts and study overlap before drawing clinical conclusions. Add independent catalogs through the [source registry](docs/adding_new_datasets.md). No population-level verification was attempted in this phase.
+Run `python scripts/pipeline.py` and `python -m unittest discover -s tests -v` after installing requirements. Triage [unresolved records](data/review/queue.json) by identity, units and rights. Verify the PathologyVQA crosswalk, task boundaries, patient counts and study overlap before drawing clinical conclusions. Add independent catalogs through the [source registry](docs/adding_new_datasets.md). See the [dermatology review](docs/dermatology_verification_report.md) for field checks, unresolved identities and release-specific denominators.

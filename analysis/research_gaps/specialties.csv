@@ -1,13 +1,22 @@
 medical_specialty,target_capabilities,release_count
-Dermatology,C1,10
-Dermatology,C3,4
-Ophthalmology,C1,37
+Dermatology,C1,13
+Dermatology,C2,3
+Dermatology,C3,5
+Dermatology,C6,1
+Diabetic foot care,C2,1
+Oncology,C1,6
+Oncology,C3,4
+Ophthalmology,C1,36
 Ophthalmology,C2,2
 Ophthalmology,C3,21
-Pathology,C1,45
+Pathology,C1,49
 Pathology,C10,2
 Pathology,C2,7
-Pathology,C3,38
+Pathology,C3,41
+Preclinical oncology,C1,1
+Radiology,C1,6
+Radiology,C3,4
 Surgery,C1,1
 Surgery,C2,1
 Surgery,C3,1
+Veterinary pathology,C3,1

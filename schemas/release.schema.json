@@ -551,6 +551,14 @@
         "string",
         "null"
       ]
+    },
+    "publication_year": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1800,
+      "maximum": 2200
     }
   },
   "required": [
@@ -640,6 +648,7 @@
     "reported_anatomy",
     "reported_condition",
     "reported_label",
-    "reported_modality"
+    "reported_modality",
+    "publication_year"
   ]
 }
