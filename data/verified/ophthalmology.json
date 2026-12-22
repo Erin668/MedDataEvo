@@ -1,0 +1,3363 @@
+{
+  "records": [
+    {
+      "release_id": "r-ea9284da6ec5d9a0",
+      "group": "ophthalmology",
+      "note": "Kaggle revision 1 dates the distribution. The card calls 84495 files X-rays despite listing OCT classes. Count withheld. The Mendeley parent licence is separate.",
+      "sources": [
+        "https://www.kaggle.com/api/v1/datasets/view/paultimothymooney/kermany2018",
+        "https://data.mendeley.com/datasets/rscbjbr9sj/3"
+      ],
+      "tasks": [
+        {
+          "objective": "Retinal disease classification",
+          "annotation": "Image class",
+          "scope": "Train, validation and test folders"
+        }
+      ],
+      "name": "OCT2017",
+      "claims": [
+        "ev-c481ce9cdb64d25b"
+      ]
+    },
+    {
+      "release_id": "r-50dc9596fc4284d3",
+      "group": "ophthalmology",
+      "note": "Kaggle revision 1 dates the distribution. Eight classes with 3000 images per class.",
+      "sources": [
+        "https://www.kaggle.com/api/v1/datasets/view/obulisainaren/retinal-oct-c8",
+        "https://americaspg.com/journal/28/article/4116/html"
+      ],
+      "tasks": [
+        {
+          "objective": "Retinal disease classification",
+          "annotation": "Image class",
+          "scope": "18400 train, 2800 validation, 2800 test"
+        }
+      ],
+      "name": "Retinal OCT - C8",
+      "claims": [
+        "ev-c9974c48693ede61"
+      ]
+    },
+    {
+      "release_id": "r-b0ac4b8a57604530",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/32896781/",
+        "https://age.grand-challenge.org/Details/"
+      ],
+      "tasks": [
+        {
+          "objective": "Angle classification",
+          "annotation": "angle label"
+        },
+        {
+          "objective": "Scleral spur localization",
+          "annotation": "point coordinates"
+        }
+      ],
+      "name": "iChallenge - AGE19",
+      "claims": [
+        "ev-a6a7888454817b30"
+      ]
+    },
+    {
+      "release_id": "r-a651904e592f1d64",
+      "group": "ophthalmology",
+      "note": "611 grading training images are a subset of 665 quality training images. The collection comprises 1103 images.",
+      "sources": [
+        "https://arxiv.org/pdf/2304.02389",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10895115/"
+      ],
+      "tasks": [
+        {
+          "objective": "Lesion segmentation",
+          "annotation": "pixel masks",
+          "scope": "174 images",
+          "count": 174
+        },
+        {
+          "objective": "Quality assessment",
+          "annotation": "image grade",
+          "scope": "1103 images",
+          "count": 1103
+        },
+        {
+          "objective": "DR grading",
+          "annotation": "image grade",
+          "scope": "997 images",
+          "count": 997
+        }
+      ],
+      "name": "DRAC22",
+      "claims": [
+        "ev-38f904f40d4edebf"
+      ]
+    },
+    {
+      "release_id": "r-fcd7196e735c47d0",
+      "group": "ophthalmology",
+      "note": "Imported GON3 link suspended. Matched by GOALS name.",
+      "sources": [
+        "https://ieeexplore.ieee.org/abstract/document/11686259/"
+      ],
+      "tasks": [
+        {
+          "objective": "Glaucoma classification",
+          "annotation": "image label"
+        },
+        {
+          "objective": "Retinal layer segmentation",
+          "annotation": "layer masks"
+        }
+      ],
+      "name": "iChallenge - GOALS",
+      "claims": [
+        "ev-4c34c6d4694d4434"
+      ]
+    },
+    {
+      "release_id": "r-359c53fd984fef3c",
+      "group": "candidate",
+      "note": "Noor cohort has 148 volumes. Confirm Tianchi identity.",
+      "sources": [
+        "https://www.nature.com/articles/s41598-025-19286-y"
+      ],
+      "tasks": [
+        {
+          "objective": "Disease classification",
+          "annotation": "volume label"
+        }
+      ],
+      "name": "Eye OCT Datasets",
+      "context_only": {
+        "imaging_modality": [
+          "OCT"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "OCT image",
+        "disease": [
+          "Dry AMD and diabetic macular edema"
+        ],
+        "original_tasks": [
+          "Disease classification"
+        ],
+        "annotation_type": [
+          "volume label"
+        ],
+        "output_structure": "volume label",
+        "annotation_granularity": "volume label"
+      }
+    },
+    {
+      "release_id": "r-8e1af5c19151b12b",
+      "group": "candidate",
+      "note": "Competition scope. Confirm Tianchi distribution.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/41564632/"
+      ],
+      "tasks": [
+        {
+          "objective": "Treatment response prediction",
+          "annotation": "four subtasks"
+        }
+      ],
+      "name": "APTOS-2021",
+      "context_only": {
+        "imaging_modality": [
+          "OCT"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "OCT image",
+        "disease": [
+          "Diabetic macular edema"
+        ],
+        "number_of_patients": 2000,
+        "original_tasks": [
+          "Treatment response prediction"
+        ],
+        "annotation_type": [
+          "four subtasks"
+        ],
+        "output_structure": "four subtasks",
+        "annotation_granularity": "four subtasks",
+        "paper_url": "https://pubmed.ncbi.nlm.nih.gov/41564632/"
+      }
+    },
+    {
+      "release_id": "r-01317e664138f8f8",
+      "group": "candidate",
+      "note": "Study references Tianchi 127971. Stage-specific cohort unavailable.",
+      "sources": [
+        "https://www.mdpi.com/2079-9292/13/18/3701"
+      ],
+      "tasks": [
+        {
+          "objective": "Visual acuity prediction",
+          "annotation": "acuity value"
+        }
+      ],
+      "name": "APTOS Cross-Country Datasets_stage1",
+      "context_only": {
+        "imaging_modality": [
+          "OCT"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "OCT image",
+        "original_tasks": [
+          "Visual acuity prediction"
+        ],
+        "annotation_type": [
+          "acuity value"
+        ],
+        "output_structure": "acuity value",
+        "annotation_granularity": "acuity value"
+      }
+    },
+    {
+      "release_id": "r-5b581482ff4244e1",
+      "group": "mixed",
+      "note": "MedMNIST v1 eye subsets only.",
+      "sources": [
+        "https://medmnist.com/v1"
+      ],
+      "tasks": [
+        {
+          "objective": "OCTMNIST classification",
+          "annotation": "four classes",
+          "scope": "97477 train + 10832 validation + 1000 test"
+        },
+        {
+          "objective": "RetinaMNIST ordinal regression",
+          "annotation": "five grades",
+          "scope": "1080 train + 120 validation + 400 test"
+        }
+      ],
+      "name": "MedMNIST",
+      "context_only": {
+        "imaging_modality": [
+          "OCT",
+          "Fundus photography"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "OCT + Fundus photography subsets",
+        "original_tasks": [
+          "OCTMNIST classification",
+          "RetinaMNIST ordinal regression"
+        ],
+        "annotation_type": [
+          "four classes",
+          "five grades"
+        ],
+        "output_structure": "four classes, five grades",
+        "annotation_granularity": "four classes, five grades"
+      }
+    },
+    {
+      "release_id": "r-db8897673fcba26b",
+      "group": "candidate",
+      "note": "DOI metadata establishes a manual segmentation deposit but not the anatomical scope.",
+      "sources": [
+        "https://api.datacite.org/dois/10.5683/SP/UIOXXK"
+      ],
+      "tasks": [
+        {
+          "objective": "Manual segmentation"
+        }
+      ],
+      "name": "Canada OCT Retinal Images (Subset)",
+      "context_only": {
+        "medical_specialty": [
+          "Ophthalmology"
+        ],
+        "release_year": 2018,
+        "original_tasks": [
+          "Manual segmentation"
+        ]
+      }
+    },
+    {
+      "release_id": "r-4a0733a6c6cbac70",
+      "group": "ophthalmology",
+      "note": "Includes human and mouse data. Research use only.",
+      "sources": [
+        "https://people.duke.edu/~sf59/software.html"
+      ],
+      "tasks": [
+        {
+          "objective": "Denoising",
+          "annotation": "restored image"
+        },
+        {
+          "objective": "Interpolation",
+          "annotation": "restored image"
+        }
+      ],
+      "name": "SinaFarsiu-002-Fang_TMI_2013",
+      "claims": [
+        "ev-228dfabb2ac2b457",
+        "ev-2ea09fd536e2d589"
+      ]
+    },
+    {
+      "release_id": "r-bcc8fc2e71895678",
+      "group": "ophthalmology",
+      "note": " Research use only.",
+      "sources": [
+        "https://people.duke.edu/~sf59/software.html"
+      ],
+      "tasks": [
+        {
+          "objective": "Denoising",
+          "annotation": "restored image"
+        }
+      ],
+      "name": "SinaFarsiu-003-Fang_BOE_2012",
+      "claims": [
+        "ev-6f480a2859e72404",
+        "ev-f7592f41274f4699"
+      ]
+    },
+    {
+      "release_id": "r-d9b3311a2b2077a2",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://people.duke.edu/~sf59/software.html"
+      ],
+      "tasks": [
+        {
+          "objective": "Cell segmentation",
+          "annotation": "cell contours"
+        }
+      ],
+      "name": "SinaFarsiu-008-Chiu_BOE_2012",
+      "claims": [
+        "ev-8e51c034ffeefee8",
+        "ev-6e8d64b31f3e4d8b"
+      ]
+    },
+    {
+      "release_id": "r-7cad4ac94030afbd",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://people.duke.edu/~sf59/Chiu_BOE_2013_dataset.htm",
+        "https://people.duke.edu/~sf59/software.html"
+      ],
+      "tasks": [
+        {
+          "objective": "Cone segmentation",
+          "annotation": "cell markings"
+        }
+      ],
+      "name": "SinaFarsiu-009-Chiu_BOE_2013",
+      "claims": [
+        "ev-ed8d6a171b547253",
+        "ev-16400da6e18f23ef"
+      ]
+    },
+    {
+      "release_id": "r-c9cddc85e5bbecfc",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://people.duke.edu/~sf59/software.html"
+      ],
+      "tasks": [
+        {
+          "objective": "Leakage segmentation",
+          "annotation": "lesion regions"
+        }
+      ],
+      "name": "SinaFarsiu-010-Rabbani_IOVS_2014",
+      "claims": [
+        "ev-ff00159ca0fb936b",
+        "ev-d5dcafc8008e690c"
+      ]
+    },
+    {
+      "release_id": "r-8fb6370a4e52e363",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://people.duke.edu/~sf59/software.html"
+      ],
+      "tasks": [
+        {
+          "objective": "Artery and vein classification",
+          "annotation": "vessel labels"
+        }
+      ],
+      "name": "SinaFarsiu-012-Estrada_TMI_2015",
+      "claims": [
+        "ev-15cb902a96c04f35",
+        "ev-6307e958ea5eedd0"
+      ]
+    },
+    {
+      "release_id": "r-4d390dad71fd9df5",
+      "group": "mixed",
+      "note": "Retinal component only. Paper also includes plant and synthetic trees.",
+      "sources": [
+        "https://people.duke.edu/~sf59/Estrada_PAMI_2015_dataset.htm"
+      ],
+      "tasks": [
+        {
+          "objective": "Tree topology estimation",
+          "annotation": "vascular trees",
+          "scope": "15 retinal images"
+        }
+      ],
+      "name": "SinaFarsiu-013-Estrada_PAMI_2015",
+      "context_only": {
+        "imaging_modality": [
+          "Fundus photography"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "Fundus photography image",
+        "original_tasks": [
+          "Tree topology estimation"
+        ],
+        "annotation_type": [
+          "vascular trees"
+        ],
+        "output_structure": "vascular trees",
+        "annotation_granularity": "vascular trees"
+      }
+    },
+    {
+      "release_id": "r-0c1c7c7653810ced",
+      "group": "excluded",
+      "note": "Excluded. Human esophagus.",
+      "sources": [
+        "https://people.duke.edu/~sf59/Yang_BOE_2021.htm"
+      ],
+      "tasks": [
+        {
+          "objective": "Epithelium segmentation"
+        }
+      ],
+      "name": "SinaFarsiu-018-Yang_BOE_2021",
+      "claims": [
+        "ev-6bbdb9a63af7d406"
+      ]
+    },
+    {
+      "release_id": "r-f8aabd6d68d555b6",
+      "group": "candidate",
+      "note": "Study references Tianchi 127971. Stage-specific cohort unavailable.",
+      "sources": [
+        "https://www.mdpi.com/2079-9292/13/18/3701"
+      ],
+      "tasks": [
+        {
+          "objective": "Visual acuity prediction",
+          "annotation": "acuity value"
+        }
+      ],
+      "name": "APTOS Cross-Country Datasets_stage2",
+      "context_only": {
+        "imaging_modality": [
+          "OCT"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "OCT image",
+        "original_tasks": [
+          "Visual acuity prediction"
+        ],
+        "annotation_type": [
+          "acuity value"
+        ],
+        "output_structure": "acuity value",
+        "annotation_granularity": "acuity value"
+      }
+    },
+    {
+      "release_id": "r-2fafa0f2bd419d3e",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://ravir.grand-challenge.org/"
+      ],
+      "tasks": [
+        {
+          "objective": "Artery and vein segmentation",
+          "annotation": "pixel masks"
+        }
+      ],
+      "name": "RAVIR",
+      "claims": [
+        "ev-aa1fa5ed915cf90a"
+      ]
+    },
+    {
+      "release_id": "r-664ebf8d625cc24f",
+      "group": "adjacent",
+      "note": "Shared infrared collection of 37 people. Imported task is a metadata attribute, not a diagnosis.",
+      "sources": [
+        "https://mrl.cs.vsb.cz/eyedataset.html"
+      ],
+      "tasks": [
+        {
+          "objective": "Attribute recognition",
+          "annotation": "glasses"
+        }
+      ],
+      "name": "MRL Eye Glasses cls",
+      "claims": [
+        "ev-33d4fabdc5c9e758"
+      ]
+    },
+    {
+      "release_id": "r-b3a55f87b0a7aa22",
+      "group": "adjacent",
+      "note": "Shared infrared collection of 37 people. Imported task is a metadata attribute, not a diagnosis.",
+      "sources": [
+        "https://mrl.cs.vsb.cz/eyedataset.html"
+      ],
+      "tasks": [
+        {
+          "objective": "Attribute recognition",
+          "annotation": "eye state"
+        }
+      ],
+      "name": "MRL Eye Eye state cls",
+      "claims": [
+        "ev-6c9dd9c8d9991ec9"
+      ]
+    },
+    {
+      "release_id": "r-1e9b93948edf6add",
+      "group": "adjacent",
+      "note": "Shared infrared collection of 37 people. Imported task is a metadata attribute, not a diagnosis.",
+      "sources": [
+        "https://mrl.cs.vsb.cz/eyedataset.html"
+      ],
+      "tasks": [
+        {
+          "objective": "Attribute recognition",
+          "annotation": "reflection size"
+        }
+      ],
+      "name": "MRL Eye Reflections cls",
+      "claims": [
+        "ev-e11660ff07541d6f"
+      ]
+    },
+    {
+      "release_id": "r-304d2b4fd4bec6af",
+      "group": "adjacent",
+      "note": "Shared infrared collection of 37 people. Imported task is a metadata attribute, not a diagnosis.",
+      "sources": [
+        "https://mrl.cs.vsb.cz/eyedataset.html"
+      ],
+      "tasks": [
+        {
+          "objective": "Attribute recognition",
+          "annotation": "lighting conditions"
+        }
+      ],
+      "name": "MRL Eye Image quality cls",
+      "claims": [
+        "ev-f055ea6ab3f1e6cb"
+      ]
+    },
+    {
+      "release_id": "r-d5f3ce7404774afd",
+      "group": "adjacent",
+      "note": "Shared infrared collection of 37 people. Imported task is a metadata attribute, not a diagnosis.",
+      "sources": [
+        "https://mrl.cs.vsb.cz/eyedataset.html"
+      ],
+      "tasks": [
+        {
+          "objective": "Attribute recognition",
+          "annotation": "sensor ID"
+        }
+      ],
+      "name": "MRL Eye Sensor type cls",
+      "claims": [
+        "ev-38f1132c42dc3cc6"
+      ]
+    },
+    {
+      "release_id": "r-840eaf05fefececd",
+      "group": "mixed",
+      "note": "MedMNIST v1 eye subsets only.",
+      "sources": [
+        "https://medmnist.com/v1"
+      ],
+      "tasks": [
+        {
+          "objective": "OCTMNIST classification",
+          "annotation": "four classes",
+          "scope": "97477 train + 10832 validation + 1000 test"
+        },
+        {
+          "objective": "RetinaMNIST ordinal regression",
+          "annotation": "five grades",
+          "scope": "1080 train + 120 validation + 400 test"
+        }
+      ],
+      "name": "MedMNIST",
+      "context_only": {
+        "imaging_modality": [
+          "OCT",
+          "Fundus photography"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "OCT + Fundus photography subsets",
+        "original_tasks": [
+          "OCTMNIST classification",
+          "RetinaMNIST ordinal regression"
+        ],
+        "annotation_type": [
+          "four classes",
+          "five grades"
+        ],
+        "output_structure": "four classes, five grades",
+        "annotation_granularity": "four classes, five grades"
+      }
+    },
+    {
+      "release_id": "r-2dcad31f54d1e268",
+      "group": "mixed",
+      "note": "MedMNIST v1 eye subsets only.",
+      "sources": [
+        "https://medmnist.com/v1"
+      ],
+      "tasks": [
+        {
+          "objective": "OCTMNIST classification",
+          "annotation": "four classes",
+          "scope": "97477 train + 10832 validation + 1000 test"
+        },
+        {
+          "objective": "RetinaMNIST ordinal regression",
+          "annotation": "five grades",
+          "scope": "1080 train + 120 validation + 400 test"
+        }
+      ],
+      "name": "MedMNIST",
+      "context_only": {
+        "imaging_modality": [
+          "OCT",
+          "Fundus photography"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "OCT + Fundus photography subsets",
+        "original_tasks": [
+          "OCTMNIST classification",
+          "RetinaMNIST ordinal regression"
+        ],
+        "annotation_type": [
+          "four classes",
+          "five grades"
+        ],
+        "output_structure": "four classes, five grades",
+        "annotation_granularity": "four classes, five grades"
+      }
+    },
+    {
+      "release_id": "r-6925dbdd2667505e",
+      "group": "ophthalmology",
+      "note": "50 training and 51 test. Registration for test ground truth.",
+      "sources": [
+        "https://cvit.iiit.ac.in/projects/mip/drishti-gs/mip-dataset2/Home.php"
+      ],
+      "tasks": [
+        {
+          "objective": "Disc and cup segmentation",
+          "annotation": "pixel masks"
+        },
+        {
+          "objective": "Notch detection",
+          "annotation": "notching labels"
+        }
+      ],
+      "name": "DRISHTI-GS",
+      "claims": [
+        "ev-ed4d0950c8b1ef87"
+      ]
+    },
+    {
+      "release_id": "r-7a858910acc10812",
+      "group": "ophthalmology",
+      "note": "14 children, both eyes. CHASE-AV adds vessel types. Do not assign those labels to CHASE_DB1.",
+      "sources": [
+        "https://researchinnovation.kingston.ac.uk/en/datasets/chase-av-retinal-vessel-reference-dataset/"
+      ],
+      "tasks": [
+        {
+          "objective": "Vessel segmentation",
+          "annotation": "vessel masks"
+        }
+      ],
+      "name": "CHASE",
+      "claims": [
+        "ev-61e0ed56cf2740e9"
+      ]
+    },
+    {
+      "release_id": "r-b8239ab07b391f5c",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "http://cecas.clemson.edu/~ahoover/stare/"
+      ],
+      "tasks": [
+        {
+          "objective": "Vessel segmentation",
+          "annotation": "vessel markings"
+        },
+        {
+          "objective": "Disease recognition",
+          "annotation": "diagnosis"
+        }
+      ],
+      "uses": [
+        {
+          "task": "Multi-label disease classification",
+          "url": "https://api.datacite.org/dois/10.17632/pc4mb3h8hz.1"
+        }
+      ],
+      "name": "STARE",
+      "claims": [
+        "ev-8114c2fb615041c1",
+        "ev-47c9ea7a78461fc0"
+      ]
+    },
+    {
+      "release_id": "r-954f3a162f6b93f7",
+      "group": "ophthalmology",
+      "note": "20 training and 20 test.",
+      "sources": [
+        "https://drive.grand-challenge.org/",
+        "https://doi.org/10.1109/tmi.2004.825627"
+      ],
+      "tasks": [
+        {
+          "objective": "Vessel segmentation",
+          "annotation": "pixel masks"
+        }
+      ],
+      "uses": [
+        {
+          "task": "Artery and vein segmentation",
+          "url": "https://eye.medicine.uiowa.edu/rite-dataset"
+        }
+      ],
+      "name": "DRIVE",
+      "claims": [
+        "ev-22270f5e6ec7bf7e",
+        "ev-601bbde101810a58",
+        "ev-5a9499d5d524a087"
+      ]
+    },
+    {
+      "release_id": "r-a0f05358a148ebb9",
+      "group": "ophthalmology",
+      "note": "No addition across tasks.",
+      "sources": [
+        "https://idrid.grand-challenge.org/Data/"
+      ],
+      "tasks": [
+        {
+          "objective": "Lesion segmentation",
+          "annotation": "pixel masks",
+          "scope": "81 images",
+          "count": 81
+        },
+        {
+          "objective": "DR and macular edema grading",
+          "annotation": "image grades",
+          "scope": "516 images",
+          "count": 516
+        },
+        {
+          "objective": "Disc and fovea localization",
+          "annotation": "point coordinates"
+        }
+      ],
+      "name": "IDRID2018",
+      "claims": [
+        "ev-b64733cf3aa20f53"
+      ]
+    },
+    {
+      "release_id": "r-eb71e1452edc45ad",
+      "group": "candidate",
+      "note": "Later study used 88702 images from 44351 patients for model comparisons. Not a release census.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/36405815/"
+      ],
+      "tasks": [
+        {
+          "objective": "DR grading",
+          "annotation": "image grade"
+        }
+      ],
+      "uses": [
+        {
+          "task": "Active learning for DR grading",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36405815/"
+        }
+      ],
+      "name": "EyePACS",
+      "context_only": {
+        "imaging_modality": [
+          "Fundus photography"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "Fundus photography image",
+        "disease": [
+          "Diabetic retinopathy"
+        ],
+        "original_tasks": [
+          "DR grading"
+        ],
+        "annotation_type": [
+          "image grade"
+        ],
+        "output_structure": "image grade",
+        "annotation_granularity": "image grade"
+      }
+    },
+    {
+      "release_id": "r-640257d52edb9a03",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5299858/"
+      ],
+      "tasks": [
+        {
+          "objective": "Vessel segmentation",
+          "annotation": "pixel masks"
+        }
+      ],
+      "name": "DRHAGIS",
+      "claims": [
+        "ev-6d35b0458ca189b3"
+      ]
+    },
+    {
+      "release_id": "r-505ddea917ce62db",
+      "group": "ophthalmology",
+      "note": "Bilateral photographs with age and diagnostic keywords.",
+      "sources": [
+        "https://odir2019.grand-challenge.org/dataset/"
+      ],
+      "tasks": [
+        {
+          "objective": "Multi-label classification",
+          "annotation": "diagnostic labels"
+        }
+      ],
+      "uses": [
+        {
+          "task": "Ocular disease classification with combined features",
+          "url": "https://www.nature.com/articles/s41598-024-84922-y"
+        }
+      ],
+      "name": "ODIR",
+      "claims": [
+        "ev-c76ad854cc666a3a",
+        "ev-785cb683eebcfe33"
+      ]
+    },
+    {
+      "release_id": "r-c2eb9e28a83c3de5",
+      "group": "ophthalmology",
+      "note": "46 conditions.",
+      "sources": [
+        "https://www.mdpi.com/2306-5729/6/2/14"
+      ],
+      "tasks": [
+        {
+          "objective": "Disease risk classification",
+          "annotation": "image label"
+        },
+        {
+          "objective": "Disease identification",
+          "annotation": "multi-label vector"
+        }
+      ],
+      "name": "RIADD (RFMiD)",
+      "claims": [
+        "ev-b53a100b0d81a277"
+      ]
+    },
+    {
+      "release_id": "r-7cc57b5cc6ff2bc8",
+      "group": "ophthalmology",
+      "note": "874 examinations. Examination count does not establish patient count.",
+      "sources": [
+        "https://www.adcis.net/en/third-party/messidor2/?highlight=messidor"
+      ],
+      "tasks": [],
+      "name": "MESSIDOR-2",
+      "claims": [
+        "ev-d210923a03d3d237",
+        "ev-1378f5f6de231d0a"
+      ]
+    },
+    {
+      "release_id": "r-9a90c50578601cf4",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://arxiv.org/abs/2202.07983",
+        "https://doi.org/10.1109/tmi.2022.3172773"
+      ],
+      "tasks": [
+        {
+          "objective": "AMD classification",
+          "annotation": "image label"
+        },
+        {
+          "objective": "Disc segmentation",
+          "annotation": "pixel mask"
+        },
+        {
+          "objective": "Fovea localization",
+          "annotation": "point coordinates"
+        },
+        {
+          "objective": "Lesion detection and segmentation",
+          "annotation": "lesion masks"
+        }
+      ],
+      "name": "iChallenge-ADAM",
+      "claims": [
+        "ev-7ae37fd52be4b25b",
+        "ev-a152a0009ab25b34"
+      ]
+    },
+    {
+      "release_id": "r-a9fe40ff7d23f223",
+      "group": "ophthalmology",
+      "note": "Around 113000 images from approximately 60000 patients. Approximate numbers only.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/37713220/"
+      ],
+      "tasks": [
+        {
+          "objective": "Glaucoma screening",
+          "annotation": "referral decision"
+        }
+      ],
+      "name": "AIROGS",
+      "claims": [
+        "ev-120ba28d9443eeb9"
+      ]
+    },
+    {
+      "release_id": "r-605d3c40effc1609",
+      "group": "candidate",
+      "note": "DIARETDB1 candidate based on 89 images. Generic portal does not identify edition.",
+      "sources": [
+        "https://webpages.tuni.fi/vision/public_data/publications/bmvc2007_diaretdb1.pdf"
+      ],
+      "tasks": [
+        {
+          "objective": "Lesion detection",
+          "annotation": "lesion regions"
+        }
+      ],
+      "name": "DiaRetDB",
+      "context_only": {
+        "imaging_modality": [
+          "Fundus photography"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "Fundus photography image",
+        "disease": [
+          "Diabetic retinopathy"
+        ],
+        "number_of_images": 89,
+        "publication_year": 2007,
+        "original_tasks": [
+          "Lesion detection"
+        ],
+        "annotation_type": [
+          "lesion regions"
+        ],
+        "output_structure": "lesion regions",
+        "annotation_granularity": "lesion regions"
+      }
+    },
+    {
+      "release_id": "r-e17ceb4746f8056c",
+      "group": "ophthalmology",
+      "note": "Imported link targets healthy archive only. Full HRF count withheld.",
+      "sources": [
+        "https://www5.informatik.uni-erlangen.de/research/data/fundus-images/"
+      ],
+      "tasks": [],
+      "name": "HRF",
+      "claims": [
+        "ev-41c7f3acb3eed387"
+      ]
+    },
+    {
+      "release_id": "r-cf94cb02349e5df8",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/38245589/"
+      ],
+      "tasks": [
+        {
+          "objective": "Myopia classification",
+          "annotation": "image label"
+        },
+        {
+          "objective": "Disc segmentation",
+          "annotation": "pixel mask"
+        },
+        {
+          "objective": "Fovea localization",
+          "annotation": "point coordinates"
+        },
+        {
+          "objective": "Lesion segmentation",
+          "annotation": "lesion masks"
+        }
+      ],
+      "name": "iChallenge-PALM19",
+      "claims": [
+        "ev-02bc97f7d02d8a14"
+      ]
+    },
+    {
+      "release_id": "r-426460e10c1b1a8a",
+      "group": "candidate",
+      "note": "FIRE candidate has 134 image pairs. Tianchi mirror equivalence unconfirmed.",
+      "sources": [
+        "https://users.ics.forth.gr/~zabulis/42-533-1-PB.pdf"
+      ],
+      "tasks": [
+        {
+          "objective": "Registration",
+          "annotation": "paired landmarks"
+        }
+      ],
+      "name": "Retina Fundus Image Reg.",
+      "context_only": {
+        "imaging_modality": [
+          "Fundus photography"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "Fundus photography image",
+        "original_tasks": [
+          "Registration"
+        ],
+        "annotation_type": [
+          "paired landmarks"
+        ],
+        "output_structure": "paired landmarks",
+        "annotation_granularity": "paired landmarks"
+      }
+    },
+    {
+      "release_id": "r-162641b2cefe7bb2",
+      "group": "candidate",
+      "note": "Kaggle counterpart studied. Tianchi mirror identity unconfirmed.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13103242/"
+      ],
+      "tasks": [
+        {
+          "objective": "DR grading",
+          "annotation": "image grades"
+        }
+      ],
+      "name": "APTOS-2019",
+      "context_only": {
+        "imaging_modality": [
+          "Fundus photography"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "Fundus photography image",
+        "disease": [
+          "Diabetic retinopathy"
+        ],
+        "original_tasks": [
+          "DR grading"
+        ],
+        "annotation_type": [
+          "image grades"
+        ],
+        "output_structure": "image grades",
+        "annotation_granularity": "image grades"
+      }
+    },
+    {
+      "release_id": "r-1731f3da2a5f58dc",
+      "group": "ophthalmology",
+      "note": "Regular subset only.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9214346/",
+        "https://pubmed.ncbi.nlm.nih.gov/35755875/"
+      ],
+      "tasks": [
+        {
+          "objective": "Regular fundus DR grading",
+          "annotation": "severity grade"
+        }
+      ],
+      "name": "DeepDR-Task1",
+      "claims": [
+        "ev-f264bb4b535f93ad"
+      ]
+    },
+    {
+      "release_id": "r-7f07cbbfb3b510e5",
+      "group": "unresolved",
+      "note": "ImageCLEF medical task catalogue does not establish an isolated ophthalmic subset.",
+      "sources": [
+        "https://www.imageclef.org/2016/medical"
+      ],
+      "tasks": [],
+      "name": "ImageCLEF 2016",
+      "context_only": {}
+    },
+    {
+      "release_id": "r-bf97266205240665",
+      "group": "ophthalmology",
+      "note": "40 DRIVE sets, 20 per split.",
+      "sources": [
+        "https://eye.medicine.uiowa.edu/rite-dataset"
+      ],
+      "tasks": [
+        {
+          "objective": "Artery and vein segmentation",
+          "annotation": "pixel labels"
+        }
+      ],
+      "name": "RITE",
+      "claims": [
+        "ev-120f05e9cfeabdd3"
+      ]
+    },
+    {
+      "release_id": "r-f0ed1f42177a7d79",
+      "group": "component",
+      "note": "Challenge scope only. 300 paired acquisitions from 276 patients across all modalities. Imported view may cover fewer samples.",
+      "sources": [
+        "https://arxiv.org/pdf/2202.06511"
+      ],
+      "tasks": [
+        {
+          "objective": "Glaucoma grading",
+          "annotation": "stage"
+        }
+      ],
+      "name": "GAMMA (Task1, CFP)",
+      "context_only": {
+        "imaging_modality": [
+          "Fundus photography",
+          "OCT"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "Fundus photography + OCT pair",
+        "medical_specialty": [
+          "Ophthalmology"
+        ],
+        "disease": [
+          "Glaucoma"
+        ],
+        "original_tasks": [
+          "Glaucoma grading"
+        ],
+        "annotation_type": [
+          "stage"
+        ],
+        "output_structure": "stage",
+        "annotation_granularity": "stage"
+      }
+    },
+    {
+      "release_id": "r-b22051abc7ce6881",
+      "group": "candidate",
+      "note": "Check legacy edition against DL repartition.",
+      "sources": [
+        "https://github.com/miag-ull/rim-one-dl/blob/master/README.md"
+      ],
+      "tasks": [
+        {
+          "objective": "Glaucoma classification",
+          "annotation": "image label"
+        }
+      ],
+      "name": "RIM-ONE",
+      "context_only": {
+        "imaging_modality": [
+          "Fundus photography"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "Fundus photography image",
+        "disease": [
+          "Glaucoma"
+        ],
+        "original_tasks": [
+          "Glaucoma classification"
+        ],
+        "annotation_type": [
+          "image label"
+        ],
+        "output_structure": "image label",
+        "annotation_granularity": "image label"
+      }
+    },
+    {
+      "release_id": "r-69a2f7ebf8b2f539",
+      "group": "candidate",
+      "note": "Later analysis reports 3662 training and 1928 test samples.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13103242/"
+      ],
+      "tasks": [
+        {
+          "objective": "DR grading",
+          "annotation": "image grades"
+        }
+      ],
+      "name": "APTOS 2019 Blindness Det.",
+      "context_only": {
+        "imaging_modality": [
+          "Fundus photography"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "Fundus photography image",
+        "disease": [
+          "Diabetic retinopathy"
+        ],
+        "original_tasks": [
+          "DR grading"
+        ],
+        "annotation_type": [
+          "image grades"
+        ],
+        "output_structure": "image grades",
+        "annotation_granularity": "image grades"
+      }
+    },
+    {
+      "release_id": "r-082eea23f581b088",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://www.kaggle.com/api/v1/datasets/view/sshikamaru/glaucoma-detection"
+      ],
+      "tasks": [
+        {
+          "objective": "Glaucoma detection"
+        }
+      ],
+      "name": "Glaucoma Detection",
+      "claims": [
+        "ev-db307463fd56d442",
+        "ev-d81af19143640156"
+      ]
+    },
+    {
+      "release_id": "r-f3833e5e5430c1d8",
+      "group": "ophthalmology",
+      "note": "396 glaucoma and 309 normal.",
+      "sources": [
+        "https://link.springer.com/article/10.1186/s12938-019-0649-y"
+      ],
+      "tasks": [
+        {
+          "objective": "Glaucoma classification",
+          "annotation": "image label"
+        }
+      ],
+      "name": "ACRIMA",
+      "claims": [
+        "ev-aa4dde6a05df7147"
+      ]
+    },
+    {
+      "release_id": "r-4c2c1bbd14edbf87",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://people.duke.edu/~sf59/Chiu_BOE_2013_dataset.htm",
+        "https://people.duke.edu/~sf59/software.html"
+      ],
+      "tasks": [
+        {
+          "objective": "Cone segmentation",
+          "annotation": "cell markings"
+        }
+      ],
+      "name": "AO-SLO Photoreceptor Seg.",
+      "claims": [
+        "ev-2f2ce80f9f627355",
+        "ev-0aacb7923e222da8"
+      ]
+    },
+    {
+      "release_id": "r-e2962ee398aee872",
+      "group": "candidate",
+      "note": "Paper located. Portal sample denominator unresolved.",
+      "sources": [
+        "https://www.researchgate.net/publication/257602352_Automated_quantification_of_retinal_arteriovenous_nicking_from_colour_fundus_images"
+      ],
+      "tasks": [
+        {
+          "objective": "Nicking quantification",
+          "annotation": "vessel crossing"
+        }
+      ],
+      "name": "Arteriovenous Nicking",
+      "context_only": {
+        "imaging_modality": [
+          "Fundus photography"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "Fundus photography image",
+        "disease": [
+          "Arteriovenous nicking"
+        ],
+        "original_tasks": [
+          "Nicking quantification"
+        ],
+        "annotation_type": [
+          "vessel crossing"
+        ],
+        "output_structure": "vessel crossing",
+        "annotation_granularity": "vessel crossing"
+      }
+    },
+    {
+      "release_id": "r-6d21c2bc70149f89",
+      "group": "ophthalmology",
+      "note": "Kaggle listing is titled cataract dataset.",
+      "sources": [
+        "https://www.kaggle.com/api/v1/datasets/view/jr2ngb/cataractdataset"
+      ],
+      "tasks": [],
+      "name": "Retina",
+      "claims": [
+        "ev-9fd4e257a019e392",
+        "ev-e527bc58f1824c90"
+      ]
+    },
+    {
+      "release_id": "r-f91216012d37cfd4",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://api.datacite.org/dois/10.5281/zenodo.3393265"
+      ],
+      "tasks": [
+        {
+          "objective": "Laterality classification",
+          "annotation": "image side"
+        }
+      ],
+      "name": "Yangxi",
+      "claims": [
+        "ev-6e8d23f2ef7a86b2"
+      ]
+    },
+    {
+      "release_id": "r-4be77cf410f5c110",
+      "group": "ophthalmology",
+      "note": "Hoyt neuro-ophthalmology collection includes optic disc disorders. Subset size unconfirmed.",
+      "sources": [
+        "https://novel.utah.edu/collection/william-f-hoyt/"
+      ],
+      "tasks": [],
+      "name": "William Hoyt",
+      "claims": [
+        "ev-6d2ff88f3d0752da"
+      ]
+    },
+    {
+      "release_id": "r-283d11d6e8777826",
+      "group": "candidate",
+      "note": "Subsequent work describes eight ultra-widefield angiogram frames.",
+      "sources": [
+        "https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/iet-ipr.2019.0969"
+      ],
+      "tasks": [
+        {
+          "objective": "Vessel segmentation",
+          "annotation": "pixel masks"
+        }
+      ],
+      "name": "Vampire",
+      "context_only": {
+        "imaging_modality": [
+          "Fluorescein angiography"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "Fluorescein angiography image",
+        "original_tasks": [
+          "Vessel segmentation"
+        ],
+        "annotation_type": [
+          "pixel masks"
+        ],
+        "output_structure": "pixel masks",
+        "annotation_granularity": "pixel masks"
+      }
+    },
+    {
+      "release_id": "r-9772437bc4a9aaa0",
+      "group": "candidate",
+      "note": "RIGA paper reports 750 images including 460 from MESSIDOR. Repository mapping remains uncertain.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5602618/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618278/"
+      ],
+      "tasks": [],
+      "name": "Retinal Fundus Imgs for Glaucoma",
+      "context_only": {
+        "imaging_modality": [
+          "Fundus photography"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "Fundus photography image",
+        "disease": [
+          "Glaucoma"
+        ]
+      }
+    },
+    {
+      "release_id": "r-eaf9b7f468f2096b",
+      "group": "ophthalmology",
+      "note": "Contact maintainers for download.",
+      "sources": [
+        "http://www.retinacheck.org/download-iostar-retinal-vessel-segmentation-dataset"
+      ],
+      "tasks": [
+        {
+          "objective": "Vessel segmentation",
+          "annotation": "vessel masks"
+        }
+      ],
+      "name": "RetinaCheck (IOSTAR)",
+      "claims": [
+        "ev-58fc422832af59d3"
+      ]
+    },
+    {
+      "release_id": "r-249d7a16ba443f7c",
+      "group": "ophthalmology",
+      "note": "Temporal slit lamp sequence.",
+      "sources": [
+        "https://api.figshare.com/v2/articles/6883823"
+      ],
+      "tasks": [],
+      "name": "Ophthalmic Slit Lamp",
+      "claims": [
+        "ev-56e3259c74faef0d",
+        "ev-0a80e55deb276916"
+      ]
+    },
+    {
+      "release_id": "r-32d1dc800dbf9271",
+      "group": "candidate",
+      "note": "Review reports 832 external iris photographs versus 833 imported.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618278/"
+      ],
+      "tasks": [],
+      "name": "Miles Iris",
+      "context_only": {
+        "imaging_modality": [
+          "External iris photography"
+        ],
+        "anatomical_region": [
+          "Iris"
+        ],
+        "input_structure": "External iris photography image"
+      }
+    },
+    {
+      "release_id": "r-32f6cf67dc9a0291",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://www.kaggle.com/api/v1/datasets/view/linchundan/fundusimage1000"
+      ],
+      "tasks": [
+        {
+          "objective": "Classification",
+          "annotation": "39 categories"
+        }
+      ],
+      "name": "JSIEC",
+      "claims": [
+        "ev-e70b3c2d08d38b36",
+        "ev-67532bbefcac6c08"
+      ]
+    },
+    {
+      "release_id": "r-89246e0cbd3d0ab5",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://eye.medicine.uiowa.edu/inspire-datasets"
+      ],
+      "tasks": [
+        {
+          "objective": "Depth estimation",
+          "annotation": "OCT reference depth",
+          "scope": "30 stereo sets",
+          "count": 30
+        }
+      ],
+      "name": "INSPIRE (Stereo)",
+      "claims": [
+        "ev-9f861050c9333845"
+      ]
+    },
+    {
+      "release_id": "r-fb7204ac4ec60d6b",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://eye.medicine.uiowa.edu/inspire-datasets"
+      ],
+      "tasks": [
+        {
+          "objective": "Arteriovenous ratio estimation",
+          "annotation": "image ratio"
+        }
+      ],
+      "name": "INSPIRE (AVR)",
+      "claims": [
+        "ev-9c8cc189e4f70a0c"
+      ]
+    },
+    {
+      "release_id": "r-99e448f0c2a8f504",
+      "group": "ophthalmology",
+      "note": "18 same-eye pairs from 18 subjects.",
+      "sources": [
+        "https://www5.informatik.uni-erlangen.de/research/data/fundus-images/"
+      ],
+      "tasks": [
+        {
+          "objective": "Quality assessment",
+          "annotation": "paired quality labels"
+        }
+      ],
+      "name": "HRF Quality Assessment",
+      "claims": [
+        "ev-e6a5d1d662f3990d"
+      ]
+    },
+    {
+      "release_id": "r-25c66e13f331dfe6",
+      "group": "ophthalmology",
+      "note": "15 healthy, 15 DR and 15 glaucoma.",
+      "sources": [
+        "https://www5.informatik.uni-erlangen.de/research/data/fundus-images/"
+      ],
+      "tasks": [
+        {
+          "objective": "Vessel segmentation",
+          "annotation": "pixel masks"
+        }
+      ],
+      "name": "HRF Segmentation",
+      "claims": [
+        "ev-36a78d3ee98584df"
+      ]
+    },
+    {
+      "release_id": "r-b7e54a932ac9380b",
+      "group": "candidate",
+      "note": "Challenge plan. Confirm final distribution.",
+      "sources": [
+        "https://refuge.grand-challenge.org/Home2020/"
+      ],
+      "tasks": [
+        {
+          "objective": "Glaucoma classification",
+          "annotation": "image label"
+        },
+        {
+          "objective": "Disc and cup segmentation",
+          "annotation": "pixel masks"
+        }
+      ],
+      "name": "iChallenge-REFUGE2",
+      "context_only": {
+        "imaging_modality": [
+          "Fundus photography"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "Fundus photography image",
+        "disease": [
+          "Glaucoma"
+        ],
+        "number_of_images": 2000,
+        "original_tasks": [
+          "Glaucoma classification",
+          "Disc and cup segmentation"
+        ],
+        "annotation_type": [
+          "image label",
+          "pixel masks"
+        ],
+        "output_structure": "image label, pixel masks",
+        "annotation_granularity": "image label, pixel masks",
+        "homepage_url": "https://refuge.grand-challenge.org/Home2020/"
+      }
+    },
+    {
+      "release_id": "r-339b294844a40af0",
+      "group": "component",
+      "note": "Challenge scope only. 300 paired acquisitions from 276 patients across all modalities. Imported view may cover fewer samples.",
+      "sources": [
+        "https://arxiv.org/pdf/2202.06511"
+      ],
+      "tasks": [
+        {
+          "objective": "Glaucoma grading",
+          "annotation": "stage"
+        },
+        {
+          "objective": "Fovea localization",
+          "annotation": "point coordinates"
+        },
+        {
+          "objective": "Disc and cup segmentation",
+          "annotation": "pixel masks"
+        }
+      ],
+      "name": "GAMMA",
+      "context_only": {
+        "imaging_modality": [
+          "Fundus photography",
+          "OCT"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "Fundus photography + OCT pair",
+        "medical_specialty": [
+          "Ophthalmology"
+        ],
+        "disease": [
+          "Glaucoma"
+        ],
+        "original_tasks": [
+          "Glaucoma grading",
+          "Fovea localization",
+          "Disc and cup segmentation"
+        ],
+        "annotation_type": [
+          "stage",
+          "point coordinates",
+          "pixel masks"
+        ],
+        "output_structure": "stage, point coordinates, pixel masks",
+        "annotation_granularity": "stage, point coordinates, pixel masks"
+      }
+    },
+    {
+      "release_id": "r-359af68eb3b29c98",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://odir2019.grand-challenge.org/dataset/"
+      ],
+      "tasks": [
+        {
+          "objective": "Multi-label classification",
+          "annotation": "diagnostic labels"
+        }
+      ],
+      "name": "OIA-ODIR",
+      "claims": [
+        "ev-add464df972028e6"
+      ]
+    },
+    {
+      "release_id": "r-86c1c8f5542d548b",
+      "group": "candidate",
+      "note": "VICAVR has 58 images. Generic VARPA page lists several datasets.",
+      "sources": [
+        "https://www.varpa.org/research/ophtalmology.html"
+      ],
+      "tasks": [
+        {
+          "objective": "Arteriovenous ratio estimation",
+          "annotation": "vessel ratio"
+        }
+      ],
+      "name": "VARPA",
+      "context_only": {
+        "imaging_modality": [
+          "Fundus photography"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "Fundus photography image",
+        "original_tasks": [
+          "Arteriovenous ratio estimation"
+        ],
+        "annotation_type": [
+          "vessel ratio"
+        ],
+        "output_structure": "vessel ratio",
+        "annotation_granularity": "vessel ratio"
+      }
+    },
+    {
+      "release_id": "r-aa2297333de76f68",
+      "group": "candidate",
+      "note": "Secondary directory lists 42 training and 7 test images.",
+      "sources": [
+        "https://github.com/openmedlab/Awesome-Medical-Dataset/blob/main/resources/ORVS.md"
+      ],
+      "tasks": [
+        {
+          "objective": "Vessel segmentation",
+          "annotation": "vessel masks"
+        }
+      ],
+      "name": "ORVS",
+      "context_only": {
+        "imaging_modality": [
+          "Fundus photography"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "Fundus photography image",
+        "original_tasks": [
+          "Vessel segmentation"
+        ],
+        "annotation_type": [
+          "vessel masks"
+        ],
+        "output_structure": "vessel masks",
+        "annotation_granularity": "vessel masks"
+      }
+    },
+    {
+      "release_id": "r-757799858dbfd6af",
+      "group": "candidate",
+      "note": "Study describes 216 images. Mirror identity uncertain.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/24718384/"
+      ],
+      "tasks": [
+        {
+          "objective": "Quality assessment",
+          "annotation": "image quality"
+        }
+      ],
+      "name": "Retinal Img Quality Assess",
+      "context_only": {
+        "imaging_modality": [
+          "Fundus photography"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "Fundus photography image",
+        "original_tasks": [
+          "Quality assessment"
+        ],
+        "annotation_type": [
+          "image quality"
+        ],
+        "output_structure": "image quality",
+        "annotation_granularity": "image quality"
+      }
+    },
+    {
+      "release_id": "r-4889aa3291896742",
+      "group": "component",
+      "note": "Challenge scope only. 300 paired acquisitions from 276 patients across all modalities. Imported view may cover fewer samples.",
+      "sources": [
+        "https://arxiv.org/pdf/2202.06511"
+      ],
+      "tasks": [
+        {
+          "objective": "Glaucoma grading",
+          "annotation": "stage"
+        },
+        {
+          "objective": "Fovea localization",
+          "annotation": "point coordinates"
+        },
+        {
+          "objective": "Disc and cup segmentation",
+          "annotation": "pixel masks"
+        }
+      ],
+      "name": "iChallenge-GAMMA_3D-OCT",
+      "context_only": {
+        "imaging_modality": [
+          "Fundus photography",
+          "OCT"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "Fundus photography + OCT pair",
+        "medical_specialty": [
+          "Ophthalmology"
+        ],
+        "disease": [
+          "Glaucoma"
+        ],
+        "original_tasks": [
+          "Glaucoma grading",
+          "Fovea localization",
+          "Disc and cup segmentation"
+        ],
+        "annotation_type": [
+          "stage",
+          "point coordinates",
+          "pixel masks"
+        ],
+        "output_structure": "stage, point coordinates, pixel masks",
+        "annotation_granularity": "stage, point coordinates, pixel masks"
+      }
+    },
+    {
+      "release_id": "r-e188f4b50c98c62d",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9214346/",
+        "https://pubmed.ncbi.nlm.nih.gov/35755875/"
+      ],
+      "tasks": [
+        {
+          "objective": "Quality assessment",
+          "annotation": "image quality labels"
+        }
+      ],
+      "name": "DeepDR-Task2",
+      "claims": [
+        "ev-94cb4ef5e8ade127"
+      ]
+    },
+    {
+      "release_id": "r-2116beb38e1f750a",
+      "group": "ophthalmology",
+      "note": "Ultra-widefield subset only.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9214346/",
+        "https://pubmed.ncbi.nlm.nih.gov/35755875/"
+      ],
+      "tasks": [
+        {
+          "objective": "Cross-device DR grading",
+          "annotation": "severity grade"
+        }
+      ],
+      "name": "DeepDR-Task3",
+      "claims": [
+        "ev-440aaa47aae8acf6"
+      ]
+    },
+    {
+      "release_id": "r-5f48f8a8f81fa7f8",
+      "group": "candidate",
+      "note": "Participant solutions also use DDR data. Do not transfer training totals.",
+      "sources": [
+        "https://github.com/FDU-VTS/MMAC"
+      ],
+      "tasks": [],
+      "name": "MMAC2023",
+      "context_only": {
+        "imaging_modality": [
+          "Fundus photography"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "Fundus photography image",
+        "disease": [
+          "Myopic maculopathy"
+        ]
+      }
+    },
+    {
+      "release_id": "r-cd8cb890c04a5025",
+      "group": "ophthalmology",
+      "note": "51 diseases.",
+      "sources": [
+        "https://api.datacite.org/dois/10.5281/zenodo.7505822"
+      ],
+      "tasks": [
+        {
+          "objective": "Multi-label classification",
+          "annotation": "disease labels"
+        }
+      ],
+      "name": "RFMiD 2.0",
+      "claims": [
+        "ev-4e32707f049ee256"
+      ]
+    },
+    {
+      "release_id": "r-8217e7dab772088d",
+      "group": "ophthalmology",
+      "note": "Reprocessed ARIA, STARE and RFMiD images.",
+      "sources": [
+        "https://api.datacite.org/dois/10.17632/pc4mb3h8hz.1"
+      ],
+      "tasks": [
+        {
+          "objective": "Multi-label classification",
+          "annotation": "20 labels"
+        }
+      ],
+      "name": "MuReD",
+      "claims": [
+        "ev-5ab22197d456e489"
+      ]
+    },
+    {
+      "release_id": "r-4a10d46aee827dc3",
+      "group": "candidate",
+      "note": "30 arteries and 30 veins independently ordered.",
+      "sources": [
+        "https://www.research.unipd.it/handle/11577/2488094"
+      ],
+      "tasks": [
+        {
+          "objective": "Vessel tortuosity grading",
+          "annotation": "vessel rank"
+        }
+      ],
+      "name": "Retinal Vessel Tortuosity",
+      "context_only": {
+        "imaging_modality": [
+          "Fundus photography"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "Fundus photography image",
+        "number_of_images": 60,
+        "original_tasks": [
+          "Vessel tortuosity grading"
+        ],
+        "annotation_type": [
+          "vessel rank"
+        ],
+        "output_structure": "vessel rank",
+        "annotation_granularity": "vessel rank"
+      }
+    },
+    {
+      "release_id": "r-56e284a2d3cb76bb",
+      "group": "unresolved",
+      "note": "Missing link. ImageCLEF title alone is insufficient.",
+      "sources": [],
+      "tasks": [],
+      "name": "ImageCLEF 2016",
+      "context_only": {}
+    },
+    {
+      "release_id": "r-76c50c1a873aa421",
+      "group": "unresolved",
+      "note": "Zenodo 3872227 unresolved. Geography alone does not identify a collection.",
+      "sources": [],
+      "tasks": [],
+      "name": "PARAGUAY",
+      "context_only": {}
+    },
+    {
+      "release_id": "r-07701c87e4451a31",
+      "group": "ophthalmology",
+      "note": "Authors describe a private collection. Code access does not establish data rights.",
+      "sources": [
+        "https://github.com/mirtanvirislam/Deep-Learning-Based-Glaucoma-Detection-with-Cropped-Optic-Cup-and-Disc-and-Blood-Vessel-Segmentation"
+      ],
+      "tasks": [
+        {
+          "objective": "Glaucoma detection",
+          "annotation": "image label"
+        }
+      ],
+      "name": "BEH",
+      "claims": [
+        "ev-95319c05a170da51"
+      ]
+    },
+    {
+      "release_id": "r-d148f58bb3610e33",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://www.kaggle.com/api/v1/datasets/view/pkdarabi/diagnosis-of-diabetic-retinopathy"
+      ],
+      "tasks": [
+        {
+          "objective": "Disease identification"
+        }
+      ],
+      "name": "BiDR",
+      "claims": [
+        "ev-6819342b98f80f00"
+      ]
+    },
+    {
+      "release_id": "r-0ed4fc4bb870e9c1",
+      "group": "unresolved",
+      "note": "Dataverse DOI 2EVN4B unresolved. Other Harvard glaucoma releases are not interchangeable.",
+      "sources": [],
+      "tasks": [],
+      "name": "HarvardGlaucoma",
+      "context_only": {}
+    },
+    {
+      "release_id": "r-0deb8af0c94a09e1",
+      "group": "unresolved",
+      "note": "No homepage or distinctive collection name supplied.",
+      "sources": [],
+      "tasks": [],
+      "name": "FUND",
+      "context_only": {}
+    },
+    {
+      "release_id": "r-7d7dfa06de8533ea",
+      "group": "ophthalmology",
+      "note": "Suspicion labels. Check availability of subsets separately.",
+      "sources": [
+        "https://github.com/smilell/AG-CNN"
+      ],
+      "tasks": [
+        {
+          "objective": "Glaucoma screening",
+          "annotation": "image label"
+        }
+      ],
+      "name": "LAG",
+      "claims": [
+        "ev-a675efbc105d1ef3"
+      ]
+    },
+    {
+      "release_id": "r-398d0dc6141a0360",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://www.kaggle.com/api/v1/datasets/view/nikkich9/derbi-hackathon-retinal-fundus-image-dataset"
+      ],
+      "tasks": [],
+      "name": "DHRF",
+      "claims": [
+        "ev-3a4f2371c19cae1b",
+        "ev-d976c890d6b9e799"
+      ]
+    },
+    {
+      "release_id": "r-6400aff83b2a6ca6",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://www.adcis.net/en/third-party/e-ophtha/"
+      ],
+      "tasks": [
+        {
+          "objective": "Exudate detection",
+          "annotation": "lesion masks",
+          "scope": "47 positive and 35 negative images",
+          "count": 47
+        },
+        {
+          "objective": "Microaneurysm detection",
+          "annotation": "lesion masks",
+          "scope": "148 positive and 233 negative images",
+          "count": 148
+        }
+      ],
+      "name": "E-ophta",
+      "claims": [
+        "ev-d3c1eecc9af41810"
+      ]
+    },
+    {
+      "release_id": "r-cc7d2ea7a537c89a",
+      "group": "ophthalmology",
+      "note": "Four groups of 200 including controls.",
+      "sources": [
+        "https://www.nature.com/articles/s41597-022-01564-3"
+      ],
+      "tasks": [
+        {
+          "objective": "Vessel segmentation",
+          "annotation": "pixel masks"
+        }
+      ],
+      "name": "FIVES",
+      "claims": [
+        "ev-575cbb0286f477ba"
+      ]
+    },
+    {
+      "release_id": "r-d447d6e83fd2ca5d",
+      "group": "candidate",
+      "note": "Linked study uses ODIR. No independent cohort established.",
+      "sources": [
+        "https://www.nature.com/articles/s41598-024-84922-y"
+      ],
+      "tasks": [
+        {
+          "objective": "Ocular disease classification",
+          "annotation": "image labels"
+        }
+      ],
+      "name": "OcularD",
+      "context_only": {
+        "imaging_modality": [
+          "Fundus photography"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "Fundus photography image",
+        "disease": [
+          "Multiple ocular diseases"
+        ],
+        "original_tasks": [
+          "Ocular disease classification"
+        ],
+        "annotation_type": [
+          "image labels"
+        ],
+        "output_structure": "image labels",
+        "annotation_granularity": "image labels"
+      }
+    },
+    {
+      "release_id": "r-8c6be91eb6a090e8",
+      "group": "ophthalmology",
+      "note": "Paired eyes with clinical tables.",
+      "sources": [
+        "https://www.nature.com/articles/s41597-022-01388-1.pdf",
+        "https://api.datacite.org/dois/10.6084/m9.figshare.14798004.v1"
+      ],
+      "tasks": [
+        {
+          "objective": "Glaucoma classification",
+          "annotation": "eye diagnosis"
+        },
+        {
+          "objective": "Disc and cup segmentation",
+          "annotation": "contours"
+        }
+      ],
+      "field_sources": {
+        "release_year": 1,
+        "licence": 1
+      },
+      "name": "PAPILA",
+      "claims": [
+        "ev-e18ce4fdebaef843",
+        "ev-57d15231e1cc6ca6"
+      ]
+    },
+    {
+      "release_id": "r-1d47c6f0b60c961f",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://www.kaggle.com/api/v1/datasets/view/shashwatwork/identification-of-pseudopapilledema"
+      ],
+      "tasks": [
+        {
+          "objective": "Pseudopapilledema identification"
+        }
+      ],
+      "name": "Papilledema",
+      "claims": [
+        "ev-412747d0f8425e16",
+        "ev-90cc358ceee197d3"
+      ]
+    },
+    {
+      "release_id": "r-1a9dbdfa54b927b0",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://www.kaggle.com/api/v1/datasets/view/gracemariabinu/retinal-occlusion-dataset"
+      ],
+      "tasks": [],
+      "name": "ROD",
+      "claims": [
+        "ev-212cecdda3816b57",
+        "ev-1685eaf678bbe044"
+      ]
+    },
+    {
+      "release_id": "r-e27cbb2c8f76a32d",
+      "group": "candidate",
+      "note": "Original Zenodo release has masks. Kaggle packaging unconfirmed.",
+      "sources": [
+        "https://zenodo.org/records/13883485"
+      ],
+      "tasks": [
+        {
+          "objective": "Toxoplasmosis detection",
+          "annotation": "lesion masks"
+        }
+      ],
+      "name": "ToxoFundus",
+      "context_only": {
+        "imaging_modality": [
+          "Fundus photography"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "Fundus photography image",
+        "disease": [
+          "Ocular toxoplasmosis"
+        ],
+        "original_tasks": [
+          "Toxoplasmosis detection"
+        ],
+        "annotation_type": [
+          "lesion masks"
+        ],
+        "output_structure": "lesion masks",
+        "annotation_granularity": "lesion masks"
+      }
+    },
+    {
+      "release_id": "r-03f5f4fa95538833",
+      "group": "component",
+      "note": "Challenge scope only. 300 paired acquisitions from 276 patients across all modalities. Imported view may cover fewer samples.",
+      "sources": [
+        "https://arxiv.org/pdf/2202.06511"
+      ],
+      "tasks": [
+        {
+          "objective": "Disc and cup segmentation",
+          "annotation": "pixel masks"
+        }
+      ],
+      "name": "GAMMA (Task3, CFP)",
+      "context_only": {
+        "imaging_modality": [
+          "Fundus photography",
+          "OCT"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "Fundus photography + OCT pair",
+        "medical_specialty": [
+          "Ophthalmology"
+        ],
+        "disease": [
+          "Glaucoma"
+        ],
+        "original_tasks": [
+          "Disc and cup segmentation"
+        ],
+        "annotation_type": [
+          "pixel masks"
+        ],
+        "output_structure": "pixel masks",
+        "annotation_granularity": "pixel masks"
+      }
+    },
+    {
+      "release_id": "r-6741918293108eb3",
+      "group": "component",
+      "note": "Challenge scope only. 300 paired acquisitions from 276 patients across all modalities. Imported view may cover fewer samples.",
+      "sources": [
+        "https://arxiv.org/pdf/2202.06511"
+      ],
+      "tasks": [
+        {
+          "objective": "Glaucoma grading",
+          "annotation": "stage"
+        },
+        {
+          "objective": "Fovea localization",
+          "annotation": "point coordinates"
+        },
+        {
+          "objective": "Disc and cup segmentation",
+          "annotation": "pixel masks"
+        }
+      ],
+      "name": "iChallenge-GAMMA_2D-Fundus",
+      "context_only": {
+        "imaging_modality": [
+          "Fundus photography",
+          "OCT"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "Fundus photography + OCT pair",
+        "medical_specialty": [
+          "Ophthalmology"
+        ],
+        "disease": [
+          "Glaucoma"
+        ],
+        "original_tasks": [
+          "Glaucoma grading",
+          "Fovea localization",
+          "Disc and cup segmentation"
+        ],
+        "annotation_type": [
+          "stage",
+          "point coordinates",
+          "pixel masks"
+        ],
+        "output_structure": "stage, point coordinates, pixel masks",
+        "annotation_granularity": "stage, point coordinates, pixel masks"
+      }
+    },
+    {
+      "release_id": "r-a4d4dea21be1c566",
+      "group": "adjacent",
+      "note": "Cultured cells, not patient photographs.",
+      "sources": [
+        "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0149399"
+      ],
+      "tasks": [
+        {
+          "objective": "RPE morphology classification",
+          "annotation": "patch class",
+          "scope": "1862 subwindows"
+        }
+      ],
+      "name": "nanni2016texture",
+      "claims": [
+        "ev-9ff7dcff37e2fd12"
+      ]
+    },
+    {
+      "release_id": "r-81cb4f93b32526d7",
+      "group": "ophthalmology",
+      "note": "61 ungradable images.",
+      "sources": [
+        "https://www.nature.com/articles/s41598-019-41034-2"
+      ],
+      "tasks": [
+        {
+          "objective": "Endothelial cell localization",
+          "annotation": "cell centroids"
+        }
+      ],
+      "name": "Corneal Endothelial Cell",
+      "claims": [
+        "ev-520f9091d62e44d2"
+      ]
+    },
+    {
+      "release_id": "r-494767e017d26e20",
+      "group": "candidate",
+      "note": "Later publication describes 90 evaluation images. Edition unconfirmed.",
+      "sources": [
+        "https://www.research.unipd.it/retrieve/7ac816d4-3f32-4045-b6f3-c77ce47bf8df/s11760-023-02790-x.pdf"
+      ],
+      "tasks": [
+        {
+          "objective": "Nerve segmentation",
+          "annotation": "nerve tracings"
+        }
+      ],
+      "name": "Corneal Nerve",
+      "context_only": {
+        "imaging_modality": [
+          "In vivo confocal microscopy"
+        ],
+        "anatomical_region": [
+          "Corneal nerves"
+        ],
+        "input_structure": "In vivo confocal microscopy image",
+        "original_tasks": [
+          "Nerve segmentation"
+        ],
+        "annotation_type": [
+          "nerve tracings"
+        ],
+        "output_structure": "nerve tracings",
+        "annotation_granularity": "nerve tracings"
+      }
+    },
+    {
+      "release_id": "r-ef9acf961f1b047f",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/21775658/"
+      ],
+      "tasks": [
+        {
+          "objective": "Nerve tortuosity grading",
+          "annotation": "image grade"
+        }
+      ],
+      "name": "Corneal Nerve Tortuosity",
+      "claims": [
+        "ev-67f455409339395a"
+      ]
+    },
+    {
+      "release_id": "r-169647254adaf6ab",
+      "group": "ophthalmology",
+      "note": "ROSE-1 has 117 angiograms from 39 subjects. ROSE-2 has 112 angiograms from 112 eyes. Combined patient count unknown. Training/test splits are 90/27 and 90/22 respectively.",
+      "sources": [
+        "https://arxiv.org/abs/2007.05201",
+        "https://api.datacite.org/dois/10.5281/zenodo.12775880"
+      ],
+      "tasks": [
+        {
+          "objective": "Vessel segmentation",
+          "annotation": "centerlines and pixel masks"
+        }
+      ],
+      "name": "ROSE",
+      "claims": [
+        "ev-712bd3052c2da496",
+        "ev-c49f59ddddc7010f"
+      ]
+    },
+    {
+      "release_id": "r-3bd75d86e26f9cbd",
+      "group": "adjacent",
+      "note": "Shared infrared collection of 37 people. Imported task is a metadata attribute, not a diagnosis.",
+      "sources": [
+        "https://mrl.cs.vsb.cz/eyedataset.html"
+      ],
+      "tasks": [
+        {
+          "objective": "Attribute recognition",
+          "annotation": "gender"
+        }
+      ],
+      "name": "MRL Eye Gender",
+      "claims": [
+        "ev-e1af47efeae3d06d"
+      ]
+    },
+    {
+      "release_id": "r-e34c0bfb94c4a35c",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://www.mdpi.com/2306-5729/6/2/14"
+      ],
+      "tasks": [
+        {
+          "objective": "Disease risk classification",
+          "annotation": "image label"
+        },
+        {
+          "objective": "Disease identification",
+          "annotation": "multi-label vector"
+        }
+      ],
+      "uses": [
+        {
+          "task": "Multi-label disease classification",
+          "url": "https://api.datacite.org/dois/10.17632/pc4mb3h8hz.1"
+        }
+      ],
+      "name": "RFMiD",
+      "claims": [
+        "ev-6a78b353380a9a30",
+        "ev-0788450f612b6eb2"
+      ]
+    },
+    {
+      "release_id": "r-8f66fa724983b5eb",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://www.nature.com/articles/s41597-023-01943-4",
+        "https://api.datacite.org/dois/10.6084/m9.figshare.20123135"
+      ],
+      "tasks": [
+        {
+          "objective": "Disc and cup segmentation",
+          "annotation": "contours"
+        },
+        {
+          "objective": "Glaucoma assessment",
+          "annotation": "diagnostic label"
+        }
+      ],
+      "name": "Chaksu",
+      "claims": [
+        "ev-bffbb77a4308f7cb",
+        "ev-ec918bed04cfa043"
+      ]
+    },
+    {
+      "release_id": "r-8f814eb935b6a20a",
+      "group": "mixed",
+      "note": "Mixed head and neck CT. Includes optic nerves and chiasm.",
+      "sources": [
+        "https://www.imagenglab.com/newsite/pddca/"
+      ],
+      "tasks": [
+        {
+          "objective": "Organ segmentation",
+          "annotation": "structure masks"
+        }
+      ],
+      "name": "PDDCA",
+      "context_only": {
+        "imaging_modality": [
+          "CT"
+        ],
+        "anatomical_region": [
+          "Optic nerves and chiasm"
+        ],
+        "input_structure": "CT volume",
+        "original_tasks": [
+          "Organ segmentation"
+        ],
+        "annotation_type": [
+          "structure masks"
+        ],
+        "output_structure": "structure masks",
+        "annotation_granularity": "structure masks"
+      }
+    },
+    {
+      "release_id": "r-9473ba5d2d58c8f1",
+      "group": "mixed",
+      "note": "Mixed head and neck challenge.",
+      "sources": [
+        "https://www.imagenglab.com/newsite/pddca/"
+      ],
+      "tasks": [
+        {
+          "objective": "Organ segmentation",
+          "annotation": "structure masks"
+        }
+      ],
+      "name": "Head and Neck Auto Segmentation Challenge",
+      "context_only": {
+        "imaging_modality": [
+          "CT"
+        ],
+        "anatomical_region": [
+          "Optic nerves and chiasm"
+        ],
+        "input_structure": "CT volume",
+        "original_tasks": [
+          "Organ segmentation"
+        ],
+        "annotation_type": [
+          "structure masks"
+        ],
+        "output_structure": "structure masks",
+        "annotation_granularity": "structure masks"
+      }
+    },
+    {
+      "release_id": "r-191eef62af0de7ea",
+      "group": "ophthalmology",
+      "note": "70 training volumes. Macula centered.",
+      "sources": [
+        "https://optima.meduniwien.ac.at/wp-content/uploads/2021/12/2019_HBogunovic_RETOUCH_IEEETransactions_preprint.pdf"
+      ],
+      "tasks": [
+        {
+          "objective": "Fluid detection",
+          "annotation": "fluid presence"
+        },
+        {
+          "objective": "Fluid segmentation",
+          "annotation": "voxel masks"
+        }
+      ],
+      "name": "RETOUCH",
+      "claims": [
+        "ev-458e8ddf90a4dde0"
+      ]
+    },
+    {
+      "release_id": "r-b0c2eec71691c428",
+      "group": "ophthalmology",
+      "note": "Topcon volumes.",
+      "sources": [
+        "https://rocc.grand-challenge.org/"
+      ],
+      "tasks": [
+        {
+          "objective": "Diabetic retinopathy classification",
+          "annotation": "volume label"
+        }
+      ],
+      "name": "ROCC",
+      "claims": [
+        "ev-60fa1661ca96ceed"
+      ]
+    },
+    {
+      "release_id": "r-914b235528a72b0b",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://api.datacite.org/dois/10.5281/zenodo.1481223"
+      ],
+      "tasks": [
+        {
+          "objective": "Glaucoma classification",
+          "annotation": "volume label"
+        }
+      ],
+      "name": "OCT Glaucoma Detection",
+      "claims": [
+        "ev-c58bc3ce26eb0a3e"
+      ]
+    },
+    {
+      "release_id": "r-1a587f2f9448b537",
+      "group": "ophthalmology",
+      "note": "Preprint reports 78189 slices over longitudinal visits from PRIME and TREX-DME.",
+      "sources": [
+        "https://arxiv.org/pdf/2209.11195",
+        "https://doi.org/10.52202/068431-0669"
+      ],
+      "tasks": [
+        {
+          "objective": "Biomarker prediction",
+          "annotation": "biomarker labels"
+        }
+      ],
+      "name": "OLIVES",
+      "claims": [
+        "ev-0456cd6d8528ac75",
+        "ev-ae0b193a57822f46"
+      ]
+    },
+    {
+      "release_id": "r-203f24cfb1bd0142",
+      "group": "ophthalmology",
+      "note": "Challenge scope only. 300 paired acquisitions from 276 patients across all modalities. Imported view may cover fewer samples.",
+      "sources": [
+        "https://arxiv.org/pdf/2202.06511",
+        "https://doi.org/10.1016/j.media.2023.102938"
+      ],
+      "tasks": [
+        {
+          "objective": "Glaucoma grading",
+          "annotation": "stage"
+        },
+        {
+          "objective": "Fovea localization",
+          "annotation": "point coordinates"
+        },
+        {
+          "objective": "Disc and cup segmentation",
+          "annotation": "pixel masks"
+        }
+      ],
+      "name": "GAMMA",
+      "claims": [
+        "ev-5e08859f53359c9f",
+        "ev-a3db5bdec9ac1a38"
+      ]
+    },
+    {
+      "release_id": "r-ceeeafd215193eac",
+      "group": "ophthalmology",
+      "note": "35400 B-scans from 269 AMD and 115 control participants.",
+      "sources": [
+        "https://people.duke.edu/~sf59/software.html",
+        "https://doi.org/10.1016/j.ophtha.2013.07.013"
+      ],
+      "tasks": [
+        {
+          "objective": "Layer segmentation",
+          "annotation": "boundary traces"
+        }
+      ],
+      "name": "Farsiu Ophthalmology 2013",
+      "claims": [
+        "ev-89235b9148156f42",
+        "ev-3c1a81d019f47624",
+        "ev-b6f5c8f3ae9a0b3f"
+      ]
+    },
+    {
+      "release_id": "r-aa3f79226c89f0e9",
+      "group": "ophthalmology",
+      "note": "Journal issue January 2012.",
+      "sources": [
+        "https://people.duke.edu/~sf59/Chiu_IOVS_2011_dataset.htm",
+        "https://people.duke.edu/~sf59/software.html"
+      ],
+      "tasks": [
+        {
+          "objective": "Drusen and geographic atrophy segmentation",
+          "annotation": "lesion boundaries"
+        }
+      ],
+      "name": "Chiu IOVS 2011",
+      "claims": [
+        "ev-b6e4aa5f8312bab7",
+        "ev-d8f26b3bea6da88b"
+      ]
+    },
+    {
+      "release_id": "r-de8ea20fb4fefd54",
+      "group": "ophthalmology",
+      "note": "Journal issue April 2015.",
+      "sources": [
+        "https://people.duke.edu/~sf59/Chiu_BOE_2014_dataset.htm",
+        "https://people.duke.edu/~sf59/software.html"
+      ],
+      "tasks": [
+        {
+          "objective": "Retinal segmentation",
+          "annotation": "manual and automated markings"
+        }
+      ],
+      "name": "Chiu BOE 2014 dataset",
+      "claims": [
+        "ev-096a7eb0d0301269",
+        "ev-0457df8a291a7f23"
+      ]
+    },
+    {
+      "release_id": "r-2ee21de58616f075",
+      "group": "ophthalmology",
+      "note": "15 per group including controls.",
+      "sources": [
+        "https://people.duke.edu/~sf59/Srinivasan_BOE_2014_dataset.htm",
+        "https://people.duke.edu/~sf59/software.html"
+      ],
+      "tasks": [
+        {
+          "objective": "Disease classification",
+          "annotation": "volume category"
+        }
+      ],
+      "name": "Srinivasan BOE 2014",
+      "claims": [
+        "ev-50b20e6f804cbc19",
+        "ev-2e14eec15337ccfc"
+      ]
+    },
+    {
+      "release_id": "r-58d80aedb08ea5d0",
+      "group": "ophthalmology",
+      "note": "Academic research only. Citation required.",
+      "sources": [
+        "https://people.duke.edu/~sf59/Soltanian_Optica_2021.htm"
+      ],
+      "tasks": [
+        {
+          "objective": "Ganglion cell segmentation",
+          "annotation": "individual cells"
+        }
+      ],
+      "name": "Soltanian Optica 2021",
+      "claims": [
+        "ev-27417449edc6652f"
+      ]
+    },
+    {
+      "release_id": "r-9f2b358a5832f81d",
+      "group": "ophthalmology",
+      "note": "Challenge specification.",
+      "sources": [
+        "https://api.datacite.org/dois/10.5281/zenodo.7835341"
+      ],
+      "tasks": [
+        {
+          "objective": "Mean deviation prediction",
+          "annotation": "scalar"
+        },
+        {
+          "objective": "Sensitivity prediction",
+          "annotation": "visual field map"
+        },
+        {
+          "objective": "Pattern deviation prediction",
+          "annotation": "probability map"
+        }
+      ],
+      "name": "STAGE",
+      "claims": [
+        "ev-0846051f2fab776b"
+      ]
+    },
+    {
+      "release_id": "r-0daf3337885015a9",
+      "group": "candidate",
+      "note": "Noor cohort has 148 volumes. Confirm Tianchi identity.",
+      "sources": [
+        "https://www.nature.com/articles/s41598-025-19286-y"
+      ],
+      "tasks": [
+        {
+          "objective": "Disease classification",
+          "annotation": "volume label"
+        }
+      ],
+      "name": "Eye OCT Datasets",
+      "context_only": {
+        "imaging_modality": [
+          "OCT"
+        ],
+        "anatomical_region": [
+          "Retina"
+        ],
+        "input_structure": "OCT image",
+        "disease": [
+          "Dry AMD and diabetic macular edema"
+        ],
+        "original_tasks": [
+          "Disease classification"
+        ],
+        "annotation_type": [
+          "volume label"
+        ],
+        "output_structure": "volume label",
+        "annotation_granularity": "volume label"
+      }
+    },
+    {
+      "release_id": "r-5a98265b01a2128f",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://cataracts.grand-challenge.org/Data/",
+        "https://www.sciencedirect.com/science/article/pii/S136184151830865X"
+      ],
+      "tasks": [
+        {
+          "objective": "Instrument presence detection",
+          "annotation": "frame labels"
+        }
+      ],
+      "uses": [
+        {
+          "task": "Semantic segmentation of tools and anatomy",
+          "url": "https://arxiv.org/abs/2110.10965"
+        }
+      ],
+      "name": "CATARACTS",
+      "claims": [
+        "ev-1c8675366d55f05f",
+        "ev-ea839e77251e6363",
+        "ev-b6d744f0c626fa44"
+      ]
+    },
+    {
+      "release_id": "r-e401909192df8ead",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://opencas.dkfz.de/endovis/challenges/2020/"
+      ],
+      "tasks": [
+        {
+          "objective": "Workflow recognition"
+        }
+      ],
+      "name": "EndoVis 2020-CATARACTS Workflow",
+      "claims": [
+        "ev-2e649f53c6d80eee"
+      ]
+    },
+    {
+      "release_id": "r-73eeeb52b06d0555",
+      "group": "ophthalmology",
+      "note": "18 training and 4 testing videos from Cataract-101.",
+      "sources": [
+        "https://ftp.itec.aau.at/datasets/ovid/relevant-cat-actions/index.html"
+      ],
+      "tasks": [
+        {
+          "objective": "Action relevance detection",
+          "annotation": "frame labels"
+        }
+      ],
+      "name": "CatRelDet",
+      "claims": [
+        "ev-ec4f66cb6adefa7e"
+      ]
+    },
+    {
+      "release_id": "r-ca1241b49306755d",
+      "group": "candidate",
+      "note": "Challenge edition differs from ECCV edition and distinguishes 1969 untrimmed videos from annotated subset.",
+      "sources": [
+        "https://ophnet-challenge.github.io/"
+      ],
+      "tasks": [
+        {
+          "objective": "Phase recognition",
+          "annotation": "temporal boundaries",
+          "scope": "743 annotated videos",
+          "count": 743
+        }
+      ],
+      "name": "OphNet",
+      "context_only": {
+        "imaging_modality": [
+          "Ophthalmic surgical video"
+        ],
+        "anatomical_region": [
+          "Eye"
+        ],
+        "input_structure": "Ophthalmic surgical video sequence",
+        "disease": [
+          "Cataract, glaucoma and corneal surgery"
+        ],
+        "number_of_videos": 1969,
+        "original_tasks": [
+          "Phase recognition"
+        ],
+        "annotation_type": [
+          "temporal boundaries"
+        ],
+        "output_structure": "temporal boundaries",
+        "annotation_granularity": "temporal boundaries"
+      }
+    },
+    {
+      "release_id": "r-59559bfb7367ff79",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://arxiv.org/abs/2110.10965"
+      ],
+      "tasks": [
+        {
+          "objective": "Semantic segmentation",
+          "annotation": "pixel masks",
+          "scope": "4670 frames from 25 videos",
+          "count": 4670
+        }
+      ],
+      "name": "EndoVis20-CATARACTS",
+      "claims": [
+        "ev-42c2ca15038c84c5"
+      ]
+    },
+    {
+      "release_id": "r-c8fe2dbf9c09d0e4",
+      "group": "ophthalmology",
+      "note": "Collected 2021 to 2023. These are acquisition years.",
+      "sources": [
+        "https://github.com/Negin-Ghamsarian/Cataract-1K/blob/main/README.md"
+      ],
+      "tasks": [
+        {
+          "objective": "Phase recognition",
+          "annotation": "phase labels",
+          "scope": "56 videos",
+          "count": 56
+        },
+        {
+          "objective": "Anatomy and instrument segmentation",
+          "annotation": "pixel masks",
+          "scope": "2256 frames from 30 videos",
+          "count": 2256
+        }
+      ],
+      "name": "Cataract-1K",
+      "claims": [
+        "ev-611f163d8245118e"
+      ]
+    },
+    {
+      "release_id": "r-20098c243d44406b",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://ftp.itec.aau.at/datasets/ovid/LensID/"
+      ],
+      "tasks": [
+        {
+          "objective": "Implantation phase detection",
+          "annotation": "clip labels",
+          "scope": "100 videos",
+          "count": 100
+        },
+        {
+          "objective": "Lens segmentation",
+          "annotation": "pixel masks",
+          "scope": "401 frames from 27 videos",
+          "count": 401
+        },
+        {
+          "objective": "Pupil segmentation",
+          "annotation": "pixel masks",
+          "scope": "189 frames from 16 videos",
+          "count": 189
+        }
+      ],
+      "name": "LensID",
+      "claims": [
+        "ev-57f3a5d4c23d9b1a"
+      ]
+    },
+    {
+      "release_id": "r-32ded821e57921c5",
+      "group": "ophthalmology",
+      "note": "Extracted from CATARACTS training videos.",
+      "sources": [
+        "https://arxiv.org/abs/2110.10965",
+        "https://doi.org/10.1016/j.media.2021.102053"
+      ],
+      "tasks": [
+        {
+          "objective": "Semantic segmentation",
+          "annotation": "pixel masks",
+          "scope": "4670 frames from 25 videos",
+          "count": 4670
+        }
+      ],
+      "name": "CaDIS",
+      "claims": [
+        "ev-f50195fea65f5ce9",
+        "ev-524cdb76f21893d2"
+      ]
+    },
+    {
+      "release_id": "r-ee17729748444c30",
+      "group": "ophthalmology",
+      "note": "",
+      "sources": [
+        "https://api.datacite.org/dois/10.5281/zenodo.1220951"
+      ],
+      "tasks": [
+        {
+          "objective": "Phase recognition",
+          "annotation": "phase boundaries"
+        }
+      ],
+      "uses": [
+        {
+          "task": "Action relevance detection",
+          "url": "https://ftp.itec.aau.at/datasets/ovid/relevant-cat-actions/index.html"
+        }
+      ],
+      "name": "Cataract-101",
+      "claims": [
+        "ev-811ec1ca3527345e",
+        "ev-f5e56ca7d1d613ac"
+      ]
+    },
+    {
+      "release_id": "r-22ebe07fc5881a19",
+      "group": "ophthalmology",
+      "note": "Pair count is not a count of surgeries.",
+      "sources": [
+        "https://arxiv.org/abs/2505.07449"
+      ],
+      "tasks": [
+        {
+          "objective": "Text-guided video generation",
+          "annotation": "video instruction pairs",
+          "scope": "over 160000 pairs"
+        }
+      ],
+      "name": "Ophora-160K",
+      "claims": [
+        "ev-5d016bf79ab2cdc7"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from_release": "r-bf97266205240665",
+      "to_release": "r-954f3a162f6b93f7",
+      "relation": "reannotation",
+      "description": "Same 40 DRIVE sets with vessel type labels.",
+      "source_url": "https://eye.medicine.uiowa.edu/rite-dataset"
+    },
+    {
+      "from_release": "r-8217e7dab772088d",
+      "to_release": "r-b8239ab07b391f5c",
+      "relation": "derived",
+      "description": "MuReD combines ARIA, STARE and RFMiD after processing. Exact intersection unavailable.",
+      "source_url": "https://api.datacite.org/dois/10.17632/pc4mb3h8hz.1"
+    },
+    {
+      "from_release": "r-8217e7dab772088d",
+      "to_release": "r-e34c0bfb94c4a35c",
+      "relation": "derived",
+      "description": "MuReD combines ARIA, STARE and RFMiD after processing. Exact intersection unavailable.",
+      "source_url": "https://api.datacite.org/dois/10.17632/pc4mb3h8hz.1"
+    },
+    {
+      "from_release": "r-73eeeb52b06d0555",
+      "to_release": "r-ee17729748444c30",
+      "relation": "subset",
+      "description": "22 Cataract-101 videos with action relevance annotations.",
+      "source_url": "https://ftp.itec.aau.at/datasets/ovid/relevant-cat-actions/index.html"
+    },
+    {
+      "from_release": "r-32ded821e57921c5",
+      "to_release": "r-5a98265b01a2128f",
+      "relation": "derived",
+      "description": "CaDIS frames from 25 CATARACTS training videos.",
+      "source_url": "https://arxiv.org/abs/2110.10965"
+    },
+    {
+      "from_release": "r-59559bfb7367ff79",
+      "to_release": "r-5a98265b01a2128f",
+      "relation": "derived",
+      "description": "CaDIS frames from 25 CATARACTS training videos.",
+      "source_url": "https://arxiv.org/abs/2110.10965"
+    },
+    {
+      "from_release": "r-b3a55f87b0a7aa22",
+      "to_release": "r-664ebf8d625cc24f",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://mrl.cs.vsb.cz/eyedataset.html"
+    },
+    {
+      "from_release": "r-1e9b93948edf6add",
+      "to_release": "r-664ebf8d625cc24f",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://mrl.cs.vsb.cz/eyedataset.html"
+    },
+    {
+      "from_release": "r-304d2b4fd4bec6af",
+      "to_release": "r-664ebf8d625cc24f",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://mrl.cs.vsb.cz/eyedataset.html"
+    },
+    {
+      "from_release": "r-d5f3ce7404774afd",
+      "to_release": "r-664ebf8d625cc24f",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://mrl.cs.vsb.cz/eyedataset.html"
+    },
+    {
+      "from_release": "r-3bd75d86e26f9cbd",
+      "to_release": "r-664ebf8d625cc24f",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://mrl.cs.vsb.cz/eyedataset.html"
+    },
+    {
+      "from_release": "r-f0ed1f42177a7d79",
+      "to_release": "r-203f24cfb1bd0142",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://arxiv.org/pdf/2202.06511"
+    },
+    {
+      "from_release": "r-339b294844a40af0",
+      "to_release": "r-203f24cfb1bd0142",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://arxiv.org/pdf/2202.06511"
+    },
+    {
+      "from_release": "r-4889aa3291896742",
+      "to_release": "r-203f24cfb1bd0142",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://arxiv.org/pdf/2202.06511"
+    },
+    {
+      "from_release": "r-03f5f4fa95538833",
+      "to_release": "r-203f24cfb1bd0142",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://arxiv.org/pdf/2202.06511"
+    },
+    {
+      "from_release": "r-6741918293108eb3",
+      "to_release": "r-203f24cfb1bd0142",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://arxiv.org/pdf/2202.06511"
+    },
+    {
+      "from_release": "r-e188f4b50c98c62d",
+      "to_release": "r-1731f3da2a5f58dc",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9214346/"
+    },
+    {
+      "from_release": "r-2116beb38e1f750a",
+      "to_release": "r-1731f3da2a5f58dc",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9214346/"
+    },
+    {
+      "from_release": "r-840eaf05fefececd",
+      "to_release": "r-5b581482ff4244e1",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://medmnist.com/v1"
+    },
+    {
+      "from_release": "r-2dcad31f54d1e268",
+      "to_release": "r-5b581482ff4244e1",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://medmnist.com/v1"
+    },
+    {
+      "from_release": "r-59559bfb7367ff79",
+      "to_release": "r-32ded821e57921c5",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://arxiv.org/abs/2110.10965"
+    },
+    {
+      "from_release": "r-c2eb9e28a83c3de5",
+      "to_release": "r-e34c0bfb94c4a35c",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://www.mdpi.com/2306-5729/6/2/14"
+    },
+    {
+      "from_release": "r-359af68eb3b29c98",
+      "to_release": "r-505ddea917ce62db",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://odir2019.grand-challenge.org/dataset/"
+    },
+    {
+      "from_release": "r-d447d6e83fd2ca5d",
+      "to_release": "r-505ddea917ce62db",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://www.nature.com/articles/s41598-024-84922-y"
+    },
+    {
+      "from_release": "r-4c2c1bbd14edbf87",
+      "to_release": "r-7cad4ac94030afbd",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://people.duke.edu/~sf59/Chiu_BOE_2013_dataset.htm"
+    },
+    {
+      "from_release": "r-0daf3337885015a9",
+      "to_release": "r-359c53fd984fef3c",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://www.nature.com/articles/s41598-025-19286-y"
+    },
+    {
+      "from_release": "r-f8aabd6d68d555b6",
+      "to_release": "r-01317e664138f8f8",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://www.mdpi.com/2079-9292/13/18/3701"
+    },
+    {
+      "from_release": "r-162641b2cefe7bb2",
+      "to_release": "r-69a2f7ebf8b2f539",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13103242/"
+    },
+    {
+      "from_release": "r-9473ba5d2d58c8f1",
+      "to_release": "r-8f814eb935b6a20a",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://www.imagenglab.com/newsite/pddca/"
+    },
+    {
+      "from_release": "r-e17ceb4746f8056c",
+      "to_release": "r-25c66e13f331dfe6",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://www5.informatik.uni-erlangen.de/research/data/fundus-images/"
+    },
+    {
+      "from_release": "r-99e448f0c2a8f504",
+      "to_release": "r-25c66e13f331dfe6",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://www5.informatik.uni-erlangen.de/research/data/fundus-images/"
+    },
+    {
+      "from_release": "r-01317e664138f8f8",
+      "to_release": "r-8e1af5c19151b12b",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://www.mdpi.com/2079-9292/13/18/3701"
+    },
+    {
+      "from_release": "r-fb7204ac4ec60d6b",
+      "to_release": "r-89246e0cbd3d0ab5",
+      "relation": "related_view",
+      "description": "Shared benchmark or possible mirror. Sample identity and overlap must be checked separately.",
+      "source_url": "https://eye.medicine.uiowa.edu/inspire-datasets"
+    },
+    {
+      "from_release": "r-a651904e592f1d64",
+      "to_release": "r-a651904e592f1d64",
+      "relation": "task_subset",
+      "description": "DR grading training images are included in quality assessment training images.",
+      "source_url": "https://arxiv.org/pdf/2304.02389"
+    }
+  ]
+}

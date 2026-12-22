@@ -20,26 +20,26 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Reported modality | Microscopy | reported |
 | Reported scale | 195 | reported |
 | Number of patients | Unknown | unknown |
-| Number of images | Unknown | unknown |
+| Number of images | 195 | verified_present |
 | Number of volumes | Unknown | unknown |
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | Phase contrast microscopy image | verified_present |
+| Output structure | patch class | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Annotation type | patch class | verified_present |
+| Annotation granularity | patch | verified_present |
 | Reported label | True | reported |
 | Reported task | Cls | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | RPE morphology classification | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | open | inferred |
 | Licence | Unknown | unknown |
-| Paper url | Unknown | unknown |
-| Verification status | unverified | inferred |
+| Paper url | https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0149399 | verified_present |
+| Verification status | partial | inferred |
 | Review notes | Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,5 +54,24 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-22
+
+[nanni2016texture — journals.plos.org](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0149399) — Cultured cells, not patient photographs.
+
 - [src-ea4d81495dbed782](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L6626)
 - [src-f6966f4d905cd9d9](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L695)
+
+## Ophthalmology screening
+
+Adjacent · partial · [1](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0149399)
+
+Cultured cells, not patient photographs.
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| RPE morphology classification | patch class | 1862 subwindows |
+
+
+[Methods and open questions](../docs/ophthalmology_verification_report.md)

@@ -211,6 +211,9 @@ def publish(t, s):
     from dermatology import render
 
     skin_cards = render(t, table, show, export)
+    from ophthalmology import render as render_eye
+
+    eye_cards = render_eye(t, table, show, export)
     pages = {}
     byid = {r["release_id"]: r for r in rows}
     sources = {x["upstream_record_id"]: x for x in t["evidence"]}
@@ -300,8 +303,10 @@ def publish(t, s):
             card += f"[{show(claim['source_title'])}]({claim['source_url']}) — {show(claim['evidence_description'])}\n\n"
         for i in r["upstream_record_id"]:
             card += f"- [{i}]({sources[i]['upstream_url']})\n"
-        pages["dataset-cards/" + r["release_id"] + ".md"] = card + skin_cards.get(
-            r["release_id"], ""
+        pages["dataset-cards/" + r["release_id"] + ".md"] = (
+            card
+            + skin_cards.get(r["release_id"], "")
+            + eye_cards.get(r["release_id"], "")
         )
     for dim, key in dims.items():
         bins = defaultdict(list)
@@ -343,6 +348,18 @@ def publish(t, s):
     )
     analyse(rows, edges)
     figures(rows)
+    # Matplotlib writes spaces at line breaks inside SVG path data on Windows.
+    for stem in ("inputs", "objectives", "timeline", "ophthalmology_scope"):
+        svg = Path("assets/figures", stem + ".svg")
+        if svg.exists():
+            write(
+                svg,
+                "\n".join(
+                    line.rstrip()
+                    for line in svg.read_text(encoding="utf8").splitlines()
+                )
+                + "\n",
+            )
     keys = list(rows[0])
     export(
         "data/exports/releases.csv",

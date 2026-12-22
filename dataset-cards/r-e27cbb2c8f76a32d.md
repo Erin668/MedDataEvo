@@ -56,3 +56,18 @@ No verified edge recorded.
 
 - [src-aae09c5b106924b9](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L3570)
 - [src-3218007bcb8a50be](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L452)
+
+## Ophthalmology screening
+
+Candidate · unresolved · [1](https://zenodo.org/records/13883485)
+
+Original Zenodo release has masks. Kaggle packaging unconfirmed.
+
+Reference only, pending identity review
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Toxoplasmosis detection | lesion masks | Unknown |
+
+
+[Methods and open questions](../docs/ophthalmology_verification_report.md)

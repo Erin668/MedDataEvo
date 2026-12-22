@@ -56,3 +56,18 @@ No verified edge recorded.
 
 - [src-fdc0c30198046348](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L2562)
 - [src-cdc058a3460d0e9c](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L389)
+
+## Ophthalmology screening
+
+Candidate · unresolved · [1](https://pubmed.ncbi.nlm.nih.gov/36405815/)
+
+Later study used 88702 images from 44351 patients for model comparisons. Not a release census.
+
+Reference only, pending identity review
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| DR grading | image grade | Unknown |
+
+
+[Methods and open questions](../docs/ophthalmology_verification_report.md)

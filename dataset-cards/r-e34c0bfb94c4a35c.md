@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Ophthalmology | verified_present |
 | Reported anatomy | Retina | reported |
 | Organ | Unknown | unknown |
 | Reported condition | Ophthalmic Diseases | reported |
@@ -20,26 +20,26 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Reported modality | Fundus | reported |
 | Reported scale | 3,200 | reported |
 | Number of patients | Unknown | unknown |
-| Number of images | Unknown | unknown |
+| Number of images | 3200 | verified_present |
 | Number of volumes | Unknown | unknown |
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | Fundus photography image | verified_present |
+| Output structure | image label, multi-label vector | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Annotation type | image label, multi-label vector | verified_present |
+| Annotation granularity | image | verified_present |
 | Reported label | True | reported |
 | Reported task | Cls | reported |
-| Original tasks | Unknown | unknown |
-| Subsequent tasks | Unknown | unknown |
+| Original tasks | Disease risk classification, Disease identification | verified_present |
+| Subsequent tasks | Multi-label disease classification | verified_present |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | registration | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Unknown year; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -50,9 +50,31 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 
 ## Lineage
 
-No verified edge recorded.
+| Source | Relation | Target | Evidence |
+|---|---|---|---|
+| [MuReD](../dataset-cards/r-8217e7dab772088d.md) [↗](https://data.mendeley.com/datasets/pc4mb3h8hz/1) | derived_from | [RFMiD](../dataset-cards/r-e34c0bfb94c4a35c.md) [↗](https://riadd.grand-challenge.org/download-all-classes/) | [MuReD combines ARIA, STARE and RFMiD after processing. Exact intersection unavailable.](https://api.datacite.org/dois/10.17632/pc4mb3h8hz.1) — MuReD combines ARIA, STARE and RFMiD after processing. Exact intersection unavailable. |
 
 ## Evidence
 
+Latest verified release field: 2026-12-22
+
+[RFMiD — www.mdpi.com](https://www.mdpi.com/2306-5729/6/2/14) — RFMiD — imaging_modality, anatomical_region, input_structure, medical_specialty, disease, number_of_images, publication_year, original_tasks, annotation_type, output_structure, annotation_granularity
+
+[RFMiD — api.datacite.org](https://api.datacite.org/dois/10.17632/pc4mb3h8hz.1) — RFMiD — subsequent_tasks
+
 - [src-8b058486184d5e9d](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L7442)
 - [src-17fcf4ba491fa3df](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L772)
+
+## Ophthalmology screening
+
+Ophthalmology · partial · [1](https://www.mdpi.com/2306-5729/6/2/14)
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Disease risk classification | image label | Unknown |
+| Disease identification | multi-label vector | Unknown |
+
+
+[Methods and open questions](../docs/ophthalmology_verification_report.md)

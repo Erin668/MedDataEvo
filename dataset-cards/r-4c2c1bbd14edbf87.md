@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Ophthalmology | inferred |
+| Medical specialty | Ophthalmology | verified_present |
 | Reported anatomy | Retina | reported |
 | Organ | Unknown | unknown |
 | Reported condition | AO-SLO Cone Photoreceptor | reported |
@@ -25,21 +25,21 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | Adaptive optics scanning laser ophthalmoscopy image | verified_present |
+| Output structure | cell markings | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Annotation type | cell markings | verified_present |
+| Annotation granularity | cell | verified_present |
 | Reported label | True | reported |
 | Reported task | Seg | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Cone segmentation | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
-| Access type | Unknown | unknown |
+| Access type | Research only | verified_present |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,5 +54,25 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-22
+
+[AO-SLO Photoreceptor Seg. — people.duke.edu](https://people.duke.edu/~sf59/Chiu_BOE_2013_dataset.htm) — AO-SLO Photoreceptor Seg. — imaging_modality, anatomical_region, input_structure, medical_specialty, publication_year, original_tasks, annotation_type, output_structure, annotation_granularity
+
+[AO-SLO Photoreceptor Seg. — people.duke.edu](https://people.duke.edu/~sf59/software.html) — Duke software and data page restricts use to research. Contact the licensing office for other uses.
+
 - [src-51b9ffccb13093e9](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L2898)
 - [src-2e0063cc92850852](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L410)
+
+## Ophthalmology screening
+
+Ophthalmology · partial · [1](https://people.duke.edu/~sf59/Chiu_BOE_2013_dataset.htm) [2](https://people.duke.edu/~sf59/software.html)
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Cone segmentation | cell markings | Unknown |
+
+- [related_view](r-7cad4ac94030afbd.md) — Shared benchmark or possible mirror. Sample identity and overlap must be checked separately. [Source](https://people.duke.edu/~sf59/Chiu_BOE_2013_dataset.htm)
+
+[Methods and open questions](../docs/ophthalmology_verification_report.md)

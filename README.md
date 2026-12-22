@@ -1,11 +1,15 @@
 # MedDataEvo
-### The Evolution of Medical AI Through the Lens of Datasets
+### Ophthalmology evidence review
+
+[Scope and open questions](docs/ophthalmology_verification_report.md) · [Evolution](docs/ophthalmology_evolution.md) · [Records](data/exports/ophthalmology_verified.jsonl) · [Corrections](data/exports/ophthalmology_corrections.csv) · [Lineage](data/exports/ophthalmology_lineage.jsonl)
+
+## The Evolution of Medical AI Through the Lens of Datasets
 
 How has the evolution of medical datasets reflected and shaped the development of medical artificial intelligence?
 
 This research inventory follows changes in what a model observes, what supervision accompanies each sample and which capabilities researchers evaluate. It supports survey screening and evidence review. It contains metadata only.
 
-**1,124 candidate releases** · **990 families (1 verified)** · **48 partially checked records** · [Migration audit](docs/migration.md)
+**1,124 candidate releases** · **990 families (1 verified)** · **134 partially checked records** · [Migration audit](docs/migration.md)
 
 ## Dermatology evidence review
 

@@ -1,25 +1,72 @@
 release_year,annotation_granularity,release_count
+2003,pixel,1
+2004,"vessel, image",1
+2009,vessel,1
+2011,image,2
+2012,boundary,1
+2012,cell,1
+2012,image,1
 2013,Lesion boundary and image,1
+2013,boundary,1
+2013,cell,2
+2013,image,1
+2013,pair,1
+2013,pixel,2
+2014,pixel,1
+2014,volume,1
 2015,Figure and subfigure,2
 2015,Image,1
+2015,lesion,1
+2015,vessel,1
 2016,Figure and subfigure,7
 2016,"Pixel, Superpixel, Image",1
+2016,patch,1
+2016,vessel,1
 2017,"Pixel, Superpixel, Image",1
 2017,Voxel,2
-2018,Image,1
+2017,frame,1
+2017,pixel,1
+2017,volume,1
+2017,voxel,1
+2018,Image,2
 2018,Lesion case,1
 2018,Patch,1
+2018,Phase onset,1
 2018,"Pixel, Image",1
 2018,Voxel,1
+2018,eye,1
+2018,"pixel, image, landmark",1
+2018,volume,1
 2019,Image,1
+2019,"angle, landmark",1
+2019,cell,1
+2019,image,2
+2019,"image, pixel, landmark, lesion",1
+2019,pixel,1
 2020,Image,1
 2020,Lesion linked to images,1
 2020,Nucleus,1
 2020,Pixel,1
 2020,Question,1
 2020,Ulcer instance,1
-2021,Image,2
+2020,frame,1
+2020,image,4
+2020,"image, pixel, landmark, lesion",1
+2020,pixel,1
+2021,Image,3
 2021,Image and pixel,1
 2021,Nucleus,2
+2021,Vessel centerline and pixel,1
+2021,cell,1
+2021,"clip, pixel",1
+2021,"landmark, pixel",1
 2022,Cell,1
+2022,Pixel and image,1
 2022,Tissue region,1
+2022,"eye, contour",1
+2022,image,1
+2022,pixel,1
+2023,Phase and pixel,1
+2023,Visual field and test location,1
+2023,contour,1
+2025,video,1

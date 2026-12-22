@@ -2,6 +2,25 @@
 
 [Home](../../README.md) · ↗ opens the recorded source or the inventory row. Memberships can overlap.
 
+## Adaptive optics OCT (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [Soltanian Optica 2021](../../dataset-cards/r-58d80aedb08ea5d0.md) [↗](https://people.duke.edu/~sf59/Soltanian_Optica_2021.htm) | 2021 | Seg |
+
+## Adaptive optics scanning laser ophthalmoscopy (2)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [SinaFarsiu-009-Chiu_BOE_2013](../../dataset-cards/r-7cad4ac94030afbd.md) [↗](https://people.duke.edu/~sf59/software.html) | 2013 | Seg |
+| [AO-SLO Photoreceptor Seg.](../../dataset-cards/r-4c2c1bbd14edbf87.md) [↗](https://people.duke.edu/~sf59/Chiu_BOE_2013_dataset.htm) | 2013 | Seg |
+
+## Anterior segment OCT (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [iChallenge - AGE19](../../dataset-cards/r-b0ac4b8a57604530.md) [↗](https://age.grand-challenge.org/) | 2019 | Cls |
+
 ## CT (304)
 
 | Dataset | Year | Task |
@@ -327,6 +346,12 @@
 | [SD-128 / SD-198 / SD-260](../../dataset-cards/r-3f4fddb6f6f1ff18.md) [↗](https://workshop2021.isic-archive.com) | 2021 | Cls |
 | [Dermofit Image Library](../../dataset-cards/r-cdfdf508bc5f1b34.md) [↗](https://licensing.edinburgh-innovations.ed.ac.uk/product/dermofit-image-library) | 2021 | Cls |
 
+## Confocal microscopy (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [SinaFarsiu-008-Chiu_BOE_2012](../../dataset-cards/r-d9b3311a2b2077a2.md) [↗](https://people.duke.edu/~sf59/software.html) | 2012 | Seg |
+
 ## Dermoscopy (8)
 
 | Dataset | Year | Task |
@@ -340,7 +365,7 @@
 | [PH2](../../dataset-cards/r-18f7f6bc494e0a35.md) [↗](https://www.fc.up.pt/addi/ph2%5C%20database.html) | 2013 | Cls |
 | [HAM10000](../../dataset-cards/r-e7871498b90e77aa.md) [↗](https://doi.org/10.7910/DVN/DBW86T) | 2018 | Cls |
 
-## Endoscopy (96)
+## Endoscopy (93)
 
 | Dataset | Year | Task |
 |---|---|---|
@@ -386,7 +411,6 @@
 | [SurgVisDom](../../dataset-cards/r-84c28cc47fc6a791.md) [↗](https://surgvisdom.grand-challenge.org/) | 2020 | Cls |
 | [EndoVis 2018-SWAS](../../dataset-cards/r-43d123c191533689.md) [↗](https://endovissub2017-workflow.grand-challenge.org/) | 2018 | Cls |
 | [EndoVis 2019-SWSA](../../dataset-cards/r-7d8fc51f4ad2fb2d.md) [↗](https://endovissub-workflowandskill.grand-challenge.org/EndoVisSub-WorkflowAndSkill/) | 2019 | Cls |
-| [EndoVis 2020-CATARACTS Workflow](../../dataset-cards/r-e401909192df8ead.md) [↗](https://cataracts2020.grand-challenge.org/) | 2020 | Cls |
 | [EndoVis 2021-PETRAW](../../dataset-cards/r-05d9681cebe974e5.md) [↗](https://www.synapse.org/%5C#%21Synapse:syn25147789/wiki/608848) | 2021 | Cls |
 | [EndoVis 2022-SurgToolLoc](../../dataset-cards/r-7ab282bdbf1f6402.md) [↗](https://surgtoolloc.grand-challenge.org/) | 2022 | Cls |
 | [Endo-FM](../../dataset-cards/r-18f039843f8e5b26.md) [↗](https://github.com/med-air/Endo-FM) | 2023 | NA |
@@ -409,7 +433,6 @@
 | [EndoVis15-IST](../../dataset-cards/r-b64bfc62ce570801.md) [↗](https://endovissub-instrument.grand-challenge.org/) | 2015 | Seg, Track |
 | [Robotic Instrument Segmentation](../../dataset-cards/r-678bdd66c4ac0314.md) [↗](https://endovissub2017-roboticinstrumentSeg.grand-challenge.org/) | 2017 | Seg |
 | [ROBUST-MIS](../../dataset-cards/r-7b9e63e09d0ea6d6.md) [↗](https://www.synapse.org/Synapse:syn18779624/wiki/592660) | 2019 | Seg, Det |
-| [EndoVis20-CATARACTS](../../dataset-cards/r-59559bfb7367ff79.md) [↗](https://cataracts2020.grand-challenge.org/) | 2020 | Seg |
 | [EndoVis21-HeiSurf](../../dataset-cards/r-02f32946ef738031.md) [↗](https://www.synapse.org/%5C#%21Synapse:syn25101790/wiki/608802) | 2021 | Seg, Det, Track |
 | [EndoVis22-P2ILF](../../dataset-cards/r-c467c9a9ec48af07.md) [↗](https://p2ilf.grand-challenge.org/) | 2022 | Seg, Reg |
 | [SegSTRONG-C](../../dataset-cards/r-b6d5d530792ee68f.md) [↗](https://github.com/hding2455/CaRTS) | 2024 | Seg |
@@ -421,7 +444,6 @@
 | [EndoVis22-SAR-RARP50](../../dataset-cards/r-0cfd380788183e92.md) [↗](https://rdr.ucl.ac.uk/projects/SAR-RARP50_Seg_of_surgical_instrumentation_and_Action_Recognition_on_Robot-Assisted_Radical_Prostatectomy_Challenge/191091) | 2022 | Seg, Cls |
 | [PhaKIR](../../dataset-cards/r-7198f7b10296369b.md) [↗](https://phakir.re-mic.de/) | 2024 | Seg, Det, Cls |
 | [SurgVU](../../dataset-cards/r-7c090ba3d1b185fb.md) [↗](https://surgvu24.grand-challenge.org/) | 2024 | Seg, Det, Cls |
-| [LensID](../../dataset-cards/r-20098c243d44406b.md) [↗](https://ftp.itec.aau.at/datasets/ovid/LensID/) | 2021 | Det, Seg |
 | [AutoLaparo](../../dataset-cards/r-d950c1330bc2bce4.md) [↗](https://autolaparo.github.io/) | 2022 | Seg |
 | [CholecSeg8k](../../dataset-cards/r-63b8064da6b410a6.md) [↗](https://huggingface.co/datasets/minwoosun/CholecSeg8k) | 2020 | Seg |
 | [CholecInstanceSeg](../../dataset-cards/r-137eb5483194e203.md) [↗](https://github.com/cai4cai/cholec_instance_seg) | 2024 | Seg |
@@ -440,6 +462,53 @@
 | [ERS](../../dataset-cards/r-c571b0bedd3b87ea.md) [↗](https://cvlab.eti.pg.gda.pl/publications/endoscopy-dataset) | 2022 | Cls, Seg |
 | [SUN-SEG](../../dataset-cards/r-e6337a77b6c1d7f0.md) [↗](https://github.com/GewelsJI/VPS) | 2022 | Seg |
 | [SARAS-MESAD](../../dataset-cards/r-08b22fef45512b15.md) [↗](https://saras-mesad.grand-challenge.org/dataset/) | 2021 | Det |
+
+## Fluorescein angiography (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [SinaFarsiu-010-Rabbani_IOVS_2014](../../dataset-cards/r-c9cddc85e5bbecfc.md) [↗](https://people.duke.edu/~sf59/software.html) | 2015 | Seg |
+
+## Fundus photography (36)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [SinaFarsiu-012-Estrada_TMI_2015](../../dataset-cards/r-8fb6370a4e52e363.md) [↗](https://people.duke.edu/~sf59/software.html) | 2015 | Seg |
+| [DRISHTI-GS](../../dataset-cards/r-6925dbdd2667505e.md) [↗](https://cvit.iiit.ac.in/projects/mip/drishti-gs/mip-dataset2/Home.php) | 2014 | Seg |
+| [CHASE](../../dataset-cards/r-7a858910acc10812.md) [↗](https://blogs.kingston.ac.uk/retinal/chasedb1/) | 2009 | Seg |
+| [STARE](../../dataset-cards/r-b8239ab07b391f5c.md) [↗](http://cecas.clemson.edu/~ahoover/stare/) | 2004 | Seg |
+| [DRIVE](../../dataset-cards/r-954f3a162f6b93f7.md) [↗](https://drive.grand-challenge.org/) | 2003 | Seg |
+| [IDRID2018](../../dataset-cards/r-a0f05358a148ebb9.md) [↗](https://idrid.grand-challenge.org/Data/) | 2018 | Seg, Cls |
+| [DRHAGIS](../../dataset-cards/r-640257d52edb9a03.md) [↗](https://paperswithcode.com/dataset/dr-hagis) | 2017 | Seg |
+| [ODIR](../../dataset-cards/r-505ddea917ce62db.md) [↗](https://odir2019.grand-challenge.org/dataset/) | 2019 | Cls |
+| [RIADD (RFMiD)](../../dataset-cards/r-c2eb9e28a83c3de5.md) [↗](https://riadd.grand-challenge.org/) | 2020 | Cls |
+| [MESSIDOR-2](../../dataset-cards/r-7cc57b5cc6ff2bc8.md) [↗](https://www.adcis.net/en/third-party/messidor2/?highlight=messidor) | 2013 | Cls |
+| [iChallenge-ADAM](../../dataset-cards/r-9a90c50578601cf4.md) [↗](https://amd.grand-challenge.org/) | 2020 | Cls |
+| [AIROGS](../../dataset-cards/r-a9fe40ff7d23f223.md) [↗](https://airogs.grand-challenge.org/) | 2021 | Cls |
+| [HRF](../../dataset-cards/r-e17ceb4746f8056c.md) [↗](https://www5.cs.fau.de/fileadmin/research/datasets/fundus-images/healthy.zip) | Unknown | Seg |
+| [iChallenge-PALM19](../../dataset-cards/r-cf94cb02349e5df8.md) [↗](https://palm.grand-challenge.org/) | 2019 | Seg |
+| [DeepDR-Task1](../../dataset-cards/r-1731f3da2a5f58dc.md) [↗](https://isbi.deepdr.org/) | 2020 | Cls |
+| [RITE](../../dataset-cards/r-bf97266205240665.md) [↗](https://eye.medicine.uiowa.edu/rite-dataset) | 2013 | Seg |
+| [ACRIMA](../../dataset-cards/r-f3833e5e5430c1d8.md) [↗](https://figshare.com/s/c2d31f850af14c5b5232) | 2019 | Cls |
+| [Yangxi](../../dataset-cards/r-f91216012d37cfd4.md) [↗](https://zenodo.org/record/3393265) | 2019 | Cls |
+| [JSIEC](../../dataset-cards/r-32f6cf67dc9a0291.md) [↗](https://www.kaggle.com/datasets/linchundan/fundusimage1000) | 2018 | Cls |
+| [INSPIRE (Stereo)](../../dataset-cards/r-89246e0cbd3d0ab5.md) [↗](https://eye.medicine.uiowa.edu/inspire-datasets) | 2011 | Reg |
+| [INSPIRE (AVR)](../../dataset-cards/r-fb7204ac4ec60d6b.md) [↗](https://eye.medicine.uiowa.edu/inspire-datasets) | 2011 | Reg |
+| [HRF Quality Assessment](../../dataset-cards/r-99e448f0c2a8f504.md) [↗](https://www5.cs.fau.de/research/data/fundus-images/) | 2013 | Reg |
+| [HRF Segmentation](../../dataset-cards/r-25c66e13f331dfe6.md) [↗](https://www5.cs.fau.de/research/data/fundus-images/) | 2013 | Seg |
+| [OIA-ODIR](../../dataset-cards/r-359af68eb3b29c98.md) [↗](https://odir2019.grand-challenge.org/dataset/) | 2019 | Cls |
+| [DeepDR-Task2](../../dataset-cards/r-e188f4b50c98c62d.md) [↗](https://isbi.deepdr.org/) | 2020 | Reg |
+| [RFMiD 2.0](../../dataset-cards/r-cd8cb890c04a5025.md) [↗](https://zenodo.org/record/7505822) | 2023 | Cls |
+| [MuReD](../../dataset-cards/r-8217e7dab772088d.md) [↗](https://data.mendeley.com/datasets/pc4mb3h8hz/1) | 2022 | Cls |
+| [BEH](../../dataset-cards/r-07701c87e4451a31.md) [↗](https://github.com/mirtanvirislam/Deep-Learning-Based-Glaucoma-Detection-with-Cropped-Optic-Cup-and-Disc-and-Blood-Vessel-Segmentation) | Unknown | NA |
+| [LAG](../../dataset-cards/r-7d7dfa06de8533ea.md) [↗](https://github.com/smilell/AG-CNN) | Unknown | NA |
+| [DHRF](../../dataset-cards/r-398d0dc6141a0360.md) [↗](https://www.kaggle.com/datasets/nikkich9/derbi-hackathon-retinal-fundus-image-dataset) | 2021 | Cls |
+| [E-ophta](../../dataset-cards/r-6400aff83b2a6ca6.md) [↗](https://www.adcis.net/en/third-party/e-ophtha/) | Unknown | Seg |
+| [FIVES](../../dataset-cards/r-cc7d2ea7a537c89a.md) [↗](https://figshare.com/articles/dataset/FIVES_A_Fundus_Image_Dataset_for_AI-based_Vessel_Segmentation/21727913) | Unknown | Seg |
+| [PAPILA](../../dataset-cards/r-8c6be91eb6a090e8.md) [↗](https://doi.org/10.6084/m9.figshare.14798004.v1) | 2022 | Seg |
+| [RFMiD](../../dataset-cards/r-e34c0bfb94c4a35c.md) [↗](https://riadd.grand-challenge.org/download-all-classes/) | Unknown | Cls |
+| [Chaksu](../../dataset-cards/r-8f66fa724983b5eb.md) [↗](https://doi.org/10.6084/m9.figshare.20123135) | 2023 | Seg |
+| [GAMMA](../../dataset-cards/r-203f24cfb1bd0142.md) [↗](https://gamma.grand-challenge.org/) | 2021 | Cls/Seg/Loc |
 
 ## Histopathology (3)
 
@@ -463,6 +532,29 @@
 | [CMB-MEL](../../dataset-cards/r-3864d07a1bcfb66d.md) [↗](https://www.cancerimagingarchive.net/collection/cmb-mel/) | 2022 | Cls |
 | [CMB-MEL](../../dataset-cards/r-2dcffee0e51e10a0.md) [↗](https://www.cancerimagingarchive.net/collection/cmb-mel/) | 2022 | Cls |
 | [CMB-MEL](../../dataset-cards/r-8c9ebddcff5f9693.md) [↗](https://www.cancerimagingarchive.net/collection/cmb-mel/) | 2022 | Cls |
+
+## In vivo confocal microscopy (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [Corneal Nerve Tortuosity](../../dataset-cards/r-ef9acf961f1b047f.md) [↗](http://bioimlab.dei.unipd.it/Data%5C%20Sets.htm) | 2011 | Cls |
+
+## Infrared eye photography (6)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [MRL Eye Glasses cls](../../dataset-cards/r-664ebf8d625cc24f.md) [↗](http://mrl.cs.vsb.cz/eyedataset) | 2018 | Cls |
+| [MRL Eye Eye state cls](../../dataset-cards/r-b3a55f87b0a7aa22.md) [↗](http://mrl.cs.vsb.cz/eyedataset) | 2018 | Cls |
+| [MRL Eye Reflections cls](../../dataset-cards/r-1e9b93948edf6add.md) [↗](http://mrl.cs.vsb.cz/eyedataset) | 2018 | Cls |
+| [MRL Eye Image quality cls](../../dataset-cards/r-304d2b4fd4bec6af.md) [↗](http://mrl.cs.vsb.cz/eyedataset) | 2018 | Cls |
+| [MRL Eye Sensor type cls](../../dataset-cards/r-d5f3ce7404774afd.md) [↗](http://mrl.cs.vsb.cz/eyedataset) | 2018 | Cls |
+| [MRL Eye Gender](../../dataset-cards/r-3bd75d86e26f9cbd.md) [↗](http://mrl.cs.vsb.cz/eyedataset) | 2018 | Cls |
+
+## Infrared reflectance imaging (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [RAVIR](../../dataset-cards/r-2fafa0f2bd419d3e.md) [↗](https://ravir.grand-challenge.org/) | 2022 | Seg |
 
 ## MRI (333)
 
@@ -816,40 +908,53 @@
 | [ImageCLEF 2016](../../dataset-cards/r-1bf989677a87e175.md) [↗](https://www.imageclef.org/2016/medical) | 2016 | Cls |
 | [ImageCLEF 2016](../../dataset-cards/r-ce3e446857e69adf.md) [↗](https://www.imageclef.org/2016/medical) | 2016 | Cls |
 
-## OCT (30)
+## Near-infrared fundus imaging (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [OLIVES](../../dataset-cards/r-1a587f2f9448b537.md) [↗](https://github.com/olivesgatech/OLIVES_Dataset) | 2022 | Cls |
+
+## OCT (17)
 
 | Dataset | Year | Task |
 |---|---|---|
 | [OCT2017](../../dataset-cards/r-ea9284da6ec5d9a0.md) [↗](https://www.kaggle.com/paultimothymooney/kermany2018/code) | 2018 | Cls |
 | [Retinal OCT - C8](../../dataset-cards/r-50dc9596fc4284d3.md) [↗](https://www.kaggle.com/obulisainaren/retinal-oct-c8) | 2021 | Cls |
-| [iChallenge - AGE19](../../dataset-cards/r-b0ac4b8a57604530.md) [↗](https://age.grand-challenge.org/) | 2019 | Cls |
-| [DRAC22](../../dataset-cards/r-a651904e592f1d64.md) [↗](https://drac22.grand-challenge.org/) | 2022 | Seg |
 | [iChallenge - GOALS](../../dataset-cards/r-fcd7196e735c47d0.md) [↗](https://ichallenges.grand-challenge.org/iChallenge-GON3/) | 2022 | Seg |
 | [Eye OCT Datasets](../../dataset-cards/r-359c53fd984fef3c.md) [↗](https://tianchi.aliyun.com/dataset/dataDetail?dataId=90672) | 2021 | Cls |
 | [APTOS-2021](../../dataset-cards/r-8e1af5c19151b12b.md) [↗](https://tianchi.aliyun.com/dataset/dataDetail?dataId=120006) | 2022 | Pred |
 | [APTOS Cross-Country Datasets_stage1](../../dataset-cards/r-01317e664138f8f8.md) [↗](https://tianchi.aliyun.com/dataset/dataDetail?dataId=127971) | 2022 | Pred |
 | [Canada OCT Retinal Images (Subset)](../../dataset-cards/r-db8897673fcba26b.md) [↗](https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP/UIOXXK) | 2018 | Seg |
-| [SinaFarsiu-002-Fang_TMI_2013](../../dataset-cards/r-4a0733a6c6cbac70.md) [↗](https://people.duke.edu/~sf59/software.html) | 2013 | Seg |
-| [SinaFarsiu-003-Fang_BOE_2012](../../dataset-cards/r-bcc8fc2e71895678.md) [↗](https://people.duke.edu/~sf59/software.html) | 2012 | Seg |
-| [SinaFarsiu-008-Chiu_BOE_2012](../../dataset-cards/r-d9b3311a2b2077a2.md) [↗](https://people.duke.edu/~sf59/software.html) | 2012 | Seg |
-| [SinaFarsiu-009-Chiu_BOE_2013](../../dataset-cards/r-7cad4ac94030afbd.md) [↗](https://people.duke.edu/~sf59/software.html) | 2013 | Seg |
-| [SinaFarsiu-010-Rabbani_IOVS_2014](../../dataset-cards/r-c9cddc85e5bbecfc.md) [↗](https://people.duke.edu/~sf59/software.html) | 2015 | Seg |
-| [SinaFarsiu-012-Estrada_TMI_2015](../../dataset-cards/r-8fb6370a4e52e363.md) [↗](https://people.duke.edu/~sf59/software.html) | 2015 | Seg |
 | [SinaFarsiu-013-Estrada_PAMI_2015](../../dataset-cards/r-4d390dad71fd9df5.md) [↗](https://people.duke.edu/~sf59/software.html) | 2015 | Seg |
 | [SinaFarsiu-018-Yang_BOE_2021](../../dataset-cards/r-0c1c7c7653810ced.md) [↗](https://people.duke.edu/~sf59/software.html) | 2021 | Seg |
 | [APTOS Cross-Country Datasets_stage2](../../dataset-cards/r-f8aabd6d68d555b6.md) [↗](https://tianchi.aliyun.com/dataset/dataDetail?dataId=127971) | 2022 | Pred |
 | [RETOUCH](../../dataset-cards/r-191eef62af0de7ea.md) [↗](https://retouch.grand-challenge.org/Home/) | 2017 | Seg |
-| [ROCC](../../dataset-cards/r-b0c2eec71691c428.md) [↗](https://rocc.grand-challenge.org/) | 2017 | Cls |
 | [OCT Glaucoma Detection](../../dataset-cards/r-914b235528a72b0b.md) [↗](https://doi.org/10.5281/zenodo.1481223) | 2018 | Cls |
 | [OLIVES](../../dataset-cards/r-1a587f2f9448b537.md) [↗](https://github.com/olivesgatech/OLIVES_Dataset) | 2022 | Cls |
 | [GAMMA](../../dataset-cards/r-203f24cfb1bd0142.md) [↗](https://gamma.grand-challenge.org/) | 2021 | Cls/Seg/Loc |
-| [Farsiu Ophthalmology 2013](../../dataset-cards/r-ceeeafd215193eac.md) [↗](https://people.duke.edu/~sf59/RPEDC_Ophth_2013_dataset.htm) | 2013 | Seg/Cls |
-| [Chiu IOVS 2011](../../dataset-cards/r-aa3f79226c89f0e9.md) [↗](https://people.duke.edu/~sf59/Chiu_IOVS_2011_dataset.htm) | 2012 | Seg/Cls |
 | [Chiu BOE 2014 dataset](../../dataset-cards/r-de8ea20fb4fefd54.md) [↗](https://people.duke.edu/~sf59/Chiu_BOE_2014_dataset.htm) | 2014 | Seg |
-| [Srinivasan BOE 2014](../../dataset-cards/r-2ee21de58616f075.md) [↗](https://people.duke.edu/~sf59/Srinivasan_BOE_2014_dataset.htm) | 2014 | Cls |
-| [Soltanian Optica 2021](../../dataset-cards/r-58d80aedb08ea5d0.md) [↗](https://people.duke.edu/~sf59/Soltanian_Optica_2021.htm) | 2021 | Seg |
 | [STAGE](../../dataset-cards/r-9f2b358a5832f81d.md) [↗](https://doi.org/10.5281/zenodo.7835341) | 2023 | Reg/Cls |
 | [Eye OCT Datasets](../../dataset-cards/r-0daf3337885015a9.md) [↗](https://tianchi.aliyun.com/dataset/dataDetail?dataId=90672) | 2021 | Cls/Seg |
+
+## OCT angiography (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [ROSE](../../dataset-cards/r-169647254adaf6ab.md) [↗](https://imed.nimte.ac.cn/dataofrose.html) | 2021 | Seg |
+
+## Ophthalmic surgical video (9)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [CATARACTS](../../dataset-cards/r-5a98265b01a2128f.md) [↗](https://cataracts.grand-challenge.org/) | 2017 | Cls, Det |
+| [EndoVis 2020-CATARACTS Workflow](../../dataset-cards/r-e401909192df8ead.md) [↗](https://cataracts2020.grand-challenge.org/) | 2020 | Cls |
+| [CatRelDet](../../dataset-cards/r-73eeeb52b06d0555.md) [↗](https://ftp.itec.aau.at/datasets/ovid/relevant-cat-actions/index.html) | 2020 | Cls, Det |
+| [EndoVis20-CATARACTS](../../dataset-cards/r-59559bfb7367ff79.md) [↗](https://cataracts2020.grand-challenge.org/) | 2020 | Seg |
+| [Cataract-1K](../../dataset-cards/r-c8fe2dbf9c09d0e4.md) [↗](https://github.com/Negin-Ghamsarian/Cataract-1K) | 2023 | Seg, Det, Cls |
+| [LensID](../../dataset-cards/r-20098c243d44406b.md) [↗](https://ftp.itec.aau.at/datasets/ovid/LensID/) | 2021 | Det, Seg |
+| [CaDIS](../../dataset-cards/r-32ded821e57921c5.md) [↗](https://cataracts.grand-challenge.org/CaDIS/) | 2019 | Seg |
+| [Cataract-101](../../dataset-cards/r-ee17729748444c30.md) [↗](https://zenodo.org/record/1220951) | 2018 | Cls |
+| [Ophora-160K](../../dataset-cards/r-22ebe07fc5881a19.md) [↗](https://github.com/uni-medical/Ophora) | 2025 | Captioning |
 
 ## PET (115)
 
@@ -971,11 +1076,58 @@
 | [CMB-MEL](../../dataset-cards/r-8c9ebddcff5f9693.md) [↗](https://www.cancerimagingarchive.net/collection/cmb-mel/) | 2022 | Cls |
 | [QIDW](../../dataset-cards/r-9611bb4ee686588a.md) [↗](https://qidw.rsna.org/) | 2015 | QA |
 
+## Phase contrast microscopy (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [nanni2016texture](../../dataset-cards/r-a4d4dea21be1c566.md) [↗](https://figshare.com/s/d6fb591f1beb4f8efa6f) | 2016 | Cls |
+
+## Scanning laser ophthalmoscopy (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [RetinaCheck (IOSTAR)](../../dataset-cards/r-eaf9b7f468f2096b.md) [↗](http://www.retinacheck.org/download-iostar-retinal-vessel-segmentation-dataset) | 2016 | Seg |
+
+## Slit lamp photography (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [Ophthalmic Slit Lamp](../../dataset-cards/r-249d7a16ba443f7c.md) [↗](https://plos.figshare.com/articles/dataset/Predicting_the_progression_of_ophthalmic_disease_based_on_slit-lamp_images_using_a_deep_temporal_sequence_network/6883823) | 2018 | NA |
+
 ## Smartphone clinical photography (1)
 
 | Dataset | Year | Task |
 |---|---|---|
 | [PAD-UFES-20](../../dataset-cards/r-687e96b78d9cd121.md) [↗](https://data.mendeley.com/datasets/zr7vgbcyr2/1) | 2020 | Cls |
+
+## Spectral-domain OCT (6)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [SinaFarsiu-002-Fang_TMI_2013](../../dataset-cards/r-4a0733a6c6cbac70.md) [↗](https://people.duke.edu/~sf59/software.html) | 2013 | Seg |
+| [SinaFarsiu-003-Fang_BOE_2012](../../dataset-cards/r-bcc8fc2e71895678.md) [↗](https://people.duke.edu/~sf59/software.html) | 2012 | Seg |
+| [ROCC](../../dataset-cards/r-b0c2eec71691c428.md) [↗](https://rocc.grand-challenge.org/) | 2017 | Cls |
+| [Farsiu Ophthalmology 2013](../../dataset-cards/r-ceeeafd215193eac.md) [↗](https://people.duke.edu/~sf59/RPEDC_Ophth_2013_dataset.htm) | 2013 | Seg/Cls |
+| [Chiu IOVS 2011](../../dataset-cards/r-aa3f79226c89f0e9.md) [↗](https://people.duke.edu/~sf59/Chiu_IOVS_2011_dataset.htm) | 2012 | Seg/Cls |
+| [Srinivasan BOE 2014](../../dataset-cards/r-2ee21de58616f075.md) [↗](https://people.duke.edu/~sf59/Srinivasan_BOE_2014_dataset.htm) | 2014 | Cls |
+
+## Specular microscopy (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [Corneal Endothelial Cell](../../dataset-cards/r-81cb4f93b32526d7.md) [↗](https://github.com/daboe01/SREP-18-33533B) | 2019 | Seg |
+
+## Ultra-widefield OCT angiography (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [DRAC22](../../dataset-cards/r-a651904e592f1d64.md) [↗](https://drac22.grand-challenge.org/) | 2022 | Seg |
+
+## Ultra-widefield fundus photography (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [DeepDR-Task3](../../dataset-cards/r-2116beb38e1f750a.md) [↗](https://isbi.deepdr.org/) | 2020 | Cls |
 
 ## Ultrasound (63)
 
@@ -1045,19 +1197,13 @@
 | [$$-RegPro2023](../../dataset-cards/r-aed45860d9003975.md) [↗](https://muregpro.github.io/) | 2023 | Reg/lmk |
 | [STACOM 2011](../../dataset-cards/r-5ac6d88fa2f4871f.md) [↗](https://www.cardiacatlas.org/motion-tracking-2011-challenge/) | 2011 | Reg/Trk |
 
-## Unknown (406)
+## Unknown (351)
 
 | Dataset | Year | Task |
 |---|---|---|
 | [Monkeypox Skin Image Dataset](../../dataset-cards/r-de919b8474dcfc83.md) [↗](https://www.heywhale.com/mw/dataset/62eb75d6fef0903951b1f199) | 2022 | Cls |
 | [Vitiligo Images](../../dataset-cards/r-a701a26c23498f94.md) [↗](https://www.heywhale.com/mw/dataset/5ddca5fbca27f8002c4a1614) | 2019 | NA |
 | [MedMNIST](../../dataset-cards/r-5b581482ff4244e1.md) [↗](https://medmnist.com/v1) | 2020 | Cls |
-| [RAVIR](../../dataset-cards/r-2fafa0f2bd419d3e.md) [↗](https://ravir.grand-challenge.org/) | 2022 | Seg |
-| [MRL Eye Glasses cls](../../dataset-cards/r-664ebf8d625cc24f.md) [↗](http://mrl.cs.vsb.cz/eyedataset) | 2018 | Cls |
-| [MRL Eye Eye state cls](../../dataset-cards/r-b3a55f87b0a7aa22.md) [↗](http://mrl.cs.vsb.cz/eyedataset) | 2018 | Cls |
-| [MRL Eye Reflections cls](../../dataset-cards/r-1e9b93948edf6add.md) [↗](http://mrl.cs.vsb.cz/eyedataset) | 2018 | Cls |
-| [MRL Eye Image quality cls](../../dataset-cards/r-304d2b4fd4bec6af.md) [↗](http://mrl.cs.vsb.cz/eyedataset) | 2018 | Cls |
-| [MRL Eye Sensor type cls](../../dataset-cards/r-d5f3ce7404774afd.md) [↗](http://mrl.cs.vsb.cz/eyedataset) | 2018 | Cls |
 | [AREN0534](../../dataset-cards/r-d20aaa8a77c846fb.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=91357265) | 2021 | Est |
 | [National Lung Screening Trial](../../dataset-cards/r-afa77b7c4bf75464.md) [↗](https://wiki.cancerimagingarchive.net/display/NLST/National+Lung+Screening+Trial) | 2013 | Cls |
 | [MedMNIST](../../dataset-cards/r-840eaf05fefececd.md) [↗](https://medmnist.com/v1) | 2020 | Cls |
@@ -1134,71 +1280,35 @@
 | [CMB-LCA](../../dataset-cards/r-42fded8d1bcb7458.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93258420) | 2022 | NA |
 | [Prostate-MRI](../../dataset-cards/r-8cf70a5707855b46.md) [↗](https://wiki.cancerimagingarchive.net/display/Public/PROSTATE-MRI) | 2011 | NA |
 | [AREN0532](../../dataset-cards/r-300862689d1754a6.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=109379682) | 2022 | NA |
-| [DRISHTI-GS](../../dataset-cards/r-6925dbdd2667505e.md) [↗](http://cvit.iiit.ac.in/projects/mip/drishti-gs/mip-dataset2/Home.php) | 2014 | Seg |
-| [CHASE](../../dataset-cards/r-7a858910acc10812.md) [↗](https://blogs.kingston.ac.uk/retinal/chasedb1/) | 2009 | Seg |
-| [STARE](../../dataset-cards/r-b8239ab07b391f5c.md) [↗](http://cecas.clemson.edu/~ahoover/stare/) | 2004 | Seg |
-| [DRIVE](../../dataset-cards/r-954f3a162f6b93f7.md) [↗](https://drive.grand-challenge.org/) | 2003 | Seg |
-| [IDRID2018](../../dataset-cards/r-a0f05358a148ebb9.md) [↗](https://idrid.grand-challenge.org/) | 2018 | Seg, Cls |
 | [EyePACS](../../dataset-cards/r-eb71e1452edc45ad.md) [↗](https://www.kaggle.com/c/diabetic-retinopathy-detection/data) | 2015 | Cls |
-| [DRHAGIS](../../dataset-cards/r-640257d52edb9a03.md) [↗](https://paperswithcode.com/dataset/dr-hagis) | 2017 | Seg |
-| [ODIR](../../dataset-cards/r-505ddea917ce62db.md) [↗](https://odir2019.grand-challenge.org/) | 2019 | Cls |
-| [RIADD (RFMiD)](../../dataset-cards/r-c2eb9e28a83c3de5.md) [↗](https://riadd.grand-challenge.org/) | 2020 | Cls |
-| [MESSIDOR-2](../../dataset-cards/r-7cc57b5cc6ff2bc8.md) [↗](https://www.adcis.net/en/third-party/messidor2/) | 2013 | Cls |
-| [iChallenge-ADAM](../../dataset-cards/r-9a90c50578601cf4.md) [↗](https://amd.grand-challenge.org/) | 2020 | Cls |
-| [AIROGS](../../dataset-cards/r-a9fe40ff7d23f223.md) [↗](https://airogs.grand-challenge.org/) | 2021 | Cls |
 | [DiaRetDB](../../dataset-cards/r-605d3c40effc1609.md) [↗](https://www.it.lut.fi/project/imageret/) | 2009 | Det |
-| [HRF](../../dataset-cards/r-e17ceb4746f8056c.md) [↗](https://www5.cs.fau.de/fileadmin/research/datasets/fundus-images/healthy.zip) | Unknown | Seg |
-| [iChallenge-PALM19](../../dataset-cards/r-cf94cb02349e5df8.md) [↗](https://palm.grand-challenge.org/) | 2019 | Seg |
 | [Retina Fundus Image Reg.](../../dataset-cards/r-426460e10c1b1a8a.md) [↗](https://tianchi.aliyun.com/dataset/dataDetail?dataId=90112) | 2021 | Reg |
 | [APTOS-2019](../../dataset-cards/r-162641b2cefe7bb2.md) [↗](https://tianchi.aliyun.com/dataset/dataDetail?dataId=120007) | 2021 | Cls |
-| [DeepDR-Task1](../../dataset-cards/r-1731f3da2a5f58dc.md) [↗](https://isbi.deepdr.org/) | 2020 | Cls |
-| [RITE](../../dataset-cards/r-bf97266205240665.md) [↗](https://opendatalab.com/RITE) | 2013 | Seg |
 | [GAMMA (Task1, CFP)](../../dataset-cards/r-f0ed1f42177a7d79.md) [↗](https://gamma.grand-challenge.org/) | 2021 | Cls |
 | [RIM-ONE](../../dataset-cards/r-b22051abc7ce6881.md) [↗](http://medimrg.webs.ull.es/research/retinal-imaging/rim-one/) | 2020 | Seg |
 | [APTOS 2019 Blindness Det.](../../dataset-cards/r-69a2f7ebf8b2f539.md) [↗](https://www.kaggle.com/competitions/aptos2019-blindness-detection/overview) | 2019 | Cls |
 | [Glaucoma Detection](../../dataset-cards/r-082eea23f581b088.md) [↗](https://www.kaggle.com/datasets/sshikamaru/glaucoma-detection) | 2020 | Cls |
-| [ACRIMA](../../dataset-cards/r-f3833e5e5430c1d8.md) [↗](https://figshare.com/s/c2d31f850af14c5b5232) | 2019 | Cls |
-| [AO-SLO Photoreceptor Seg.](../../dataset-cards/r-4c2c1bbd14edbf87.md) [↗](https://people.duke.edu/~sf59/Chiu_BOE_2013_dataset.htm) | 2013 | Seg |
 | [Arteriovenous Nicking](../../dataset-cards/r-e2962ee398aee872.md) [↗](https://people.eng.unimelb.edu.au/thivun/projects/AV_nicking_quantification/) | Unknown | Cls |
 | [Retina](../../dataset-cards/r-6d21c2bc70149f89.md) [↗](https://www.kaggle.com/datasets/jr2ngb/cataractdataset) | 2019 | Cls |
-| [Yangxi](../../dataset-cards/r-f91216012d37cfd4.md) [↗](https://zenodo.org/record/3393265) | 2019 | Cls |
 | [William Hoyt](../../dataset-cards/r-4be77cf410f5c110.md) [↗](https://novel.utah.edu/Hoyt/disc_swelling.php) | 2004 | Cls |
 | [Vampire](../../dataset-cards/r-283d11d6e8777826.md) [↗](https://vampire.computing.dundee.ac.uk/vesselseg.html) | 2011 | Seg |
 | [Retinal Fundus Imgs for Glaucoma](../../dataset-cards/r-9772437bc4a9aaa0.md) [↗](https://deepblue.lib.umich.edu/data/concern/data_sets/3b591905z?locale=en) | 2018 | Cls |
-| [RetinaCheck (IOSTAR)](../../dataset-cards/r-eaf9b7f468f2096b.md) [↗](http://www.retinacheck.org/download-iostar-retinal-vessel-segmentation-dataset) | 2016 | Seg |
-| [Ophthalmic Slit Lamp](../../dataset-cards/r-249d7a16ba443f7c.md) [↗](https://plos.figshare.com/articles/dataset/Predicting_the_progression_of_ophthalmic_disease_based_on_slit-lamp_images_using_a_deep_temporal_sequence_network/6883823) | 2018 | NA |
 | [Miles Iris](../../dataset-cards/r-32d1dc800dbf9271.md) [↗](https://drive.google.com/drive/folders/0B5OBp4zckpLnYkpBcWlubC0tcTA) | 2013 | Cls |
-| [JSIEC](../../dataset-cards/r-32f6cf67dc9a0291.md) [↗](https://www.kaggle.com/datasets/linchundan/fundusimage1000) | 2019 | Cls |
-| [INSPIRE (Stereo)](../../dataset-cards/r-89246e0cbd3d0ab5.md) [↗](https://medicine.uiowa.edu/eye/inspire-datasets) | 2011 | Reg |
-| [INSPIRE (AVR)](../../dataset-cards/r-fb7204ac4ec60d6b.md) [↗](https://medicine.uiowa.edu/eye/inspire-datasets) | 2011 | Reg |
-| [HRF Quality Assessment](../../dataset-cards/r-99e448f0c2a8f504.md) [↗](https://www5.cs.fau.de/research/data/fundus-images/) | 2013 | Reg |
-| [HRF Segmentation](../../dataset-cards/r-25c66e13f331dfe6.md) [↗](https://www5.cs.fau.de/research/data/fundus-images/) | 2013 | Seg |
 | [iChallenge-REFUGE2](../../dataset-cards/r-b7e54a932ac9380b.md) [↗](https://refuge.grand-challenge.org/) | 2020 | Cls |
 | [GAMMA](../../dataset-cards/r-339b294844a40af0.md) [↗](https://gamma.grand-challenge.org/) | 2021 | Cls |
-| [OIA-ODIR](../../dataset-cards/r-359af68eb3b29c98.md) [↗](https://odir2019.grand-challenge.org/introduction/) | 2019 | Cls |
 | [VARPA](../../dataset-cards/r-86c1c8f5542d548b.md) [↗](http://www.varpa.es/research/ophtalmology.html) | 2019 | Cls |
 | [ORVS](../../dataset-cards/r-aa2297333de76f68.md) [↗](https://opendatalab.org.cn/ORVS) | 2020 | Seg |
 | [Retinal Img Quality Assess](../../dataset-cards/r-757799858dbfd6af.md) [↗](https://www.heywhale.com/mw/dataset/5e95d871e7ec38002d034efe) | 2020 | Cls |
 | [iChallenge-GAMMA_3D-OCT](../../dataset-cards/r-4889aa3291896742.md) [↗](https://gamma.grand-challenge.org/) | 2021 | Seg |
-| [DeepDR-Task2](../../dataset-cards/r-e188f4b50c98c62d.md) [↗](https://isbi.deepdr.org/) | 2020 | Reg |
-| [DeepDR-Task3](../../dataset-cards/r-2116beb38e1f750a.md) [↗](https://isbi.deepdr.org/) | 2020 | Cls |
 | [MMAC2023](../../dataset-cards/r-5f48f8a8f81fa7f8.md) [↗](https://codalab.lisn.upsaclay.fr/competitions/12441) | 2023 | Cls |
-| [RFMiD 2.0](../../dataset-cards/r-cd8cb890c04a5025.md) [↗](https://zenodo.org/record/7505822) | 2023 | Cls |
-| [MuReD](../../dataset-cards/r-8217e7dab772088d.md) [↗](https://data.mendeley.com/datasets/pc4mb3h8hz/1) | 2022 | Cls |
 | [Retinal Vessel Tortuosity](../../dataset-cards/r-4a10d46aee827dc3.md) [↗](http://bioimlab.dei.unipd.it/Retinal%20Vessel%20Tortuosity.htm) | 2008 | Reg |
 | [ImageCLEF 2016](../../dataset-cards/r-56e284a2d3cb76bb.md) [↗](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L3346) | Unknown | Cls |
 | [PARAGUAY](../../dataset-cards/r-76c50c1a873aa421.md) [↗](https://zenodo.org/record/3872227) | Unknown | Cls |
-| [BEH](../../dataset-cards/r-07701c87e4451a31.md) [↗](https://github.com/mirtanvirislam/Deep-Learning-Based-Glaucoma-Detection-with-Cropped-Optic-Cup-and-Disc-and-Blood-Vessel-Segmentation) | Unknown | NA |
 | [BiDR](../../dataset-cards/r-d148f58bb3610e33.md) [↗](https://www.kaggle.com/datasets/pkdarabi/diagnosis-of-diabetic-retinopathy) | Unknown | NA |
 | [HarvardGlaucoma](../../dataset-cards/r-0ed4fc4bb870e9c1.md) [↗](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/2EVN4B) | Unknown | NA |
 | [FUND](../../dataset-cards/r-0deb8af0c94a09e1.md) [↗](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L3426) | Unknown | NA |
-| [LAG](../../dataset-cards/r-7d7dfa06de8533ea.md) [↗](https://github.com/smilell/AG-CNN) | Unknown | NA |
-| [DHRF](../../dataset-cards/r-398d0dc6141a0360.md) [↗](https://www.kaggle.com/datasets/nikkich9/derbi-hackathon-retinal-fundus-image-dataset) | Unknown | Cls |
-| [E-ophta](../../dataset-cards/r-6400aff83b2a6ca6.md) [↗](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L3474) | Unknown | Seg |
-| [FIVES](../../dataset-cards/r-cc7d2ea7a537c89a.md) [↗](https://figshare.com/articles/dataset/FIVES_A_Fundus_Image_Dataset_for_AI-based_Vessel_Segmentation/21727913) | Unknown | Seg |
 | [OcularD](../../dataset-cards/r-d447d6e83fd2ca5d.md) [↗](https://www.nature.com/articles/s41598-024-84922-y) | Unknown | Cls |
-| [PAPILA](../../dataset-cards/r-8c6be91eb6a090e8.md) [↗](https://doi.org/10.6084/m9.figshare.14798004.v1) | Unknown | Seg |
-| [Papilledema](../../dataset-cards/r-1d47c6f0b60c961f.md) [↗](https://www.kaggle.com/datasets/shashwatwork/identification-of-pseudopapilledema) | 2018 | Cls |
+| [Papilledema](../../dataset-cards/r-1d47c6f0b60c961f.md) [↗](https://www.kaggle.com/datasets/shashwatwork/identification-of-pseudopapilledema) | 2022 | Cls |
 | [ROD](../../dataset-cards/r-1a9dbdfa54b927b0.md) [↗](https://www.kaggle.com/datasets/gracemariabinu/retinal-occlusion-dataset/data) | 2023 | Cls |
 | [ToxoFundus](../../dataset-cards/r-e27cbb2c8f76a32d.md) [↗](https://www.kaggle.com/datasets/andrewmvd/ocular-toxoplasmosis-fundus-images-dataset) | 2023 | Cls |
 | [GAMMA (Task3, CFP)](../../dataset-cards/r-03f5f4fa95538833.md) [↗](https://gamma.grand-challenge.org/) | 2021 | Seg |
@@ -1320,10 +1430,7 @@
 | [CBC (Counting)](../../dataset-cards/r-5f464bc1d2bd2192.md) [↗](https://github.com/MahmudulAlam/Complete-Blood-Cell-Count-Dataset) | 2019 | Reg |
 | [HuSHeM](../../dataset-cards/r-3e8fee1e1adcd93e.md) [↗](https://opendatalab.com/HuSHeM) | 2017 | Cls |
 | [Kaggle-HPA](../../dataset-cards/r-1df37d58c4a9b079.md) [↗](https://www.kaggle.com/competitions/hpa-single-cell-image-classification/data) | 2021 | Seg |
-| [nanni2016texture](../../dataset-cards/r-a4d4dea21be1c566.md) [↗](https://figshare.com/s/d6fb591f1beb4f8efa6f) | 2016 | Cls |
-| [Corneal Endothelial Cell](../../dataset-cards/r-81cb4f93b32526d7.md) [↗](https://github.com/daboe01/SREP-18-33533B) | 2019 | Seg |
 | [Corneal Nerve](../../dataset-cards/r-494767e017d26e20.md) [↗](http://bioimlab.dei.unipd.it/Data%5C%20Sets.htm) | 2008 | Cls |
-| [Corneal Nerve Tortuosity](../../dataset-cards/r-ef9acf961f1b047f.md) [↗](http://bioimlab.dei.unipd.it/Data%5C%20Sets.htm) | 2011 | Cls |
 | [Cervix93 Cytology](../../dataset-cards/r-f2c194829981d38d.md) [↗](https://github.com/parham-ap/cytology_dataset) | 2018 | Cls |
 | [DLBCL-Morph](../../dataset-cards/r-19f231ad2c131ab9.md) [↗](https://github.com/stanfordmlgroup/DLBCL-Morph) | 2020 | Reg |
 | [2-PM Vessel Dataset](../../dataset-cards/r-d0c74f0d9df19a63.md) [↗](https://opendatalab.org.cn/2-PM_Vessel_Dataset) | 2016 | Seg |
@@ -1349,16 +1456,12 @@
 | [Human Activity Classification with Radar](../../dataset-cards/r-8a81f4d25953f2c9.md) [↗](https://humanactivitiyclassificationwithradar.grand-challenge.org) | 2019 | Cls |
 | [KvasirCapsule-SEG](../../dataset-cards/r-8a2a67e267d55339.md) [↗](https://www.kaggle.com/datasets/debeshjha1/kvasircapsuleseg) | 2021 | Seg |
 | [SCDB](../../dataset-cards/r-b7d30faf36040170.md) [↗](https://opendatalab.org.cn/SCDB) | 2020 | Cls |
-| [ROSE](../../dataset-cards/r-169647254adaf6ab.md) [↗](https://imed.nimte.ac.cn/dataofrose.html) | Unknown | Seg |
 | [CMMD](../../dataset-cards/r-e00a868eff831b82.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230508) | 2021 | Seg, Cls |
 | [CDD-CESM](../../dataset-cards/r-71859d7434630942.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=109379611) | 2021 | Seg, Cls |
 | [OralCancer](../../dataset-cards/r-22ae267f33c5bef0.md) [↗](https://www.kaggle.com/datasets/shivam17299/oral-cancer-lips-and-tongue-images) | 2020 | Cls |
 | [Oral_Diseases](../../dataset-cards/r-c2a340d9cc1a2f41.md) [↗](https://www.kaggle.com/datasets/salmansajid05/oral-diseases) | 2023 | Cls, Det |
-| [MRL Eye Gender](../../dataset-cards/r-3bd75d86e26f9cbd.md) [↗](http://mrl.cs.vsb.cz/eyedataset) | 2018 | Cls |
 | [MITOS-ATYPIA-14](../../dataset-cards/r-ad54b8bf1f595cc2.md) [↗](https://mitos-atypia-14.grand-challenge.org/) | 2013 | Cls |
 | [VinDr-Mammo](../../dataset-cards/r-4e5f070dbde02dce.md) [↗](https://www.physionet.org/content/vindr-mammo/1.0.0/) | Unknown | Det |
-| [RFMiD](../../dataset-cards/r-e34c0bfb94c4a35c.md) [↗](https://riadd.grand-challenge.org/download-all-classes/) | Unknown | Cls |
-| [Chaksu](../../dataset-cards/r-8f66fa724983b5eb.md) [↗](https://doi.org/10.6084/m9.figshare.20123135) | Unknown | Seg |
 | [PBC_dataset_normal_DIB](../../dataset-cards/r-426cddc8befdd39a.md) [↗](https://data.mendeley.com/datasets/snkd93bnjr/1) | Unknown | Cls |
 | [UniMedVL-5M](../../dataset-cards/r-a349f0f6b3ad42a4.md) [↗](https://huggingface.co/datasets/General-Medical-AI/UniMedVL-5M) | 2025 | Unified Understanding & Generation |
 | [BIMCV COVID-19+](../../dataset-cards/r-53266cf66bba7b0c.md) [↗](https://bimcv.cipf.es/bimcv-projects/bimcv-covid19/) | 2020 | Seg/ Cls/ Loc |
@@ -1439,22 +1542,16 @@
 | [Pancreatic-CT-CBCT-SEG](../../dataset-cards/r-86a91275107f2d93.md) [↗](https://www.cancerimagingarchive.net/collection/pancreatic-ct-cbct-seg/) | 2021 | Seg |
 | [Pelvic-Reference-Data](../../dataset-cards/r-20a4ee931932fdaa.md) [↗](https://www.cancerimagingarchive.net/collection/pelvic-reference-data/) | 2019 | Reg |
 | [ToothFairy2023](../../dataset-cards/r-7e58c60285f01493.md) [↗](https://toothfairy.grand-challenge.org/toothfairy/) | 2023 | Seg |
-| [CATARACTS](../../dataset-cards/r-5a98265b01a2128f.md) [↗](https://cataracts.grand-challenge.org/) | 2017 | Cls, Det |
 | [EndoVis 2020-MISAW](../../dataset-cards/r-fab630055dd22b08.md) [↗](https://www.synapse.org/Synapse:syn21776936/wiki/601700) | 2020 | Cls |
 | [T3 Challenge](../../dataset-cards/r-6874e7f1cd35f866.md) [↗](https://thompson-challenge.grand-challenge.org/) | 2023 | Cls, Det, VQA |
 | [CardiacUDC](../../dataset-cards/r-46a56d60e885b7f7.md) [↗](https://www.kaggle.com/datasets/xiaoweixumedicalai/cardiacudc-dataset) | 2023 | Seg, Cls |
-| [CatRelDet](../../dataset-cards/r-73eeeb52b06d0555.md) [↗](https://ftp.itec.aau.at/datasets/ovid/relevant-cat-actions/index.html) | 2020 | Cls, Det |
 | [OphNet](../../dataset-cards/r-ca1241b49306755d.md) [↗](https://minghu0830.github.io/OphNet-benchmark/) | 2024 | Cls |
 | [NurVid](../../dataset-cards/r-41fa4892a75ca84d.md) [↗](https://github.com/minghu0830/NurViD-benchmark) | 2023 | Cls |
 | [A-AFMA](../../dataset-cards/r-9c7eee18898d4104.md) [↗](https://a-afma.grand-challenge.org/) | 2020 | Det |
-| [Cataract-1K](../../dataset-cards/r-c8fe2dbf9c09d0e4.md) [↗](https://github.com/Negin-Ghamsarian/Cataract-1K) | 2023 | Seg, Det, Cls |
-| [CaDIS](../../dataset-cards/r-32ded821e57921c5.md) [↗](https://cataracts.grand-challenge.org/CaDIS/) | 2019 | Seg |
 | [TN-SCUI2020](../../dataset-cards/r-3d2cc121f072a6c4.md) [↗](https://tn-scui2020.grand-challenge.org/) | 2020 | Cls |
 | [EchoNet-Dynamic](../../dataset-cards/r-e6ce6acff7c361d4.md) [↗](https://echonet.github.io/dynamic/index.html) | 2020 | Measurement |
-| [Cataract-101](../../dataset-cards/r-ee17729748444c30.md) [↗](https://zenodo.org/record/1220951) | 2018 | Cls |
 | [MedVidQA](../../dataset-cards/r-17c5597bda0055a3.md) [↗](https://opendatalab.org.cn/MedVidQA/download) | 2022 | VQA |
 | [HMC-QU](../../dataset-cards/r-54b4a5349873b5a9.md) [↗](https://aistudio.baidu.com/datasetdetail/102406) | 2021 | Cls |
-| [Ophora-160K](../../dataset-cards/r-22ebe07fc5881a19.md) [↗](https://github.com/uni-medical/Ophora) | 2025 | Captioning |
 
 ## Whole-slide imaging (7)
 

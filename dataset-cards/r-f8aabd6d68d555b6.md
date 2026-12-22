@@ -56,3 +56,19 @@ No verified edge recorded.
 
 - [src-188088574f1059a6](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L546)
 - [src-3bd0f605d39b60b0](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L198)
+
+## Ophthalmology screening
+
+Candidate · unresolved · [1](https://www.mdpi.com/2079-9292/13/18/3701)
+
+Study references Tianchi 127971. Stage-specific cohort unavailable.
+
+Reference only, pending identity review
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Visual acuity prediction | acuity value | Unknown |
+
+- [related_view](r-01317e664138f8f8.md) — Shared benchmark or possible mirror. Sample identity and overlap must be checked separately. [Source](https://www.mdpi.com/2079-9292/13/18/3701)
+
+[Methods and open questions](../docs/ophthalmology_verification_report.md)

@@ -133,12 +133,12 @@
   },
   "release_year": {
     "verified": {
-      "count": 37,
-      "percent": 3.29
+      "count": 54,
+      "percent": 4.8
     },
     "inferred": {
-      "count": 1059,
-      "percent": 94.22
+      "count": 1046,
+      "percent": 93.06
     },
     "reported": {
       "count": 0,
@@ -149,8 +149,8 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 28,
-      "percent": 2.49
+      "count": 24,
+      "percent": 2.14
     }
   },
   "data_collection_period": {
@@ -221,8 +221,8 @@
   },
   "homepage_url": {
     "verified": {
-      "count": 34,
-      "percent": 3.02
+      "count": 54,
+      "percent": 4.8
     },
     "inferred": {
       "count": 0,
@@ -237,14 +237,14 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 1090,
-      "percent": 96.98
+      "count": 1070,
+      "percent": 95.2
     }
   },
   "paper_url": {
     "verified": {
-      "count": 25,
-      "percent": 2.22
+      "count": 50,
+      "percent": 4.45
     },
     "inferred": {
       "count": 1,
@@ -259,8 +259,8 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 1098,
-      "percent": 97.69
+      "count": 1073,
+      "percent": 95.46
     }
   },
   "doi": {
@@ -309,12 +309,12 @@
   },
   "medical_specialty": {
     "verified": {
-      "count": 33,
-      "percent": 2.94
+      "count": 111,
+      "percent": 9.88
     },
     "inferred": {
-      "count": 169,
-      "percent": 15.04
+      "count": 127,
+      "percent": 11.3
     },
     "reported": {
       "count": 0,
@@ -325,14 +325,14 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 922,
-      "percent": 82.03
+      "count": 886,
+      "percent": 78.83
     }
   },
   "anatomical_region": {
     "verified": {
-      "count": 25,
-      "percent": 2.22
+      "count": 106,
+      "percent": 9.43
     },
     "inferred": {
       "count": 0,
@@ -347,8 +347,8 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 1099,
-      "percent": 97.78
+      "count": 1018,
+      "percent": 90.57
     }
   },
   "organ": {
@@ -375,8 +375,8 @@
   },
   "disease": {
     "verified": {
-      "count": 25,
-      "percent": 2.22
+      "count": 80,
+      "percent": 7.12
     },
     "inferred": {
       "count": 0,
@@ -391,8 +391,8 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 1099,
-      "percent": 97.78
+      "count": 1044,
+      "percent": 92.88
     }
   },
   "clinical_procedure": {
@@ -419,12 +419,12 @@
   },
   "imaging_modality": {
     "verified": {
-      "count": 39,
-      "percent": 3.47
+      "count": 120,
+      "percent": 10.68
     },
     "inferred": {
-      "count": 679,
-      "percent": 60.41
+      "count": 653,
+      "percent": 58.1
     },
     "reported": {
       "count": 0,
@@ -435,8 +435,8 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 406,
-      "percent": 36.12
+      "count": 351,
+      "percent": 31.23
     }
   },
   "acquisition_method": {
@@ -463,8 +463,8 @@
   },
   "input_structure": {
     "verified": {
-      "count": 44,
-      "percent": 3.91
+      "count": 126,
+      "percent": 11.21
     },
     "inferred": {
       "count": 1,
@@ -479,14 +479,14 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 1079,
-      "percent": 96.0
+      "count": 997,
+      "percent": 88.7
     }
   },
   "output_structure": {
     "verified": {
-      "count": 34,
-      "percent": 3.02
+      "count": 109,
+      "percent": 9.7
     },
     "inferred": {
       "count": 1,
@@ -501,8 +501,8 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 1089,
-      "percent": 96.89
+      "count": 1014,
+      "percent": 90.21
     }
   },
   "sample_representation": {
@@ -617,28 +617,6 @@
   },
   "longitudinal_information": {
     "verified": {
-      "count": 2,
-      "percent": 0.18
-    },
-    "inferred": {
-      "count": 0,
-      "percent": 0.0
-    },
-    "reported": {
-      "count": 0,
-      "percent": 0.0
-    },
-    "conflicting": {
-      "count": 0,
-      "percent": 0.0
-    },
-    "unknown": {
-      "count": 1122,
-      "percent": 99.82
-    }
-  },
-  "number_of_patients": {
-    "verified": {
       "count": 3,
       "percent": 0.27
     },
@@ -657,6 +635,28 @@
     "unknown": {
       "count": 1121,
       "percent": 99.73
+    }
+  },
+  "number_of_patients": {
+    "verified": {
+      "count": 13,
+      "percent": 1.16
+    },
+    "inferred": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "reported": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "conflicting": {
+      "count": 0,
+      "percent": 0.0
+    },
+    "unknown": {
+      "count": 1111,
+      "percent": 98.84
     }
   },
   "number_of_studies": {
@@ -683,8 +683,8 @@
   },
   "number_of_images": {
     "verified": {
-      "count": 10,
-      "percent": 0.89
+      "count": 48,
+      "percent": 4.27
     },
     "inferred": {
       "count": 1,
@@ -699,14 +699,14 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 1113,
-      "percent": 99.02
+      "count": 1075,
+      "percent": 95.64
     }
   },
   "number_of_volumes": {
     "verified": {
-      "count": 0,
-      "percent": 0.0
+      "count": 3,
+      "percent": 0.27
     },
     "inferred": {
       "count": 0,
@@ -721,14 +721,14 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 1124,
-      "percent": 100.0
+      "count": 1121,
+      "percent": 99.73
     }
   },
   "number_of_videos": {
     "verified": {
-      "count": 2,
-      "percent": 0.18
+      "count": 5,
+      "percent": 0.44
     },
     "inferred": {
       "count": 0,
@@ -743,8 +743,8 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 1122,
-      "percent": 99.82
+      "count": 1119,
+      "percent": 99.56
     }
   },
   "number_of_frames": {
@@ -859,8 +859,8 @@
   },
   "annotation_type": {
     "verified": {
-      "count": 34,
-      "percent": 3.02
+      "count": 109,
+      "percent": 9.7
     },
     "inferred": {
       "count": 1,
@@ -875,14 +875,14 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 1089,
-      "percent": 96.89
+      "count": 1014,
+      "percent": 90.21
     }
   },
   "annotation_granularity": {
     "verified": {
-      "count": 33,
-      "percent": 2.94
+      "count": 94,
+      "percent": 8.36
     },
     "inferred": {
       "count": 1,
@@ -897,8 +897,8 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 1090,
-      "percent": 96.98
+      "count": 1029,
+      "percent": 91.55
     }
   },
   "annotation_source": {
@@ -969,8 +969,8 @@
   },
   "number_of_annotators": {
     "verified": {
-      "count": 0,
-      "percent": 0.0
+      "count": 1,
+      "percent": 0.09
     },
     "inferred": {
       "count": 0,
@@ -985,8 +985,8 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 1124,
-      "percent": 100.0
+      "count": 1123,
+      "percent": 99.91
     }
   },
   "inter_annotator_agreement": {
@@ -1057,8 +1057,8 @@
   },
   "original_tasks": {
     "verified": {
-      "count": 34,
-      "percent": 3.02
+      "count": 113,
+      "percent": 10.05
     },
     "inferred": {
       "count": 1,
@@ -1073,14 +1073,14 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 1089,
-      "percent": 96.89
+      "count": 1010,
+      "percent": 89.86
     }
   },
   "subsequent_tasks": {
     "verified": {
-      "count": 29,
-      "percent": 2.58
+      "count": 35,
+      "percent": 3.11
     },
     "inferred": {
       "count": 0,
@@ -1095,8 +1095,8 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 1095,
-      "percent": 97.42
+      "count": 1089,
+      "percent": 96.89
     }
   },
   "potential_applications": {
@@ -1189,8 +1189,8 @@
   },
   "parent_datasets": {
     "verified": {
-      "count": 5,
-      "percent": 0.44
+      "count": 9,
+      "percent": 0.8
     },
     "inferred": {
       "count": 0,
@@ -1205,14 +1205,14 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 1119,
-      "percent": 99.56
+      "count": 1115,
+      "percent": 99.2
     }
   },
   "derived_datasets": {
     "verified": {
-      "count": 4,
-      "percent": 0.36
+      "count": 9,
+      "percent": 0.8
     },
     "inferred": {
       "count": 0,
@@ -1227,14 +1227,14 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 1120,
-      "percent": 99.64
+      "count": 1115,
+      "percent": 99.2
     }
   },
   "newly_added_information": {
     "verified": {
-      "count": 5,
-      "percent": 0.44
+      "count": 9,
+      "percent": 0.8
     },
     "inferred": {
       "count": 0,
@@ -1249,14 +1249,14 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 1119,
-      "percent": 99.56
+      "count": 1115,
+      "percent": 99.2
     }
   },
   "dataset_evolution_type": {
     "verified": {
-      "count": 5,
-      "percent": 0.44
+      "count": 9,
+      "percent": 0.8
     },
     "inferred": {
       "count": 0,
@@ -1271,14 +1271,14 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 1119,
-      "percent": 99.56
+      "count": 1115,
+      "percent": 99.2
     }
   },
   "original_data_source": {
     "verified": {
-      "count": 13,
-      "percent": 1.16
+      "count": 19,
+      "percent": 1.69
     },
     "inferred": {
       "count": 0,
@@ -1293,8 +1293,8 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 1111,
-      "percent": 98.84
+      "count": 1105,
+      "percent": 98.31
     }
   },
   "historical_significance": {
@@ -1343,8 +1343,8 @@
   },
   "official_split": {
     "verified": {
-      "count": 6,
-      "percent": 0.53
+      "count": 7,
+      "percent": 0.62
     },
     "inferred": {
       "count": 0,
@@ -1359,8 +1359,8 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 1118,
-      "percent": 99.47
+      "count": 1117,
+      "percent": 99.38
     }
   },
   "patient_level_split": {
@@ -1453,12 +1453,12 @@
   },
   "access_type": {
     "verified": {
-      "count": 38,
-      "percent": 3.38
+      "count": 54,
+      "percent": 4.8
     },
     "inferred": {
-      "count": 811,
-      "percent": 72.15
+      "count": 810,
+      "percent": 72.06
     },
     "reported": {
       "count": 0,
@@ -1469,14 +1469,14 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 275,
-      "percent": 24.47
+      "count": 260,
+      "percent": 23.13
     }
   },
   "licence": {
     "verified": {
-      "count": 25,
-      "percent": 2.22
+      "count": 42,
+      "percent": 3.74
     },
     "inferred": {
       "count": 0,
@@ -1491,8 +1491,8 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 1099,
-      "percent": 97.78
+      "count": 1082,
+      "percent": 96.26
     }
   },
   "licence_url": {
@@ -1523,8 +1523,8 @@
       "percent": 0.0
     },
     "inferred": {
-      "count": 48,
-      "percent": 4.27
+      "count": 134,
+      "percent": 11.92
     },
     "reported": {
       "count": 0,
@@ -1535,8 +1535,8 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 1076,
-      "percent": 95.73
+      "count": 990,
+      "percent": 88.08
     }
   },
   "verification_status": {
@@ -1915,8 +1915,8 @@
   },
   "publication_year": {
     "verified": {
-      "count": 30,
-      "percent": 2.67
+      "count": 60,
+      "percent": 5.34
     },
     "inferred": {
       "count": 0,
@@ -1931,8 +1931,8 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 1094,
-      "percent": 97.33
+      "count": 1064,
+      "percent": 94.66
     }
   }
 }

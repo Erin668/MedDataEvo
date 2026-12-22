@@ -11936,6 +11936,87 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-205f758518e143db",
+    "release_id": "r-ea9284da6ec5d9a0",
+    "subset_id": null,
+    "objective": "Retinal disease classification",
+    "status": "original",
+    "source": "https://www.kaggle.com/api/v1/datasets/view/paultimothymooney/kermany2018",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-9c29caa320b933f3",
+    "release_id": "r-50dc9596fc4284d3",
+    "subset_id": null,
+    "objective": "Retinal disease classification",
+    "status": "original",
+    "source": "https://www.kaggle.com/api/v1/datasets/view/obulisainaren/retinal-oct-c8",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-a20aa30350690f0a",
+    "release_id": "r-b0ac4b8a57604530",
+    "subset_id": null,
+    "objective": "Angle classification",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32896781/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-0abc999c7bb56e37",
+    "release_id": "r-b0ac4b8a57604530",
+    "subset_id": null,
+    "objective": "Scleral spur localization",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32896781/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1cd190e95fb9d4f9",
+    "release_id": "r-a651904e592f1d64",
+    "subset_id": null,
+    "objective": "DR grading",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/2304.02389",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-93603af99d192bb3",
+    "release_id": "r-a651904e592f1d64",
+    "subset_id": null,
+    "objective": "Lesion segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/2304.02389",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-744d0c2e263c41c5",
+    "release_id": "r-a651904e592f1d64",
+    "subset_id": null,
+    "objective": "Quality assessment",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/2304.02389",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f6aaf8099d336815",
+    "release_id": "r-fcd7196e735c47d0",
+    "subset_id": null,
+    "objective": "Glaucoma classification",
+    "status": "original",
+    "source": "https://ieeexplore.ieee.org/abstract/document/11686259/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-6c590563a9835892",
+    "release_id": "r-fcd7196e735c47d0",
+    "subset_id": null,
+    "objective": "Retinal layer segmentation",
+    "status": "original",
+    "source": "https://ieeexplore.ieee.org/abstract/document/11686259/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-807df6ddc1802ada",
     "release_id": "r-5b581482ff4244e1",
     "subset_id": null,
@@ -11951,6 +12032,123 @@
     "objective": "DermaMNIST split leakage and duplicate analysis",
     "status": "subsequent",
     "source": "https://www.nature.com/articles/s41597-025-04382-5",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-79767af702d2c7a3",
+    "release_id": "r-4a0733a6c6cbac70",
+    "subset_id": null,
+    "objective": "Denoising",
+    "status": "original",
+    "source": "https://people.duke.edu/~sf59/software.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-167794dca43a87e2",
+    "release_id": "r-4a0733a6c6cbac70",
+    "subset_id": null,
+    "objective": "Interpolation",
+    "status": "original",
+    "source": "https://people.duke.edu/~sf59/software.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-46eda08d70036777",
+    "release_id": "r-bcc8fc2e71895678",
+    "subset_id": null,
+    "objective": "Denoising",
+    "status": "original",
+    "source": "https://people.duke.edu/~sf59/software.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-cc3df7e937049b56",
+    "release_id": "r-d9b3311a2b2077a2",
+    "subset_id": null,
+    "objective": "Cell segmentation",
+    "status": "original",
+    "source": "https://people.duke.edu/~sf59/software.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-d56c50b2f064e50b",
+    "release_id": "r-7cad4ac94030afbd",
+    "subset_id": null,
+    "objective": "Cone segmentation",
+    "status": "original",
+    "source": "https://people.duke.edu/~sf59/Chiu_BOE_2013_dataset.htm",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-d433d0646b551e8c",
+    "release_id": "r-c9cddc85e5bbecfc",
+    "subset_id": null,
+    "objective": "Leakage segmentation",
+    "status": "original",
+    "source": "https://people.duke.edu/~sf59/software.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-9f8f020672f05fce",
+    "release_id": "r-8fb6370a4e52e363",
+    "subset_id": null,
+    "objective": "Artery and vein classification",
+    "status": "original",
+    "source": "https://people.duke.edu/~sf59/software.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b685363510a8f24e",
+    "release_id": "r-2fafa0f2bd419d3e",
+    "subset_id": null,
+    "objective": "Artery and vein segmentation",
+    "status": "original",
+    "source": "https://ravir.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-acb0f452c7cc2ef2",
+    "release_id": "r-664ebf8d625cc24f",
+    "subset_id": null,
+    "objective": "Attribute recognition",
+    "status": "original",
+    "source": "https://mrl.cs.vsb.cz/eyedataset.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2071f1b4d3fecf00",
+    "release_id": "r-b3a55f87b0a7aa22",
+    "subset_id": null,
+    "objective": "Attribute recognition",
+    "status": "original",
+    "source": "https://mrl.cs.vsb.cz/eyedataset.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ce9f681cb5db133b",
+    "release_id": "r-1e9b93948edf6add",
+    "subset_id": null,
+    "objective": "Attribute recognition",
+    "status": "original",
+    "source": "https://mrl.cs.vsb.cz/eyedataset.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-15c6b8efafcf02b3",
+    "release_id": "r-304d2b4fd4bec6af",
+    "subset_id": null,
+    "objective": "Attribute recognition",
+    "status": "original",
+    "source": "https://mrl.cs.vsb.cz/eyedataset.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-5f417756cc5bb497",
+    "release_id": "r-d5f3ce7404774afd",
+    "subset_id": null,
+    "objective": "Attribute recognition",
+    "status": "original",
+    "source": "https://mrl.cs.vsb.cz/eyedataset.html",
     "subset_ids": []
   },
   {
@@ -12197,6 +12395,465 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-2711c6a46ee58136",
+    "release_id": "r-6925dbdd2667505e",
+    "subset_id": null,
+    "objective": "Disc and cup segmentation",
+    "status": "original",
+    "source": "https://cvit.iiit.ac.in/projects/mip/drishti-gs/mip-dataset2/Home.php",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-68b46192d5aa098d",
+    "release_id": "r-6925dbdd2667505e",
+    "subset_id": null,
+    "objective": "Notch detection",
+    "status": "original",
+    "source": "https://cvit.iiit.ac.in/projects/mip/drishti-gs/mip-dataset2/Home.php",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-6fd102476d8b55a8",
+    "release_id": "r-7a858910acc10812",
+    "subset_id": null,
+    "objective": "Vessel segmentation",
+    "status": "original",
+    "source": "https://researchinnovation.kingston.ac.uk/en/datasets/chase-av-retinal-vessel-reference-dataset/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-182470d870609343",
+    "release_id": "r-b8239ab07b391f5c",
+    "subset_id": null,
+    "objective": "Disease recognition",
+    "status": "original",
+    "source": "http://cecas.clemson.edu/~ahoover/stare/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3e6ea381d9f75b83",
+    "release_id": "r-b8239ab07b391f5c",
+    "subset_id": null,
+    "objective": "Vessel segmentation",
+    "status": "original",
+    "source": "http://cecas.clemson.edu/~ahoover/stare/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-0ba8c73e9aeb95f6",
+    "release_id": "r-b8239ab07b391f5c",
+    "subset_id": null,
+    "objective": "Multi-label disease classification",
+    "status": "subsequent",
+    "source": "https://api.datacite.org/dois/10.17632/pc4mb3h8hz.1",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-beb2d7b334f72b30",
+    "release_id": "r-954f3a162f6b93f7",
+    "subset_id": null,
+    "objective": "Vessel segmentation",
+    "status": "original",
+    "source": "https://drive.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b64c0022a5b09feb",
+    "release_id": "r-954f3a162f6b93f7",
+    "subset_id": null,
+    "objective": "Artery and vein segmentation",
+    "status": "subsequent",
+    "source": "https://eye.medicine.uiowa.edu/rite-dataset",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2291e9353b86f3f7",
+    "release_id": "r-a0f05358a148ebb9",
+    "subset_id": null,
+    "objective": "DR and macular edema grading",
+    "status": "original",
+    "source": "https://idrid.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-d79f63b84d0edda7",
+    "release_id": "r-a0f05358a148ebb9",
+    "subset_id": null,
+    "objective": "Disc and fovea localization",
+    "status": "original",
+    "source": "https://idrid.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-353ca21d4f74e069",
+    "release_id": "r-a0f05358a148ebb9",
+    "subset_id": null,
+    "objective": "Lesion segmentation",
+    "status": "original",
+    "source": "https://idrid.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-480182b1910af9a2",
+    "release_id": "r-640257d52edb9a03",
+    "subset_id": null,
+    "objective": "Vessel segmentation",
+    "status": "original",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5299858/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ccc38ebd749c47cd",
+    "release_id": "r-505ddea917ce62db",
+    "subset_id": null,
+    "objective": "Multi-label classification",
+    "status": "original",
+    "source": "https://odir2019.grand-challenge.org/dataset/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-db2caba9e77adbde",
+    "release_id": "r-505ddea917ce62db",
+    "subset_id": null,
+    "objective": "Ocular disease classification with combined features",
+    "status": "subsequent",
+    "source": "https://www.nature.com/articles/s41598-024-84922-y",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1047ea44efb89fe2",
+    "release_id": "r-c2eb9e28a83c3de5",
+    "subset_id": null,
+    "objective": "Disease identification",
+    "status": "original",
+    "source": "https://www.mdpi.com/2306-5729/6/2/14",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-100c0f4ef2181f8b",
+    "release_id": "r-c2eb9e28a83c3de5",
+    "subset_id": null,
+    "objective": "Disease risk classification",
+    "status": "original",
+    "source": "https://www.mdpi.com/2306-5729/6/2/14",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-54d0141e6fc8982e",
+    "release_id": "r-9a90c50578601cf4",
+    "subset_id": null,
+    "objective": "AMD classification",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2202.07983",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ebe86d6983921dbb",
+    "release_id": "r-9a90c50578601cf4",
+    "subset_id": null,
+    "objective": "Disc segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2202.07983",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3b78a95ef48899f0",
+    "release_id": "r-9a90c50578601cf4",
+    "subset_id": null,
+    "objective": "Fovea localization",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2202.07983",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-33792e00483f3d37",
+    "release_id": "r-9a90c50578601cf4",
+    "subset_id": null,
+    "objective": "Lesion detection and segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2202.07983",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-67df5313155a63b1",
+    "release_id": "r-a9fe40ff7d23f223",
+    "subset_id": null,
+    "objective": "Glaucoma screening",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37713220/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e5660f478f02d672",
+    "release_id": "r-cf94cb02349e5df8",
+    "subset_id": null,
+    "objective": "Disc segmentation",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38245589/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-bc0f66d54d77164a",
+    "release_id": "r-cf94cb02349e5df8",
+    "subset_id": null,
+    "objective": "Fovea localization",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38245589/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-bf94be3b041d1814",
+    "release_id": "r-cf94cb02349e5df8",
+    "subset_id": null,
+    "objective": "Lesion segmentation",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38245589/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-5f8a4bcd95746c06",
+    "release_id": "r-cf94cb02349e5df8",
+    "subset_id": null,
+    "objective": "Myopia classification",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/38245589/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-6391585863ecb0f8",
+    "release_id": "r-1731f3da2a5f58dc",
+    "subset_id": null,
+    "objective": "Regular fundus DR grading",
+    "status": "original",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9214346/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-eb4ee7e549f816c2",
+    "release_id": "r-bf97266205240665",
+    "subset_id": null,
+    "objective": "Artery and vein segmentation",
+    "status": "original",
+    "source": "https://eye.medicine.uiowa.edu/rite-dataset",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2071d73f19d3b19b",
+    "release_id": "r-082eea23f581b088",
+    "subset_id": null,
+    "objective": "Glaucoma detection",
+    "status": "original",
+    "source": "https://www.kaggle.com/api/v1/datasets/view/sshikamaru/glaucoma-detection",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c80092df3ff12015",
+    "release_id": "r-f3833e5e5430c1d8",
+    "subset_id": null,
+    "objective": "Glaucoma classification",
+    "status": "original",
+    "source": "https://link.springer.com/article/10.1186/s12938-019-0649-y",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-9cf67e1ced8d58e5",
+    "release_id": "r-4c2c1bbd14edbf87",
+    "subset_id": null,
+    "objective": "Cone segmentation",
+    "status": "original",
+    "source": "https://people.duke.edu/~sf59/Chiu_BOE_2013_dataset.htm",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-4f26ce93692585ac",
+    "release_id": "r-f91216012d37cfd4",
+    "subset_id": null,
+    "objective": "Laterality classification",
+    "status": "original",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.3393265",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-d33e0e9cc57e00d8",
+    "release_id": "r-eaf9b7f468f2096b",
+    "subset_id": null,
+    "objective": "Vessel segmentation",
+    "status": "original",
+    "source": "http://www.retinacheck.org/download-iostar-retinal-vessel-segmentation-dataset",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-5d92f9f6609e33f2",
+    "release_id": "r-32f6cf67dc9a0291",
+    "subset_id": null,
+    "objective": "Classification",
+    "status": "original",
+    "source": "https://www.kaggle.com/api/v1/datasets/view/linchundan/fundusimage1000",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2a6c587a9df63e7d",
+    "release_id": "r-89246e0cbd3d0ab5",
+    "subset_id": null,
+    "objective": "Depth estimation",
+    "status": "original",
+    "source": "https://eye.medicine.uiowa.edu/inspire-datasets",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-74419b2144c09cf9",
+    "release_id": "r-fb7204ac4ec60d6b",
+    "subset_id": null,
+    "objective": "Arteriovenous ratio estimation",
+    "status": "original",
+    "source": "https://eye.medicine.uiowa.edu/inspire-datasets",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-6f40e7d6f434966f",
+    "release_id": "r-99e448f0c2a8f504",
+    "subset_id": null,
+    "objective": "Quality assessment",
+    "status": "original",
+    "source": "https://www5.informatik.uni-erlangen.de/research/data/fundus-images/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-148301554948664d",
+    "release_id": "r-25c66e13f331dfe6",
+    "subset_id": null,
+    "objective": "Vessel segmentation",
+    "status": "original",
+    "source": "https://www5.informatik.uni-erlangen.de/research/data/fundus-images/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-4ce37c2cb6acfced",
+    "release_id": "r-359af68eb3b29c98",
+    "subset_id": null,
+    "objective": "Multi-label classification",
+    "status": "original",
+    "source": "https://odir2019.grand-challenge.org/dataset/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1636aba6120b9de0",
+    "release_id": "r-e188f4b50c98c62d",
+    "subset_id": null,
+    "objective": "Quality assessment",
+    "status": "original",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9214346/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-732fdf91ce28edb0",
+    "release_id": "r-2116beb38e1f750a",
+    "subset_id": null,
+    "objective": "Cross-device DR grading",
+    "status": "original",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9214346/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-818c825497583877",
+    "release_id": "r-cd8cb890c04a5025",
+    "subset_id": null,
+    "objective": "Multi-label classification",
+    "status": "original",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.7505822",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-aedbe4e16fb4f5ee",
+    "release_id": "r-8217e7dab772088d",
+    "subset_id": null,
+    "objective": "Multi-label classification",
+    "status": "original",
+    "source": "https://api.datacite.org/dois/10.17632/pc4mb3h8hz.1",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-64e8953b716112ad",
+    "release_id": "r-07701c87e4451a31",
+    "subset_id": null,
+    "objective": "Glaucoma detection",
+    "status": "original",
+    "source": "https://github.com/mirtanvirislam/Deep-Learning-Based-Glaucoma-Detection-with-Cropped-Optic-Cup-and-Disc-and-Blood-Vessel-Segmentation",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-a0b9d6536085b4f8",
+    "release_id": "r-d148f58bb3610e33",
+    "subset_id": null,
+    "objective": "Disease identification",
+    "status": "original",
+    "source": "https://www.kaggle.com/api/v1/datasets/view/pkdarabi/diagnosis-of-diabetic-retinopathy",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-df9a5b2afdecef82",
+    "release_id": "r-7d7dfa06de8533ea",
+    "subset_id": null,
+    "objective": "Glaucoma screening",
+    "status": "original",
+    "source": "https://github.com/smilell/AG-CNN",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-30a3ebdccb75cb1b",
+    "release_id": "r-6400aff83b2a6ca6",
+    "subset_id": null,
+    "objective": "Exudate detection",
+    "status": "original",
+    "source": "https://www.adcis.net/en/third-party/e-ophtha/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-07e59f1875f2ab76",
+    "release_id": "r-6400aff83b2a6ca6",
+    "subset_id": null,
+    "objective": "Microaneurysm detection",
+    "status": "original",
+    "source": "https://www.adcis.net/en/third-party/e-ophtha/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-141159d6d4d06c7e",
+    "release_id": "r-cc7d2ea7a537c89a",
+    "subset_id": null,
+    "objective": "Vessel segmentation",
+    "status": "original",
+    "source": "https://www.nature.com/articles/s41597-022-01564-3",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-0d436c5fd4bb7a9e",
+    "release_id": "r-8c6be91eb6a090e8",
+    "subset_id": null,
+    "objective": "Disc and cup segmentation",
+    "status": "original",
+    "source": "https://www.nature.com/articles/s41597-022-01388-1.pdf",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-68adcb9b836b00be",
+    "release_id": "r-8c6be91eb6a090e8",
+    "subset_id": null,
+    "objective": "Glaucoma classification",
+    "status": "original",
+    "source": "https://www.nature.com/articles/s41597-022-01388-1.pdf",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-122075532eeb05a8",
+    "release_id": "r-1d47c6f0b60c961f",
+    "subset_id": null,
+    "objective": "Pseudopapilledema identification",
+    "status": "original",
+    "source": "https://www.kaggle.com/api/v1/datasets/view/shashwatwork/identification-of-pseudopapilledema",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-9f41796c3f53e207",
     "release_id": "r-7f47348d590ed2d1",
     "subset_id": null,
@@ -12404,6 +13061,33 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-6cfc61ee9127d555",
+    "release_id": "r-a4d4dea21be1c566",
+    "subset_id": null,
+    "objective": "RPE morphology classification",
+    "status": "original",
+    "source": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0149399",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b50df303cdd44d0e",
+    "release_id": "r-81cb4f93b32526d7",
+    "subset_id": null,
+    "objective": "Endothelial cell localization",
+    "status": "original",
+    "source": "https://www.nature.com/articles/s41598-019-41034-2",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3ab3ac36cbef9018",
+    "release_id": "r-ef9acf961f1b047f",
+    "subset_id": null,
+    "objective": "Nerve tortuosity grading",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/21775658/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-abeec9617eb8c851",
     "release_id": "r-ce3e446857e69adf",
     "subset_id": null,
@@ -12458,6 +13142,24 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-cb5fa02927e90a91",
+    "release_id": "r-169647254adaf6ab",
+    "subset_id": null,
+    "objective": "Vessel segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2007.05201",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-9d251f8d290eaa3f",
+    "release_id": "r-3bd75d86e26f9cbd",
+    "subset_id": null,
+    "objective": "Attribute recognition",
+    "status": "original",
+    "source": "https://mrl.cs.vsb.cz/eyedataset.html",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-3110c0206cd5cdaf",
     "release_id": "r-e7871498b90e77aa",
     "subset_id": null,
@@ -12473,6 +13175,51 @@
     "objective": "Comparison of segmentation datasets and source overlap in IMA++ figure 5",
     "status": "subsequent",
     "source": "https://arxiv.org/pdf/2512.21472",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-30b610697f93986a",
+    "release_id": "r-e34c0bfb94c4a35c",
+    "subset_id": null,
+    "objective": "Disease identification",
+    "status": "original",
+    "source": "https://www.mdpi.com/2306-5729/6/2/14",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-026c50559a5892d2",
+    "release_id": "r-e34c0bfb94c4a35c",
+    "subset_id": null,
+    "objective": "Disease risk classification",
+    "status": "original",
+    "source": "https://www.mdpi.com/2306-5729/6/2/14",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-d88e1c2c2a7af051",
+    "release_id": "r-e34c0bfb94c4a35c",
+    "subset_id": null,
+    "objective": "Multi-label disease classification",
+    "status": "subsequent",
+    "source": "https://api.datacite.org/dois/10.17632/pc4mb3h8hz.1",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f4774e166bb3eff0",
+    "release_id": "r-8f66fa724983b5eb",
+    "subset_id": null,
+    "objective": "Disc and cup segmentation",
+    "status": "original",
+    "source": "https://www.nature.com/articles/s41597-023-01943-4",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c678419a08b7c8c4",
+    "release_id": "r-8f66fa724983b5eb",
+    "subset_id": null,
+    "objective": "Glaucoma assessment",
+    "status": "original",
+    "source": "https://www.nature.com/articles/s41597-023-01943-4",
     "subset_ids": []
   },
   {
@@ -12514,12 +13261,282 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-45dd890ee31c4a39",
+    "release_id": "r-191eef62af0de7ea",
+    "subset_id": null,
+    "objective": "Fluid detection",
+    "status": "original",
+    "source": "https://optima.meduniwien.ac.at/wp-content/uploads/2021/12/2019_HBogunovic_RETOUCH_IEEETransactions_preprint.pdf",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-23e0353a9e0aeba3",
+    "release_id": "r-191eef62af0de7ea",
+    "subset_id": null,
+    "objective": "Fluid segmentation",
+    "status": "original",
+    "source": "https://optima.meduniwien.ac.at/wp-content/uploads/2021/12/2019_HBogunovic_RETOUCH_IEEETransactions_preprint.pdf",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-adf44aea1f528c48",
+    "release_id": "r-b0c2eec71691c428",
+    "subset_id": null,
+    "objective": "Diabetic retinopathy classification",
+    "status": "original",
+    "source": "https://rocc.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1d89c59550e0c130",
+    "release_id": "r-914b235528a72b0b",
+    "subset_id": null,
+    "objective": "Glaucoma classification",
+    "status": "original",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.1481223",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-77cbb0a2a8819771",
+    "release_id": "r-1a587f2f9448b537",
+    "subset_id": null,
+    "objective": "Biomarker prediction",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/2209.11195",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3742d41563d1d38d",
+    "release_id": "r-203f24cfb1bd0142",
+    "subset_id": null,
+    "objective": "Disc and cup segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/2202.06511",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ed42107d24d2e12f",
+    "release_id": "r-203f24cfb1bd0142",
+    "subset_id": null,
+    "objective": "Fovea localization",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/2202.06511",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-faae6ca41dbabec8",
+    "release_id": "r-203f24cfb1bd0142",
+    "subset_id": null,
+    "objective": "Glaucoma grading",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/2202.06511",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3ebfc4d1326a237b",
+    "release_id": "r-ceeeafd215193eac",
+    "subset_id": null,
+    "objective": "Layer segmentation",
+    "status": "original",
+    "source": "https://people.duke.edu/~sf59/software.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-15f7a10c70698089",
+    "release_id": "r-aa3f79226c89f0e9",
+    "subset_id": null,
+    "objective": "Drusen and geographic atrophy segmentation",
+    "status": "original",
+    "source": "https://people.duke.edu/~sf59/Chiu_IOVS_2011_dataset.htm",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-27c8433427ba9571",
+    "release_id": "r-de8ea20fb4fefd54",
+    "subset_id": null,
+    "objective": "Retinal segmentation",
+    "status": "original",
+    "source": "https://people.duke.edu/~sf59/Chiu_BOE_2014_dataset.htm",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-6d58bda829b6c48b",
+    "release_id": "r-2ee21de58616f075",
+    "subset_id": null,
+    "objective": "Disease classification",
+    "status": "original",
+    "source": "https://people.duke.edu/~sf59/Srinivasan_BOE_2014_dataset.htm",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1a7be6527d0e5743",
+    "release_id": "r-58d80aedb08ea5d0",
+    "subset_id": null,
+    "objective": "Ganglion cell segmentation",
+    "status": "original",
+    "source": "https://people.duke.edu/~sf59/Soltanian_Optica_2021.htm",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-cc98c7d61d751b01",
+    "release_id": "r-9f2b358a5832f81d",
+    "subset_id": null,
+    "objective": "Mean deviation prediction",
+    "status": "original",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.7835341",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-177fd1e217d81b11",
+    "release_id": "r-9f2b358a5832f81d",
+    "subset_id": null,
+    "objective": "Pattern deviation prediction",
+    "status": "original",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.7835341",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f9f76ccd39fd79e7",
+    "release_id": "r-9f2b358a5832f81d",
+    "subset_id": null,
+    "objective": "Sensitivity prediction",
+    "status": "original",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.7835341",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-cd162b6071bb941d",
+    "release_id": "r-5a98265b01a2128f",
+    "subset_id": null,
+    "objective": "Instrument presence detection",
+    "status": "original",
+    "source": "https://cataracts.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-335a401c8f681c98",
+    "release_id": "r-5a98265b01a2128f",
+    "subset_id": null,
+    "objective": "Semantic segmentation of tools and anatomy",
+    "status": "subsequent",
+    "source": "https://arxiv.org/abs/2110.10965",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-341bc955a0e30642",
+    "release_id": "r-e401909192df8ead",
+    "subset_id": null,
+    "objective": "Workflow recognition",
+    "status": "original",
+    "source": "https://opencas.dkfz.de/endovis/challenges/2020/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-538ecc9dbcee4a6f",
+    "release_id": "r-73eeeb52b06d0555",
+    "subset_id": null,
+    "objective": "Action relevance detection",
+    "status": "original",
+    "source": "https://ftp.itec.aau.at/datasets/ovid/relevant-cat-actions/index.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b38246acb4f475c9",
+    "release_id": "r-59559bfb7367ff79",
+    "subset_id": null,
+    "objective": "Semantic segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2110.10965",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-73bc9baa0bab0595",
+    "release_id": "r-c8fe2dbf9c09d0e4",
+    "subset_id": null,
+    "objective": "Anatomy and instrument segmentation",
+    "status": "original",
+    "source": "https://github.com/Negin-Ghamsarian/Cataract-1K/blob/main/README.md",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-332b4fa08b3addd5",
+    "release_id": "r-c8fe2dbf9c09d0e4",
+    "subset_id": null,
+    "objective": "Phase recognition",
+    "status": "original",
+    "source": "https://github.com/Negin-Ghamsarian/Cataract-1K/blob/main/README.md",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-5a94be4a7efe04f7",
+    "release_id": "r-20098c243d44406b",
+    "subset_id": null,
+    "objective": "Implantation phase detection",
+    "status": "original",
+    "source": "https://ftp.itec.aau.at/datasets/ovid/LensID/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-d13c154fb1c62da4",
+    "release_id": "r-20098c243d44406b",
+    "subset_id": null,
+    "objective": "Lens segmentation",
+    "status": "original",
+    "source": "https://ftp.itec.aau.at/datasets/ovid/LensID/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e791cedaa95fdee4",
+    "release_id": "r-20098c243d44406b",
+    "subset_id": null,
+    "objective": "Pupil segmentation",
+    "status": "original",
+    "source": "https://ftp.itec.aau.at/datasets/ovid/LensID/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-e000c1546e1320ee",
     "release_id": "r-63b8064da6b410a6",
     "subset_id": null,
     "objective": "Semantic segmentation",
     "status": "original",
     "source": "https://arxiv.org/abs/2012.12453",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e3142897e90e48af",
+    "release_id": "r-32ded821e57921c5",
+    "subset_id": null,
+    "objective": "Semantic segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2110.10965",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2a5ef754ca2f647c",
+    "release_id": "r-ee17729748444c30",
+    "subset_id": null,
+    "objective": "Phase recognition",
+    "status": "original",
+    "source": "https://api.datacite.org/dois/10.5281/zenodo.1220951",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-45820a25e71e42ba",
+    "release_id": "r-ee17729748444c30",
+    "subset_id": null,
+    "objective": "Action relevance detection",
+    "status": "subsequent",
+    "source": "https://ftp.itec.aau.at/datasets/ovid/relevant-cat-actions/index.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-dfbc4e39ae4f7d7d",
+    "release_id": "r-22ebe07fc5881a19",
+    "subset_id": null,
+    "objective": "Text-guided video generation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2505.07449",
     "subset_ids": []
   }
 ]

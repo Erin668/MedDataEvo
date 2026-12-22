@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Ophthalmology | verified_present |
 | Reported anatomy | Retina | reported |
 | Organ | Unknown | unknown |
 | Reported condition | Nerve Tortuosity | reported |
@@ -20,26 +20,26 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Reported modality | Microscopy | reported |
 | Reported scale | 30 | reported |
 | Number of patients | Unknown | unknown |
-| Number of images | Unknown | unknown |
+| Number of images | 30 | verified_present |
 | Number of volumes | Unknown | unknown |
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | In vivo confocal microscopy image | verified_present |
+| Output structure | image grade | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Annotation type | image grade | verified_present |
+| Annotation granularity | image | verified_present |
 | Reported label | True | reported |
 | Reported task | Cls | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Nerve tortuosity grading | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | Unknown | unknown |
 | Licence | Unknown | unknown |
-| Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Paper url | https://pubmed.ncbi.nlm.nih.gov/21775658/ | verified_present |
+| Verification status | partial | inferred |
 | Review notes | Shared url; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,5 +54,22 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-22
+
+[Corneal Nerve Tortuosity — pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/21775658/) — Corneal Nerve Tortuosity — imaging_modality, anatomical_region, input_structure, medical_specialty, number_of_images, publication_year, original_tasks, annotation_type, output_structure, annotation_granularity, paper_url
+
 - [src-eedab8a39c06c30b](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L6674)
 - [src-a0bd8fcfb47da685](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L698)
+
+## Ophthalmology screening
+
+Ophthalmology · partial · [1](https://pubmed.ncbi.nlm.nih.gov/21775658/)
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Nerve tortuosity grading | image grade | Unknown |
+
+
+[Methods and open questions](../docs/ophthalmology_verification_report.md)

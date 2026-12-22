@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Ophthalmology | inferred |
+| Medical specialty | Ophthalmology | verified_present |
 | Reported anatomy | Retina | reported |
 | Organ | Unknown | unknown |
 | Reported condition | Retinal Diseases | reported |
@@ -20,26 +20,26 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Reported modality | Fundus Photo | reported |
 | Reported scale | 3.2k | reported |
 | Number of patients | Unknown | unknown |
-| Number of images | Unknown | unknown |
+| Number of images | 3200 | verified_present |
 | Number of volumes | Unknown | unknown |
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | Fundus photography image | verified_present |
+| Output structure | image label, multi-label vector | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Annotation type | image label, multi-label vector | verified_present |
+| Annotation granularity | image | verified_present |
 | Reported label | True | reported |
 | Reported task | Cls | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Disease risk classification, Disease identification | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | registration | inferred |
 | Licence | Unknown | unknown |
-| Paper url | Unknown | unknown |
-| Verification status | unverified | inferred |
+| Paper url | https://www.mdpi.com/2306-5729/6/2/14 | verified_present |
+| Verification status | partial | inferred |
 | Review notes | Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,5 +54,26 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-22
+
+[RIADD (RFMiD) — www.mdpi.com](https://www.mdpi.com/2306-5729/6/2/14) — 46 conditions.
+
 - [src-d372bfee1d4513b4](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L2610)
 - [src-b34c08e94a3872f2](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L392)
+
+## Ophthalmology screening
+
+Ophthalmology · partial · [1](https://www.mdpi.com/2306-5729/6/2/14)
+
+46 conditions.
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Disease risk classification | image label | Unknown |
+| Disease identification | multi-label vector | Unknown |
+
+- [related_view](r-e34c0bfb94c4a35c.md) — Shared benchmark or possible mirror. Sample identity and overlap must be checked separately. [Source](https://www.mdpi.com/2306-5729/6/2/14)
+
+[Methods and open questions](../docs/ophthalmology_verification_report.md)

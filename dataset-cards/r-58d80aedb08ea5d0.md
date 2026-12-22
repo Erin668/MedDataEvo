@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Ophthalmology | verified_present |
 | Reported anatomy | Retina | reported |
 | Organ | Unknown | unknown |
 | Reported condition | Glaucoma | reported |
@@ -25,21 +25,21 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | Adaptive optics OCT image | verified_present |
+| Output structure | individual cells | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Annotation type | individual cells | verified_present |
+| Annotation granularity | cell | verified_present |
 | Reported label | True | reported |
 | Reported task | Seg | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Ganglion cell segmentation | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
-| Access type | Unknown | unknown |
+| Access type | Academic research only | verified_present |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,5 +54,24 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-22
+
+[Soltanian Optica 2021 — people.duke.edu](https://people.duke.edu/~sf59/Soltanian_Optica_2021.htm) — Academic research only. Citation required.
+
 - [src-5c321b24c23eec90](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L17186)
 - [src-32832ffb3f11cf7c](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1452)
+
+## Ophthalmology screening
+
+Ophthalmology · partial · [1](https://people.duke.edu/~sf59/Soltanian_Optica_2021.htm)
+
+Academic research only. Citation required.
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Ganglion cell segmentation | individual cells | Unknown |
+
+
+[Methods and open questions](../docs/ophthalmology_verification_report.md)

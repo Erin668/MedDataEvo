@@ -1,4 +1,4 @@
-# [MESSIDOR-2](../dataset-cards/r-7cc57b5cc6ff2bc8.md) [↗](https://www.adcis.net/en/third-party/messidor2/)
+# [MESSIDOR-2](../dataset-cards/r-7cc57b5cc6ff2bc8.md) [↗](https://www.adcis.net/en/third-party/messidor2/?highlight=messidor)
 
 [Home](../README.md) · [Interpretation](../docs/methodology.md) · [Inventory](../browse/by-year/README.md)
 
@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Ophthalmology | inferred |
+| Medical specialty | Ophthalmology | verified_present |
 | Reported anatomy | Retina | reported |
 | Organ | Unknown | unknown |
 | Reported condition | Diabetic Retinopathy | reported |
@@ -20,12 +20,12 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Reported modality | Fundus Photo | reported |
 | Reported scale | 1.7k | reported |
 | Number of patients | Unknown | unknown |
-| Number of images | Unknown | unknown |
+| Number of images | 1748 | verified_present |
 | Number of volumes | Unknown | unknown |
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
+| Input structure | Fundus photography image | verified_present |
 | Output structure | Unknown | unknown |
 | Sample representation | Unknown | unknown |
 | Annotation type | Unknown | unknown |
@@ -36,10 +36,10 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
-| Access type | Unknown | unknown |
-| Licence | Unknown | unknown |
+| Access type | Agreement required | verified_present |
+| Licence | Free research and education with acknowledgement. Copying, redistribution and unauthorized commercial use prohibited. | verified_present |
 | Paper url | Unknown | unknown |
-| Verification status | unverified | inferred |
+| Verification status | partial | inferred |
 | Review notes | Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,5 +54,20 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-22
+
+[MESSIDOR-2 — www.adcis.net](https://www.adcis.net/en/third-party/messidor2/?highlight=messidor) — 874 examinations. Examination count does not establish patient count.
+
+[MESSIDOR-2 — www.adcis.net](https://www.adcis.net/en/third-party/messidor2/?highlight=messidor) — Messidor-2 licence agreement and acknowledgement requirement.
+
 - [src-008332fbc37964d6](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L2626)
 - [src-f3b6986f7bafd33b](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L393)
+
+## Ophthalmology screening
+
+Ophthalmology · partial · [1](https://www.adcis.net/en/third-party/messidor2/?highlight=messidor)
+
+874 examinations. Examination count does not establish patient count.
+
+
+[Methods and open questions](../docs/ophthalmology_verification_report.md)

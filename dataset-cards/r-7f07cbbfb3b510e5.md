@@ -98,3 +98,12 @@ Medical track only. DVDM is a dermatology modality class, not a diagnosis. No sk
 - [Source](https://www.imageclef.org/2016/medical) Official schedule, proceedings citation, task list and DVDM taxonomy. Edition-level tasks are not all dermatology-specific. {"skin_class": "DVDM", "skin_images": null}
 
 - [Source](https://ceur-ws.org/Vol-1609/16090219.pdf) Section 2.2 reports reuse of the 2015 training and test material and task-specific denominators. No count below is skin-specific. {"all_modalities_train_test": {"compound_figure_detection": &#91;21000, 3456&#93;, "figure_separation": &#91;6783, 1614&#93;, "multilabel": &#91;1568, 1083&#93;, "subfigure_classification": &#91;6776, 4166&#93;, "caption_prediction": &#91;10000, 10000&#93;}}
+
+## Ophthalmology screening
+
+Unresolved · [1](https://www.imageclef.org/2016/medical)
+
+ImageCLEF medical task catalogue does not establish an isolated ophthalmic subset.
+
+
+[Methods and open questions](../docs/ophthalmology_verification_report.md)

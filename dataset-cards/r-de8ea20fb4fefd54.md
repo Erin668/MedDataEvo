@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Ophthalmology | verified_present |
 | Reported anatomy | Retina | reported |
 | Organ | Unknown | unknown |
 | Reported condition | Diabetic macular edema | reported |
@@ -25,21 +25,21 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | OCT image | verified_present |
+| Output structure | manual and automated markings | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
+| Annotation type | manual and automated markings | verified_present |
 | Annotation granularity | Unknown | unknown |
 | Reported label | True | reported |
 | Reported task | Seg | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Retinal segmentation | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
-| Access type | Unknown | unknown |
+| Access type | Research only | verified_present |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,5 +54,26 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-22
+
+[Chiu BOE 2014 dataset — people.duke.edu](https://people.duke.edu/~sf59/Chiu_BOE_2014_dataset.htm) — Journal issue April 2015.
+
+[Chiu BOE 2014 dataset — people.duke.edu](https://people.duke.edu/~sf59/software.html) — Duke software and data page restricts use to research. Contact the licensing office for other uses.
+
 - [src-e51d8cdaed170455](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L17154)
 - [src-a69908d79d1564a6](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1450)
+
+## Ophthalmology screening
+
+Ophthalmology · partial · [1](https://people.duke.edu/~sf59/Chiu_BOE_2014_dataset.htm) [2](https://people.duke.edu/~sf59/software.html)
+
+Journal issue April 2015.
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Retinal segmentation | manual and automated markings | Unknown |
+
+
+[Methods and open questions](../docs/ophthalmology_verification_report.md)

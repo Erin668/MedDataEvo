@@ -56,3 +56,12 @@ No verified edge recorded.
 
 - [src-cd2ea3c8f49cabfd](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L3410)
 - [src-0ec4fdb43d66063f](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L442)
+
+## Ophthalmology screening
+
+Unresolved · Source not established
+
+Dataverse DOI 2EVN4B unresolved. Other Harvard glaucoma releases are not interchangeable.
+
+
+[Methods and open questions](../docs/ophthalmology_verification_report.md)

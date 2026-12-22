@@ -56,3 +56,18 @@ No verified edge recorded.
 
 - [src-4f402ad5ef083de7](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L514)
 - [src-1084baa1495edcf5](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L196)
+
+## Ophthalmology screening
+
+Mixed · unresolved · [1](https://people.duke.edu/~sf59/Estrada_PAMI_2015_dataset.htm)
+
+Retinal component only. Paper also includes plant and synthetic trees.
+
+Reference only, pending identity review
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Tree topology estimation | vascular trees | 15 retinal images |
+
+
+[Methods and open questions](../docs/ophthalmology_verification_report.md)

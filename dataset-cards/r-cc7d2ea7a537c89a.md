@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Ophthalmology | inferred |
+| Medical specialty | Ophthalmology | verified_present |
 | Reported anatomy | Retina | reported |
 | Organ | Unknown | unknown |
 | Reported condition | Vessel | reported |
@@ -20,26 +20,26 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Reported modality | Fundus Photo | reported |
 | Reported scale | 800 | reported |
 | Number of patients | Unknown | unknown |
-| Number of images | Unknown | unknown |
+| Number of images | 800 | verified_present |
 | Number of volumes | Unknown | unknown |
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | Fundus photography image | verified_present |
+| Output structure | pixel masks | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Annotation type | pixel masks | verified_present |
+| Annotation granularity | pixel | verified_present |
 | Reported label | True | reported |
 | Reported task | Seg | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Vessel segmentation | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | open | inferred |
 | Licence | Unknown | unknown |
-| Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Paper url | https://www.nature.com/articles/s41597-022-01564-3 | verified_present |
+| Verification status | partial | inferred |
 | Review notes | Unknown year; Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,5 +54,24 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-22
+
+[FIVES — www.nature.com](https://www.nature.com/articles/s41597-022-01564-3) — Four groups of 200 including controls.
+
 - [src-866703ce8fc902b9](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L3490)
 - [src-86688cd94f76aeee](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L447)
+
+## Ophthalmology screening
+
+Ophthalmology · partial · [1](https://www.nature.com/articles/s41597-022-01564-3)
+
+Four groups of 200 including controls.
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Vessel segmentation | pixel masks | Unknown |
+
+
+[Methods and open questions](../docs/ophthalmology_verification_report.md)

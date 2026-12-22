@@ -8,11 +8,11 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-ea9284da6ec5d9a0 | inferred |
 | Dataset family id | f-1f20cd61df359ee0 | inferred |
-| Release year | 2018 | inferred |
+| Release year | 2018 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Ophthalmology | verified_present |
 | Reported anatomy | Retina | reported |
 | Organ | Unknown | unknown |
 | Reported condition | NA | reported |
@@ -25,21 +25,21 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | Retinal OCT image | verified_present |
+| Output structure | Four classes | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Annotation type | Class label | verified_present |
+| Annotation granularity | Image | verified_present |
 | Reported label | True | reported |
 | Reported task | Cls | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Retinal disease classification | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | registration | inferred |
-| Licence | Unknown | unknown |
+| Licence | CC BY-NC-SA 4.0 (Kaggle distribution) | verified_present |
 | Paper url | Unknown | unknown |
-| Verification status | unverified | inferred |
+| Verification status | partial | inferred |
 | Review notes | Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,5 +54,24 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-22
+
+[OCT2017 — www.kaggle.com](https://www.kaggle.com/api/v1/datasets/view/paultimothymooney/kermany2018) — Kaggle revision 1 dates the distribution. The card calls 84495 files X-rays despite listing OCT classes. Count withheld. The Mendeley parent licence is separate.
+
 - [src-66475574e0aea914](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L258)
 - [src-5bb6fcdce928a247](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L180)
+
+## Ophthalmology screening
+
+Ophthalmology · partial · [1](https://www.kaggle.com/api/v1/datasets/view/paultimothymooney/kermany2018) [2](https://data.mendeley.com/datasets/rscbjbr9sj/3)
+
+Kaggle revision 1 dates the distribution. The card calls 84495 files X-rays despite listing OCT classes. Count withheld. The Mendeley parent licence is separate.
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Retinal disease classification | Image class | Train, validation and test folders |
+
+
+[Methods and open questions](../docs/ophthalmology_verification_report.md)

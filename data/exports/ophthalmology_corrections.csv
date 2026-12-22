@@ -1,0 +1,273 @@
+release_id,name,source_id,imported_field,original,reviewed_field,reviewed_value,source_url
+r-ea9284da6ec5d9a0,OCT2017,src-66475574e0aea914,diseases,NA,disease,"Choroidal neovascularization, Diabetic macular edema, Drusen",https://www.kaggle.com/api/v1/datasets/view/paultimothymooney/kermany2018
+r-ea9284da6ec5d9a0,OCT2017,src-66475574e0aea914,task,Cls,original_tasks,Retinal disease classification,https://www.kaggle.com/api/v1/datasets/view/paultimothymooney/kermany2018
+r-50dc9596fc4284d3,Retinal OCT - C8,src-834d1d4f33cd49a8,diseases,NA,disease,"Choroidal neovascularization, Diabetic macular edema, Drusen, Age-related macular degeneration, Central serous retinopathy, Diabetic retinopathy, Macular hole",https://www.kaggle.com/api/v1/datasets/view/obulisainaren/retinal-oct-c8
+r-50dc9596fc4284d3,Retinal OCT - C8,src-834d1d4f33cd49a8,task,Cls,original_tasks,Retinal disease classification,https://www.kaggle.com/api/v1/datasets/view/obulisainaren/retinal-oct-c8
+r-50dc9596fc4284d3,Retinal OCT - C8,src-834d1d4f33cd49a8,samples,24k,number_of_images,24000,https://www.kaggle.com/api/v1/datasets/view/obulisainaren/retinal-oct-c8
+r-b0ac4b8a57604530,iChallenge - AGE19,src-c4b2f2815ff44a51,modality,OCT,imaging_modality,Anterior segment OCT,https://pubmed.ncbi.nlm.nih.gov/32896781/
+r-b0ac4b8a57604530,iChallenge - AGE19,src-c4b2f2815ff44a51,structure,Retina,anatomical_region,Anterior chamber angle,https://pubmed.ncbi.nlm.nih.gov/32896781/
+r-b0ac4b8a57604530,iChallenge - AGE19,src-c4b2f2815ff44a51,diseases,NA,disease,Angle closure,https://pubmed.ncbi.nlm.nih.gov/32896781/
+r-b0ac4b8a57604530,iChallenge - AGE19,src-c4b2f2815ff44a51,task,Cls,original_tasks,"Angle classification, Scleral spur localization",https://pubmed.ncbi.nlm.nih.gov/32896781/
+r-b0ac4b8a57604530,iChallenge - AGE19,src-c4b2f2815ff44a51,samples,1.6k,number_of_images,4800,https://pubmed.ncbi.nlm.nih.gov/32896781/
+r-a651904e592f1d64,DRAC22,src-7b84b9c2e60233c6,modality,OCT,imaging_modality,Ultra-widefield OCT angiography,https://arxiv.org/pdf/2304.02389
+r-a651904e592f1d64,DRAC22,src-7b84b9c2e60233c6,diseases,Diabetic Retinopathy Lesions,disease,Diabetic retinopathy,https://arxiv.org/pdf/2304.02389
+r-a651904e592f1d64,DRAC22,src-7b84b9c2e60233c6,task,Seg,original_tasks,"Lesion segmentation, Quality assessment, DR grading",https://arxiv.org/pdf/2304.02389
+r-a651904e592f1d64,DRAC22,src-7b84b9c2e60233c6,samples,174,number_of_images,1103,https://arxiv.org/pdf/2304.02389
+r-fcd7196e735c47d0,iChallenge - GOALS,src-16215dac1c1083aa,diseases,NA,disease,Glaucoma,https://ieeexplore.ieee.org/abstract/document/11686259/
+r-fcd7196e735c47d0,iChallenge - GOALS,src-16215dac1c1083aa,task,Seg,original_tasks,"Glaucoma classification, Retinal layer segmentation",https://ieeexplore.ieee.org/abstract/document/11686259/
+r-4a0733a6c6cbac70,SinaFarsiu-002-Fang_TMI_2013,src-b31689f34b9107f3,modality,OCT,imaging_modality,Spectral-domain OCT,https://people.duke.edu/~sf59/software.html
+r-4a0733a6c6cbac70,SinaFarsiu-002-Fang_TMI_2013,src-b31689f34b9107f3,structure,Retina,anatomical_region,Eye,https://people.duke.edu/~sf59/software.html
+r-4a0733a6c6cbac70,SinaFarsiu-002-Fang_TMI_2013,src-b31689f34b9107f3,task,Seg,original_tasks,"Denoising, Interpolation",https://people.duke.edu/~sf59/software.html
+r-bcc8fc2e71895678,SinaFarsiu-003-Fang_BOE_2012,src-6e702fdd94ac9256,modality,OCT,imaging_modality,Spectral-domain OCT,https://people.duke.edu/~sf59/software.html
+r-bcc8fc2e71895678,SinaFarsiu-003-Fang_BOE_2012,src-6e702fdd94ac9256,structure,Retina,anatomical_region,Eye,https://people.duke.edu/~sf59/software.html
+r-bcc8fc2e71895678,SinaFarsiu-003-Fang_BOE_2012,src-6e702fdd94ac9256,task,Seg,original_tasks,Denoising,https://people.duke.edu/~sf59/software.html
+r-d9b3311a2b2077a2,SinaFarsiu-008-Chiu_BOE_2012,src-dba8f6362c957372,modality,OCT,imaging_modality,Confocal microscopy,https://people.duke.edu/~sf59/software.html
+r-d9b3311a2b2077a2,SinaFarsiu-008-Chiu_BOE_2012,src-dba8f6362c957372,structure,Retina,anatomical_region,Retinal pigment epithelium,https://people.duke.edu/~sf59/software.html
+r-d9b3311a2b2077a2,SinaFarsiu-008-Chiu_BOE_2012,src-dba8f6362c957372,task,Seg,original_tasks,Cell segmentation,https://people.duke.edu/~sf59/software.html
+r-7cad4ac94030afbd,SinaFarsiu-009-Chiu_BOE_2013,src-2f677bafd7250b7a,modality,OCT,imaging_modality,Adaptive optics scanning laser ophthalmoscopy,https://people.duke.edu/~sf59/Chiu_BOE_2013_dataset.htm
+r-7cad4ac94030afbd,SinaFarsiu-009-Chiu_BOE_2013,src-2f677bafd7250b7a,structure,Retina,anatomical_region,Cone photoreceptors,https://people.duke.edu/~sf59/Chiu_BOE_2013_dataset.htm
+r-7cad4ac94030afbd,SinaFarsiu-009-Chiu_BOE_2013,src-2f677bafd7250b7a,task,Seg,original_tasks,Cone segmentation,https://people.duke.edu/~sf59/Chiu_BOE_2013_dataset.htm
+r-c9cddc85e5bbecfc,SinaFarsiu-010-Rabbani_IOVS_2014,src-49a78f7b1933b7d0,modality,OCT,imaging_modality,Fluorescein angiography,https://people.duke.edu/~sf59/software.html
+r-c9cddc85e5bbecfc,SinaFarsiu-010-Rabbani_IOVS_2014,src-49a78f7b1933b7d0,diseases,NA,disease,Diabetic macular edema,https://people.duke.edu/~sf59/software.html
+r-c9cddc85e5bbecfc,SinaFarsiu-010-Rabbani_IOVS_2014,src-49a78f7b1933b7d0,task,Seg,original_tasks,Leakage segmentation,https://people.duke.edu/~sf59/software.html
+r-8fb6370a4e52e363,SinaFarsiu-012-Estrada_TMI_2015,src-3365b94dbaddac84,modality,OCT,imaging_modality,Fundus photography,https://people.duke.edu/~sf59/software.html
+r-8fb6370a4e52e363,SinaFarsiu-012-Estrada_TMI_2015,src-3365b94dbaddac84,task,Seg,original_tasks,Artery and vein classification,https://people.duke.edu/~sf59/software.html
+r-0c1c7c7653810ced,SinaFarsiu-018-Yang_BOE_2021,src-de7ec899e32c690d,structure,Retina,anatomical_region,Esophagus,https://people.duke.edu/~sf59/Yang_BOE_2021.htm
+r-2fafa0f2bd419d3e,RAVIR,src-31f11e86bf85d77f,modality,Infrared,imaging_modality,Infrared reflectance imaging,https://ravir.grand-challenge.org/
+r-2fafa0f2bd419d3e,RAVIR,src-31f11e86bf85d77f,task,Seg,original_tasks,Artery and vein segmentation,https://ravir.grand-challenge.org/
+r-664ebf8d625cc24f,MRL Eye Glasses cls,src-9b58c684460ba394,modality,Infrared,imaging_modality,Infrared eye photography,https://mrl.cs.vsb.cz/eyedataset.html
+r-664ebf8d625cc24f,MRL Eye Glasses cls,src-9b58c684460ba394,structure,Retina,anatomical_region,Periocular region,https://mrl.cs.vsb.cz/eyedataset.html
+r-664ebf8d625cc24f,MRL Eye Glasses cls,src-9b58c684460ba394,task,Cls,original_tasks,Attribute recognition,https://mrl.cs.vsb.cz/eyedataset.html
+r-664ebf8d625cc24f,MRL Eye Glasses cls,src-9b58c684460ba394,samples,84.9k,number_of_images,84898,https://mrl.cs.vsb.cz/eyedataset.html
+r-b3a55f87b0a7aa22,MRL Eye Eye state cls,src-42a634caf3341096,modality,Infrared,imaging_modality,Infrared eye photography,https://mrl.cs.vsb.cz/eyedataset.html
+r-b3a55f87b0a7aa22,MRL Eye Eye state cls,src-42a634caf3341096,structure,Retina,anatomical_region,Periocular region,https://mrl.cs.vsb.cz/eyedataset.html
+r-b3a55f87b0a7aa22,MRL Eye Eye state cls,src-42a634caf3341096,task,Cls,original_tasks,Attribute recognition,https://mrl.cs.vsb.cz/eyedataset.html
+r-b3a55f87b0a7aa22,MRL Eye Eye state cls,src-42a634caf3341096,samples,84.9k,number_of_images,84898,https://mrl.cs.vsb.cz/eyedataset.html
+r-1e9b93948edf6add,MRL Eye Reflections cls,src-5dc07ab4154c281e,modality,Infrared,imaging_modality,Infrared eye photography,https://mrl.cs.vsb.cz/eyedataset.html
+r-1e9b93948edf6add,MRL Eye Reflections cls,src-5dc07ab4154c281e,structure,Retina,anatomical_region,Periocular region,https://mrl.cs.vsb.cz/eyedataset.html
+r-1e9b93948edf6add,MRL Eye Reflections cls,src-5dc07ab4154c281e,task,Cls,original_tasks,Attribute recognition,https://mrl.cs.vsb.cz/eyedataset.html
+r-1e9b93948edf6add,MRL Eye Reflections cls,src-5dc07ab4154c281e,samples,84.9k,number_of_images,84898,https://mrl.cs.vsb.cz/eyedataset.html
+r-304d2b4fd4bec6af,MRL Eye Image quality cls,src-06e8d8b8675ca64d,modality,Infrared,imaging_modality,Infrared eye photography,https://mrl.cs.vsb.cz/eyedataset.html
+r-304d2b4fd4bec6af,MRL Eye Image quality cls,src-06e8d8b8675ca64d,structure,Retina,anatomical_region,Periocular region,https://mrl.cs.vsb.cz/eyedataset.html
+r-304d2b4fd4bec6af,MRL Eye Image quality cls,src-06e8d8b8675ca64d,task,Cls,original_tasks,Attribute recognition,https://mrl.cs.vsb.cz/eyedataset.html
+r-304d2b4fd4bec6af,MRL Eye Image quality cls,src-06e8d8b8675ca64d,samples,84.9k,number_of_images,84898,https://mrl.cs.vsb.cz/eyedataset.html
+r-d5f3ce7404774afd,MRL Eye Sensor type cls,src-fa761dac92230e79,modality,Infrared,imaging_modality,Infrared eye photography,https://mrl.cs.vsb.cz/eyedataset.html
+r-d5f3ce7404774afd,MRL Eye Sensor type cls,src-fa761dac92230e79,structure,Retina,anatomical_region,Periocular region,https://mrl.cs.vsb.cz/eyedataset.html
+r-d5f3ce7404774afd,MRL Eye Sensor type cls,src-fa761dac92230e79,task,Cls,original_tasks,Attribute recognition,https://mrl.cs.vsb.cz/eyedataset.html
+r-d5f3ce7404774afd,MRL Eye Sensor type cls,src-fa761dac92230e79,samples,84.9k,number_of_images,84898,https://mrl.cs.vsb.cz/eyedataset.html
+r-6925dbdd2667505e,DRISHTI-GS,src-2bf43f6b059c04bd,modality,Fundus Photo,imaging_modality,Fundus photography,https://cvit.iiit.ac.in/projects/mip/drishti-gs/mip-dataset2/Home.php
+r-6925dbdd2667505e,DRISHTI-GS,src-2bf43f6b059c04bd,diseases,Optic Disc,disease,Glaucoma,https://cvit.iiit.ac.in/projects/mip/drishti-gs/mip-dataset2/Home.php
+r-6925dbdd2667505e,DRISHTI-GS,src-2bf43f6b059c04bd,task,Seg,original_tasks,"Disc and cup segmentation, Notch detection",https://cvit.iiit.ac.in/projects/mip/drishti-gs/mip-dataset2/Home.php
+r-6925dbdd2667505e,DRISHTI-GS,src-2bf43f6b059c04bd,url,http://cvit.iiit.ac.in/projects/mip/drishti-gs/mip-dataset2/Home.php,homepage_url,https://cvit.iiit.ac.in/projects/mip/drishti-gs/mip-dataset2/Home.php,https://cvit.iiit.ac.in/projects/mip/drishti-gs/mip-dataset2/Home.php
+r-7a858910acc10812,CHASE,src-f3cb6ea3a20db2f3,modality,Fundus Photo,imaging_modality,Fundus photography,https://researchinnovation.kingston.ac.uk/en/datasets/chase-av-retinal-vessel-reference-dataset/
+r-7a858910acc10812,CHASE,src-f3cb6ea3a20db2f3,task,Seg,original_tasks,Vessel segmentation,https://researchinnovation.kingston.ac.uk/en/datasets/chase-av-retinal-vessel-reference-dataset/
+r-b8239ab07b391f5c,STARE,src-fba597c7caaddfe8,modality,Fundus Photo,imaging_modality,Fundus photography,http://cecas.clemson.edu/~ahoover/stare/
+r-b8239ab07b391f5c,STARE,src-fba597c7caaddfe8,diseases,NA,disease,Retinal disease,http://cecas.clemson.edu/~ahoover/stare/
+r-b8239ab07b391f5c,STARE,src-fba597c7caaddfe8,task,Seg,original_tasks,"Vessel segmentation, Disease recognition",http://cecas.clemson.edu/~ahoover/stare/
+r-954f3a162f6b93f7,DRIVE,src-98a1ed235b171ad5,modality,Fundus Photo,imaging_modality,Fundus photography,https://drive.grand-challenge.org/
+r-954f3a162f6b93f7,DRIVE,src-98a1ed235b171ad5,task,Seg,original_tasks,Vessel segmentation,https://drive.grand-challenge.org/
+r-a0f05358a148ebb9,IDRID2018,src-474148a794e2139c,modality,Fundus Photo,imaging_modality,Fundus photography,https://idrid.grand-challenge.org/Data/
+r-a0f05358a148ebb9,IDRID2018,src-474148a794e2139c,diseases,Diabetic Retinopathy,disease,Diabetic retinopathy,https://idrid.grand-challenge.org/Data/
+r-a0f05358a148ebb9,IDRID2018,src-474148a794e2139c,task,"Seg, Cls",original_tasks,"Lesion segmentation, DR and macular edema grading, Disc and fovea localization",https://idrid.grand-challenge.org/Data/
+r-a0f05358a148ebb9,IDRID2018,src-474148a794e2139c,url,https://idrid.grand-challenge.org/,homepage_url,https://idrid.grand-challenge.org/Data/,https://idrid.grand-challenge.org/Data/
+r-640257d52edb9a03,DRHAGIS,src-1d0b1e7186c47397,modality,Fundus Photo,imaging_modality,Fundus photography,https://pmc.ncbi.nlm.nih.gov/articles/PMC5299858/
+r-640257d52edb9a03,DRHAGIS,src-1d0b1e7186c47397,diseases,DR Lesions,disease,Diabetic retinopathy,https://pmc.ncbi.nlm.nih.gov/articles/PMC5299858/
+r-640257d52edb9a03,DRHAGIS,src-1d0b1e7186c47397,task,Seg,original_tasks,Vessel segmentation,https://pmc.ncbi.nlm.nih.gov/articles/PMC5299858/
+r-640257d52edb9a03,DRHAGIS,src-1d0b1e7186c47397,samples,40,number_of_images,39,https://pmc.ncbi.nlm.nih.gov/articles/PMC5299858/
+r-505ddea917ce62db,ODIR,src-c1061dbadc1007d5,modality,Fundus Photo,imaging_modality,Fundus photography,https://odir2019.grand-challenge.org/dataset/
+r-505ddea917ce62db,ODIR,src-c1061dbadc1007d5,diseases,Ocular Diseases (DR screening),disease,Multiple ocular diseases,https://odir2019.grand-challenge.org/dataset/
+r-505ddea917ce62db,ODIR,src-c1061dbadc1007d5,task,Cls,original_tasks,Multi-label classification,https://odir2019.grand-challenge.org/dataset/
+r-505ddea917ce62db,ODIR,src-c1061dbadc1007d5,url,https://odir2019.grand-challenge.org/,homepage_url,https://odir2019.grand-challenge.org/dataset/,https://odir2019.grand-challenge.org/dataset/
+r-c2eb9e28a83c3de5,RIADD (RFMiD),src-d372bfee1d4513b4,modality,Fundus Photo,imaging_modality,Fundus photography,https://www.mdpi.com/2306-5729/6/2/14
+r-c2eb9e28a83c3de5,RIADD (RFMiD),src-d372bfee1d4513b4,diseases,Retinal Diseases,disease,Multiple retinal diseases,https://www.mdpi.com/2306-5729/6/2/14
+r-c2eb9e28a83c3de5,RIADD (RFMiD),src-d372bfee1d4513b4,task,Cls,original_tasks,"Disease risk classification, Disease identification",https://www.mdpi.com/2306-5729/6/2/14
+r-c2eb9e28a83c3de5,RIADD (RFMiD),src-d372bfee1d4513b4,samples,3.2k,number_of_images,3200,https://www.mdpi.com/2306-5729/6/2/14
+r-7cc57b5cc6ff2bc8,MESSIDOR-2,src-008332fbc37964d6,modality,Fundus Photo,imaging_modality,Fundus photography,https://www.adcis.net/en/third-party/messidor2/?highlight=messidor
+r-7cc57b5cc6ff2bc8,MESSIDOR-2,src-008332fbc37964d6,samples,1.7k,number_of_images,1748,https://www.adcis.net/en/third-party/messidor2/?highlight=messidor
+r-7cc57b5cc6ff2bc8,MESSIDOR-2,src-008332fbc37964d6,url,https://www.adcis.net/en/third-party/messidor2/,homepage_url,https://www.adcis.net/en/third-party/messidor2/?highlight=messidor,https://www.adcis.net/en/third-party/messidor2/?highlight=messidor
+r-9a90c50578601cf4,iChallenge-ADAM,src-f52fa38c536b5955,modality,Fundus Photo,imaging_modality,Fundus photography,https://arxiv.org/abs/2202.07983
+r-9a90c50578601cf4,iChallenge-ADAM,src-f52fa38c536b5955,diseases,Diabetic Retinopathy,disease,Age-related macular degeneration,https://arxiv.org/abs/2202.07983
+r-9a90c50578601cf4,iChallenge-ADAM,src-f52fa38c536b5955,task,Cls,original_tasks,"AMD classification, Disc segmentation, Fovea localization, Lesion detection and segmentation",https://arxiv.org/abs/2202.07983
+r-9a90c50578601cf4,iChallenge-ADAM,src-f52fa38c536b5955,samples,400,number_of_images,1200,https://arxiv.org/abs/2202.07983
+r-a9fe40ff7d23f223,AIROGS,src-ea97302dab332ae4,modality,Fundus Photo,imaging_modality,Fundus photography,https://pubmed.ncbi.nlm.nih.gov/37713220/
+r-a9fe40ff7d23f223,AIROGS,src-ea97302dab332ae4,diseases,Diabetic Retinopathy,disease,Glaucoma,https://pubmed.ncbi.nlm.nih.gov/37713220/
+r-a9fe40ff7d23f223,AIROGS,src-ea97302dab332ae4,task,Cls,original_tasks,Glaucoma screening,https://pubmed.ncbi.nlm.nih.gov/37713220/
+r-e17ceb4746f8056c,HRF,src-2764e9ddaf04d445,modality,Fundus,imaging_modality,Fundus photography,https://www5.informatik.uni-erlangen.de/research/data/fundus-images/
+r-cf94cb02349e5df8,iChallenge-PALM19,src-b3822027675878c1,modality,Fundus,imaging_modality,Fundus photography,https://pubmed.ncbi.nlm.nih.gov/38245589/
+r-cf94cb02349e5df8,iChallenge-PALM19,src-b3822027675878c1,diseases,NA,disease,Pathologic myopia,https://pubmed.ncbi.nlm.nih.gov/38245589/
+r-cf94cb02349e5df8,iChallenge-PALM19,src-b3822027675878c1,task,Seg,original_tasks,"Myopia classification, Disc segmentation, Fovea localization, Lesion segmentation",https://pubmed.ncbi.nlm.nih.gov/38245589/
+r-cf94cb02349e5df8,iChallenge-PALM19,src-b3822027675878c1,samples,800,number_of_images,1200,https://pubmed.ncbi.nlm.nih.gov/38245589/
+r-1731f3da2a5f58dc,DeepDR-Task1,src-074c8a651383f23c,modality,Fundus Photo,imaging_modality,Fundus photography,https://pmc.ncbi.nlm.nih.gov/articles/PMC9214346/
+r-1731f3da2a5f58dc,DeepDR-Task1,src-074c8a651383f23c,structure,Eye Vessel,anatomical_region,Retina,https://pmc.ncbi.nlm.nih.gov/articles/PMC9214346/
+r-1731f3da2a5f58dc,DeepDR-Task1,src-074c8a651383f23c,diseases,Breast Cancer,disease,Diabetic retinopathy,https://pmc.ncbi.nlm.nih.gov/articles/PMC9214346/
+r-1731f3da2a5f58dc,DeepDR-Task1,src-074c8a651383f23c,task,Cls,original_tasks,Regular fundus DR grading,https://pmc.ncbi.nlm.nih.gov/articles/PMC9214346/
+r-1731f3da2a5f58dc,DeepDR-Task1,src-074c8a651383f23c,samples,2k,number_of_images,2000,https://pmc.ncbi.nlm.nih.gov/articles/PMC9214346/
+r-bf97266205240665,RITE,src-0804dcde7f2525f9,modality,Fundus,imaging_modality,Fundus photography,https://eye.medicine.uiowa.edu/rite-dataset
+r-bf97266205240665,RITE,src-0804dcde7f2525f9,task,Seg,original_tasks,Artery and vein segmentation,https://eye.medicine.uiowa.edu/rite-dataset
+r-bf97266205240665,RITE,src-0804dcde7f2525f9,url,https://opendatalab.com/RITE,homepage_url,https://eye.medicine.uiowa.edu/rite-dataset,https://eye.medicine.uiowa.edu/rite-dataset
+r-082eea23f581b088,Glaucoma Detection,src-c757ec327919e9c8,structure,Retina,anatomical_region,Eye,https://www.kaggle.com/api/v1/datasets/view/sshikamaru/glaucoma-detection
+r-082eea23f581b088,Glaucoma Detection,src-c757ec327919e9c8,task,Cls,original_tasks,Glaucoma detection,https://www.kaggle.com/api/v1/datasets/view/sshikamaru/glaucoma-detection
+r-f3833e5e5430c1d8,ACRIMA,src-8f95dbf1144e43fc,modality,Fundus,imaging_modality,Fundus photography,https://link.springer.com/article/10.1186/s12938-019-0649-y
+r-f3833e5e5430c1d8,ACRIMA,src-8f95dbf1144e43fc,task,Cls,original_tasks,Glaucoma classification,https://link.springer.com/article/10.1186/s12938-019-0649-y
+r-4c2c1bbd14edbf87,AO-SLO Photoreceptor Seg.,src-51b9ffccb13093e9,modality,Fundus,imaging_modality,Adaptive optics scanning laser ophthalmoscopy,https://people.duke.edu/~sf59/Chiu_BOE_2013_dataset.htm
+r-4c2c1bbd14edbf87,AO-SLO Photoreceptor Seg.,src-51b9ffccb13093e9,structure,Retina,anatomical_region,Cone photoreceptors,https://people.duke.edu/~sf59/Chiu_BOE_2013_dataset.htm
+r-4c2c1bbd14edbf87,AO-SLO Photoreceptor Seg.,src-51b9ffccb13093e9,task,Seg,original_tasks,Cone segmentation,https://people.duke.edu/~sf59/Chiu_BOE_2013_dataset.htm
+r-6d21c2bc70149f89,Retina,src-77a5deb1037f2d7d,diseases,Fundus Diseases,disease,Cataract,https://www.kaggle.com/api/v1/datasets/view/jr2ngb/cataractdataset
+r-f91216012d37cfd4,Yangxi,src-4460768cd472353f,modality,Fundus,imaging_modality,Fundus photography,https://api.datacite.org/dois/10.5281/zenodo.3393265
+r-f91216012d37cfd4,Yangxi,src-4460768cd472353f,task,Cls,original_tasks,Laterality classification,https://api.datacite.org/dois/10.5281/zenodo.3393265
+r-eaf9b7f468f2096b,RetinaCheck (IOSTAR),src-62b215a650029274,modality,Fundus,imaging_modality,Scanning laser ophthalmoscopy,http://www.retinacheck.org/download-iostar-retinal-vessel-segmentation-dataset
+r-eaf9b7f468f2096b,RetinaCheck (IOSTAR),src-62b215a650029274,task,Seg,original_tasks,Vessel segmentation,http://www.retinacheck.org/download-iostar-retinal-vessel-segmentation-dataset
+r-249d7a16ba443f7c,Ophthalmic Slit Lamp,src-fbf1dbd172af8a6b,modality,Fundus,imaging_modality,Slit lamp photography,https://api.figshare.com/v2/articles/6883823
+r-32f6cf67dc9a0291,JSIEC,src-0d5140859bbf9737,modality,Fundus,imaging_modality,Fundus photography,https://www.kaggle.com/api/v1/datasets/view/linchundan/fundusimage1000
+r-32f6cf67dc9a0291,JSIEC,src-0d5140859bbf9737,diseases,Fundus Diseases,disease,Multiple ocular diseases,https://www.kaggle.com/api/v1/datasets/view/linchundan/fundusimage1000
+r-32f6cf67dc9a0291,JSIEC,src-0d5140859bbf9737,task,Cls,original_tasks,Classification,https://www.kaggle.com/api/v1/datasets/view/linchundan/fundusimage1000
+r-32f6cf67dc9a0291,JSIEC,src-0d5140859bbf9737,year,2019,release_year,2018,https://www.kaggle.com/api/v1/datasets/view/linchundan/fundusimage1000
+r-32f6cf67dc9a0291,JSIEC,src-0d5140859bbf9737,samples,1k,number_of_images,1000,https://www.kaggle.com/api/v1/datasets/view/linchundan/fundusimage1000
+r-89246e0cbd3d0ab5,INSPIRE (Stereo),src-11f5df9b8839a1aa,modality,Fundus,imaging_modality,Fundus photography,https://eye.medicine.uiowa.edu/inspire-datasets
+r-89246e0cbd3d0ab5,INSPIRE (Stereo),src-11f5df9b8839a1aa,task,Reg,original_tasks,Depth estimation,https://eye.medicine.uiowa.edu/inspire-datasets
+r-89246e0cbd3d0ab5,INSPIRE (Stereo),src-11f5df9b8839a1aa,url,https://medicine.uiowa.edu/eye/inspire-datasets,homepage_url,https://eye.medicine.uiowa.edu/inspire-datasets,https://eye.medicine.uiowa.edu/inspire-datasets
+r-fb7204ac4ec60d6b,INSPIRE (AVR),src-c6276f36eb6d464d,modality,Fundus,imaging_modality,Fundus photography,https://eye.medicine.uiowa.edu/inspire-datasets
+r-fb7204ac4ec60d6b,INSPIRE (AVR),src-c6276f36eb6d464d,task,Reg,original_tasks,Arteriovenous ratio estimation,https://eye.medicine.uiowa.edu/inspire-datasets
+r-fb7204ac4ec60d6b,INSPIRE (AVR),src-c6276f36eb6d464d,url,https://medicine.uiowa.edu/eye/inspire-datasets,homepage_url,https://eye.medicine.uiowa.edu/inspire-datasets,https://eye.medicine.uiowa.edu/inspire-datasets
+r-99e448f0c2a8f504,HRF Quality Assessment,src-01e66f208c11cf0c,modality,Fundus,imaging_modality,Fundus photography,https://www5.informatik.uni-erlangen.de/research/data/fundus-images/
+r-99e448f0c2a8f504,HRF Quality Assessment,src-01e66f208c11cf0c,task,Reg,original_tasks,Quality assessment,https://www5.informatik.uni-erlangen.de/research/data/fundus-images/
+r-25c66e13f331dfe6,HRF Segmentation,src-c446730c05f75d17,modality,Fundus,imaging_modality,Fundus photography,https://www5.informatik.uni-erlangen.de/research/data/fundus-images/
+r-25c66e13f331dfe6,HRF Segmentation,src-c446730c05f75d17,diseases,Vessel,disease,Glaucoma and diabetic retinopathy,https://www5.informatik.uni-erlangen.de/research/data/fundus-images/
+r-25c66e13f331dfe6,HRF Segmentation,src-c446730c05f75d17,task,Seg,original_tasks,Vessel segmentation,https://www5.informatik.uni-erlangen.de/research/data/fundus-images/
+r-359af68eb3b29c98,OIA-ODIR,src-e834a9c2b559ca40,modality,Fundus,imaging_modality,Fundus photography,https://odir2019.grand-challenge.org/dataset/
+r-359af68eb3b29c98,OIA-ODIR,src-e834a9c2b559ca40,structure,NA,anatomical_region,Retina,https://odir2019.grand-challenge.org/dataset/
+r-359af68eb3b29c98,OIA-ODIR,src-e834a9c2b559ca40,diseases,NA,disease,Multiple ocular diseases,https://odir2019.grand-challenge.org/dataset/
+r-359af68eb3b29c98,OIA-ODIR,src-e834a9c2b559ca40,task,Cls,original_tasks,Multi-label classification,https://odir2019.grand-challenge.org/dataset/
+r-359af68eb3b29c98,OIA-ODIR,src-e834a9c2b559ca40,url,https://odir2019.grand-challenge.org/introduction/,homepage_url,https://odir2019.grand-challenge.org/dataset/,https://odir2019.grand-challenge.org/dataset/
+r-e188f4b50c98c62d,DeepDR-Task2,src-4705f0a654fed912,modality,Fundus,imaging_modality,Fundus photography,https://pmc.ncbi.nlm.nih.gov/articles/PMC9214346/
+r-e188f4b50c98c62d,DeepDR-Task2,src-4705f0a654fed912,structure,NA,anatomical_region,Retina,https://pmc.ncbi.nlm.nih.gov/articles/PMC9214346/
+r-e188f4b50c98c62d,DeepDR-Task2,src-4705f0a654fed912,diseases,NA,disease,Diabetic retinopathy,https://pmc.ncbi.nlm.nih.gov/articles/PMC9214346/
+r-e188f4b50c98c62d,DeepDR-Task2,src-4705f0a654fed912,task,Reg,original_tasks,Quality assessment,https://pmc.ncbi.nlm.nih.gov/articles/PMC9214346/
+r-2116beb38e1f750a,DeepDR-Task3,src-4657d250c632b77c,modality,Fundus,imaging_modality,Ultra-widefield fundus photography,https://pmc.ncbi.nlm.nih.gov/articles/PMC9214346/
+r-2116beb38e1f750a,DeepDR-Task3,src-4657d250c632b77c,structure,NA,anatomical_region,Retina,https://pmc.ncbi.nlm.nih.gov/articles/PMC9214346/
+r-2116beb38e1f750a,DeepDR-Task3,src-4657d250c632b77c,diseases,NA,disease,Diabetic retinopathy,https://pmc.ncbi.nlm.nih.gov/articles/PMC9214346/
+r-2116beb38e1f750a,DeepDR-Task3,src-4657d250c632b77c,task,Cls,original_tasks,Cross-device DR grading,https://pmc.ncbi.nlm.nih.gov/articles/PMC9214346/
+r-2116beb38e1f750a,DeepDR-Task3,src-4657d250c632b77c,samples,246,number_of_images,256,https://pmc.ncbi.nlm.nih.gov/articles/PMC9214346/
+r-cd8cb890c04a5025,RFMiD 2.0,src-ded91e07468838e3,modality,Fundus Photo,imaging_modality,Fundus photography,https://api.datacite.org/dois/10.5281/zenodo.7505822
+r-cd8cb890c04a5025,RFMiD 2.0,src-ded91e07468838e3,structure,NA,anatomical_region,Retina,https://api.datacite.org/dois/10.5281/zenodo.7505822
+r-cd8cb890c04a5025,RFMiD 2.0,src-ded91e07468838e3,diseases,Retinal Fundus Multi-Disease,disease,Multiple retinal diseases,https://api.datacite.org/dois/10.5281/zenodo.7505822
+r-cd8cb890c04a5025,RFMiD 2.0,src-ded91e07468838e3,task,Cls,original_tasks,Multi-label classification,https://api.datacite.org/dois/10.5281/zenodo.7505822
+r-8217e7dab772088d,MuReD,src-72ce2a2ec307bdd1,modality,Fundus Photo,imaging_modality,Fundus photography,https://api.datacite.org/dois/10.17632/pc4mb3h8hz.1
+r-8217e7dab772088d,MuReD,src-72ce2a2ec307bdd1,structure,NA,anatomical_region,Retina,https://api.datacite.org/dois/10.17632/pc4mb3h8hz.1
+r-8217e7dab772088d,MuReD,src-72ce2a2ec307bdd1,diseases,Retinal Diseases,disease,Multiple retinal diseases,https://api.datacite.org/dois/10.17632/pc4mb3h8hz.1
+r-8217e7dab772088d,MuReD,src-72ce2a2ec307bdd1,task,Cls,original_tasks,Multi-label classification,https://api.datacite.org/dois/10.17632/pc4mb3h8hz.1
+r-8217e7dab772088d,MuReD,src-72ce2a2ec307bdd1,samples,2.2k,number_of_images,2208,https://api.datacite.org/dois/10.17632/pc4mb3h8hz.1
+r-07701c87e4451a31,BEH,src-30e3d5dd3e4d89f2,modality,Fundus Photo,imaging_modality,Fundus photography,https://github.com/mirtanvirislam/Deep-Learning-Based-Glaucoma-Detection-with-Cropped-Optic-Cup-and-Disc-and-Blood-Vessel-Segmentation
+r-07701c87e4451a31,BEH,src-30e3d5dd3e4d89f2,structure,NA,anatomical_region,Retina,https://github.com/mirtanvirislam/Deep-Learning-Based-Glaucoma-Detection-with-Cropped-Optic-Cup-and-Disc-and-Blood-Vessel-Segmentation
+r-07701c87e4451a31,BEH,src-30e3d5dd3e4d89f2,task,NA,original_tasks,Glaucoma detection,https://github.com/mirtanvirislam/Deep-Learning-Based-Glaucoma-Detection-with-Cropped-Optic-Cup-and-Disc-and-Blood-Vessel-Segmentation
+r-07701c87e4451a31,BEH,src-30e3d5dd3e4d89f2,samples,0,number_of_images,634,https://github.com/mirtanvirislam/Deep-Learning-Based-Glaucoma-Detection-with-Cropped-Optic-Cup-and-Disc-and-Blood-Vessel-Segmentation
+r-d148f58bb3610e33,BiDR,src-47f1e2a27fde4bbb,diseases,Diabetic Retinopathy,disease,Diabetic retinopathy,https://www.kaggle.com/api/v1/datasets/view/pkdarabi/diagnosis-of-diabetic-retinopathy
+r-d148f58bb3610e33,BiDR,src-47f1e2a27fde4bbb,task,NA,original_tasks,Disease identification,https://www.kaggle.com/api/v1/datasets/view/pkdarabi/diagnosis-of-diabetic-retinopathy
+r-7d7dfa06de8533ea,LAG,src-1612a21c0d95f638,modality,Fundus Photo,imaging_modality,Fundus photography,https://github.com/smilell/AG-CNN
+r-7d7dfa06de8533ea,LAG,src-1612a21c0d95f638,structure,NA,anatomical_region,Retina,https://github.com/smilell/AG-CNN
+r-7d7dfa06de8533ea,LAG,src-1612a21c0d95f638,task,NA,original_tasks,Glaucoma screening,https://github.com/smilell/AG-CNN
+r-7d7dfa06de8533ea,LAG,src-1612a21c0d95f638,samples,0,number_of_images,11760,https://github.com/smilell/AG-CNN
+r-398d0dc6141a0360,DHRF,src-14450ccd73f70a72,modality,Fundus Photo,imaging_modality,Fundus photography,https://www.kaggle.com/api/v1/datasets/view/nikkich9/derbi-hackathon-retinal-fundus-image-dataset
+r-398d0dc6141a0360,DHRF,src-14450ccd73f70a72,year,NA,release_year,2021,https://www.kaggle.com/api/v1/datasets/view/nikkich9/derbi-hackathon-retinal-fundus-image-dataset
+r-6400aff83b2a6ca6,E-ophta,src-34eec9dff53556dd,modality,Fundus Photo,imaging_modality,Fundus photography,https://www.adcis.net/en/third-party/e-ophtha/
+r-6400aff83b2a6ca6,E-ophta,src-34eec9dff53556dd,diseases,NA,disease,Diabetic retinopathy,https://www.adcis.net/en/third-party/e-ophtha/
+r-6400aff83b2a6ca6,E-ophta,src-34eec9dff53556dd,task,Seg,original_tasks,"Exudate detection, Microaneurysm detection",https://www.adcis.net/en/third-party/e-ophtha/
+r-6400aff83b2a6ca6,E-ophta,src-34eec9dff53556dd,url,,homepage_url,https://www.adcis.net/en/third-party/e-ophtha/,https://www.adcis.net/en/third-party/e-ophtha/
+r-cc7d2ea7a537c89a,FIVES,src-866703ce8fc902b9,modality,Fundus Photo,imaging_modality,Fundus photography,https://www.nature.com/articles/s41597-022-01564-3
+r-cc7d2ea7a537c89a,FIVES,src-866703ce8fc902b9,diseases,Vessel,disease,"Glaucoma, diabetic retinopathy and AMD",https://www.nature.com/articles/s41597-022-01564-3
+r-cc7d2ea7a537c89a,FIVES,src-866703ce8fc902b9,task,Seg,original_tasks,Vessel segmentation,https://www.nature.com/articles/s41597-022-01564-3
+r-8c6be91eb6a090e8,PAPILA,src-49f0c9e2a0230137,modality,Fundus Photo,imaging_modality,Fundus photography,https://www.nature.com/articles/s41597-022-01388-1.pdf
+r-8c6be91eb6a090e8,PAPILA,src-49f0c9e2a0230137,diseases,NA,disease,Glaucoma,https://www.nature.com/articles/s41597-022-01388-1.pdf
+r-8c6be91eb6a090e8,PAPILA,src-49f0c9e2a0230137,task,Seg,original_tasks,"Glaucoma classification, Disc and cup segmentation",https://www.nature.com/articles/s41597-022-01388-1.pdf
+r-8c6be91eb6a090e8,PAPILA,src-49f0c9e2a0230137,year,NA,release_year,2022,https://api.datacite.org/dois/10.6084/m9.figshare.14798004.v1
+r-1d47c6f0b60c961f,Papilledema,src-1ecd86299d9baff0,diseases,Papilledema,disease,Pseudopapilledema,https://www.kaggle.com/api/v1/datasets/view/shashwatwork/identification-of-pseudopapilledema
+r-1d47c6f0b60c961f,Papilledema,src-1ecd86299d9baff0,task,Cls,original_tasks,Pseudopapilledema identification,https://www.kaggle.com/api/v1/datasets/view/shashwatwork/identification-of-pseudopapilledema
+r-1d47c6f0b60c961f,Papilledema,src-1ecd86299d9baff0,year,2018,release_year,2022,https://www.kaggle.com/api/v1/datasets/view/shashwatwork/identification-of-pseudopapilledema
+r-1a9dbdfa54b927b0,ROD,src-c924df8b59799094,diseases,Retinal Occlusion,disease,Retinal occlusion,https://www.kaggle.com/api/v1/datasets/view/gracemariabinu/retinal-occlusion-dataset
+r-a4d4dea21be1c566,nanni2016texture,src-ea4d81495dbed782,modality,Microscopy,imaging_modality,Phase contrast microscopy,https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0149399
+r-a4d4dea21be1c566,nanni2016texture,src-ea4d81495dbed782,structure,Retina,anatomical_region,Retinal pigment epithelium,https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0149399
+r-a4d4dea21be1c566,nanni2016texture,src-ea4d81495dbed782,task,Cls,original_tasks,RPE morphology classification,https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0149399
+r-81cb4f93b32526d7,Corneal Endothelial Cell,src-83e0375b84ecbb79,modality,Microscopy,imaging_modality,Specular microscopy,https://www.nature.com/articles/s41598-019-41034-2
+r-81cb4f93b32526d7,Corneal Endothelial Cell,src-83e0375b84ecbb79,structure,Retina,anatomical_region,Corneal endothelium,https://www.nature.com/articles/s41598-019-41034-2
+r-81cb4f93b32526d7,Corneal Endothelial Cell,src-83e0375b84ecbb79,task,Seg,original_tasks,Endothelial cell localization,https://www.nature.com/articles/s41598-019-41034-2
+r-ef9acf961f1b047f,Corneal Nerve Tortuosity,src-eedab8a39c06c30b,modality,Microscopy,imaging_modality,In vivo confocal microscopy,https://pubmed.ncbi.nlm.nih.gov/21775658/
+r-ef9acf961f1b047f,Corneal Nerve Tortuosity,src-eedab8a39c06c30b,structure,Retina,anatomical_region,Corneal nerves,https://pubmed.ncbi.nlm.nih.gov/21775658/
+r-ef9acf961f1b047f,Corneal Nerve Tortuosity,src-eedab8a39c06c30b,task,Cls,original_tasks,Nerve tortuosity grading,https://pubmed.ncbi.nlm.nih.gov/21775658/
+r-169647254adaf6ab,ROSE,src-7f449c676d53d40a,modality,OCTA (CT),imaging_modality,OCT angiography,https://arxiv.org/abs/2007.05201
+r-169647254adaf6ab,ROSE,src-7f449c676d53d40a,structure,Eye,anatomical_region,Retina,https://arxiv.org/abs/2007.05201
+r-169647254adaf6ab,ROSE,src-7f449c676d53d40a,task,Seg,original_tasks,Vessel segmentation,https://arxiv.org/abs/2007.05201
+r-169647254adaf6ab,ROSE,src-7f449c676d53d40a,year,NA,release_year,2021,https://api.datacite.org/dois/10.5281/zenodo.12775880
+r-3bd75d86e26f9cbd,MRL Eye Gender,src-12b99b59fd70ed7b,modality,Infrared Reflectance Imaging,imaging_modality,Infrared eye photography,https://mrl.cs.vsb.cz/eyedataset.html
+r-3bd75d86e26f9cbd,MRL Eye Gender,src-12b99b59fd70ed7b,structure,Retina,anatomical_region,Periocular region,https://mrl.cs.vsb.cz/eyedataset.html
+r-3bd75d86e26f9cbd,MRL Eye Gender,src-12b99b59fd70ed7b,task,Cls,original_tasks,Attribute recognition,https://mrl.cs.vsb.cz/eyedataset.html
+r-3bd75d86e26f9cbd,MRL Eye Gender,src-12b99b59fd70ed7b,samples,"84,898",number_of_images,84898,https://mrl.cs.vsb.cz/eyedataset.html
+r-e34c0bfb94c4a35c,RFMiD,src-8b058486184d5e9d,modality,Fundus,imaging_modality,Fundus photography,https://www.mdpi.com/2306-5729/6/2/14
+r-e34c0bfb94c4a35c,RFMiD,src-8b058486184d5e9d,diseases,Ophthalmic Diseases,disease,Multiple retinal diseases,https://www.mdpi.com/2306-5729/6/2/14
+r-e34c0bfb94c4a35c,RFMiD,src-8b058486184d5e9d,task,Cls,original_tasks,"Disease risk classification, Disease identification",https://www.mdpi.com/2306-5729/6/2/14
+r-e34c0bfb94c4a35c,RFMiD,src-8b058486184d5e9d,samples,"3,200",number_of_images,3200,https://www.mdpi.com/2306-5729/6/2/14
+r-8f66fa724983b5eb,Chaksu,src-6b47ff2e657dd999,modality,Fundus,imaging_modality,Fundus photography,https://www.nature.com/articles/s41597-023-01943-4
+r-8f66fa724983b5eb,Chaksu,src-6b47ff2e657dd999,task,Seg,original_tasks,"Disc and cup segmentation, Glaucoma assessment",https://www.nature.com/articles/s41597-023-01943-4
+r-8f66fa724983b5eb,Chaksu,src-6b47ff2e657dd999,year,NA,release_year,2023,https://api.datacite.org/dois/10.6084/m9.figshare.20123135
+r-8f66fa724983b5eb,Chaksu,src-6b47ff2e657dd999,samples,"1,345",number_of_images,1345,https://www.nature.com/articles/s41597-023-01943-4
+r-191eef62af0de7ea,RETOUCH,src-33715abeac02c79c,diseases,Retinal diseases,disease,Retinal fluid,https://optima.meduniwien.ac.at/wp-content/uploads/2021/12/2019_HBogunovic_RETOUCH_IEEETransactions_preprint.pdf
+r-191eef62af0de7ea,RETOUCH,src-33715abeac02c79c,task,Seg,original_tasks,"Fluid detection, Fluid segmentation",https://optima.meduniwien.ac.at/wp-content/uploads/2021/12/2019_HBogunovic_RETOUCH_IEEETransactions_preprint.pdf
+r-b0c2eec71691c428,ROCC,src-24bfab40f33ebd6e,modality,OCT,imaging_modality,Spectral-domain OCT,https://rocc.grand-challenge.org/
+r-b0c2eec71691c428,ROCC,src-24bfab40f33ebd6e,diseases,Diabetic Retinopathy,disease,Diabetic retinopathy,https://rocc.grand-challenge.org/
+r-b0c2eec71691c428,ROCC,src-24bfab40f33ebd6e,task,Cls,original_tasks,Diabetic retinopathy classification,https://rocc.grand-challenge.org/
+r-914b235528a72b0b,OCT Glaucoma Detection,src-f91ea0c29b3c1ff8,structure,Optic nerve head,anatomical_region,Eye,https://api.datacite.org/dois/10.5281/zenodo.1481223
+r-914b235528a72b0b,OCT Glaucoma Detection,src-f91ea0c29b3c1ff8,task,Cls,original_tasks,Glaucoma classification,https://api.datacite.org/dois/10.5281/zenodo.1481223
+r-1a587f2f9448b537,OLIVES,src-926c5b864cd9a0dc,modality,OCT,imaging_modality,"OCT, Near-infrared fundus imaging",https://arxiv.org/pdf/2209.11195
+r-1a587f2f9448b537,OLIVES,src-926c5b864cd9a0dc,structure,Eye,anatomical_region,Retina,https://arxiv.org/pdf/2209.11195
+r-1a587f2f9448b537,OLIVES,src-926c5b864cd9a0dc,diseases,Diabetic conditions,disease,Diabetic eye disease,https://arxiv.org/pdf/2209.11195
+r-1a587f2f9448b537,OLIVES,src-926c5b864cd9a0dc,task,Cls,original_tasks,Biomarker prediction,https://arxiv.org/pdf/2209.11195
+r-203f24cfb1bd0142,GAMMA,src-812a2993168b25aa,modality,OCT,imaging_modality,"Fundus photography, OCT",https://arxiv.org/pdf/2202.06511
+r-203f24cfb1bd0142,GAMMA,src-812a2993168b25aa,task,Cls/Seg/Loc,original_tasks,"Glaucoma grading, Fovea localization, Disc and cup segmentation",https://arxiv.org/pdf/2202.06511
+r-ceeeafd215193eac,Farsiu Ophthalmology 2013,src-2f8a7d82854cd7f7,modality,OCT,imaging_modality,Spectral-domain OCT,https://people.duke.edu/~sf59/software.html
+r-ceeeafd215193eac,Farsiu Ophthalmology 2013,src-2f8a7d82854cd7f7,task,Seg/Cls,original_tasks,Layer segmentation,https://people.duke.edu/~sf59/software.html
+r-aa3f79226c89f0e9,Chiu IOVS 2011,src-7d40e52aacff8113,modality,OCT,imaging_modality,Spectral-domain OCT,https://people.duke.edu/~sf59/Chiu_IOVS_2011_dataset.htm
+r-aa3f79226c89f0e9,Chiu IOVS 2011,src-7d40e52aacff8113,diseases,Macular Degeneration,disease,Age-related macular degeneration,https://people.duke.edu/~sf59/Chiu_IOVS_2011_dataset.htm
+r-aa3f79226c89f0e9,Chiu IOVS 2011,src-7d40e52aacff8113,task,Seg/Cls,original_tasks,Drusen and geographic atrophy segmentation,https://people.duke.edu/~sf59/Chiu_IOVS_2011_dataset.htm
+r-de8ea20fb4fefd54,Chiu BOE 2014 dataset,src-e51d8cdaed170455,task,Seg,original_tasks,Retinal segmentation,https://people.duke.edu/~sf59/Chiu_BOE_2014_dataset.htm
+r-2ee21de58616f075,Srinivasan BOE 2014,src-fb41cb448606d5e7,modality,OCT,imaging_modality,Spectral-domain OCT,https://people.duke.edu/~sf59/Srinivasan_BOE_2014_dataset.htm
+r-2ee21de58616f075,Srinivasan BOE 2014,src-fb41cb448606d5e7,diseases,Eye diseases,disease,Dry AMD and diabetic macular edema,https://people.duke.edu/~sf59/Srinivasan_BOE_2014_dataset.htm
+r-2ee21de58616f075,Srinivasan BOE 2014,src-fb41cb448606d5e7,task,Cls,original_tasks,Disease classification,https://people.duke.edu/~sf59/Srinivasan_BOE_2014_dataset.htm
+r-58d80aedb08ea5d0,Soltanian Optica 2021,src-5c321b24c23eec90,modality,OCT,imaging_modality,Adaptive optics OCT,https://people.duke.edu/~sf59/Soltanian_Optica_2021.htm
+r-58d80aedb08ea5d0,Soltanian Optica 2021,src-5c321b24c23eec90,structure,Retina,anatomical_region,Retinal ganglion cells,https://people.duke.edu/~sf59/Soltanian_Optica_2021.htm
+r-58d80aedb08ea5d0,Soltanian Optica 2021,src-5c321b24c23eec90,task,Seg,original_tasks,Ganglion cell segmentation,https://people.duke.edu/~sf59/Soltanian_Optica_2021.htm
+r-9f2b358a5832f81d,STAGE,src-e65fe052870b713b,structure,Retina,anatomical_region,Eye,https://api.datacite.org/dois/10.5281/zenodo.7835341
+r-9f2b358a5832f81d,STAGE,src-e65fe052870b713b,task,Reg/Cls,original_tasks,"Mean deviation prediction, Sensitivity prediction, Pattern deviation prediction",https://api.datacite.org/dois/10.5281/zenodo.7835341
+r-5a98265b01a2128f,CATARACTS,src-9f0f5424b8f4a7bf,modality,Microscopy,imaging_modality,Ophthalmic surgical video,https://cataracts.grand-challenge.org/Data/
+r-5a98265b01a2128f,CATARACTS,src-9f0f5424b8f4a7bf,structure,Retina,anatomical_region,Eye,https://cataracts.grand-challenge.org/Data/
+r-5a98265b01a2128f,CATARACTS,src-9f0f5424b8f4a7bf,diseases,surgical workflow,disease,Cataract,https://cataracts.grand-challenge.org/Data/
+r-5a98265b01a2128f,CATARACTS,src-9f0f5424b8f4a7bf,task,"Cls, Det",original_tasks,Instrument presence detection,https://cataracts.grand-challenge.org/Data/
+r-e401909192df8ead,EndoVis 2020-CATARACTS Workflow,src-632f20b46542d19a,modality,Endoscopy,imaging_modality,Ophthalmic surgical video,https://opencas.dkfz.de/endovis/challenges/2020/
+r-e401909192df8ead,EndoVis 2020-CATARACTS Workflow,src-632f20b46542d19a,structure,Retina,anatomical_region,Eye,https://opencas.dkfz.de/endovis/challenges/2020/
+r-e401909192df8ead,EndoVis 2020-CATARACTS Workflow,src-632f20b46542d19a,diseases,surgical workflow,disease,Cataract,https://opencas.dkfz.de/endovis/challenges/2020/
+r-e401909192df8ead,EndoVis 2020-CATARACTS Workflow,src-632f20b46542d19a,task,Cls,original_tasks,Workflow recognition,https://opencas.dkfz.de/endovis/challenges/2020/
+r-73eeeb52b06d0555,CatRelDet,src-10e3af7be83bf63f,modality,Microscopy,imaging_modality,Ophthalmic surgical video,https://ftp.itec.aau.at/datasets/ovid/relevant-cat-actions/index.html
+r-73eeeb52b06d0555,CatRelDet,src-10e3af7be83bf63f,structure,Retina,anatomical_region,Eye,https://ftp.itec.aau.at/datasets/ovid/relevant-cat-actions/index.html
+r-73eeeb52b06d0555,CatRelDet,src-10e3af7be83bf63f,diseases,surgical phase,disease,Cataract,https://ftp.itec.aau.at/datasets/ovid/relevant-cat-actions/index.html
+r-73eeeb52b06d0555,CatRelDet,src-10e3af7be83bf63f,task,"Cls, Det",original_tasks,Action relevance detection,https://ftp.itec.aau.at/datasets/ovid/relevant-cat-actions/index.html
+r-59559bfb7367ff79,EndoVis20-CATARACTS,src-c5f167146e45619b,modality,Endoscopy,imaging_modality,Ophthalmic surgical video,https://arxiv.org/abs/2110.10965
+r-59559bfb7367ff79,EndoVis20-CATARACTS,src-c5f167146e45619b,structure,NA,anatomical_region,Eye,https://arxiv.org/abs/2110.10965
+r-59559bfb7367ff79,EndoVis20-CATARACTS,src-c5f167146e45619b,diseases,surgical instrument,disease,Cataract,https://arxiv.org/abs/2110.10965
+r-59559bfb7367ff79,EndoVis20-CATARACTS,src-c5f167146e45619b,task,Seg,original_tasks,Semantic segmentation,https://arxiv.org/abs/2110.10965
+r-c8fe2dbf9c09d0e4,Cataract-1K,src-3b1e2aad71efa586,modality,Microscopy,imaging_modality,Ophthalmic surgical video,https://github.com/Negin-Ghamsarian/Cataract-1K/blob/main/README.md
+r-c8fe2dbf9c09d0e4,Cataract-1K,src-3b1e2aad71efa586,structure,"Retina, Iris, Pupil",anatomical_region,Eye,https://github.com/Negin-Ghamsarian/Cataract-1K/blob/main/README.md
+r-c8fe2dbf9c09d0e4,Cataract-1K,src-3b1e2aad71efa586,diseases,"surgical phase, instrument, abnormality",disease,Cataract,https://github.com/Negin-Ghamsarian/Cataract-1K/blob/main/README.md
+r-c8fe2dbf9c09d0e4,Cataract-1K,src-3b1e2aad71efa586,task,"Seg, Det, Cls",original_tasks,"Phase recognition, Anatomy and instrument segmentation",https://github.com/Negin-Ghamsarian/Cataract-1K/blob/main/README.md
+r-20098c243d44406b,LensID,src-ba9ce364c7cb9e40,modality,Endoscopy,imaging_modality,Ophthalmic surgical video,https://ftp.itec.aau.at/datasets/ovid/LensID/
+r-20098c243d44406b,LensID,src-ba9ce364c7cb9e40,structure,Retina,anatomical_region,Eye,https://ftp.itec.aau.at/datasets/ovid/LensID/
+r-20098c243d44406b,LensID,src-ba9ce364c7cb9e40,diseases,"surgical phase, instrument, anatomy",disease,Cataract,https://ftp.itec.aau.at/datasets/ovid/LensID/
+r-20098c243d44406b,LensID,src-ba9ce364c7cb9e40,task,"Det, Seg",original_tasks,"Implantation phase detection, Lens segmentation, Pupil segmentation",https://ftp.itec.aau.at/datasets/ovid/LensID/
+r-32ded821e57921c5,CaDIS,src-b962a3fa870ec179,modality,Microscopy,imaging_modality,Ophthalmic surgical video,https://arxiv.org/abs/2110.10965
+r-32ded821e57921c5,CaDIS,src-b962a3fa870ec179,structure,"Retina, Iris, Pupil",anatomical_region,Eye,https://arxiv.org/abs/2110.10965
+r-32ded821e57921c5,CaDIS,src-b962a3fa870ec179,diseases,surgical full scene,disease,Cataract,https://arxiv.org/abs/2110.10965
+r-32ded821e57921c5,CaDIS,src-b962a3fa870ec179,task,Seg,original_tasks,Semantic segmentation,https://arxiv.org/abs/2110.10965
+r-ee17729748444c30,Cataract-101,src-9bb146058e3e07d3,modality,Microscopy,imaging_modality,Ophthalmic surgical video,https://api.datacite.org/dois/10.5281/zenodo.1220951
+r-ee17729748444c30,Cataract-101,src-9bb146058e3e07d3,structure,Retina,anatomical_region,Eye,https://api.datacite.org/dois/10.5281/zenodo.1220951
+r-ee17729748444c30,Cataract-101,src-9bb146058e3e07d3,diseases,surgical phase,disease,Cataract,https://api.datacite.org/dois/10.5281/zenodo.1220951
+r-ee17729748444c30,Cataract-101,src-9bb146058e3e07d3,task,Cls,original_tasks,Phase recognition,https://api.datacite.org/dois/10.5281/zenodo.1220951
+r-22ebe07fc5881a19,Ophora-160K,src-5b2da63c11114725,modality,Microscopy,imaging_modality,Ophthalmic surgical video,https://arxiv.org/abs/2505.07449
+r-22ebe07fc5881a19,Ophora-160K,src-5b2da63c11114725,structure,Retina,anatomical_region,Eye,https://arxiv.org/abs/2505.07449
+r-22ebe07fc5881a19,Ophora-160K,src-5b2da63c11114725,task,Captioning,original_tasks,Text-guided video generation,https://arxiv.org/abs/2505.07449

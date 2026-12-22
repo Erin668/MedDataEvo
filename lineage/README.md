@@ -12,6 +12,11 @@ graph LR
   r5d23b94c459411cd["ISIC19"] -->|overlaps_with| rbe073cdac7b1d809["ISIC16"]
   r5d23b94c459411cd["ISIC19"] -->|overlaps_with| rbd2df1377d736f92["ISIC17"]
   r5d23b94c459411cd["ISIC19"] -->|overlaps_with| r7e148077144fc00c["ISIC18"]
+  rbf97266205240665["RITE"] -->|reannotated_from| r954f3a162f6b93f7["DRIVE"]
+  r8217e7dab772088d["MuReD"] -->|derived_from| rb8239ab07b391f5c["STARE"]
+  r8217e7dab772088d["MuReD"] -->|derived_from| re34c0bfb94c4a35c["RFMiD"]
+  r73eeeb52b06d0555["CatRelDet"] -->|subset_of| ree17729748444c30["Cataract-101"]
+  r32ded821e57921c5["CaDIS"] -->|derived_from| r5a98265b01a2128f["CATARACTS"]
 ```
 
 | Source | Relation | Target | Evidence |
@@ -26,3 +31,8 @@ graph LR
 | [ISIC19](../dataset-cards/r-5d23b94c459411cd.md) [↗](https://challenge.isic-archive.com/landing/2019/) | overlaps_with | [ISIC16](../dataset-cards/r-be073cdac7b1d809.md) [↗](https://challenge.isic-archive.com/landing/2016/) | [Different challenge protocols](https://challenge.isic-archive.com/data/) — Exact identifier intersections measured from public CSVs; see the partition audit. |
 | [ISIC19](../dataset-cards/r-5d23b94c459411cd.md) [↗](https://challenge.isic-archive.com/landing/2019/) | overlaps_with | [ISIC17](../dataset-cards/r-bd2df1377d736f92.md) [↗](https://challenge.isic-archive.com/landing/2017/) | [Different challenge protocols](https://challenge.isic-archive.com/data/) — Exact identifier intersections measured from public CSVs; see the partition audit. |
 | [ISIC19](../dataset-cards/r-5d23b94c459411cd.md) [↗](https://challenge.isic-archive.com/landing/2019/) | overlaps_with | [ISIC18](../dataset-cards/r-7e148077144fc00c.md) [↗](https://challenge.isic-archive.com/landing/2018/) | [Shared classification examples](https://challenge.isic-archive.com/data/) — 10,015 training IDs and 1,512 test IDs match exactly across classification editions. |
+| [RITE](../dataset-cards/r-bf97266205240665.md) [↗](https://eye.medicine.uiowa.edu/rite-dataset) | reannotated_from | [DRIVE](../dataset-cards/r-954f3a162f6b93f7.md) [↗](https://drive.grand-challenge.org/) | [Same 40 DRIVE sets with vessel type labels.](https://eye.medicine.uiowa.edu/rite-dataset) — Same 40 DRIVE sets with vessel type labels. |
+| [MuReD](../dataset-cards/r-8217e7dab772088d.md) [↗](https://data.mendeley.com/datasets/pc4mb3h8hz/1) | derived_from | [STARE](../dataset-cards/r-b8239ab07b391f5c.md) [↗](http://cecas.clemson.edu/~ahoover/stare/) | [MuReD combines ARIA, STARE and RFMiD after processing. Exact intersection unavailable.](https://api.datacite.org/dois/10.17632/pc4mb3h8hz.1) — MuReD combines ARIA, STARE and RFMiD after processing. Exact intersection unavailable. |
+| [MuReD](../dataset-cards/r-8217e7dab772088d.md) [↗](https://data.mendeley.com/datasets/pc4mb3h8hz/1) | derived_from | [RFMiD](../dataset-cards/r-e34c0bfb94c4a35c.md) [↗](https://riadd.grand-challenge.org/download-all-classes/) | [MuReD combines ARIA, STARE and RFMiD after processing. Exact intersection unavailable.](https://api.datacite.org/dois/10.17632/pc4mb3h8hz.1) — MuReD combines ARIA, STARE and RFMiD after processing. Exact intersection unavailable. |
+| [CatRelDet](../dataset-cards/r-73eeeb52b06d0555.md) [↗](https://ftp.itec.aau.at/datasets/ovid/relevant-cat-actions/index.html) | subset_of | [Cataract-101](../dataset-cards/r-ee17729748444c30.md) [↗](https://zenodo.org/record/1220951) | [22 Cataract-101 videos with action relevance annotations.](https://ftp.itec.aau.at/datasets/ovid/relevant-cat-actions/index.html) — 22 Cataract-101 videos with action relevance annotations. |
+| [CaDIS](../dataset-cards/r-32ded821e57921c5.md) [↗](https://cataracts.grand-challenge.org/CaDIS/) | derived_from | [CATARACTS](../dataset-cards/r-5a98265b01a2128f.md) [↗](https://cataracts.grand-challenge.org/) | [CaDIS frames from 25 CATARACTS training videos.](https://arxiv.org/abs/2110.10965) — CaDIS frames from 25 CATARACTS training videos. |

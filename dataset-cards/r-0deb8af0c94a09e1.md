@@ -56,3 +56,12 @@ No verified edge recorded.
 
 - [src-169b1de4ecd2aef3](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L3426)
 - [src-82501842b0f2ba91](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L443)
+
+## Ophthalmology screening
+
+Unresolved · Source not established
+
+No homepage or distinctive collection name supplied.
+
+
+[Methods and open questions](../docs/ophthalmology_verification_report.md)

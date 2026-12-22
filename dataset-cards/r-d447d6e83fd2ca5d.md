@@ -56,3 +56,19 @@ No verified edge recorded.
 
 - [src-8381c0ee4c0e2fde](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L3506)
 - [src-a6a79d629b364b99](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L448)
+
+## Ophthalmology screening
+
+Candidate · unresolved · [1](https://www.nature.com/articles/s41598-024-84922-y)
+
+Linked study uses ODIR. No independent cohort established.
+
+Reference only, pending identity review
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Ocular disease classification | image labels | Unknown |
+
+- [related_view](r-505ddea917ce62db.md) — Shared benchmark or possible mirror. Sample identity and overlap must be checked separately. [Source](https://www.nature.com/articles/s41598-024-84922-y)
+
+[Methods and open questions](../docs/ophthalmology_verification_report.md)

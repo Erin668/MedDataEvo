@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Ophthalmology | verified_present |
 | Reported anatomy | Retina | reported |
 | Organ | Unknown | unknown |
 | Reported condition | Age-related macular degeneration | reported |
@@ -25,21 +25,21 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | Spectral-domain OCT image | verified_present |
+| Output structure | boundary traces | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Annotation type | boundary traces | verified_present |
+| Annotation granularity | boundary | verified_present |
 | Reported label | True | reported |
 | Reported task | Seg/Cls | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Layer segmentation | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
-| Access type | Unknown | unknown |
+| Access type | Research only | verified_present |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | unverified | inferred |
+| Verification status | partial | inferred |
 | Review notes | Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,5 +54,28 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-22
+
+[Farsiu Ophthalmology 2013 — people.duke.edu](https://people.duke.edu/~sf59/software.html) — 35400 B-scans from 269 AMD and 115 control participants.
+
+[Farsiu Ophthalmology 2013 — doi.org](https://doi.org/10.1016/j.ophtha.2013.07.013) — Quantitative Classification of Eyes with and without Intermediate Age-related Macular Degeneration Using Optical Coherence Tomography (Crossref publication date)
+
+[Farsiu Ophthalmology 2013 — people.duke.edu](https://people.duke.edu/~sf59/software.html) — Duke software and data page restricts use to research. Contact the licensing office for other uses.
+
 - [src-2f8a7d82854cd7f7](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L17122)
 - [src-7cdbb22629e473cc](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1448)
+
+## Ophthalmology screening
+
+Ophthalmology · partial · [1](https://people.duke.edu/~sf59/software.html) [2](https://doi.org/10.1016/j.ophtha.2013.07.013)
+
+35400 B-scans from 269 AMD and 115 control participants.
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Layer segmentation | boundary traces | Unknown |
+
+
+[Methods and open questions](../docs/ophthalmology_verification_report.md)

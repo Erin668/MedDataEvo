@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Ophthalmology | verified_present |
 | Reported anatomy | Retina, Iris, Pupil | reported |
 | Organ | Unknown | unknown |
 | Reported condition | surgical phase, instrument, abnormality | reported |
@@ -23,23 +23,23 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of images | Unknown | unknown |
 | Number of volumes | Unknown | unknown |
 | Number of frames | Unknown | unknown |
-| Number of videos | Unknown | unknown |
+| Number of videos | 1000 | verified_present |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | Ophthalmic surgical video sequence | verified_present |
+| Output structure | phase labels, pixel masks | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Annotation type | phase labels, pixel masks | verified_present |
+| Annotation granularity | Phase and pixel | verified_present |
 | Reported label | True | reported |
 | Reported task | Seg, Det, Cls | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Phase recognition, Anatomy and instrument segmentation | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | open | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | unverified | inferred |
+| Verification status | partial | inferred |
 | Review notes | Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,5 +54,25 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-22
+
+[Cataract-1K — github.com](https://github.com/Negin-Ghamsarian/Cataract-1K/blob/main/README.md) — Collected 2021 to 2023. These are acquisition years.
+
 - [src-3b1e2aad71efa586](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L18002)
 - [src-44ca38763ab21666](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1520)
+
+## Ophthalmology screening
+
+Ophthalmology · partial · [1](https://github.com/Negin-Ghamsarian/Cataract-1K/blob/main/README.md)
+
+Collected 2021 to 2023. These are acquisition years.
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Phase recognition | phase labels | 56 videos |
+| Anatomy and instrument segmentation | pixel masks | 2256 frames from 30 videos |
+
+
+[Methods and open questions](../docs/ophthalmology_verification_report.md)

@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Ophthalmology | inferred |
+| Medical specialty | Ophthalmology | verified_present |
 | Reported anatomy | NA | reported |
 | Organ | Unknown | unknown |
 | Reported condition | Glaucoma | reported |
@@ -20,26 +20,26 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Reported modality | Fundus Photo | reported |
 | Reported scale | 0 | reported |
 | Number of patients | Unknown | unknown |
-| Number of images | Unknown | unknown |
+| Number of images | 11760 | verified_present |
 | Number of volumes | Unknown | unknown |
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | Fundus photography image | verified_present |
+| Output structure | image label | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Annotation type | image label | verified_present |
+| Annotation granularity | image | verified_present |
 | Reported label | True | reported |
 | Reported task | NA | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Glaucoma screening | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | open | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Unknown year; Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,5 +54,24 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-22
+
+[LAG — github.com](https://github.com/smilell/AG-CNN) — Suspicion labels. Check availability of subsets separately.
+
 - [src-1612a21c0d95f638](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L3442)
 - [src-60dc5936e20aea6f](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L444)
+
+## Ophthalmology screening
+
+Ophthalmology · partial · [1](https://github.com/smilell/AG-CNN)
+
+Suspicion labels. Check availability of subsets separately.
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Glaucoma screening | image label | Unknown |
+
+
+[Methods and open questions](../docs/ophthalmology_verification_report.md)

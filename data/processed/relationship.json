@@ -118,5 +118,65 @@
     "evidence_description": "10,015 training IDs and 1,512 test IDs match exactly across classification editions.",
     "verification_status": "verified",
     "newly_added_information": "Shared classification examples"
+  },
+  {
+    "relationship_id": "edge-6f455b1619b6885e",
+    "source_release_id": "r-bf97266205240665",
+    "target_release_id": "r-954f3a162f6b93f7",
+    "source_dataset_id": "d-1c7a7d82cd44f2a6",
+    "target_dataset_id": "d-e6bfb168771e0e21",
+    "relationship_type": "reannotated_from",
+    "evidence_url": "https://eye.medicine.uiowa.edu/rite-dataset",
+    "evidence_description": "Same 40 DRIVE sets with vessel type labels.",
+    "verification_status": "verified",
+    "newly_added_information": "Same 40 DRIVE sets with vessel type labels."
+  },
+  {
+    "relationship_id": "edge-e9daf192596510d8",
+    "source_release_id": "r-8217e7dab772088d",
+    "target_release_id": "r-b8239ab07b391f5c",
+    "source_dataset_id": "d-deb94255378388c7",
+    "target_dataset_id": "d-f5b4ad3e64de738e",
+    "relationship_type": "derived_from",
+    "evidence_url": "https://api.datacite.org/dois/10.17632/pc4mb3h8hz.1",
+    "evidence_description": "MuReD combines ARIA, STARE and RFMiD after processing. Exact intersection unavailable.",
+    "verification_status": "verified",
+    "newly_added_information": "MuReD combines ARIA, STARE and RFMiD after processing. Exact intersection unavailable."
+  },
+  {
+    "relationship_id": "edge-0ac0a3d0d98ce789",
+    "source_release_id": "r-8217e7dab772088d",
+    "target_release_id": "r-e34c0bfb94c4a35c",
+    "source_dataset_id": "d-deb94255378388c7",
+    "target_dataset_id": "d-99b6dd066c0f2ed3",
+    "relationship_type": "derived_from",
+    "evidence_url": "https://api.datacite.org/dois/10.17632/pc4mb3h8hz.1",
+    "evidence_description": "MuReD combines ARIA, STARE and RFMiD after processing. Exact intersection unavailable.",
+    "verification_status": "verified",
+    "newly_added_information": "MuReD combines ARIA, STARE and RFMiD after processing. Exact intersection unavailable."
+  },
+  {
+    "relationship_id": "edge-a820170d82bf902c",
+    "source_release_id": "r-73eeeb52b06d0555",
+    "target_release_id": "r-ee17729748444c30",
+    "source_dataset_id": "d-3d4fb79dda6dc66b",
+    "target_dataset_id": "d-b6ce0579126e8dc2",
+    "relationship_type": "subset_of",
+    "evidence_url": "https://ftp.itec.aau.at/datasets/ovid/relevant-cat-actions/index.html",
+    "evidence_description": "22 Cataract-101 videos with action relevance annotations.",
+    "verification_status": "verified",
+    "newly_added_information": "22 Cataract-101 videos with action relevance annotations."
+  },
+  {
+    "relationship_id": "edge-421e5b6ee3d28d69",
+    "source_release_id": "r-32ded821e57921c5",
+    "target_release_id": "r-5a98265b01a2128f",
+    "source_dataset_id": "d-1c7b8b4cc4615204",
+    "target_dataset_id": "d-e1164450ebad1ec7",
+    "relationship_type": "derived_from",
+    "evidence_url": "https://arxiv.org/abs/2110.10965",
+    "evidence_description": "CaDIS frames from 25 CATARACTS training videos.",
+    "verification_status": "verified",
+    "newly_added_information": "CaDIS frames from 25 CATARACTS training videos."
   }
 ]

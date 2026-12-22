@@ -8,11 +8,11 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-1a9dbdfa54b927b0 | inferred |
 | Dataset family id | f-8285b1f3b8b12b8f | inferred |
-| Release year | 2023 | inferred |
+| Release year | 2023 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Ophthalmology | inferred |
+| Medical specialty | Ophthalmology | verified_present |
 | Reported anatomy | Retina | reported |
 | Organ | Unknown | unknown |
 | Reported condition | Retinal Occlusion | reported |
@@ -39,7 +39,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Access type | registration | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | unverified | inferred |
+| Verification status | partial | inferred |
 | Review notes | Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,5 +54,18 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-22
+
+[ROD — www.kaggle.com](https://www.kaggle.com/api/v1/datasets/view/gracemariabinu/retinal-occlusion-dataset) — ROD — medical_specialty, disease
+
+[ROD — www.kaggle.com](https://www.kaggle.com/api/v1/datasets/view/gracemariabinu/retinal-occlusion-dataset) — Kaggle version 1 creation date for this upload only.
+
 - [src-c924df8b59799094](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L3554)
 - [src-63d4d3d264a69f8e](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L451)
+
+## Ophthalmology screening
+
+Ophthalmology · partial · [1](https://www.kaggle.com/api/v1/datasets/view/gracemariabinu/retinal-occlusion-dataset)
+
+
+[Methods and open questions](../docs/ophthalmology_verification_report.md)
