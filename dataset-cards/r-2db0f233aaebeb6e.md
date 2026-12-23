@@ -56,3 +56,14 @@ No verified edge recorded.
 
 - [src-edc7425a51fb3ecb](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L9858)
 - [src-d2d63c21928a7e2e](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L942)
+
+## Chest CT screening
+
+Mixed Collection · component_only · [1](https://www.cancerimagingarchive.net/analysis-result/qiba-volct-1b/)
+
+Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred.
+
+[Collection inventory](https://www.cancerimagingarchive.net/analysis-result/qiba-volct-1b/) — modality CT, subjects 40, version_1_update 2023, imaging_file_licence CC BY 4.0
+
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)

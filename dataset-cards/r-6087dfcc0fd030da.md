@@ -56,3 +56,12 @@ No verified edge recorded.
 
 - [src-dd9d04b4e575951d](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L8594)
 - [src-6ebacfca606cbd9a](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L863)
+
+## Chest CT screening
+
+Review Queue · unresolved · Source not established
+
+No accessible matching primary record established the imported edition. Do not transfer sample counts or licences from a similar title.
+
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)

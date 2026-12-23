@@ -12152,6 +12152,51 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-29d95e434bff126a",
+    "release_id": "r-99cdef724c252d70",
+    "subset_id": null,
+    "objective": "Low-dose CT reconstruction",
+    "status": "original",
+    "source": "https://www.nature.com/articles/s41597-021-00893-z",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ce3d0e086ebe6a3b",
+    "release_id": "r-afa77b7c4bf75464",
+    "subset_id": null,
+    "objective": "Lung cancer screening",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/nlst/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-8561ec0278070481",
+    "release_id": "r-e0333e0869de0ca5",
+    "subset_id": null,
+    "objective": "Image classification",
+    "status": "original",
+    "source": "https://covid-ct.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-a8c60a6c42008863",
+    "release_id": "r-b9034c7a90151142",
+    "subset_id": null,
+    "objective": "COVID-19 classification",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2003.13865",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-775e6ff57520c4ec",
+    "release_id": "r-386fcc33e6d39bf3",
+    "subset_id": null,
+    "objective": "COVID-19 classification",
+    "status": "original",
+    "source": "https://www.medrxiv.org/content/10.1101/2020.04.24.20078584v3",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-243deeb4efc9cbb8",
     "release_id": "r-840eaf05fefececd",
     "subset_id": null,
@@ -14996,6 +15041,285 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-3a7fde734657ffbd",
+    "release_id": "r-60105cd9528d2c64",
+    "subset_id": null,
+    "objective": "Organs at risk segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/1912.05950",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-db63db1b13c2261b",
+    "release_id": "r-b98240912f889a48",
+    "subset_id": null,
+    "objective": "Abnormality classification",
+    "status": "original",
+    "source": "https://huggingface.co/datasets/ibrahimhamamci/CT-RATE",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-16c13e7c0c409f96",
+    "release_id": "r-b98240912f889a48",
+    "subset_id": null,
+    "objective": "Radiology report generation",
+    "status": "original",
+    "source": "https://huggingface.co/datasets/ibrahimhamamci/CT-RATE",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1d70d948ee229d94",
+    "release_id": "r-219cbc57314c6bc7",
+    "subset_id": null,
+    "objective": "Tumour segmentation",
+    "status": "original",
+    "source": "https://www.nature.com/articles/s41467-022-30695-9",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e72aaf944e0e7f31",
+    "release_id": "r-f37d3a0826ce36c9",
+    "subset_id": null,
+    "objective": "Airway extraction",
+    "status": "original",
+    "source": "https://image.diku.dk/exact/information.php",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-deb5848dadfe78e2",
+    "release_id": "r-b8a76611beda89e3",
+    "subset_id": null,
+    "objective": "Lobe segmentation",
+    "status": "original",
+    "source": "https://lola11.grand-challenge.org/Details/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-29a9e93a18dabe02",
+    "release_id": "r-b8a76611beda89e3",
+    "subset_id": null,
+    "objective": "Lung segmentation",
+    "status": "original",
+    "source": "https://lola11.grand-challenge.org/Details/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-656980c4fe4cd970",
+    "release_id": "r-aa8a2bf4eadd8659",
+    "subset_id": null,
+    "objective": "False positive reduction",
+    "status": "original",
+    "source": "https://luna16.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-d87d1751ec39b024",
+    "release_id": "r-aa8a2bf4eadd8659",
+    "subset_id": null,
+    "objective": "Nodule detection",
+    "status": "original",
+    "source": "https://luna16.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-7b3c062fa4623dc1",
+    "release_id": "r-faaeb3230649814f",
+    "subset_id": null,
+    "objective": "Airway segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2303.05745",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-91e00b18e1d9ecad",
+    "release_id": "r-dd7548803f646b5d",
+    "subset_id": null,
+    "objective": "Airway segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2506.11677",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-81f59d5fdd468ce5",
+    "release_id": "r-dd7548803f646b5d",
+    "subset_id": null,
+    "objective": "Mortality prediction",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2506.11677",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b35e31b4a9cba3a6",
+    "release_id": "r-3da189c62ae6b621",
+    "subset_id": null,
+    "objective": "Disease course analysis",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/ct-images-in-covid-19/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-bc6a1ebee0cf39f3",
+    "release_id": "r-353c34ed8c9c6a91",
+    "subset_id": null,
+    "objective": "Diagnosis",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/midrc-ricord-1a/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ad8679e2d798e1c3",
+    "release_id": "r-353c34ed8c9c6a91",
+    "subset_id": null,
+    "objective": "Lesion segmentation",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/midrc-ricord-1a/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c705f496e80b3e8f",
+    "release_id": "r-006efcb409431999",
+    "subset_id": null,
+    "objective": "Lesion segmentation",
+    "status": "original",
+    "source": "https://covid-segmentation.grand-challenge.org/COVID-19-20/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-0dfda0744e07551a",
+    "release_id": "r-51aaf51ad38d91bf",
+    "subset_id": null,
+    "objective": "Negative control evaluation",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-99b2f1b442270265",
+    "release_id": "r-68cb56e8e37690d7",
+    "subset_id": null,
+    "objective": "COVID-19 classification",
+    "status": "original",
+    "source": "https://stoic2021.grand-challenge.org/stoic-db/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-a2238ac6056bfe5e",
+    "release_id": "r-e427311cdd12b72b",
+    "subset_id": null,
+    "objective": "COVID-19 detection",
+    "status": "original",
+    "source": "https://mlearn.lincoln.ac.uk/eccv-2022-ai-mia/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-8f78c732332eb79b",
+    "release_id": "r-e427311cdd12b72b",
+    "subset_id": null,
+    "objective": "Severity grading",
+    "status": "original",
+    "source": "https://mlearn.lincoln.ac.uk/eccv-2022-ai-mia/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-94aa27847200c36b",
+    "release_id": "r-0c7957e51046899e",
+    "subset_id": null,
+    "objective": "Lymph node segmentation",
+    "status": "original",
+    "source": "https://lnqproject.org/datasets/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c86e8df639903846",
+    "release_id": "r-f411dc72dbc9feb5",
+    "subset_id": null,
+    "objective": "Pulmonary artery segmentation",
+    "status": "original",
+    "source": "https://parse2022.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ade261326a0f0cee",
+    "release_id": "r-414bc10a7bb29c47",
+    "subset_id": null,
+    "objective": "Nodule detection",
+    "status": "original",
+    "source": "https://lndb.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-838e0d8a15aae327",
+    "release_id": "r-f1c9d976761ee838",
+    "subset_id": null,
+    "objective": "Embolism detection",
+    "status": "original",
+    "source": "https://www.nature.com/articles/sdata2018180",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e0199b58ad674146",
+    "release_id": "r-f58dec11c3b6eb74",
+    "subset_id": null,
+    "objective": "Organ at risk segmentation",
+    "status": "original",
+    "source": "https://structseg2019.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c6cd3423de99f459",
+    "release_id": "r-0ba9ea65b0ef877a",
+    "subset_id": null,
+    "objective": "Gross tumour volume segmentation",
+    "status": "original",
+    "source": "https://structseg2019.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-6352284d306a4331",
+    "release_id": "r-c7a75507d7298935",
+    "subset_id": null,
+    "objective": "Lung registration",
+    "status": "original",
+    "source": "https://learn2reg.grand-challenge.org/Datasets/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c5ddc5f6c083b07e",
+    "release_id": "r-b2aba8f511fdbb54",
+    "subset_id": null,
+    "objective": "Image registration",
+    "status": "original",
+    "source": "https://learn2reg.grand-challenge.org/learn2reg-2022/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-0f153c7180aa98cb",
+    "release_id": "r-b64cf4098595c5b5",
+    "subset_id": null,
+    "objective": "Lung registration",
+    "status": "original",
+    "source": "https://empire10.grand-challenge.org/Details/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-9d9d58a2d517af6d",
+    "release_id": "r-4b08a3322ca45e44",
+    "subset_id": null,
+    "objective": "Fracture classification",
+    "status": "original",
+    "source": "https://ribfrac.grand-challenge.org/overview/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-64e5ad95fd6df478",
+    "release_id": "r-4b08a3322ca45e44",
+    "subset_id": null,
+    "objective": "Fracture detection",
+    "status": "original",
+    "source": "https://ribfrac.grand-challenge.org/overview/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-b02b07be415df34e",
     "release_id": "r-3b20e0f4d0edd60c",
     "subset_id": null,
@@ -15005,12 +15329,372 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-7d7df044405443ea",
+    "release_id": "r-447f19981448a332",
+    "subset_id": null,
+    "objective": "Prognostic radiomics",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ccefe218a5fb8e0f",
+    "release_id": "r-7edcccff57b9063e",
+    "subset_id": null,
+    "objective": "Radiogenomic association",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics-genomics/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-8be7dc57ef3b956b",
+    "release_id": "r-95e667f0643b3761",
+    "subset_id": null,
+    "objective": "Radiogenomic association",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/nsclc-radiogenomics/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2e89076ec9a58cb7",
+    "release_id": "r-5bb73d4468524820",
+    "subset_id": null,
+    "objective": "Interobserver variability",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics-interobserver1/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-82e5d0b7c5fc37ab",
+    "release_id": "r-84e03e3e77f3bd17",
+    "subset_id": null,
+    "objective": "Quantitative imaging",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/qin-lung-ct/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-dedf6110eb9565f1",
+    "release_id": "r-76247babc4cf6acc",
+    "subset_id": null,
+    "objective": "Segmentation reproducibility",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-d05546a506cc353e",
     "release_id": "r-cc0433994b86efce",
     "subset_id": null,
     "objective": "Longitudinal CT analysis of subcutaneous fat and tumour volumes",
     "status": "subsequent",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11901343/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-4a9fedb0970cfc24",
+    "release_id": "r-ee4b3e148be98538",
+    "subset_id": null,
+    "objective": "Nodule detection",
+    "status": "original",
+    "source": "http://www.via.cornell.edu/lungdb.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f28ddfce76c9028c",
+    "release_id": "r-878b7ea009f94896",
+    "subset_id": null,
+    "objective": "Organs at risk segmentation",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/lctsc/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-8d27799e68b78738",
+    "release_id": "r-8a5741c21124e3ac",
+    "subset_id": null,
+    "objective": "Nodule characterization",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/lidc-idri/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c78c2fb3444ba236",
+    "release_id": "r-8a5741c21124e3ac",
+    "subset_id": null,
+    "objective": "Nodule detection",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/lidc-idri/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-97c42a52f3eda886",
+    "release_id": "r-6c1d95b7682ca8aa",
+    "subset_id": null,
+    "objective": "Tumour localization",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/lung-pet-ct-dx/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-862b14f09acafa52",
+    "release_id": "r-2fb79ef7ab49c834",
+    "subset_id": null,
+    "objective": "Survival stratification",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/lungct-diagnosis/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-aae0041e35859480",
+    "release_id": "r-50a88ba855f11a9a",
+    "subset_id": null,
+    "objective": "Lung cancer screening",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/nlst/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-4b313ac93a07d425",
+    "release_id": "r-d33a1f0e914c05f3",
+    "subset_id": null,
+    "objective": "Drug response assessment",
+    "status": "original",
+    "source": "http://www.via.cornell.edu/crpf.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f0dab6e96a7e8c50",
+    "release_id": "r-685b2ecb96b7e33f",
+    "subset_id": null,
+    "objective": "Nodule classification",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/spie-aapm-lung-ct-challenge/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-16696f0e50c7b03c",
+    "release_id": "r-25027fcf0e8a32a3",
+    "subset_id": null,
+    "objective": "Lesion detection",
+    "status": "original",
+    "source": "https://mela.grand-challenge.org/Task/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ad198b8b3968d53b",
+    "release_id": "r-078c97b6bb456e6f",
+    "subset_id": null,
+    "objective": "Embolism detection",
+    "status": "original",
+    "source": "https://pubs.rsna.org/doi/pdf/10.1148/ryai.2021200254?download=true#page=3",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ea0280796adde649",
+    "release_id": "r-85c66bd231e96b00",
+    "subset_id": null,
+    "objective": "Disease progression prediction",
+    "status": "original",
+    "source": "https://www.kaggle.com/competitions/osic-pulmonary-fibrosis-progression/data?select=test",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1f89a49b8064f52c",
+    "release_id": "r-f0e5be5653fe3387",
+    "subset_id": null,
+    "objective": "Ventilation estimation",
+    "status": "original",
+    "source": "https://www.aapm.org/org/history/2019AwardsCeremonyProgram.pdf#page=9",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-486d6f8f9915647d",
+    "release_id": "r-a5cdc9c4fbff2dfb",
+    "subset_id": null,
+    "objective": "Drug resistance prediction",
+    "status": "original",
+    "source": "https://www.imageclef.org/2018/tuberculosis",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c382cd6415d9291d",
+    "release_id": "r-a5cdc9c4fbff2dfb",
+    "subset_id": null,
+    "objective": "Severity scoring",
+    "status": "original",
+    "source": "https://www.imageclef.org/2018/tuberculosis",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-d9a51d708b0a61af",
+    "release_id": "r-a5cdc9c4fbff2dfb",
+    "subset_id": null,
+    "objective": "Tuberculosis typing",
+    "status": "original",
+    "source": "https://www.imageclef.org/2018/tuberculosis",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-40ff32080391ceb3",
+    "release_id": "r-fec7082b862c58ea",
+    "subset_id": null,
+    "objective": "Drug resistance prediction",
+    "status": "original",
+    "source": "https://www.imageclef.org/2017/tuberculosis",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-77c2fc5a15e8af85",
+    "release_id": "r-fec7082b862c58ea",
+    "subset_id": null,
+    "objective": "Tuberculosis typing",
+    "status": "original",
+    "source": "https://www.imageclef.org/2017/tuberculosis",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-8a779afbecb719da",
+    "release_id": "r-c0f6fa7d5c6953f5",
+    "subset_id": null,
+    "objective": "Embolism detection",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2003.13440",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ed553b10ff4ab3c7",
+    "release_id": "r-ffb93a09738080d5",
+    "subset_id": null,
+    "objective": "Nodule detection",
+    "status": "original",
+    "source": "https://anode09.grand-challenge.org/Home/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1dbbc11f03e43019",
+    "release_id": "r-bf70571a68939fe5",
+    "subset_id": null,
+    "objective": "Vessel segmentation",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25113321/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-261d6c4abcf9ae0b",
+    "release_id": "r-d0aef039628b45b7",
+    "subset_id": null,
+    "objective": "Quantitative imaging repeatability",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/rider-lung-ct/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b8093b78a307d21c",
+    "release_id": "r-d00a4cba05706b4e",
+    "subset_id": null,
+    "objective": "Motion analysis",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/4d-lung/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-d851612592ecba7f",
+    "release_id": "r-2825936c3afc2d8d",
+    "subset_id": null,
+    "objective": "Nodule characterization",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-5715152382978a72",
+    "release_id": "r-2825936c3afc2d8d",
+    "subset_id": null,
+    "objective": "Nodule segmentation",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-660b0dacb7b1fdda",
+    "release_id": "r-32677c53f7409ecf",
+    "subset_id": null,
+    "objective": "Lesion segmentation",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-342ae97adfe4abda",
+    "release_id": "r-beab487b7d6899b7",
+    "subset_id": null,
+    "objective": "Survival classification",
+    "status": "original",
+    "source": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-52c76f5f08dbed51",
+    "release_id": "r-a1a4b9d7fc11b4bb",
+    "subset_id": null,
+    "objective": "Tumour segmentation",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-742dd8d9a9ca8b1d",
+    "release_id": "r-6d9bbbcaf22562b8",
+    "subset_id": null,
+    "objective": "Radiomic feature agreement",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3d01bcbae27adb23",
+    "release_id": "r-d97284088c252bac",
+    "subset_id": null,
+    "objective": "Pleural effusion segmentation",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/analysis-result/plethora/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-0aeeb6cda8ec862d",
+    "release_id": "r-d97284088c252bac",
+    "subset_id": null,
+    "objective": "Thoracic cavity segmentation",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/analysis-result/plethora/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b30b12d46290efdc",
+    "release_id": "r-b08acb9e8046f102",
+    "subset_id": null,
+    "objective": "Calcium scoring",
+    "status": "original",
+    "source": "https://orcascore.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-072f9b9711330f08",
+    "release_id": "r-c7fcd4c3ff2f044a",
+    "subset_id": null,
+    "objective": "Diagnosis",
+    "status": "original",
+    "source": "https://som-shahlab.github.io/inspect-website/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ea5807c226f7026d",
+    "release_id": "r-c7fcd4c3ff2f044a",
+    "subset_id": null,
+    "objective": "Prognosis",
+    "status": "original",
+    "source": "https://som-shahlab.github.io/inspect-website/",
     "subset_ids": []
   },
   {
@@ -15067,6 +15751,15 @@
     "objective": "Risk stratification",
     "status": "original",
     "source": "https://www.cancerimagingarchive.net/collection/pca_bx_3dpathology/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c7a29144144de87b",
+    "release_id": "r-968c226d1fe7d7ab",
+    "subset_id": null,
+    "objective": "Cross-modality registration",
+    "status": "original",
+    "source": "https://learn2reg.grand-challenge.org/oncoreg/",
     "subset_ids": []
   },
   {

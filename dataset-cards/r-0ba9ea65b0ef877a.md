@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Radiology | verified_present |
 | Reported anatomy | Lung | reported |
 | Organ | Lung | inferred |
 | Reported condition | Lung cancer | reported |
@@ -25,21 +25,21 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | Radiotherapy planning CT | verified_present |
+| Output structure | Gross tumour volume contours | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Annotation type | Gross tumour volume contours | verified_present |
+| Annotation granularity | Voxel | verified_present |
 | Reported label | True | reported |
 | Reported task | Seg | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Gross tumour volume segmentation | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | registration | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Shared url; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,5 +54,32 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-23
+
+[StructSeg2019 Task 4 — structseg2019.grand-challenge.org](https://structseg2019.grand-challenge.org/) — Documented medical specialty = &#91;'Radiology'&#93;, imaging modality = &#91;'Chest CT'&#93;, anatomical region = &#91;'Chest'&#93;, input structure = Radiotherapy planning CT, output structure = Gross tumour volume contours, annotation type = &#91;'Gross tumour volume contours'&#93;, annotation granularity = Voxel, original tasks = &#91;'Gross tumour volume segmentation'&#93;, disease = &#91;'Lung cancer'&#93;
+
+[StructSeg2019 Task 4 — structseg2019.grand-challenge.org](https://structseg2019.grand-challenge.org/) — Documented original data source = Radiotherapy planning cohort shared by StructSeg tasks 3 and 4
+
 - [src-b11121269723e93e](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L8498)
 - [src-a7ae5aa57cc2d60d](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L857)
+
+## Chest CT screening
+
+Thoracic Ct · partial · [1](https://structseg2019.grand-challenge.org/)
+
+Training patients shared between tasks 3 and 4. Test overlap unconfirmed.
+
+| Reported subset | Unit | Count |
+|---|---|---|
+| Training | patients | 50 |
+| Test | patients | 10 |
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Gross tumour volume segmentation | Gross tumour volume contours | 50 shared training patients, 10 test patients per task |
+
+- [related view](r-f58dec11c3b6eb74.md) — Same 50 training patients, independent annotations. No direction of derivation established. [Source](https://structseg2019.grand-challenge.org/)
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)

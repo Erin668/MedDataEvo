@@ -57,6 +57,17 @@ No verified edge recorded.
 - [src-5fcf7aa1fee1ff2d](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L9298)
 - [src-b8d38d5323997c62](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L907)
 
+## Chest CT screening
+
+Mixed Collection · component_only · [1](https://www.cancerimagingarchive.net/collection/tcga-lusc/)
+
+Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred.
+
+[Collection inventory](https://www.cancerimagingarchive.net/collection/tcga-lusc/) — modality CT, subjects 37, version_1_update 2015, imaging_file_licence CC BY 3.0
+
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)
+
 ## Pathology screening
 
 Linked Cohort · unresolved · [1](https://www.cancerimagingarchive.net/collection/tcga-lusc/)

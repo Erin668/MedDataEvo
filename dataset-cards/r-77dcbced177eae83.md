@@ -57,6 +57,15 @@ No verified edge recorded.
 - [src-581b9a45b6c1b637](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L4658)
 - [src-0efd21239922e2a0](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L533)
 
+## Chest CT screening
+
+Excluded · Source not established
+
+Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive.
+
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)
+
 ## Pathology screening
 
 Candidate · unresolved · [1](https://arxiv.org/abs/1912.12142)

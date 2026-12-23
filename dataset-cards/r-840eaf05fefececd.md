@@ -96,6 +96,17 @@ ChestMNIST and PneumoniaMNIST are distinct components. No parent totals transfer
 
 [Methods and open questions](../docs/chest_xray_verification_report.md)
 
+## Chest CT screening
+
+Mixed Collection · component_only · [1](https://www.nature.com/articles/s41597-022-01721-8)
+
+LIDC crops, binary malignancy rating groups. The imported task or edition may differ.
+
+[NoduleMNIST3D in MedMNIST v2](https://www.nature.com/articles/s41597-022-01721-8) — modality Chest CT
+
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)
+
 ## Pathology screening
 
 Mixed · unresolved · [1](https://medmnist.com/v1)

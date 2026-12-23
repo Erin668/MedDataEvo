@@ -56,3 +56,12 @@ No verified edge recorded.
 
 - [src-1918107ece8bbe2b](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L16130)
 - [src-a1ca4ca8564d2f12](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1360)
+
+## Chest CT screening
+
+Review Queue · unresolved · Source not established
+
+Cross-category CT lead. Thoracic coverage needs a series-level manifest.
+
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)

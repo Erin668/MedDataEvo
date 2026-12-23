@@ -68,3 +68,12 @@ Reference counts only. Mirror or segmentation subset identity and mask coverage 
 - [related view](r-c5dc89cd4cb470b6.md) — Possible Shenzhen mirror. Name alone cannot establish identity. [Source](https://lhncbc.nlm.nih.gov/LHC-publications/PDF/pub9356.pdf)
 
 [Methods and open questions](../docs/chest_xray_verification_report.md)
+
+## Chest CT screening
+
+Excluded · Source not established
+
+Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive.
+
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)

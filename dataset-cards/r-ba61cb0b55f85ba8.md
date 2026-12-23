@@ -56,3 +56,18 @@ No verified edge recorded.
 
 - [src-a358b4f6011b2d22](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L11634)
 - [src-481fd0884be13db8](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1053)
+
+## Chest CT screening
+
+Mixed Collection · component_only · [1](https://huggingface.co/datasets/cyd0806/BIMCV-R)
+
+The report pairs are confirmed. Exact thoracic coverage is unresolved.
+
+[BIMCV-R](https://huggingface.co/datasets/cyd0806/BIMCV-R) — modality CT
+
+| Reported subset | Unit | Count |
+|---|---|---|
+| Paired reports, whole release | series | 8069 |
+
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)

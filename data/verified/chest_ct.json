@@ -1,0 +1,5244 @@
+{
+  "records": [
+    {
+      "name": "MedMNIST",
+      "release_id": "r-5b581482ff4244e1",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.nature.com/articles/s41597-022-01721-8"
+      ],
+      "note": "LIDC crops, binary malignancy rating groups. The imported task or edition may differ.",
+      "component": {
+        "scope": "NoduleMNIST3D in MedMNIST v2",
+        "url": "https://www.nature.com/articles/s41597-022-01721-8",
+        "modality": "Chest CT"
+      }
+    },
+    {
+      "name": "LoDoPaB-CT",
+      "release_id": "r-99cdef724c252d70",
+      "group": "specialized CT",
+      "tasks": [
+        {
+          "objective": "Low-dose CT reconstruction",
+          "annotation": "Reference CT image",
+          "scope": null,
+          "evidence_url": "https://www.nature.com/articles/s41597-021-00893-z"
+        }
+      ],
+      "claims": [
+        "ev-b440f6bc435e6da7",
+        "ev-0aa6b8ae357d1160"
+      ],
+      "sources": [
+        "https://www.nature.com/articles/s41597-021-00893-z"
+      ],
+      "note": "Simulated measurements based on clinical LIDC-IDRI data."
+    },
+    {
+      "name": "5K+ CT Images on Fractured Limbs",
+      "release_id": "r-bd48fc063ed5acdd",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target is non-thoracic or phantom-only. No clinical chest cohort counted."
+    },
+    {
+      "name": "AREN0534",
+      "release_id": "r-d20aaa8a77c846fb",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "CT Medical Images",
+      "release_id": "r-f34efaccf2c980c2",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.kaggle.com/kmader/siim-medical-images/home"
+      ],
+      "note": "Resource identified, but the inspected listing does not establish the exact CT subset, labels or release agreement."
+    },
+    {
+      "name": "National Lung Screening Trial",
+      "release_id": "r-afa77b7c4bf75464",
+      "group": "specialized CT",
+      "tasks": [
+        {
+          "objective": "Lung cancer screening",
+          "annotation": "Diagnosis and follow-up",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/nlst/"
+        }
+      ],
+      "claims": [
+        "ev-1a13dbb5ee0e2221",
+        "ev-621e701c19c437c9",
+        "ev-665102a1e686fd3f"
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/nlst/",
+        "https://pubmed.ncbi.nlm.nih.gov/21714641/"
+      ],
+      "note": "TCIA CT subset. Both imported views describe NLST. Count the CT cohort once. Access to clinical data can differ.",
+      "observations": [
+        {
+          "unit": "studies",
+          "scope": "CT table",
+          "count": 73116,
+          "url": "https://www.cancerimagingarchive.net/collection/nlst/"
+        },
+        {
+          "unit": "series",
+          "scope": "CT reconstructions and series",
+          "count": 203099,
+          "url": "https://www.cancerimagingarchive.net/collection/nlst/"
+        },
+        {
+          "unit": "images",
+          "scope": "DICOM CT image objects",
+          "count": 21082265,
+          "url": "https://www.cancerimagingarchive.net/collection/nlst/"
+        },
+        {
+          "unit": "participants",
+          "scope": "Randomized",
+          "count": 53454,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21714641/"
+        },
+        {
+          "unit": "participants",
+          "scope": "Assigned to CT",
+          "count": 26722,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21714641/"
+        },
+        {
+          "unit": "participants",
+          "scope": "Assigned to radiography",
+          "count": 26732,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21714641/"
+        }
+      ]
+    },
+    {
+      "name": "RSNA Intracranial Hemorrhage Detection",
+      "release_id": "r-db1ba9faf4d3cd1e",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "CT diagnosis of COVID-19",
+      "release_id": "r-e0333e0869de0ca5",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Image classification",
+          "annotation": "COVID-19 status",
+          "scope": null,
+          "evidence_url": "https://covid-ct.grand-challenge.org/"
+        }
+      ],
+      "claims": [
+        "ev-8f9b50a214db6a2e"
+      ],
+      "sources": [
+        "https://covid-ct.grand-challenge.org/"
+      ],
+      "note": ""
+    },
+    {
+      "name": "COVID-19-CT SCAN IMAGES",
+      "release_id": "r-7faef6782fbf8ea3",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "No accessible matching primary record established the imported edition. Do not transfer sample counts or licences from a similar title."
+    },
+    {
+      "name": "COVID_CT_COVID-CT",
+      "release_id": "r-b9034c7a90151142",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "COVID-19 classification",
+          "annotation": "COVID-19 status",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/abs/2003.13865"
+        }
+      ],
+      "claims": [
+        "ev-cdc84421edc8a879",
+        "ev-899d30f7898898fe"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2003.13865"
+      ],
+      "note": "Paper version only. Mirror membership is unconfirmed.",
+      "observations": [
+        {
+          "unit": "images",
+          "scope": "Positive",
+          "count": 349,
+          "url": "https://arxiv.org/abs/2003.13865"
+        },
+        {
+          "unit": "patients",
+          "scope": "Positive",
+          "count": 216,
+          "url": "https://arxiv.org/abs/2003.13865"
+        },
+        {
+          "unit": "images",
+          "scope": "Negative",
+          "count": 463,
+          "url": "https://arxiv.org/abs/2003.13865"
+        }
+      ]
+    },
+    {
+      "name": "Chest CT-Scan images Dataset",
+      "release_id": "r-87c483768385699a",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "No accessible matching primary record established the imported edition. Do not transfer sample counts or licences from a similar title."
+    },
+    {
+      "name": "Cranium Image Dataset",
+      "release_id": "r-7581588e800ea91c",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "SARS-COV-2 Ct-Scan Dataset",
+      "release_id": "r-386fcc33e6d39bf3",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "COVID-19 classification",
+          "annotation": "SARS-CoV-2 status",
+          "scope": null,
+          "evidence_url": "https://www.medrxiv.org/content/10.1101/2020.04.24.20078584v3"
+        }
+      ],
+      "claims": [
+        "ev-8f49108a7be9a089",
+        "ev-6a07f0a8fa261f69"
+      ],
+      "sources": [
+        "https://www.medrxiv.org/content/10.1101/2020.04.24.20078584v3"
+      ],
+      "note": "",
+      "observations": [
+        {
+          "unit": "images",
+          "scope": "Paper inventory, no volume equivalence",
+          "count": 2482,
+          "url": "https://www.medrxiv.org/content/10.1101/2020.04.24.20078584v3"
+        }
+      ]
+    },
+    {
+      "name": "MedMNIST",
+      "release_id": "r-840eaf05fefececd",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.nature.com/articles/s41597-022-01721-8"
+      ],
+      "note": "LIDC crops, binary malignancy rating groups. The imported task or edition may differ.",
+      "component": {
+        "scope": "NoduleMNIST3D in MedMNIST v2",
+        "url": "https://www.nature.com/articles/s41597-022-01721-8",
+        "modality": "Chest CT"
+      }
+    },
+    {
+      "name": "The Visible Human Project",
+      "release_id": "r-2c9f7a9b14af0301",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "ImageCLEF 2016",
+      "release_id": "r-7f07cbbfb3b510e5",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "RadImageNet (Subset: CT)",
+      "release_id": "r-abe4a01d37dc2021",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.radimagenet.com/"
+      ],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "Brain CT Images with ICH Masks",
+      "release_id": "r-785d5b32e224b3bf",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "CMB-CRC",
+      "release_id": "r-4bd021462dd58f28",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "CMB-GEC",
+      "release_id": "r-af79519cc860fb3b",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "CMB-MEL",
+      "release_id": "r-167cb56dc94cf9e4",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "CMB-MML",
+      "release_id": "r-b4a7eed192755573",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "CMB-PCA",
+      "release_id": "r-e3d4ba085a4bda58",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "CPTAC-LSCC_CT_PET",
+      "release_id": "r-fcf818872593857b",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-lscc/"
+      ],
+      "note": "The collection contains CT. The imported modality view does not establish CT availability for each subject.",
+      "component": {
+        "scope": "Linked collection only",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-lscc/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "Finding and Measuring Lungs in CT Data",
+      "release_id": "r-dabdc1ebc081c34c",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "No accessible matching primary record established the imported edition. Do not transfer sample counts or licences from a similar title."
+    },
+    {
+      "name": "Head CT Image Data",
+      "release_id": "r-36e4464d1f6e9445",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "LDCTIQAC2023",
+      "release_id": "r-0a76dcf008e2a501",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "APOLLO-5",
+      "release_id": "r-730708513544dd78",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "Lung-Fused-CT-Pathology",
+      "release_id": "r-057c487810ce7aec",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/"
+      ],
+      "note": "The collection contains CT. The imported modality view does not establish CT availability for each subject.",
+      "component": {
+        "scope": "Linked collection only",
+        "url": "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "CMB-LCA",
+      "release_id": "r-15aa74b94a2a0db9",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-lca/"
+      ],
+      "note": "The collection contains CT. The imported modality view does not establish CT availability for each subject.",
+      "component": {
+        "scope": "Linked collection only",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-lca/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "RIDER Phantom PET-CT",
+      "release_id": "r-0c81dabfb1e4b733",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Phantom control, no clinical cohort inferred."
+    },
+    {
+      "name": "AHOD0831",
+      "release_id": "r-a8a4010dc5e48328",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "Prostate-MRI",
+      "release_id": "r-195938c1d3c3e000",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "AREN0532",
+      "release_id": "r-349e13f8c8cdc005",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "ImageCLEF 2016 (Duplicate)",
+      "release_id": "r-ee13fa1cbc9fd28d",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "QUBIQ2020",
+      "release_id": "r-67919da98c8e0cde",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target is non-thoracic or phantom-only. No clinical chest cohort counted."
+    },
+    {
+      "name": "QUBIQ2021_2D_CT",
+      "release_id": "r-ce7d1f57ab105fbf",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target is non-thoracic or phantom-only. No clinical chest cohort counted."
+    },
+    {
+      "name": "Chest X-ray",
+      "release_id": "r-df729c8b50341745",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "NIH Chest X-ray 14",
+      "release_id": "r-1bee3311faaca48b",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "COVIDx CXR-2",
+      "release_id": "r-2e9aa495475ee6a5",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Pneumothorax Masks X-Ray",
+      "release_id": "r-0011e4c825fa8db3",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Chest XR COVID-19",
+      "release_id": "r-fefbdd1d913f8206",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "COVID-19-Image",
+      "release_id": "r-e8f2c6c281d2d46e",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Chest X-ray PA Dataset",
+      "release_id": "r-2ab7f7bba0b9658c",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Covid-19 Image Dataset",
+      "release_id": "r-86ca53b46a1353e0",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Pulmonary Chest X-Ray (ChinaSet)",
+      "release_id": "r-606c3d02c24d17ed",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "SIIM-ACR Pneumothorax Seg",
+      "release_id": "r-f25f0e130c945a51",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "MedMNIST",
+      "release_id": "r-2dcad31f54d1e268",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.nature.com/articles/s41597-022-01721-8"
+      ],
+      "note": "LIDC crops, binary malignancy rating groups. The imported task or edition may differ.",
+      "component": {
+        "scope": "NoduleMNIST3D in MedMNIST v2",
+        "url": "https://www.nature.com/articles/s41597-022-01721-8",
+        "modality": "Chest CT"
+      }
+    },
+    {
+      "name": "RSNA Pneumonia Detection",
+      "release_id": "r-5d962faa93ba864f",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "VinBigData Chest X-ray",
+      "release_id": "r-d0490ad6d3932e6f",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "SIIM-FISABIO-RSNA COVID-19",
+      "release_id": "r-a545624ed40a05b4",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "COVIDGR",
+      "release_id": "r-d67aa9898a9fd357",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "ChestX-Det",
+      "release_id": "r-259bd33b08cabbe0",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Synthetic COVID-19 CXR",
+      "release_id": "r-a4bb476fc9246db7",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "MIDRC-RICORD-1c",
+      "release_id": "r-e0b0ac20e2d0fa0c",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Chest X-ray Imaging",
+      "release_id": "r-92407a6812863e09",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "COVID-19 Chest X-ray DB",
+      "release_id": "r-ef4624f72c9f17ce",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Pulmonary Chest X-Ray Seg",
+      "release_id": "r-c712cef6bf196ff4",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "CoronARe",
+      "release_id": "r-56b883b4e409fd57",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "Cardiac Atrial Images",
+      "release_id": "r-29e4b1abbb8d404f",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "CMB-LCA",
+      "release_id": "r-42fded8d1bcb7458",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-lca/"
+      ],
+      "note": "The collection contains CT. The imported modality view does not establish CT availability for each subject.",
+      "component": {
+        "scope": "Linked collection only",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-lca/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "RadImageNet (Subset: MR)",
+      "release_id": "r-a01c1f8b7cc339c0",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "ACDC-LungHP",
+      "release_id": "r-683b0095675520a4",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "WSSS4LUAD",
+      "release_id": "r-5c9891db22bc42b5",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Lung and Colon Histopathology",
+      "release_id": "r-77dcbced177eae83",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Lung-Fused-CT-Pathology",
+      "release_id": "r-b8076fd8fd4ce949",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/"
+      ],
+      "note": "The collection contains CT. The imported modality view does not establish CT availability for each subject.",
+      "component": {
+        "scope": "Linked collection only",
+        "url": "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "CMB-LCA",
+      "release_id": "r-c334e71e65bb40f7",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-lca/"
+      ],
+      "note": "The collection contains CT. The imported modality view does not establish CT availability for each subject.",
+      "component": {
+        "scope": "Linked collection only",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-lca/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "RadImageNet (Subset: US)",
+      "release_id": "r-9717cd8e0f96c60f",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Tuberculosis Image",
+      "release_id": "r-d40e8870ccd8929a",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "CPTAC-LSCC_CT_PET",
+      "release_id": "r-b1616aba1ad04993",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-lscc/"
+      ],
+      "note": "The collection contains CT. The imported modality view does not establish CT availability for each subject.",
+      "component": {
+        "scope": "Linked collection only",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-lscc/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "TotalSegmentator",
+      "release_id": "r-6b292a5d2dc36e8d",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://totalsegmentator.com/"
+      ],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "AutoPET",
+      "release_id": "r-a3cacf203dc6d7b9",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "AutoPET II",
+      "release_id": "r-b10ff5178a534a31",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "ULS23",
+      "release_id": "r-e5cd5b47690d0f89",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://uls23.grand-challenge.org/evaluation-procedure/"
+      ],
+      "note": "Universal lesion segmentation includes both anatomical regions.",
+      "component": {
+        "scope": "Thoracoabdominal lesions",
+        "url": "https://uls23.grand-challenge.org/evaluation-procedure/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "DeepLesion",
+      "release_id": "r-bd39d3adf1204f8d",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6052252/"
+      ],
+      "note": "Lung nodules and other thoracic lesions occur among many sites.",
+      "component": {
+        "scope": "Universal lesion archive",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6052252/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "CT-ORG",
+      "release_id": "r-d7d4ddf2002ff168",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/ct-org/"
+      ],
+      "note": "Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred.",
+      "component": {
+        "scope": "Collection inventory",
+        "url": "https://www.cancerimagingarchive.net/collection/ct-org/",
+        "modality": "CT",
+        "subjects": 140,
+        "version_1_update": "2020"
+      }
+    },
+    {
+      "name": "SegTHOR",
+      "release_id": "r-60105cd9528d2c64",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Organs at risk segmentation",
+          "annotation": "Manual organ contours",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/abs/1912.05950"
+        }
+      ],
+      "claims": [
+        "ev-2ec3ce21578505c5",
+        "ev-c00132004db911d6"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/1912.05950"
+      ],
+      "note": "",
+      "observations": [
+        {
+          "unit": "scans",
+          "scope": "Training",
+          "count": 40,
+          "url": "https://arxiv.org/abs/1912.05950"
+        },
+        {
+          "unit": "patients",
+          "scope": "Test",
+          "count": 20,
+          "url": "https://arxiv.org/abs/1912.05950"
+        }
+      ]
+    },
+    {
+      "name": "AbdomenAtlas",
+      "release_id": "r-b5f5bdc092e283a5",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "CT-RATE",
+      "release_id": "r-b98240912f889a48",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Radiology report generation",
+          "annotation": "Report and abnormality labels",
+          "scope": null,
+          "evidence_url": "https://huggingface.co/datasets/ibrahimhamamci/CT-RATE"
+        },
+        {
+          "objective": "Abnormality classification",
+          "annotation": "Report and abnormality labels",
+          "scope": null,
+          "evidence_url": "https://huggingface.co/datasets/ibrahimhamamci/CT-RATE"
+        }
+      ],
+      "claims": [
+        "ev-13e11b3c630c3141",
+        "ev-963942c5b8df6a61",
+        "ev-98b05bf272dce5b6"
+      ],
+      "sources": [
+        "https://huggingface.co/datasets/ibrahimhamamci/CT-RATE",
+        "https://www.nature.com/articles/s41551-025-01599-y"
+      ],
+      "note": "The reconstruction-expanded inventory is larger than the source volume count.",
+      "observations": [
+        {
+          "unit": "volumes",
+          "scope": "Including reconstruction variants",
+          "count": 50188,
+          "url": "https://huggingface.co/datasets/ibrahimhamamci/CT-RATE"
+        }
+      ]
+    },
+    {
+      "name": "M3D",
+      "release_id": "r-5d79201f59ea149e",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://github.com/BAAI-DCAI/M3D"
+      ],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "AMOS22",
+      "release_id": "r-ef8eca9ffb5a4bed",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "AMOS-MM",
+      "release_id": "r-b7a00151d932b583",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "FLARE21",
+      "release_id": "r-52a42cd843f3c584",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "FLARE22",
+      "release_id": "r-6d500f4558304150",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "FLARE23",
+      "release_id": "r-db76f69c2c6a55ce",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "WORD",
+      "release_id": "r-60777b866ace05e7",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "RAOS",
+      "release_id": "r-20822f2ed9f03764",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "SLIVER07",
+      "release_id": "r-c6cbe037bd6a787b",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "LiTS",
+      "release_id": "r-3cd268e9762c791b",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Pancreas-CT",
+      "release_id": "r-1da80a4b0c3ec020",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "CHAOS CT",
+      "release_id": "r-d7fee76dbd7c5f42",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "CHAOS MRI",
+      "release_id": "r-282f0ace85b9372b",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "KiTS19",
+      "release_id": "r-1515c2195ec2c03b",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "KiTS21",
+      "release_id": "r-59fa5fa3abf1cb2f",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "KiTS23",
+      "release_id": "r-763546dd3733edab",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "KiPA22",
+      "release_id": "r-887105efbf0ae4c8",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "AbdomenCT-1K",
+      "release_id": "r-f42afee4a8243029",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "MSD03-Liver",
+      "release_id": "r-b1390c95a282393b",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "MSD06-Lung",
+      "release_id": "r-219cbc57314c6bc7",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Tumour segmentation",
+          "annotation": "Tumour mask",
+          "scope": null,
+          "evidence_url": "https://www.nature.com/articles/s41467-022-30695-9"
+        }
+      ],
+      "claims": [
+        "ev-839ce80f28688357",
+        "ev-d584b402423c2b4d"
+      ],
+      "sources": [
+        "https://www.nature.com/articles/s41467-022-30695-9"
+      ],
+      "note": ""
+    },
+    {
+      "name": "MSD07-Pancreas",
+      "release_id": "r-a3f65060c57e1860",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "MSD08-HepaticVessel",
+      "release_id": "r-eabf170b18932411",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "MSD09-Spleen",
+      "release_id": "r-e020c88026b4f715",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "MSD10-Colon",
+      "release_id": "r-9c830a93834f354b",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "EXACT09",
+      "release_id": "r-f37d3a0826ce36c9",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Airway extraction",
+          "annotation": "Airway tree",
+          "scope": null,
+          "evidence_url": "https://image.diku.dk/exact/information.php"
+        }
+      ],
+      "claims": [
+        "ev-a434ad7e081e6f66"
+      ],
+      "sources": [
+        "https://image.diku.dk/exact/information.php"
+      ],
+      "note": ""
+    },
+    {
+      "name": "LOLA11",
+      "release_id": "r-b8a76611beda89e3",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Lung segmentation",
+          "annotation": "Lung mask",
+          "scope": null,
+          "evidence_url": "https://lola11.grand-challenge.org/Details/"
+        },
+        {
+          "objective": "Lobe segmentation",
+          "annotation": "Lobe mask",
+          "scope": null,
+          "evidence_url": "https://lola11.grand-challenge.org/Details/"
+        }
+      ],
+      "claims": [
+        "ev-1dfec362b62c62d3"
+      ],
+      "sources": [
+        "https://lola11.grand-challenge.org/Details/"
+      ],
+      "note": ""
+    },
+    {
+      "name": "LUNA16",
+      "release_id": "r-aa8a2bf4eadd8659",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Nodule detection",
+          "annotation": "Nodule centres and diameters",
+          "scope": "888 scans, 1186 reference nodules",
+          "evidence_url": "https://luna16.grand-challenge.org/Data/"
+        },
+        {
+          "objective": "False positive reduction",
+          "annotation": "Candidate labels",
+          "scope": "Original supplied candidate list only, distinct from later revisions",
+          "evidence_url": "https://luna16.grand-challenge.org/Data/"
+        }
+      ],
+      "claims": [
+        "ev-6c15dc67df1f123e",
+        "ev-13ec7c8b5e20cab9",
+        "ev-b4f1c834f807c693"
+      ],
+      "sources": [
+        "https://luna16.grand-challenge.org/Data/",
+        "https://zenodo.org/records/3723295",
+        "https://pubmed.ncbi.nlm.nih.gov/28732268/",
+        "https://luna16.grand-challenge.org/program/"
+      ],
+      "note": "Challenge standard requires at least three of four readers. A missed candidate cannot be recovered by candidate classification.",
+      "observations": [
+        {
+          "unit": "nodules",
+          "scope": "Reference standard",
+          "count": 1186,
+          "url": "https://luna16.grand-challenge.org/Data/"
+        },
+        {
+          "unit": "candidates",
+          "scope": "Original list covering 1120 reference nodules",
+          "count": 551065,
+          "url": "https://luna16.grand-challenge.org/Data/"
+        },
+        {
+          "unit": "year",
+          "scope": "Zenodo part 1 v3 deposit, not challenge inception",
+          "count": 2019,
+          "url": "https://zenodo.org/records/3723295"
+        }
+      ]
+    },
+    {
+      "name": "ATM'22",
+      "release_id": "r-faaeb3230649814f",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Airway segmentation",
+          "annotation": "Airway annotation",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/abs/2303.05745"
+        }
+      ],
+      "claims": [
+        "ev-99dac6ffd85b87b1",
+        "ev-4ce764c07551d1d0"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2303.05745"
+      ],
+      "note": "",
+      "observations": [
+        {
+          "unit": "scans",
+          "scope": "Training",
+          "count": 300,
+          "url": "https://arxiv.org/abs/2303.05745"
+        },
+        {
+          "unit": "scans",
+          "scope": "Validation",
+          "count": 50,
+          "url": "https://arxiv.org/abs/2303.05745"
+        },
+        {
+          "unit": "scans",
+          "scope": "Testing",
+          "count": 150,
+          "url": "https://arxiv.org/abs/2303.05745"
+        }
+      ]
+    },
+    {
+      "name": "AIIB23",
+      "release_id": "r-dd7548803f646b5d",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Airway segmentation",
+          "annotation": "Airway mask",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/abs/2506.11677"
+        },
+        {
+          "objective": "Mortality prediction",
+          "annotation": "Mortality status",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/abs/2506.11677"
+        }
+      ],
+      "claims": [
+        "ev-64d116c114c15c64"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2506.11677"
+      ],
+      "note": ""
+    },
+    {
+      "name": "BIMCV COVID-19+",
+      "release_id": "r-53266cf66bba7b0c",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://bimcv.cipf.es/bimcv-projects/bimcv-covid19/"
+      ],
+      "note": "Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred.",
+      "component": {
+        "scope": "Collection inventory",
+        "url": "https://bimcv.cipf.es/bimcv-projects/bimcv-covid19/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "COVID-19-AR",
+      "release_id": "r-f4cc892abbdae0c5",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/covid-19-ar/"
+      ],
+      "note": "Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred.",
+      "component": {
+        "scope": "Collection inventory",
+        "url": "https://www.cancerimagingarchive.net/collection/covid-19-ar/",
+        "modality": "CT",
+        "subjects": 105,
+        "version_1_update": "2020",
+        "imaging_file_licence": "CC BY 4.0"
+      }
+    },
+    {
+      "name": "CT Images in COVID-19",
+      "release_id": "r-3da189c62ae6b621",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Disease course analysis",
+          "annotation": "Infection status",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/ct-images-in-covid-19/"
+        }
+      ],
+      "claims": [
+        "ev-6901f953acbf07cd",
+        "ev-5ff4f696a4293f90"
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/ct-images-in-covid-19/"
+      ],
+      "note": "",
+      "observations": [
+        {
+          "unit": "patients",
+          "scope": "Initial presentation",
+          "count": 632,
+          "url": "https://www.cancerimagingarchive.net/collection/ct-images-in-covid-19/"
+        },
+        {
+          "unit": "patients",
+          "scope": "Serial group",
+          "count": 29,
+          "url": "https://www.cancerimagingarchive.net/collection/ct-images-in-covid-19/"
+        },
+        {
+          "unit": "scans",
+          "scope": "Serial group",
+          "count": 121,
+          "url": "https://www.cancerimagingarchive.net/collection/ct-images-in-covid-19/"
+        }
+      ]
+    },
+    {
+      "name": "Chest CT Scans with COVID-19",
+      "release_id": "r-b27f1fce06641862",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "No accessible matching primary record established the imported edition. Do not transfer sample counts or licences from a similar title."
+    },
+    {
+      "name": "MIDRC-RICORD-1a",
+      "release_id": "r-353c34ed8c9c6a91",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Lesion segmentation",
+          "annotation": "Lesion masks and diagnosis",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/midrc-ricord-1a/"
+        },
+        {
+          "objective": "Diagnosis",
+          "annotation": "Lesion masks and diagnosis",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/midrc-ricord-1a/"
+        }
+      ],
+      "claims": [
+        "ev-7de22d0607af53f3"
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/midrc-ricord-1a/"
+      ],
+      "note": ""
+    },
+    {
+      "name": "COVID-19-20 Lung CT Lesion Segmentation Challenge",
+      "release_id": "r-006efcb409431999",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Lesion segmentation",
+          "annotation": "Lesion mask",
+          "scope": null,
+          "evidence_url": "https://covid-segmentation.grand-challenge.org/COVID-19-20/"
+        }
+      ],
+      "claims": [
+        "ev-258a3c47657253cb"
+      ],
+      "sources": [
+        "https://covid-segmentation.grand-challenge.org/COVID-19-20/"
+      ],
+      "note": ""
+    },
+    {
+      "name": "COVID-19-NY-SBU",
+      "release_id": "r-cd14f5102f5d741d",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=89096912&src=contextnavchildmode"
+      ],
+      "note": "Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred.",
+      "component": {
+        "scope": "Collection inventory",
+        "url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=89096912&src=contextnavchildmode",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "COVID19-CT-1000",
+      "release_id": "r-066a5688cdb34d0c",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "No accessible matching primary record established the imported edition. Do not transfer sample counts or licences from a similar title."
+    },
+    {
+      "name": "MIDRC-RICORD-1B",
+      "release_id": "r-51aaf51ad38d91bf",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Negative control evaluation",
+          "annotation": "COVID-negative status",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/"
+        }
+      ],
+      "claims": [
+        "ev-e43fb944ea9c052e",
+        "ev-b4a44c1122ec9282",
+        "ev-a06a7ba96216fe52"
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/"
+      ],
+      "note": "Negative controls. The publication describes scans, the archive counts subjects."
+    },
+    {
+      "name": "STOIC2021",
+      "release_id": "r-68cb56e8e37690d7",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "COVID-19 classification",
+          "annotation": "RT-PCR status",
+          "scope": null,
+          "evidence_url": "https://stoic2021.grand-challenge.org/stoic-db/"
+        }
+      ],
+      "claims": [
+        "ev-af38755ed160fb47"
+      ],
+      "sources": [
+        "https://stoic2021.grand-challenge.org/stoic-db/"
+      ],
+      "note": "",
+      "observations": [
+        {
+          "unit": "patients",
+          "scope": "Public training",
+          "count": 2000,
+          "url": "https://stoic2021.grand-challenge.org/stoic-db/"
+        }
+      ]
+    },
+    {
+      "name": "COVID-19 CT scans",
+      "release_id": "r-86e249431fb99a72",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "No accessible matching primary record established the imported edition. Do not transfer sample counts or licences from a similar title."
+    },
+    {
+      "name": "COV19-CT-DB",
+      "release_id": "r-e427311cdd12b72b",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "COVID-19 detection",
+          "annotation": "COVID status",
+          "scope": null,
+          "evidence_url": "https://mlearn.lincoln.ac.uk/eccv-2022-ai-mia/"
+        },
+        {
+          "objective": "Severity grading",
+          "annotation": "Severity class",
+          "scope": null,
+          "evidence_url": "https://mlearn.lincoln.ac.uk/eccv-2022-ai-mia/"
+        }
+      ],
+      "claims": [
+        "ev-4cb79d7b03e69866"
+      ],
+      "sources": [
+        "https://mlearn.lincoln.ac.uk/eccv-2022-ai-mia/"
+      ],
+      "note": "Second competition. Severity annotations cover a subset.",
+      "observations": [
+        {
+          "unit": "series",
+          "scope": "COVID",
+          "count": 1650,
+          "url": "https://mlearn.lincoln.ac.uk/eccv-2022-ai-mia/"
+        },
+        {
+          "unit": "series",
+          "scope": "Non-COVID",
+          "count": 6100,
+          "url": "https://mlearn.lincoln.ac.uk/eccv-2022-ai-mia/"
+        }
+      ]
+    },
+    {
+      "name": "LNQ2023",
+      "release_id": "r-0c7957e51046899e",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Lymph node segmentation",
+          "annotation": "Mediastinal node regions",
+          "scope": null,
+          "evidence_url": "https://lnqproject.org/datasets/"
+        }
+      ],
+      "claims": [
+        "ev-516538fca1f1ac11"
+      ],
+      "sources": [
+        "https://lnqproject.org/datasets/"
+      ],
+      "note": ""
+    },
+    {
+      "name": "Parse2022",
+      "release_id": "r-f411dc72dbc9feb5",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Pulmonary artery segmentation",
+          "annotation": "Pulmonary artery masks",
+          "scope": null,
+          "evidence_url": "https://parse2022.grand-challenge.org/"
+        }
+      ],
+      "claims": [
+        "ev-a4b6a54345fcc327"
+      ],
+      "sources": [
+        "https://parse2022.grand-challenge.org/"
+      ],
+      "note": ""
+    },
+    {
+      "name": "LNDb",
+      "release_id": "r-414bc10a7bb29c47",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Nodule detection",
+          "annotation": "Reader nodule marks",
+          "scope": null,
+          "evidence_url": "https://lndb.grand-challenge.org/Data/"
+        }
+      ],
+      "claims": [
+        "ev-8547ff8eb1f4da2c"
+      ],
+      "sources": [
+        "https://lndb.grand-challenge.org/Data/"
+      ],
+      "note": "",
+      "observations": [
+        {
+          "unit": "scans",
+          "scope": "Held out with at least two readers",
+          "count": 58,
+          "url": "https://lndb.grand-challenge.org/Data/"
+        }
+      ]
+    },
+    {
+      "name": "FUMPE",
+      "release_id": "r-f1c9d976761ee838",
+      "group": "specialized CT",
+      "tasks": [
+        {
+          "objective": "Embolism detection",
+          "annotation": "Ground truth and Qanadli score",
+          "scope": null,
+          "evidence_url": "https://www.nature.com/articles/sdata2018180"
+        }
+      ],
+      "claims": [
+        "ev-d4dac98f44b65962",
+        "ev-3e61f68a51019d9d"
+      ],
+      "sources": [
+        "https://www.nature.com/articles/sdata2018180"
+      ],
+      "note": ""
+    },
+    {
+      "name": "InSTANCE2022",
+      "release_id": "r-d72d68f9ce1c3d67",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "ISLES 2024",
+      "release_id": "r-5c8c4347796b47c7",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "HaN-Seg",
+      "release_id": "r-ebae820a7a185ce0",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "SegRap2023",
+      "release_id": "r-e4ae5ebf311540e0",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "PDDCA",
+      "release_id": "r-8f814eb935b6a20a",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "StructSeg2019 Task 1",
+      "release_id": "r-f15397500abe60db",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target is non-thoracic or phantom-only. No clinical chest cohort counted."
+    },
+    {
+      "name": "StructSeg2019 Task 2",
+      "release_id": "r-f22ce5a1d69ef020",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target is non-thoracic or phantom-only. No clinical chest cohort counted."
+    },
+    {
+      "name": "StructSeg2019 Task 3",
+      "release_id": "r-f58dec11c3b6eb74",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Organ at risk segmentation",
+          "annotation": "Organ at risk contours",
+          "scope": "50 shared training patients, 10 test patients per task",
+          "evidence_url": "https://structseg2019.grand-challenge.org/"
+        }
+      ],
+      "claims": [
+        "ev-d1f95662087d6c1f",
+        "ev-392242589081ee0b"
+      ],
+      "sources": [
+        "https://structseg2019.grand-challenge.org/"
+      ],
+      "note": "Training patients shared between tasks 3 and 4. Test overlap unconfirmed.",
+      "observations": [
+        {
+          "unit": "patients",
+          "scope": "Training",
+          "count": 50,
+          "url": "https://structseg2019.grand-challenge.org/"
+        },
+        {
+          "unit": "patients",
+          "scope": "Test",
+          "count": 10,
+          "url": "https://structseg2019.grand-challenge.org/"
+        }
+      ]
+    },
+    {
+      "name": "StructSeg2019 Task 4",
+      "release_id": "r-0ba9ea65b0ef877a",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Gross tumour volume segmentation",
+          "annotation": "Gross tumour volume contours",
+          "scope": "50 shared training patients, 10 test patients per task",
+          "evidence_url": "https://structseg2019.grand-challenge.org/"
+        }
+      ],
+      "claims": [
+        "ev-6dfaa21fb5273c7a",
+        "ev-047eaf469183a74f"
+      ],
+      "sources": [
+        "https://structseg2019.grand-challenge.org/"
+      ],
+      "note": "Training patients shared between tasks 3 and 4. Test overlap unconfirmed.",
+      "observations": [
+        {
+          "unit": "patients",
+          "scope": "Training",
+          "count": 50,
+          "url": "https://structseg2019.grand-challenge.org/"
+        },
+        {
+          "unit": "patients",
+          "scope": "Test",
+          "count": 10,
+          "url": "https://structseg2019.grand-challenge.org/"
+        }
+      ]
+    },
+    {
+      "name": "Learn2Reg Lung CT",
+      "release_id": "r-c7a75507d7298935",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Lung registration",
+          "annotation": "Spatial alignment",
+          "scope": null,
+          "evidence_url": "https://learn2reg.grand-challenge.org/Datasets/"
+        }
+      ],
+      "claims": [
+        "ev-2f7665810e5919c6"
+      ],
+      "sources": [
+        "https://learn2reg.grand-challenge.org/Datasets/"
+      ],
+      "note": ""
+    },
+    {
+      "name": "Learn2Reg NLST",
+      "release_id": "r-b2aba8f511fdbb54",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Image registration",
+          "annotation": "Displacement field",
+          "scope": null,
+          "evidence_url": "https://learn2reg.grand-challenge.org/learn2reg-2022/"
+        }
+      ],
+      "claims": [
+        "ev-d2482328fe11eea1",
+        "ev-74cba44be990bccf"
+      ],
+      "sources": [
+        "https://learn2reg.grand-challenge.org/learn2reg-2022/",
+        "https://learn2reg.grand-challenge.org/oncoreg/"
+      ],
+      "note": "Learn2Reg 2022 Task 1. No published one-to-one crosswalk assumed.",
+      "uses": [
+        {
+          "task": "OncoReg lesion evaluation",
+          "url": "https://learn2reg.grand-challenge.org/oncoreg/"
+        }
+      ]
+    },
+    {
+      "name": "Learn2Reg Abdomen CT-CT",
+      "release_id": "r-5d0c7c8070ec09ca",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Learn2Reg Abdomen MR-CT",
+      "release_id": "r-fc2996915736a0ad",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Continuous Registration",
+      "release_id": "r-451fc2e7f9d23c4c",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "No accessible matching primary record established the imported edition. Do not transfer sample counts or licences from a similar title."
+    },
+    {
+      "name": "Continuous Registration DIRLAB",
+      "release_id": "r-6087dfcc0fd030da",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "No accessible matching primary record established the imported edition. Do not transfer sample counts or licences from a similar title."
+    },
+    {
+      "name": "Continuous Registration EMPIRE",
+      "release_id": "r-b64cf4098595c5b5",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Lung registration",
+          "annotation": "Lung masks and spatial alignment",
+          "scope": null,
+          "evidence_url": "https://empire10.grand-challenge.org/Details/"
+        }
+      ],
+      "claims": [
+        "ev-1a7c234585b8477e"
+      ],
+      "sources": [
+        "https://empire10.grand-challenge.org/Details/"
+      ],
+      "note": "",
+      "observations": [
+        {
+          "unit": "pairs",
+          "scope": "Registration benchmark",
+          "count": 30,
+          "url": "https://empire10.grand-challenge.org/Details/"
+        }
+      ]
+    },
+    {
+      "name": "HECKTOR 2020",
+      "release_id": "r-d9657b32fc80c686",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "HECKTOR 2021",
+      "release_id": "r-9530a5ba125e7156",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "HECKTOR 2022",
+      "release_id": "r-687a98250bf59de3",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "VerSe19",
+      "release_id": "r-773655dec54155ee",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "VerSe20",
+      "release_id": "r-8d8071dc4668d604",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "CTSpine1K",
+      "release_id": "r-d55b5e4f42a5c339",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://github.com/MIRACLE-Center/CTSpine1K"
+      ],
+      "note": "Chest acquisition or region is listed. The full archive denominator is not a chest-only sample count.",
+      "component": {
+        "scope": "Mixed collection or subset",
+        "url": "https://github.com/MIRACLE-Center/CTSpine1K",
+        "modality": "CT"
+      },
+      "observations": [
+        {
+          "unit": "scans",
+          "scope": "Selected from COVID-19 chest source",
+          "count": 40,
+          "url": "https://github.com/MIRACLE-Center/CTSpine1K"
+        }
+      ]
+    },
+    {
+      "name": "CTPelvic1K",
+      "release_id": "r-2dda9da1b6531312",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "RibFrac2020",
+      "release_id": "r-4b08a3322ca45e44",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Fracture detection",
+          "annotation": "Fracture locations",
+          "scope": null,
+          "evidence_url": "https://ribfrac.grand-challenge.org/overview/"
+        },
+        {
+          "objective": "Fracture classification",
+          "annotation": "Fracture classes",
+          "scope": null,
+          "evidence_url": "https://ribfrac.grand-challenge.org/overview/"
+        }
+      ],
+      "claims": [
+        "ev-51e8cbfd2fde7331"
+      ],
+      "sources": [
+        "https://ribfrac.grand-challenge.org/overview/"
+      ],
+      "note": ""
+    },
+    {
+      "name": "BTCV Abdomen",
+      "release_id": "r-6cc77189496164a5",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "BTCV Cervical",
+      "release_id": "r-d80501602e975ade",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "ACRIN-HNSCC-FDG-PET-CT (ACRIN 6685)",
+      "release_id": "r-4c306c8c8a6a402d",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "ACRIN-DSC-MR-Brain (ACRIN 6677)",
+      "release_id": "r-8e2097b0c78e9cec",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "ACRIN-FLT-Breast (ACRIN 6688)",
+      "release_id": "r-8d18216e69775a26",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "ACRIN-FMISO-Brain (ACRIN 6684)",
+      "release_id": "r-0fcd11c5d786320b",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "ACRIN-NSCLC-FDG-PET (ACRIN 6668)",
+      "release_id": "r-3d1c7df26234a722",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/acrin-nsclc-fdg-pet/"
+      ],
+      "note": "Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred.",
+      "component": {
+        "scope": "Collection inventory",
+        "url": "https://www.cancerimagingarchive.net/collection/acrin-nsclc-fdg-pet/",
+        "modality": "CT",
+        "subjects": 242,
+        "version_1_update": "2018",
+        "imaging_file_licence": "CC BY 3.0"
+      }
+    },
+    {
+      "name": "AREN0532",
+      "release_id": "r-b35bf08c5b1e5a39",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "AREN0532-Tumor-Annotations",
+      "release_id": "r-1d31da6c43d6fdaf",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "AREN0533",
+      "release_id": "r-e52e1c38b1adabd9",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "AREN0533-Tumor-Annotations",
+      "release_id": "r-6c984447b57c2d0d",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=140312904"
+      ],
+      "note": "Chest acquisition or region is listed. The full archive denominator is not a chest-only sample count.",
+      "component": {
+        "scope": "Mixed collection or subset",
+        "url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=140312904",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "AREN0534",
+      "release_id": "r-95f54161830a7920",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "AHOD0831",
+      "release_id": "r-93c95405f4c3e6a5",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "AHOD0831-Tumor-Annotations",
+      "release_id": "r-f9c500ce2f9d3a53",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "HNSCC-3DCT-RT",
+      "release_id": "r-e80a7d5201d857e8",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "HNSCC",
+      "release_id": "r-3dc523c7de3981eb",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "CT COLONOGRAPHY",
+      "release_id": "r-b2294bee1df89c43",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "CT-Lymph-Nodes",
+      "release_id": "r-7d6aaca8528040f8",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/ct-lymph-nodes/"
+      ],
+      "note": "Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred.",
+      "component": {
+        "scope": "Collection inventory",
+        "url": "https://www.cancerimagingarchive.net/collection/ct-lymph-nodes/",
+        "modality": "CT",
+        "subjects": 176,
+        "version_1_update": "2015",
+        "imaging_file_licence": "CC BY 3.0"
+      },
+      "observations": [
+        {
+          "unit": "patients",
+          "scope": "Mediastinal subset",
+          "count": 90,
+          "url": "https://www.cancerimagingarchive.net/collection/ct-lymph-nodes/"
+        },
+        {
+          "unit": "nodes",
+          "scope": "Mediastinal lymph nodes",
+          "count": 388,
+          "url": "https://www.cancerimagingarchive.net/collection/ct-lymph-nodes/"
+        }
+      ]
+    },
+    {
+      "name": "CC-Radiomics-Phantom",
+      "release_id": "r-b697c8c18f5870a0",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target is non-thoracic or phantom-only. No clinical chest cohort counted."
+    },
+    {
+      "name": "CC-Radiomics-Phantom-2",
+      "release_id": "r-4f3a854ebfd05241",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target is non-thoracic or phantom-only. No clinical chest cohort counted."
+    },
+    {
+      "name": "CC-Radiomics-Phantom-3",
+      "release_id": "r-d2aa315535191c74",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "CC-Tumor Heterogeneity",
+      "release_id": "r-1255935a6875ff8c",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "TCGA-BLCA",
+      "release_id": "r-b194c424cec92d28",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "TCGA-COAD",
+      "release_id": "r-c2f3af5d26ef9b6d",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "TCGA-ESCA",
+      "release_id": "r-1d9e2bb51ece5688",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "TCGA-GBM",
+      "release_id": "r-6a5c5043b2dacf21",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "TCGA-HNSC",
+      "release_id": "r-dca180e1733864c7",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "TCGA-KICH",
+      "release_id": "r-8b6a5f904d4f27a3",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "TCGA-KIRC",
+      "release_id": "r-ab0a4dfc81ddce1b",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "TCGA-KIRC-Radiogenomics",
+      "release_id": "r-5659ea92f43d6f44",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "TCGA-KIRP",
+      "release_id": "r-a3510377c80d8bd8",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "TCGA-LGG",
+      "release_id": "r-b2a7d156d7b0a104",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "TCGA-LIHC",
+      "release_id": "r-221efd96868c0a34",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "TCGA-LUAD",
+      "release_id": "r-510b207fdc689aa3",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-luad/"
+      ],
+      "note": "Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred.",
+      "component": {
+        "scope": "Collection inventory",
+        "url": "https://www.cancerimagingarchive.net/collection/tcga-luad/",
+        "modality": "CT",
+        "subjects": 69,
+        "version_1_update": "2014",
+        "imaging_file_licence": "CC BY 3.0"
+      }
+    },
+    {
+      "name": "TCGA-LUSC",
+      "release_id": "r-d122e2fc2f5b0dbf",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-lusc/"
+      ],
+      "note": "Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred.",
+      "component": {
+        "scope": "Collection inventory",
+        "url": "https://www.cancerimagingarchive.net/collection/tcga-lusc/",
+        "modality": "CT",
+        "subjects": 37,
+        "version_1_update": "2015",
+        "imaging_file_licence": "CC BY 3.0"
+      }
+    },
+    {
+      "name": "TCGA-OV",
+      "release_id": "r-e33296b9a1d4905c",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "TCGA-OV-Radiogenomics",
+      "release_id": "r-259663a5a1fab273",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "TCGA-OV-Proteogenomics",
+      "release_id": "r-e13b804d7115f94e",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "TCGA-PRAD",
+      "release_id": "r-971fe3345c44050f",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "TCGA-READ",
+      "release_id": "r-ec08ecdb28afb55e",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "TCGA-SARC",
+      "release_id": "r-e02ca84db8c3e968",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-sarc/"
+      ],
+      "note": "Chest acquisition or region is listed. The full archive denominator is not a chest-only sample count.",
+      "component": {
+        "scope": "Mixed collection or subset",
+        "url": "https://www.cancerimagingarchive.net/collection/tcga-sarc/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "TCGA-UCEC",
+      "release_id": "r-a3831c8078bdcc2f",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "CPTAC-CCRCC",
+      "release_id": "r-1c78ccd94d52ddf2",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "CPTAC-CM",
+      "release_id": "r-3b20e0f4d0edd60c",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "CPTAC-GBM",
+      "release_id": "r-37e8d76849d14b98",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "CPTAC-HNSCC",
+      "release_id": "r-59ddd759ca809952",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "CPTAC-LSCC",
+      "release_id": "r-ae4a89eeb373ae47",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-lscc/"
+      ],
+      "note": "Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred.",
+      "component": {
+        "scope": "Collection inventory",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-lscc/",
+        "modality": "CT",
+        "subjects": 212,
+        "imaging_file_licence": "CC BY 4.0"
+      }
+    },
+    {
+      "name": "CPTAC-LUAD",
+      "release_id": "r-f1f14f9dd0d63675",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-luad/"
+      ],
+      "note": "Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred.",
+      "component": {
+        "scope": "Collection inventory",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-luad/",
+        "modality": "CT",
+        "subjects": 244,
+        "imaging_file_licence": "CC BY 4.0"
+      }
+    },
+    {
+      "name": "CPTAC-PDA",
+      "release_id": "r-f7e0ebb3377cd778",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "CPTAC-SAR",
+      "release_id": "r-f8083c5ac2414ce8",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-sar/"
+      ],
+      "note": "Chest acquisition or region is listed. The full archive denominator is not a chest-only sample count.",
+      "component": {
+        "scope": "Mixed collection or subset",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-sar/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "CPTAC-UCEC",
+      "release_id": "r-ed0c109614fa9e19",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "NSCLC-Radiomics",
+      "release_id": "r-447f19981448a332",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Prognostic radiomics",
+          "annotation": "Manual gross tumour volume and outcomes",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics/"
+        }
+      ],
+      "claims": [
+        "ev-2b85b4dfb784407a",
+        "ev-4ac4b93894205e7f",
+        "ev-637db73ba172bdfa",
+        "ev-07e0d0f9dfdd8281"
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/nsclc-radiomics/",
+        "https://www.nature.com/articles/ncomms5006",
+        "https://www.cancerimagingarchive.net/analysis-result/plethora/"
+      ],
+      "note": "Lung1. DICOM inventory includes RTSTRUCT and SEG.",
+      "observations": [
+        {
+          "unit": "studies",
+          "scope": "TCIA imaging table",
+          "count": 422,
+          "url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics/"
+        },
+        {
+          "unit": "objects",
+          "scope": "CT plus structures and segmentations",
+          "count": 52073,
+          "url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics/"
+        }
+      ],
+      "uses": [
+        {
+          "task": "Cavity and effusion delineation on Lung1 scans",
+          "url": "https://www.cancerimagingarchive.net/analysis-result/plethora/"
+        }
+      ]
+    },
+    {
+      "name": "NSCLC-Radiomics-Genomics",
+      "release_id": "r-7edcccff57b9063e",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Radiogenomic association",
+          "annotation": "Molecular profiles",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics-genomics/"
+        }
+      ],
+      "claims": [
+        "ev-41ea4f383233a062",
+        "ev-99d2d79a09621bb8",
+        "ev-1375f1bfe2e8d28b",
+        "ev-e414ec1dd0e301f3"
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/nsclc-radiomics-genomics/",
+        "https://www.nature.com/articles/ncomms5006"
+      ],
+      "note": "Lung3 surgical cohort. A shared publication does not identify Lung1 subjects."
+    },
+    {
+      "name": "NSCLC-Radiogenomics",
+      "release_id": "r-95e667f0643b3761",
+      "group": "specialized CT",
+      "tasks": [
+        {
+          "objective": "Radiogenomic association",
+          "annotation": "Tumour maps and semantic attributes",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiogenomics/"
+        }
+      ],
+      "claims": [
+        "ev-f92413e576c3d040",
+        "ev-7780b99cc3758aa1",
+        "ev-4333e2a597dec138"
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/nsclc-radiogenomics/"
+      ],
+      "note": ""
+    },
+    {
+      "name": "NSCLC-Cetuximab (RTOG-0617)",
+      "release_id": "r-14c9c65a241ac841",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/nsclc-cetuximab/"
+      ],
+      "note": "Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred.",
+      "component": {
+        "scope": "Collection inventory",
+        "url": "https://www.cancerimagingarchive.net/collection/nsclc-cetuximab/",
+        "modality": "CT",
+        "subjects": 490,
+        "version_1_update": "2019"
+      }
+    },
+    {
+      "name": "NSCLC-Radiomics-Interobserver1",
+      "release_id": "r-5bb73d4468524820",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Interobserver variability",
+          "annotation": "Manual and assisted tumour contours",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics-interobserver1/"
+        }
+      ],
+      "claims": [
+        "ev-297cff7e96b32122",
+        "ev-4270cb5802cafd4e",
+        "ev-2a4db50af3735dd5",
+        "ev-4cae1d0e23813dd7"
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/nsclc-radiomics-interobserver1/",
+        "https://www.nature.com/articles/ncomms5006"
+      ],
+      "note": "22 cases but only 21 with extracted delineations.",
+      "observations": [
+        {
+          "unit": "patients",
+          "scope": "With contours",
+          "count": 21,
+          "url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics-interobserver1/"
+        },
+        {
+          "unit": "readers",
+          "scope": "Radiation oncologists",
+          "count": 5,
+          "url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics-interobserver1/"
+        }
+      ]
+    },
+    {
+      "name": "CMB-CRC",
+      "release_id": "r-5b5dadb3f0165dd4",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "CMB-GEC",
+      "release_id": "r-79901dc929ab8554",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "CMB-LCA",
+      "release_id": "r-f396338e698ca0f4",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-lca/"
+      ],
+      "note": "Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred.",
+      "component": {
+        "scope": "Collection inventory",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-lca/",
+        "modality": "CT",
+        "subjects": 209,
+        "version_1_update": "2022",
+        "imaging_file_licence": "CC BY 4.0"
+      }
+    },
+    {
+      "name": "CMB-MEL",
+      "release_id": "r-3864d07a1bcfb66d",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "CMB-MML",
+      "release_id": "r-8c0fc47a4848b9d3",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "CMB-PCA",
+      "release_id": "r-a19f0806c5ae12f7",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "Crowds-Cure-2017",
+      "release_id": "r-b0b60a6024c15f93",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/analysis-result/crowds-cure-2017/"
+      ],
+      "note": "Lung cancer sources are named. Case-level modality remains unconfirmed.",
+      "component": {
+        "scope": "Multicancer parent registry",
+        "url": "https://www.cancerimagingarchive.net/analysis-result/crowds-cure-2017/",
+        "scope_note": "Parent evidence only"
+      }
+    },
+    {
+      "name": "Crowds-Cure-2018",
+      "release_id": "r-3215c28a79ae3ce5",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/analysis-result/crowds-cure-2018/"
+      ],
+      "note": "Lung cancer sources are named. Case-level modality remains unconfirmed.",
+      "component": {
+        "scope": "Multicancer parent registry",
+        "url": "https://www.cancerimagingarchive.net/analysis-result/crowds-cure-2018/",
+        "scope_note": "Parent evidence only"
+      }
+    },
+    {
+      "name": "QIN-Breast",
+      "release_id": "r-01c915f2d244c340",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "QIN-HEADNECK",
+      "release_id": "r-3e159f855289ad80",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "QIN LUNG CT",
+      "release_id": "r-84e03e3e77f3bd17",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Quantitative imaging",
+          "annotation": "NSCLC cohort membership",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/qin-lung-ct/"
+        }
+      ],
+      "claims": [
+        "ev-c7b57e80b35920f4",
+        "ev-fa1802bf74c1ad52",
+        "ev-b30c09576ca74483"
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/qin-lung-ct/",
+        "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/",
+        "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406"
+      ],
+      "note": "",
+      "uses": [
+        {
+          "task": "QIN lung input to the segmentation comparison",
+          "url": "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/"
+        },
+        {
+          "task": "Thirty-seven subjects for survival analysis",
+          "url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406"
+        }
+      ]
+    },
+    {
+      "name": "QIN-LungCT-Seg",
+      "release_id": "r-76247babc4cf6acc",
+      "group": "specialized CT",
+      "tasks": [
+        {
+          "objective": "Segmentation reproducibility",
+          "annotation": "Repeated DICOM segmentations",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/"
+        }
+      ],
+      "claims": [
+        "ev-61253de2ddf731f2",
+        "ev-424eb761a4429942",
+        "ev-78c97ad330afc0e6"
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/",
+        "https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/"
+      ],
+      "note": "Version 3 excludes the Stanford subset. Human and phantom inputs must be separated.",
+      "observations": [
+        {
+          "unit": "scans",
+          "scope": "Original experiment",
+          "count": 41,
+          "url": "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/"
+        },
+        {
+          "unit": "volumes",
+          "scope": "Tumour volumes",
+          "count": 52,
+          "url": "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/"
+        },
+        {
+          "unit": "segmentations",
+          "scope": "Original nine per volume",
+          "count": 468,
+          "url": "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/"
+        },
+        {
+          "unit": "objects",
+          "scope": "Version 3 SEG table",
+          "count": 378,
+          "url": "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/"
+        }
+      ],
+      "uses": [
+        {
+          "task": "Ten patient scans used in the QIN experiment",
+          "url": "https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/"
+        }
+      ]
+    },
+    {
+      "name": "QIBA CT-1C",
+      "release_id": "r-f0f57b6a75a10d89",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target is non-thoracic or phantom-only. No clinical chest cohort counted."
+    },
+    {
+      "name": "QIBA-VolCT-1B",
+      "release_id": "r-2db0f233aaebeb6e",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/analysis-result/qiba-volct-1b/"
+      ],
+      "note": "Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred.",
+      "component": {
+        "scope": "Collection inventory",
+        "url": "https://www.cancerimagingarchive.net/analysis-result/qiba-volct-1b/",
+        "modality": "CT",
+        "subjects": 40,
+        "version_1_update": "2023",
+        "imaging_file_licence": "CC BY 4.0"
+      }
+    },
+    {
+      "name": "QIBA-CT-Liver-Phantom",
+      "release_id": "r-d4c202e72c6c430f",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Multi-Modality Vertebra Recognition",
+      "release_id": "r-1983b26f00e62b94",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "xVertSeg",
+      "release_id": "r-b6fd74b97d7f0404",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Computational Methods and Clinical Applications for Spine Imaging",
+      "release_id": "r-7aa648ba7cd3ca58",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "ACNS0332",
+      "release_id": "r-b8dc0a5e7afe0a13",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target is non-thoracic or phantom-only. No clinical chest cohort counted."
+    },
+    {
+      "name": "AHEP0731",
+      "release_id": "r-6130dcd45188bec1",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=80969909"
+      ],
+      "note": "Chest CT assesses metastatic response. No CT-only count inferred.",
+      "component": {
+        "scope": "Clinical trial",
+        "url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=80969909",
+        "modality": "Chest CT"
+      }
+    },
+    {
+      "name": "Anti-PD-1 Lung",
+      "release_id": "r-b8b37ca19edb31c9",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/anti-pd-1_lung/"
+      ],
+      "note": "Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred.",
+      "component": {
+        "scope": "Collection inventory",
+        "url": "https://www.cancerimagingarchive.net/collection/anti-pd-1_lung/",
+        "modality": "CT",
+        "subjects": 46,
+        "version_1_update": "2019",
+        "imaging_file_licence": "CC BY 3.0"
+      }
+    },
+    {
+      "name": "Anti-PD-1 Immunotherapy Melanoma",
+      "release_id": "r-cc0433994b86efce",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "BREAST-DIAGNOSIS",
+      "release_id": "r-2efe81be39f275ac",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "CALGB50303",
+      "release_id": "r-a548a18f0f45f2a8",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/calgb50303/"
+      ],
+      "note": "Chest acquisition or region is listed. The full archive denominator is not a chest-only sample count.",
+      "component": {
+        "scope": "Mixed collection or subset",
+        "url": "https://www.cancerimagingarchive.net/collection/calgb50303/",
+        "modality": "CT"
+      },
+      "observations": [
+        {
+          "unit": "patients",
+          "scope": "Chest, abdomen and pelvis staging",
+          "count": 155,
+          "url": "https://www.cancerimagingarchive.net/collection/calgb50303/"
+        }
+      ]
+    },
+    {
+      "name": "ELCAP Public Lung Image Database",
+      "release_id": "r-ee4b3e148be98538",
+      "group": "specialized CT",
+      "tasks": [
+        {
+          "objective": "Nodule detection",
+          "annotation": "Nodule locations",
+          "scope": null,
+          "evidence_url": "http://www.via.cornell.edu/lungdb.html"
+        }
+      ],
+      "claims": [
+        "ev-37bc7a96e5e57a99"
+      ],
+      "sources": [
+        "http://www.via.cornell.edu/lungdb.html"
+      ],
+      "note": ""
+    },
+    {
+      "name": "GLIS-RT",
+      "release_id": "r-48ea85f66cb5bcda",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "HEAR-EU",
+      "release_id": "r-ab75fd5539bdc4b6",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Head-Neck Cetuximab (RTOG 0522)",
+      "release_id": "r-3d3be8ed6ecb947c",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Head-Neck-PET-CT",
+      "release_id": "r-0adba3a7e1fc4fe3",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Head-Neck-Radiomics-HN1",
+      "release_id": "r-1688fb207b566570",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "LCTSC",
+      "release_id": "r-878b7ea009f94896",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Organs at risk segmentation",
+          "annotation": "Organ contours",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/lctsc/"
+        }
+      ],
+      "claims": [
+        "ev-b0362d8aa96a7e3f",
+        "ev-75bf85f571e1b5f9",
+        "ev-5d022aed316008f7"
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/lctsc/"
+      ],
+      "note": ""
+    },
+    {
+      "name": "LDCT-and-Projection-data",
+      "release_id": "r-b29df58c2b366b3a",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/ldct-and-projection-data/"
+      ],
+      "note": "Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred.",
+      "component": {
+        "scope": "Collection inventory",
+        "url": "https://www.cancerimagingarchive.net/collection/ldct-and-projection-data/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "LIDC-IDRI",
+      "release_id": "r-8a5741c21124e3ac",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Nodule detection",
+          "annotation": "Lesion marks and contour attributes",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/lidc-idri/"
+        },
+        {
+          "objective": "Nodule characterization",
+          "annotation": "Lesion marks and contour attributes",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/lidc-idri/"
+        }
+      ],
+      "claims": [
+        "ev-3048b95024d1c712",
+        "ev-8fb525a401b0e6ed",
+        "ev-fb0d46d4a894c58f",
+        "ev-447df14a7769742a",
+        "ev-b9fdca713d4ebee7"
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/lidc-idri/",
+        "https://pubmed.ncbi.nlm.nih.gov/21452728/",
+        "https://luna16.grand-challenge.org/Data/",
+        "https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/",
+        "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/",
+        "https://www.nature.com/articles/s41597-022-01721-8",
+        "https://www.nature.com/articles/s41597-021-00893-z",
+        "https://subsolidnodules.grand-challenge.org/",
+        "https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/"
+      ],
+      "note": "CT component. The mixed archive includes DX and CR. Reader disagreement was retained.",
+      "observations": [
+        {
+          "unit": "cases",
+          "scope": "Original reading protocol",
+          "count": 1018,
+          "url": "https://www.cancerimagingarchive.net/collection/lidc-idri/"
+        },
+        {
+          "unit": "objects",
+          "scope": "Mixed CT, DX and CR inventory",
+          "count": 244527,
+          "url": "https://www.cancerimagingarchive.net/collection/lidc-idri/"
+        },
+        {
+          "unit": "lesions",
+          "scope": "Called a nodule by at least one reader",
+          "count": 7371,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21452728/"
+        },
+        {
+          "unit": "lesions",
+          "scope": "At least one reader marked a nodule of at least 3 mm",
+          "count": 2669,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21452728/"
+        },
+        {
+          "unit": "lesions",
+          "scope": "All four marked a nodule of at least 3 mm",
+          "count": 928,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21452728/"
+        }
+      ],
+      "uses": [
+        {
+          "task": "Selection and reader agreement filtering for detection",
+          "url": "https://luna16.grand-challenge.org/Data/"
+        },
+        {
+          "task": "DICOM encoding of selected XML findings",
+          "url": "https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/"
+        },
+        {
+          "task": "LIDC input to the multi-source experiment",
+          "url": "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/"
+        },
+        {
+          "task": "NoduleMNIST3D binary rating classification",
+          "url": "https://www.nature.com/articles/s41597-022-01721-8"
+        },
+        {
+          "task": "Simulated reconstruction inputs from LIDC-IDRI",
+          "url": "https://www.nature.com/articles/s41597-021-00893-z"
+        },
+        {
+          "task": "Subsolid nodule evaluation list from LIDC",
+          "url": "https://subsolidnodules.grand-challenge.org/"
+        },
+        {
+          "task": "Ten LIDC scans in feature standardization",
+          "url": "https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/"
+        }
+      ]
+    },
+    {
+      "name": "Lung-PET-CT-Dx",
+      "release_id": "r-6c1d95b7682ca8aa",
+      "group": "specialized CT",
+      "tasks": [
+        {
+          "objective": "Tumour localization",
+          "annotation": "XML tumour boxes",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/lung-pet-ct-dx/"
+        }
+      ],
+      "claims": [
+        "ev-358d188575e54dcf",
+        "ev-02d3d9edee9f5c3a",
+        "ev-3365d24c8cc6262d"
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/lung-pet-ct-dx/"
+      ],
+      "note": ""
+    },
+    {
+      "name": "LungCT-Diagnosis",
+      "release_id": "r-2fb79ef7ab49c834",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Survival stratification",
+          "annotation": "Quantitative features and survival",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/lungct-diagnosis/"
+        }
+      ],
+      "claims": [
+        "ev-8858f7e7f41f7865",
+        "ev-d53e36c648945c2a",
+        "ev-1142116de3805d5c"
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/lungct-diagnosis/",
+        "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406"
+      ],
+      "note": "",
+      "uses": [
+        {
+          "task": "Three confirmed subjects for survival analysis",
+          "url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406"
+        }
+      ]
+    },
+    {
+      "name": "National Lung Screening Trial (NLST)",
+      "release_id": "r-50a88ba855f11a9a",
+      "group": "specialized CT",
+      "tasks": [
+        {
+          "objective": "Lung cancer screening",
+          "annotation": "Diagnosis and follow-up",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/nlst/"
+        }
+      ],
+      "claims": [
+        "ev-4af5b9c6e19e91cb",
+        "ev-38dee757be59ddb0",
+        "ev-8487f9e705d521fd"
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/nlst/",
+        "https://pubmed.ncbi.nlm.nih.gov/21714641/",
+        "https://learn2reg.grand-challenge.org/learn2reg-2022/"
+      ],
+      "note": "TCIA CT subset. Both imported views describe NLST. Count the CT cohort once. Access to clinical data can differ.",
+      "observations": [
+        {
+          "unit": "studies",
+          "scope": "CT table",
+          "count": 73116,
+          "url": "https://www.cancerimagingarchive.net/collection/nlst/"
+        },
+        {
+          "unit": "series",
+          "scope": "CT reconstructions and series",
+          "count": 203099,
+          "url": "https://www.cancerimagingarchive.net/collection/nlst/"
+        },
+        {
+          "unit": "images",
+          "scope": "DICOM CT image objects",
+          "count": 21082265,
+          "url": "https://www.cancerimagingarchive.net/collection/nlst/"
+        },
+        {
+          "unit": "participants",
+          "scope": "Randomized",
+          "count": 53454,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21714641/"
+        },
+        {
+          "unit": "participants",
+          "scope": "Assigned to CT",
+          "count": 26722,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21714641/"
+        },
+        {
+          "unit": "participants",
+          "scope": "Assigned to radiography",
+          "count": 26732,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21714641/"
+        }
+      ],
+      "uses": [
+        {
+          "task": "NLST CT registration benchmark",
+          "url": "https://learn2reg.grand-challenge.org/learn2reg-2022/"
+        }
+      ]
+    },
+    {
+      "name": "OPC-Radiomics",
+      "release_id": "r-e2d75f149dfd061c",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Parkinson",
+      "release_id": "r-2bdac9228108093b",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Pediatric-CT-SEG",
+      "release_id": "r-670ac49a91da2b9a",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/pediatric-ct-seg/"
+      ],
+      "note": "Chest acquisition or region is listed. The full archive denominator is not a chest-only sample count.",
+      "component": {
+        "scope": "Mixed collection or subset",
+        "url": "https://www.cancerimagingarchive.net/collection/pediatric-ct-seg/",
+        "modality": "CT"
+      },
+      "observations": [
+        {
+          "unit": "examinations",
+          "scope": "Chest-abdomen-pelvis or abdomen-pelvis",
+          "count": 359,
+          "url": "https://www.cancerimagingarchive.net/collection/pediatric-ct-seg/"
+        }
+      ]
+    },
+    {
+      "name": "Public Lung Database To Address Drug Response",
+      "release_id": "r-d33a1f0e914c05f3",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Drug response assessment",
+          "annotation": "Lesion measurements",
+          "scope": null,
+          "evidence_url": "http://www.via.cornell.edu/crpf.html"
+        }
+      ],
+      "claims": [
+        "ev-1ca8a2204be37c31"
+      ],
+      "sources": [
+        "http://www.via.cornell.edu/crpf.html"
+      ],
+      "note": ""
+    },
+    {
+      "name": "QIDW",
+      "release_id": "r-2c95ca8c45d9b1f2",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "No accessible matching primary record established the imported edition. Do not transfer sample counts or licences from a similar title."
+    },
+    {
+      "name": "RIDER Lung PET-CT",
+      "release_id": "r-527207dd22f5dd18",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/rider-lung-pet-ct/"
+      ],
+      "note": "Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred.",
+      "component": {
+        "scope": "Collection inventory",
+        "url": "https://www.cancerimagingarchive.net/collection/rider-lung-pet-ct/",
+        "modality": "CT",
+        "subjects": 244,
+        "version_1_update": "2011",
+        "imaging_file_licence": "CC BY 3.0"
+      }
+    },
+    {
+      "name": "SMIR Full Body CT",
+      "release_id": "r-7ce8e97c58d69289",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "SPIE-AAPM Lung CT Challenge",
+      "release_id": "r-685b2ecb96b7e33f",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Nodule classification",
+          "annotation": "Benign or malignant diagnosis",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/spie-aapm-lung-ct-challenge/"
+        }
+      ],
+      "claims": [
+        "ev-9227113449d65c07",
+        "ev-26499cbbebe30acc",
+        "ev-4245034216ef7d3a"
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/spie-aapm-lung-ct-challenge/"
+      ],
+      "note": ""
+    },
+    {
+      "name": "Vestibular-Schwannoma-SEG",
+      "release_id": "r-9b5edf094f7fc3c9",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "MM-WHS",
+      "release_id": "r-2d4bba301c0b4930",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Cross-category CT lead. Thoracic coverage needs a series-level manifest."
+    },
+    {
+      "name": "Soft-tissue-Sarcoma",
+      "release_id": "r-9e7e02b935d72421",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target is non-thoracic or phantom-only. No clinical chest cohort counted."
+    },
+    {
+      "name": "Seg Soft Tissue",
+      "release_id": "r-90dfb9a3bfe30662",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Left Atrial Wall Thickness Challenge",
+      "release_id": "r-c43a71c33c1feb01",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "MELA22",
+      "release_id": "r-25027fcf0e8a32a3",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Lesion detection",
+          "annotation": "Radiologist bounding boxes",
+          "scope": null,
+          "evidence_url": "https://mela.grand-challenge.org/Task/"
+        }
+      ],
+      "claims": [
+        "ev-f269467ac0898fb1"
+      ],
+      "sources": [
+        "https://mela.grand-challenge.org/Task/"
+      ],
+      "note": ""
+    },
+    {
+      "name": "Head and Neck Auto Segmentation Challenge",
+      "release_id": "r-9473ba5d2d58c8f1",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "RSNA STR Pulmonary Embolism Detection",
+      "release_id": "r-078c97b6bb456e6f",
+      "group": "specialized CT",
+      "tasks": [
+        {
+          "objective": "Embolism detection",
+          "annotation": "Embolism labels",
+          "scope": null,
+          "evidence_url": "https://pubs.rsna.org/doi/pdf/10.1148/ryai.2021200254?download=true#page=3"
+        }
+      ],
+      "claims": [
+        "ev-2ffe1b983ff5450f",
+        "ev-6491d4651b93ace1"
+      ],
+      "sources": [
+        "https://pubs.rsna.org/doi/pdf/10.1148/ryai.2021200254?download=true#page=3"
+      ],
+      "note": ""
+    },
+    {
+      "name": "KNIGHT",
+      "release_id": "r-7e88a6f48dca17c4",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Data Science Bowl 2017",
+      "release_id": "r-8482643510da8f1a",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.kaggle.com/c/data-science-bowl-2017"
+      ],
+      "note": "Resource identified, but the inspected listing does not establish the exact CT subset, labels or release agreement."
+    },
+    {
+      "name": "OSIC Pulmonary Fibrosis Progression",
+      "release_id": "r-85c66bd231e96b00",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Disease progression prediction",
+          "annotation": "Lung function decline",
+          "scope": null,
+          "evidence_url": "https://www.kaggle.com/competitions/osic-pulmonary-fibrosis-progression/data?select=test"
+        }
+      ],
+      "claims": [
+        "ev-f26c04b50de4172c"
+      ],
+      "sources": [
+        "https://www.kaggle.com/competitions/osic-pulmonary-fibrosis-progression/data?select=test"
+      ],
+      "note": ""
+    },
+    {
+      "name": "The Visible Human Project",
+      "release_id": "r-85a57a0b4b7f6f5e",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "ABCs",
+      "release_id": "r-927139589ba35f8f",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "MATCH",
+      "release_id": "r-83ed9fe4e5d8fc92",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "CTVIE19",
+      "release_id": "r-f0e5be5653fe3387",
+      "group": "specialized CT",
+      "tasks": [
+        {
+          "objective": "Ventilation estimation",
+          "annotation": "Reference ventilation measurements",
+          "scope": null,
+          "evidence_url": "https://www.aapm.org/org/history/2019AwardsCeremonyProgram.pdf#page=9"
+        }
+      ],
+      "claims": [
+        "ev-3927e734eb086e24"
+      ],
+      "sources": [
+        "https://www.aapm.org/org/history/2019AwardsCeremonyProgram.pdf#page=9"
+      ],
+      "note": ""
+    },
+    {
+      "name": "ImageCLEFtuberculosis 2018",
+      "release_id": "r-a5cdc9c4fbff2dfb",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Drug resistance prediction",
+          "annotation": "Resistance",
+          "scope": null,
+          "evidence_url": "https://www.imageclef.org/2018/tuberculosis"
+        },
+        {
+          "objective": "Tuberculosis typing",
+          "annotation": "TB type",
+          "scope": null,
+          "evidence_url": "https://www.imageclef.org/2018/tuberculosis"
+        },
+        {
+          "objective": "Severity scoring",
+          "annotation": "Severity",
+          "scope": null,
+          "evidence_url": "https://www.imageclef.org/2018/tuberculosis"
+        }
+      ],
+      "claims": [
+        "ev-a8be816595c27956"
+      ],
+      "sources": [
+        "https://www.imageclef.org/2018/tuberculosis"
+      ],
+      "note": ""
+    },
+    {
+      "name": "ImageCLEF 2017 Tuberculosis",
+      "release_id": "r-fec7082b862c58ea",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Drug resistance prediction",
+          "annotation": "Resistance",
+          "scope": null,
+          "evidence_url": "https://www.imageclef.org/2017/tuberculosis"
+        },
+        {
+          "objective": "Tuberculosis typing",
+          "annotation": "TB type",
+          "scope": null,
+          "evidence_url": "https://www.imageclef.org/2017/tuberculosis"
+        }
+      ],
+      "claims": [
+        "ev-a565061c1216c833"
+      ],
+      "sources": [
+        "https://www.imageclef.org/2017/tuberculosis",
+        "https://www.imageclef.org/2018/tuberculosis"
+      ],
+      "note": "",
+      "uses": [
+        {
+          "task": "TB typing expansion including repeated patients",
+          "url": "https://www.imageclef.org/2018/tuberculosis"
+        }
+      ]
+    },
+    {
+      "name": "fastPET-LD",
+      "release_id": "r-82bfb95bb32139bf",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "Low Dose CT",
+      "release_id": "r-0a46cf79534eb47a",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.aapm.org/GrandChallenge/LowDoseCT/"
+      ],
+      "note": "Chest acquisition or region is listed. The full archive denominator is not a chest-only sample count.",
+      "component": {
+        "scope": "Mixed collection or subset",
+        "url": "https://www.aapm.org/GrandChallenge/LowDoseCT/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "LUMIC",
+      "release_id": "r-85a0ad1a8de30978",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://lumic.grand-challenge.org/phantom/"
+      ],
+      "note": "Simulated respiratory and cardiac phases are not patient acquisitions.",
+      "component": {
+        "scope": "Simulation",
+        "url": "https://lumic.grand-challenge.org/phantom/",
+        "modality": "Simulated CT"
+      }
+    },
+    {
+      "name": "CAD-PE",
+      "release_id": "r-c0f6fa7d5c6953f5",
+      "group": "specialized CT",
+      "tasks": [
+        {
+          "objective": "Embolism detection",
+          "annotation": "Embolus marks",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/abs/2003.13440"
+        }
+      ],
+      "claims": [
+        "ev-d9610304ba7b2ea1",
+        "ev-4735e52ac4a4265c"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2003.13440"
+      ],
+      "note": ""
+    },
+    {
+      "name": "ANODE09",
+      "release_id": "r-ffb93a09738080d5",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Nodule detection",
+          "annotation": "Nodule locations",
+          "scope": null,
+          "evidence_url": "https://anode09.grand-challenge.org/Home/"
+        }
+      ],
+      "claims": [
+        "ev-91c43536c01ee50c"
+      ],
+      "sources": [
+        "https://anode09.grand-challenge.org/Home/"
+      ],
+      "note": ""
+    },
+    {
+      "name": "VESSEL12",
+      "release_id": "r-bf70571a68939fe5",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Vessel segmentation",
+          "annotation": "Vessel references",
+          "scope": null,
+          "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/25113321/"
+        }
+      ],
+      "claims": [
+        "ev-a3e0acdd166a2650",
+        "ev-039b31014a16e9ba"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/25113321/"
+      ],
+      "note": ""
+    },
+    {
+      "name": "RIDER Lung CT",
+      "release_id": "r-d0aef039628b45b7",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Quantitative imaging repeatability",
+          "annotation": "Paired acquisitions",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/rider-lung-ct/"
+        }
+      ],
+      "claims": [
+        "ev-66b7747d67f6e544",
+        "ev-4712dc6eef545e96",
+        "ev-e54098c02f14a2a6"
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/rider-lung-ct/",
+        "https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/",
+        "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/"
+      ],
+      "note": "",
+      "uses": [
+        {
+          "task": "Tumour contours for a subset of repeat examinations",
+          "url": "https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/"
+        },
+        {
+          "task": "RIDER input to the multi-source experiment",
+          "url": "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/"
+        }
+      ]
+    },
+    {
+      "name": "OpenKBP",
+      "release_id": "r-1e3f559f8652bad9",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "CT-vs-PET-Ventilation-Imaging",
+      "release_id": "r-27b95d9757fd7766",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/ct-vs-pet-ventilation-imaging/"
+      ],
+      "note": "Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred.",
+      "component": {
+        "scope": "Collection inventory",
+        "url": "https://www.cancerimagingarchive.net/collection/ct-vs-pet-ventilation-imaging/",
+        "modality": "CT",
+        "subjects": 20,
+        "version_1_update": "2022",
+        "imaging_file_licence": "CC BY 4.0"
+      }
+    },
+    {
+      "name": "HCC-TACE-Seg",
+      "release_id": "r-9152a541a7e4d66c",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "MOOD 2022-abdominal",
+      "release_id": "r-045475719e0bd5d6",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "StageII-Colorectal-CT",
+      "release_id": "r-001f1335f19c6b9b",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Pseudo-PHI-DICOM-Data",
+      "release_id": "r-23fb0f88611320e3",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "4D-Lung",
+      "release_id": "r-d00a4cba05706b4e",
+      "group": "specialized CT",
+      "tasks": [
+        {
+          "objective": "Motion analysis",
+          "annotation": "RT structures",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/4d-lung/"
+        }
+      ],
+      "claims": [
+        "ev-da2d8c1cfddc3306",
+        "ev-669810036909b296",
+        "ev-04f96f5580d1f4a5"
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/4d-lung/"
+      ],
+      "note": ""
+    },
+    {
+      "name": "Lung Phantom",
+      "release_id": "r-1c6750e115da7040",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Phantom control, no clinical cohort inferred."
+    },
+    {
+      "name": "NaF PROSTATE",
+      "release_id": "r-a2fb1584b843e5b9",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "EndoVis 2022 - P2ILF 3D-CT",
+      "release_id": "r-07804dc01f2f694a",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Finding and Measuring Lungs in CT Data",
+      "release_id": "r-69f5221a9804907a",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "No accessible matching primary record established the imported edition. Do not transfer sample counts or licences from a similar title."
+    },
+    {
+      "name": "SynthRAD2023",
+      "release_id": "r-111f0b8127c2faae",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "IACTA-EST2023",
+      "release_id": "r-f915d2c62f7e2b34",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "ISBI2023 challenge - APIS",
+      "release_id": "r-b6f2ae337c43f421",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "AUTO-RTP",
+      "release_id": "r-7c20afd97f750965",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "Subsolid Nodules",
+      "release_id": "r-18e7f0e3d8fa8811",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://subsolidnodules.grand-challenge.org/"
+      ],
+      "note": "Organizer lists LIDC cases for subsolid nodule segmentation. The announcement does not confirm availability of masks.",
+      "component": {
+        "scope": "Evaluation cases",
+        "url": "https://subsolidnodules.grand-challenge.org/",
+        "modality": "Chest CT"
+      }
+    },
+    {
+      "name": "DICOM-LIDC-IDRI-Nodules",
+      "release_id": "r-2825936c3afc2d8d",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Nodule segmentation",
+          "annotation": "DICOM SEG and structured reports",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/"
+        },
+        {
+          "objective": "Nodule characterization",
+          "annotation": "DICOM SEG and structured reports",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/"
+        }
+      ],
+      "claims": [
+        "ev-10fee6f231c67617",
+        "ev-8f145fa87befe98a",
+        "ev-18a6382c9307d742",
+        "ev-77a24a92f908fd7e"
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/"
+      ],
+      "note": "Only lesions at least 3 mm with characterization. SEG and SR are derived objects.",
+      "observations": [
+        {
+          "unit": "studies",
+          "scope": "Linked archive studies",
+          "count": 883,
+          "url": "https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/"
+        },
+        {
+          "unit": "objects",
+          "scope": "Combined SEG and SR",
+          "count": 13718,
+          "url": "https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/"
+        }
+      ]
+    },
+    {
+      "name": "Burdenko-GBM-Progression",
+      "release_id": "r-fafb9593620f594b",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "PDMR-833975-119-R",
+      "release_id": "r-e361943d4550e667",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "APOLLO-5-LSCC",
+      "release_id": "r-46b9566d71216e02",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/wp-content/uploads/APOLLO-Imaging-Access-Request-Form_V2Feb2023.pdf#page=1"
+      ],
+      "note": "Resource identified, but the inspected listing does not establish the exact CT subset, labels or release agreement."
+    },
+    {
+      "name": "APOLLO-5-LUAD",
+      "release_id": "r-f21539a62582b323",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/wp-content/uploads/APOLLO-Imaging-Access-Request-Form_V2Feb2023.pdf#page=1"
+      ],
+      "note": "Resource identified, but the inspected listing does not establish the exact CT subset, labels or release agreement."
+    },
+    {
+      "name": "APOLLO-5-ESCA",
+      "release_id": "r-5ce83a3acc2cb9ff",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "APOLLO-5-PAAD",
+      "release_id": "r-b1656b3cc1b65240",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "APOLLO-5-THYM",
+      "release_id": "r-26ed0e62dc382622",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "Lung-Fused-CT-Pathology",
+      "release_id": "r-32677c53f7409ecf",
+      "group": "specialized CT",
+      "tasks": [
+        {
+          "objective": "Lesion segmentation",
+          "annotation": "Lesion and vessel segmentations",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/"
+        }
+      ],
+      "claims": [
+        "ev-8ac23ad87c6ddba4",
+        "ev-b6dbe18ad2289d49",
+        "ev-149cf4558fc49fd4"
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/"
+      ],
+      "note": ""
+    },
+    {
+      "name": "LUAD-CT-Survival",
+      "release_id": "r-beab487b7d6899b7",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Survival classification",
+          "annotation": "Survival quartile and radiomic features",
+          "scope": null,
+          "evidence_url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406"
+        }
+      ],
+      "claims": [
+        "ev-0b12014a72d52678",
+        "ev-ad8b1eb73a64402e",
+        "ev-0b2d4bcea3c0132b"
+      ],
+      "sources": [
+        "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406"
+      ],
+      "note": "",
+      "observations": [
+        {
+          "unit": "cases",
+          "scope": "Lower survival quartile",
+          "count": 20,
+          "url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406"
+        },
+        {
+          "unit": "cases",
+          "scope": "Upper survival quartile",
+          "count": 20,
+          "url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406"
+        },
+        {
+          "unit": "cases",
+          "scope": "LungCT-Diagnosis",
+          "count": 3,
+          "url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406"
+        },
+        {
+          "unit": "cases",
+          "scope": "QIN Lung CT",
+          "count": 37,
+          "url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406"
+        }
+      ]
+    },
+    {
+      "name": "ARAR0331",
+      "release_id": "r-c4cf8686993e9741",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "GammaKnife-Hippocampal",
+      "release_id": "r-eda586547cf9d474",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "A091105",
+      "release_id": "r-5413b998166ca935",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "Colorectal-Liver-Metastases",
+      "release_id": "r-d35398359f07932e",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Head-Neck-CT-Atlas",
+      "release_id": "r-2f59b57d07fa5cac",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "NRG-1308 (RTOG 1308)",
+      "release_id": "r-6256412425c2ba66",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/nrg-1308/"
+      ],
+      "note": "Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred.",
+      "component": {
+        "scope": "Collection inventory",
+        "url": "https://www.cancerimagingarchive.net/collection/nrg-1308/",
+        "modality": "CT",
+        "subjects": 12,
+        "version_1_update": "2015"
+      }
+    },
+    {
+      "name": "Phantom FDA",
+      "release_id": "r-e45769e832f18385",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target is non-thoracic or phantom-only. No clinical chest cohort counted."
+    },
+    {
+      "name": "CTpred-Sunitinib-panNET",
+      "release_id": "r-740b8cf886450f31",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "CALGB50303-Tumor-Annotations",
+      "release_id": "r-9a1f90f7f7929e15",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "RIDER-LungCT-Seg",
+      "release_id": "r-a1a4b9d7fc11b4bb",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Tumour segmentation",
+          "annotation": "Gross tumour delineations",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/"
+        }
+      ],
+      "claims": [
+        "ev-5ea3589503562ef6",
+        "ev-d8e787f9d6058a91",
+        "ev-6b80eb04fa4e5e26",
+        "ev-20aa2312a2f39379"
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/"
+      ],
+      "note": ""
+    },
+    {
+      "name": "Radiomic-Feature-Standards",
+      "release_id": "r-6d9bbbcaf22562b8",
+      "group": "specialized CT",
+      "tasks": [
+        {
+          "objective": "Radiomic feature agreement",
+          "annotation": "Cross-software feature measurements",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/"
+        }
+      ],
+      "claims": [
+        "ev-26679be63bc0f906",
+        "ev-2f1e3c14f289f752",
+        "ev-7a5f19e6a1962e7c"
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/"
+      ],
+      "note": "",
+      "observations": [
+        {
+          "unit": "scans",
+          "scope": "LIDC cases previously used by QIN",
+          "count": 10,
+          "url": "https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/"
+        }
+      ]
+    },
+    {
+      "name": "PleThora",
+      "release_id": "r-d97284088c252bac",
+      "group": "thoracic CT",
+      "tasks": [
+        {
+          "objective": "Thoracic cavity segmentation",
+          "annotation": "Bilateral cavity masks",
+          "scope": "402 scans",
+          "evidence_url": "https://www.cancerimagingarchive.net/analysis-result/plethora/"
+        },
+        {
+          "objective": "Pleural effusion segmentation",
+          "annotation": "Pleural effusion masks",
+          "scope": "78 subjects, 172 files",
+          "evidence_url": "https://www.cancerimagingarchive.net/analysis-result/plethora/"
+        }
+      ],
+      "claims": [
+        "ev-e403b78f80f6b3bb",
+        "ev-bf4dce7578dc9529",
+        "ev-3921dab12018e90a",
+        "ev-7c24d864b3e56f39"
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/analysis-result/plethora/"
+      ],
+      "note": "",
+      "observations": [
+        {
+          "unit": "scans",
+          "scope": "Cavity segmentation",
+          "count": 402,
+          "url": "https://www.cancerimagingarchive.net/analysis-result/plethora/"
+        },
+        {
+          "unit": "subjects",
+          "scope": "Effusion subset",
+          "count": 78,
+          "url": "https://www.cancerimagingarchive.net/analysis-result/plethora/"
+        },
+        {
+          "unit": "files",
+          "scope": "Effusion segmentations",
+          "count": 172,
+          "url": "https://www.cancerimagingarchive.net/analysis-result/plethora/"
+        }
+      ]
+    },
+    {
+      "name": "MRI-DIR",
+      "release_id": "r-0025d0284741ee16",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Ivy Glioblastoma Atlas Project (IvyGAP)",
+      "release_id": "r-c58ab1db3647428d",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "RIDER Pilot",
+      "release_id": "r-32f0f8fa6abd80d2",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/rider-pilot/"
+      ],
+      "note": "Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred.",
+      "component": {
+        "scope": "Collection inventory",
+        "url": "https://www.cancerimagingarchive.net/collection/rider-pilot/",
+        "modality": "CT",
+        "subjects": 8,
+        "version_1_update": "2023",
+        "imaging_file_licence": "CC BY 4.0"
+      }
+    },
+    {
+      "name": "RADCURE",
+      "release_id": "r-d3b86bab52d3cd31",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Adrenal-ACC-Ki67-Seg",
+      "release_id": "r-49c0a19219d6db2c",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Prostate-Anatomical-Edge-Cases",
+      "release_id": "r-c5d8c393e7b282ee",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "3D-IRCADb",
+      "release_id": "r-bb5703b9f30789a6",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "SEG.A. 2023",
+      "release_id": "r-8af6914ecf9db3a3",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://multicenteraorta.grand-challenge.org/multicenteraorta/"
+      ],
+      "note": "Full thoracic coverage of individual angiograms is not confirmed.",
+      "component": {
+        "scope": "Aortic vessel tree",
+        "url": "https://multicenteraorta.grand-challenge.org/multicenteraorta/",
+        "modality": "CT angiography"
+      }
+    },
+    {
+      "name": "P2ILF",
+      "release_id": "r-87c011dab5120934",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "SynthStrip",
+      "release_id": "r-35f259590b1343d5",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "MOOD",
+      "release_id": "r-caf8a5ce94094588",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals."
+    },
+    {
+      "name": "PENGWIN2024-Task1",
+      "release_id": "r-33c8710eb8eae591",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "TriALS2024-Task1",
+      "release_id": "r-f87f6c170592baf1",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target is non-thoracic or phantom-only. No clinical chest cohort counted."
+    },
+    {
+      "name": "TriALS2024-Task2",
+      "release_id": "r-bd8c60ee65aff283",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target is non-thoracic or phantom-only. No clinical chest cohort counted."
+    },
+    {
+      "name": "National Lung Screening Trial (NLST) 2D-Pathology",
+      "release_id": "r-a9e61c2f00389070",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Histopathology view of NLST. The CT cohort is counted only in the screening archive."
+    },
+    {
+      "name": "QUBIQ2021 3D CT",
+      "release_id": "r-1dc7c831f17623d6",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target is non-thoracic or phantom-only. No clinical chest cohort counted."
+    },
+    {
+      "name": "orCaScore",
+      "release_id": "r-b08acb9e8046f102",
+      "group": "specialized CT",
+      "tasks": [
+        {
+          "objective": "Calcium scoring",
+          "annotation": "Coronary calcium score",
+          "scope": null,
+          "evidence_url": "https://orcascore.grand-challenge.org/"
+        }
+      ],
+      "claims": [
+        "ev-931257c7ef83b485"
+      ],
+      "sources": [
+        "https://orcascore.grand-challenge.org/"
+      ],
+      "note": ""
+    },
+    {
+      "name": "INSPECT",
+      "release_id": "r-c7fcd4c3ff2f044a",
+      "group": "specialized CT",
+      "tasks": [
+        {
+          "objective": "Diagnosis",
+          "annotation": "Diagnosis and outcomes",
+          "scope": null,
+          "evidence_url": "https://som-shahlab.github.io/inspect-website/"
+        },
+        {
+          "objective": "Prognosis",
+          "annotation": "Diagnosis and outcomes",
+          "scope": null,
+          "evidence_url": "https://som-shahlab.github.io/inspect-website/"
+        }
+      ],
+      "claims": [
+        "ev-6e03eac769002864"
+      ],
+      "sources": [
+        "https://som-shahlab.github.io/inspect-website/"
+      ],
+      "note": "",
+      "observations": [
+        {
+          "unit": "studies",
+          "scope": "CTPA examinations",
+          "count": 23248,
+          "url": "https://som-shahlab.github.io/inspect-website/"
+        }
+      ]
+    },
+    {
+      "name": "BIMCV-R",
+      "release_id": "r-ba61cb0b55f85ba8",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://huggingface.co/datasets/cyd0806/BIMCV-R"
+      ],
+      "note": "The report pairs are confirmed. Exact thoracic coverage is unresolved.",
+      "component": {
+        "scope": "BIMCV-R",
+        "url": "https://huggingface.co/datasets/cyd0806/BIMCV-R",
+        "modality": "CT"
+      },
+      "observations": [
+        {
+          "unit": "series",
+          "scope": "Paired reports, whole release",
+          "count": 8069,
+          "url": "https://huggingface.co/datasets/cyd0806/BIMCV-R"
+        }
+      ]
+    },
+    {
+      "name": "Mandibular-CT-Dataset",
+      "release_id": "r-6968c74c5f6d6a19",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Semi-TeethSeg",
+      "release_id": "r-754acd2a8d7df740",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "COVID-19-NY-SBU",
+      "release_id": "r-394e381474a2c33a",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=89096912&src=contextnavchildmode"
+      ],
+      "note": "The collection contains CT. The imported modality view does not establish CT availability for each subject.",
+      "component": {
+        "scope": "Linked collection only",
+        "url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=89096912&src=contextnavchildmode",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "ACRIN-HNSCC-FDG-PET-CT (ACRIN 6685)",
+      "release_id": "r-2d757c2b25c4806a",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "ACRIN-NSCLC-FDG-PET (ACRIN 6668)",
+      "release_id": "r-7fb470e87d8f7499",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/acrin-nsclc-fdg-pet/"
+      ],
+      "note": "The collection contains CT. The imported modality view does not establish CT availability for each subject.",
+      "component": {
+        "scope": "Linked collection only",
+        "url": "https://www.cancerimagingarchive.net/collection/acrin-nsclc-fdg-pet/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "TCGA-LUSC",
+      "release_id": "r-a85ce49c221d3cc3",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-lusc/"
+      ],
+      "note": "The collection contains CT. The imported modality view does not establish CT availability for each subject.",
+      "component": {
+        "scope": "Linked collection only",
+        "url": "https://www.cancerimagingarchive.net/collection/tcga-lusc/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "CPTAC-LSCC",
+      "release_id": "r-f69661d44aa1e489",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-lscc/"
+      ],
+      "note": "The collection contains CT. The imported modality view does not establish CT availability for each subject.",
+      "component": {
+        "scope": "Linked collection only",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-lscc/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "CPTAC-LUAD",
+      "release_id": "r-0520faa636cbb6ea",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-luad/"
+      ],
+      "note": "The collection contains CT. The imported modality view does not establish CT availability for each subject.",
+      "component": {
+        "scope": "Linked collection only",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-luad/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "NSCLC-Radiogenomics",
+      "release_id": "r-606bfda589fbd316",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/nsclc-radiogenomics/"
+      ],
+      "note": "The collection contains CT. The imported modality view does not establish CT availability for each subject.",
+      "component": {
+        "scope": "Linked collection only",
+        "url": "https://www.cancerimagingarchive.net/collection/nsclc-radiogenomics/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "Anti-PD-1 Lung",
+      "release_id": "r-354d63bd7b873243",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/anti-pd-1_lung/"
+      ],
+      "note": "The collection contains CT. The imported modality view does not establish CT availability for each subject.",
+      "component": {
+        "scope": "Linked collection only",
+        "url": "https://www.cancerimagingarchive.net/collection/anti-pd-1_lung/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "Head-Neck-PET-CT",
+      "release_id": "r-da673e9ad7e3d85d",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "Lung-PET-CT-Dx",
+      "release_id": "r-065c49f63e0ffd8b",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/lung-pet-ct-dx/"
+      ],
+      "note": "The collection contains CT. The imported modality view does not establish CT availability for each subject.",
+      "component": {
+        "scope": "Linked collection only",
+        "url": "https://www.cancerimagingarchive.net/collection/lung-pet-ct-dx/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "RIDER Lung PET-CT",
+      "release_id": "r-73a3b3eaafca312e",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/rider-lung-pet-ct/"
+      ],
+      "note": "The collection contains CT. The imported modality view does not establish CT availability for each subject.",
+      "component": {
+        "scope": "Linked collection only",
+        "url": "https://www.cancerimagingarchive.net/collection/rider-lung-pet-ct/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "APOLLO-5-LSCC",
+      "release_id": "r-7410d2a4a00f1c34",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/wp-content/uploads/APOLLO-Imaging-Access-Request-Form_V2Feb2023.pdf#page=1"
+      ],
+      "note": "Resource identified, but the inspected listing does not establish the exact CT subset, labels or release agreement."
+    },
+    {
+      "name": "CMB-LCA",
+      "release_id": "r-0d8a2af2113048b6",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-lca/"
+      ],
+      "note": "The collection contains CT. The imported modality view does not establish CT availability for each subject.",
+      "component": {
+        "scope": "Linked collection only",
+        "url": "https://www.cancerimagingarchive.net/collection/cmb-lca/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "CardiacUDC",
+      "release_id": "r-46a56d60e885b7f7",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive."
+    },
+    {
+      "name": "AutoPET",
+      "release_id": "r-e47c2942894a9957",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Cross-category CT lead. Thoracic coverage needs a series-level manifest."
+    },
+    {
+      "name": "AutoPET II",
+      "release_id": "r-1a06c5a65bc64b39",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Cross-category CT lead. Thoracic coverage needs a series-level manifest."
+    },
+    {
+      "name": "CPTAC-SAR",
+      "release_id": "r-a3839fd6b60e006c",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-sar/"
+      ],
+      "note": "Chest acquisition or region is listed. The full archive denominator is not a chest-only sample count.",
+      "component": {
+        "scope": "Mixed collection or subset",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-sar/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "AHEP0731",
+      "release_id": "r-0bfd0a510c5a10f2",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=80969909"
+      ],
+      "note": "Chest CT assesses metastatic response. No CT-only count inferred.",
+      "component": {
+        "scope": "Clinical trial",
+        "url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=80969909",
+        "modality": "Chest CT"
+      }
+    },
+    {
+      "name": "CALGB50303",
+      "release_id": "r-b901d7bc56b1cf0b",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/calgb50303/"
+      ],
+      "note": "Chest acquisition or region is listed. The full archive denominator is not a chest-only sample count.",
+      "component": {
+        "scope": "Mixed collection or subset",
+        "url": "https://www.cancerimagingarchive.net/collection/calgb50303/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "QIDW",
+      "release_id": "r-e1a0c79e239cab8c",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Cross-category CT lead. Thoracic coverage needs a series-level manifest."
+    },
+    {
+      "name": "fastPET-LD",
+      "release_id": "r-70eac69a2b93196d",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Cross-category CT lead. Thoracic coverage needs a series-level manifest."
+    },
+    {
+      "name": "CT-vs-PET-Ventilation-Imaging",
+      "release_id": "r-7ec2aaccc909fa4e",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/ct-vs-pet-ventilation-imaging/"
+      ],
+      "note": "Chest acquisition or region is listed. The full archive denominator is not a chest-only sample count.",
+      "component": {
+        "scope": "Mixed collection or subset",
+        "url": "https://www.cancerimagingarchive.net/collection/ct-vs-pet-ventilation-imaging/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "CPTAC-SAR",
+      "release_id": "r-704135b7ac9e2642",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-sar/"
+      ],
+      "note": "Chest acquisition or region is listed. The full archive denominator is not a chest-only sample count.",
+      "component": {
+        "scope": "Mixed collection or subset",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-sar/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "AHEP0731",
+      "release_id": "r-7a2cf7c09b17d2f8",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=80969909"
+      ],
+      "note": "Chest CT assesses metastatic response. No CT-only count inferred.",
+      "component": {
+        "scope": "Clinical trial",
+        "url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=80969909",
+        "modality": "Chest CT"
+      }
+    },
+    {
+      "name": "QIDW",
+      "release_id": "r-9611bb4ee686588a",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Cross-category CT lead. Thoracic coverage needs a series-level manifest."
+    },
+    {
+      "name": "Learn2Reg ThoraxCBCT",
+      "release_id": "r-968c226d1fe7d7ab",
+      "group": "specialized CT",
+      "tasks": [
+        {
+          "objective": "Cross-modality registration",
+          "annotation": "Spatial alignment",
+          "scope": null,
+          "evidence_url": "https://learn2reg.grand-challenge.org/oncoreg/"
+        }
+      ],
+      "claims": [
+        "ev-2a08c437adb26a76"
+      ],
+      "sources": [
+        "https://learn2reg.grand-challenge.org/oncoreg/"
+      ],
+      "note": ""
+    }
+  ],
+  "edges": [
+    {
+      "from_release": "r-aa8a2bf4eadd8659",
+      "to_release": "r-8a5741c21124e3ac",
+      "relation": "derived_from",
+      "description": "Selection and reader agreement filtering for detection",
+      "source_url": "https://luna16.grand-challenge.org/Data/"
+    },
+    {
+      "from_release": "r-2825936c3afc2d8d",
+      "to_release": "r-8a5741c21124e3ac",
+      "relation": "derived_from",
+      "description": "DICOM encoding of selected XML findings",
+      "source_url": "https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/"
+    },
+    {
+      "from_release": "r-d97284088c252bac",
+      "to_release": "r-447f19981448a332",
+      "relation": "derived_from",
+      "description": "Cavity and effusion delineation on Lung1 scans",
+      "source_url": "https://www.cancerimagingarchive.net/analysis-result/plethora/"
+    },
+    {
+      "from_release": "r-b2aba8f511fdbb54",
+      "to_release": "r-50a88ba855f11a9a",
+      "relation": "derived_from",
+      "description": "NLST CT registration benchmark",
+      "source_url": "https://learn2reg.grand-challenge.org/learn2reg-2022/"
+    },
+    {
+      "from_release": "r-a1a4b9d7fc11b4bb",
+      "to_release": "r-d0aef039628b45b7",
+      "relation": "derived_from",
+      "description": "Tumour contours for a subset of repeat examinations",
+      "source_url": "https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/"
+    },
+    {
+      "from_release": "r-76247babc4cf6acc",
+      "to_release": "r-d0aef039628b45b7",
+      "relation": "derived_from",
+      "description": "RIDER input to the multi-source experiment",
+      "source_url": "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/"
+    },
+    {
+      "from_release": "r-76247babc4cf6acc",
+      "to_release": "r-8a5741c21124e3ac",
+      "relation": "derived_from",
+      "description": "LIDC input to the multi-source experiment",
+      "source_url": "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/"
+    },
+    {
+      "from_release": "r-76247babc4cf6acc",
+      "to_release": "r-84e03e3e77f3bd17",
+      "relation": "derived_from",
+      "description": "QIN lung input to the segmentation comparison",
+      "source_url": "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/"
+    },
+    {
+      "from_release": "r-a5cdc9c4fbff2dfb",
+      "to_release": "r-fec7082b862c58ea",
+      "relation": "derived_from",
+      "description": "TB typing expansion including repeated patients",
+      "source_url": "https://www.imageclef.org/2018/tuberculosis"
+    },
+    {
+      "from_release": "r-afa77b7c4bf75464",
+      "to_release": "r-50a88ba855f11a9a",
+      "relation": "related view",
+      "description": "Trial views with different imported dimensions. No separate cohort assumed.",
+      "source_url": "https://www.cancerimagingarchive.net/collection/nlst/"
+    },
+    {
+      "from_release": "r-99cdef724c252d70",
+      "to_release": "r-8a5741c21124e3ac",
+      "relation": "derived_from",
+      "description": "Simulated reconstruction inputs from LIDC-IDRI",
+      "source_url": "https://www.nature.com/articles/s41597-021-00893-z"
+    },
+    {
+      "from_release": "r-18e7f0e3d8fa8811",
+      "to_release": "r-8a5741c21124e3ac",
+      "relation": "derived_from",
+      "description": "Subsolid nodule evaluation list from LIDC",
+      "source_url": "https://subsolidnodules.grand-challenge.org/"
+    },
+    {
+      "from_release": "r-6d9bbbcaf22562b8",
+      "to_release": "r-76247babc4cf6acc",
+      "relation": "derived_from",
+      "description": "Ten patient scans used in the QIN experiment",
+      "source_url": "https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/"
+    },
+    {
+      "from_release": "r-6d9bbbcaf22562b8",
+      "to_release": "r-8a5741c21124e3ac",
+      "relation": "derived_from",
+      "description": "Ten LIDC scans in feature standardization",
+      "source_url": "https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/"
+    },
+    {
+      "from_release": "r-beab487b7d6899b7",
+      "to_release": "r-2fb79ef7ab49c834",
+      "relation": "derived_from",
+      "description": "Three confirmed subjects for survival analysis",
+      "source_url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406"
+    },
+    {
+      "from_release": "r-beab487b7d6899b7",
+      "to_release": "r-84e03e3e77f3bd17",
+      "relation": "derived_from",
+      "description": "Thirty-seven subjects for survival analysis",
+      "source_url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406"
+    },
+    {
+      "from_release": "r-0ba9ea65b0ef877a",
+      "to_release": "r-f58dec11c3b6eb74",
+      "relation": "related view",
+      "description": "Same 50 training patients, independent annotations. No direction of derivation established.",
+      "source_url": "https://structseg2019.grand-challenge.org/"
+    }
+  ]
+}

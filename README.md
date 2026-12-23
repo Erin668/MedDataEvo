@@ -6,11 +6,15 @@ How has the evolution of medical datasets reflected and shaped the development o
 
 This research inventory follows changes in what a model observes, what supervision accompanies each sample and which capabilities researchers evaluate. It supports survey screening and evidence review. It contains metadata only.
 
-**1,143 candidate releases** · **1,009 families (1 verified)** · **368 partially checked records** · [Migration audit](docs/migration.md)
+**1,143 candidate releases** · **1,009 families (1 verified)** · **431 partially checked records** · [Migration audit](docs/migration.md)
 
 ## Dataset Evolution Graph
 
 [Comparative study](docs/evolution/README.md) · [MIMIC-CXR](docs/evolution/mimic.md) · [ISIC and HAM10000](docs/evolution/isic.md) · [Cholec80](docs/evolution/cholec.md) · [Interactive HTML download](assets/figures/evolution/all.html) · [GraphML](data/exports/evolution/all.graphml)
+
+## Chest CT evidence review
+
+[Verification](docs/chest_ct_verification_report.md) · [Evolution](docs/chest_ct_evolution.md) · [Graph](docs/evolution/ct.md) · [Records](data/exports/chest_ct_verified.jsonl) · [Corrections](data/exports/chest_ct_corrections.csv) · [Lineage](data/exports/chest_ct_lineage.jsonl)
 
 ## Chest radiography evidence review
 

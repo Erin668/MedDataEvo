@@ -86,6 +86,15 @@ Current TCIA collection, version 12. This is a collection-level crosswalk. The i
 
 - [Source](https://www.cancerimagingarchive.net/collection/cptac-cm/) TCIA lists melanoma radiology and histology. Imaging is not confined to skin. The data citation and update dates have different meanings. {"data_citation_year": 2018, "version_checked": 12, "collection_subjects": 182, "slide_images": 777, "public_radiology_instances": 52368, "controlled_radiology_instances": null, "updated": "2026-10-21"}
 
+## Chest CT screening
+
+Review Queue · unresolved · Source not established
+
+Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals.
+
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)
+
 ## Pathology screening
 
 Pathology · partial · [1](https://www.cancerimagingarchive.net/collection/cptac-cm/) [2](https://pmc.ncbi.nlm.nih.gov/articles/PMC9701687/)

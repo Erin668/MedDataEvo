@@ -45,7 +45,7 @@ def chart(counts, subject):
             else "Imported release records (including unresolved matches)"
         )
         ax.set_title(
-            f"{subject.replace('_',' ').title().replace('Xray','X-ray')} screening by scope",
+            f"{subject.replace('_',' ').title().replace('Xray','X-ray').replace('Chest Ct','Chest CT')} screening by scope",
             loc="left",
             weight="bold",
             pad=14,
@@ -73,7 +73,7 @@ def render(t, table, show, export, subject, scope_text, scope_rules):
     PREFIX = f"data/exports/{subject}_"
     keys = FIELDS + (
         ["number_of_qa_pairs", "number_of_annotators", "official_split"]
-        if subject in ("pathology", "endoscopy", "chest_xray")
+        if subject in ("pathology", "endoscopy", "chest_xray", "chest_ct")
         else []
     )
     if not Path(LEDGER).exists():
@@ -206,7 +206,7 @@ def render(t, table, show, export, subject, scope_text, scope_rules):
             ]
         )
         body = (
-            f"\n## {subject.replace('_',' ').title().replace('Xray','X-ray')} screening\n\n"
+            f"\n## {subject.replace('_',' ').title().replace('Xray','X-ray').replace('Chest Ct','Chest CT')} screening\n\n"
             + (
                 x["group"].title()
                 if x["group"] == status
@@ -258,7 +258,7 @@ def render(t, table, show, export, subject, scope_text, scope_rules):
             )
         for use in (
             x.get("uses", [])
-            if subject in ("pathology", "endoscopy", "chest_xray")
+            if subject in ("pathology", "endoscopy", "chest_xray", "chest_ct")
             else []
         ):
             body += f"- [Documented use]({use['url']}) — {use['task']}\n"
@@ -318,7 +318,7 @@ def render(t, table, show, export, subject, scope_text, scope_rules):
         else ""
     )
     report = (
-        f"""# {subject.replace('_',' ').title().replace('Xray','X-ray')} verification audit
+        f"""# {subject.replace('_',' ').title().replace('Xray','X-ray').replace('Chest Ct','Chest CT')} verification audit
 
 [Evolution]({subject}_evolution.md) · [Field evidence](../{PREFIX}verified.jsonl) · [Changes](../{PREFIX}corrections.csv) · [Lineage](../{PREFIX}lineage.jsonl) · [Statistics](../analysis/{subject}/statistics.json)
 
@@ -344,7 +344,7 @@ The review used accessible author pages, repository metadata, article abstracts,
             summary,
         )
     )
-    if subject in ("pathology", "endoscopy", "chest_xray"):
+    if subject in ("pathology", "endoscopy", "chest_xray", "chest_ct"):
         report += (
             "\n## Reported partitions and annotation counts\n\nCounts may overlap or disagree with a published total. Each row retains its original scope.\n\n"
             + table(

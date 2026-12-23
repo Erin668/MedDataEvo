@@ -205,19 +205,19 @@
 | [RFMiD](../../dataset-cards/r-e34c0bfb94c4a35c.md) [↗](https://riadd.grand-challenge.org/download-all-classes/) | Unknown | Cls |
 | [PBC_dataset_normal_DIB](../../dataset-cards/r-426cddc8befdd39a.md) [↗](https://data.mendeley.com/datasets/snkd93bnjr/1) | 2020 | Cls |
 | [CT-RATE](../../dataset-cards/r-b98240912f889a48.md) [↗](https://huggingface.co/datasets/ibrahimhamamci/CT-RATE) | 2024 | Cls |
-| [LUNA16](../../dataset-cards/r-aa8a2bf4eadd8659.md) [↗](https://luna16.grand-challenge.org/) | 2016 | Det/Cls |
+| [LUNA16](../../dataset-cards/r-aa8a2bf4eadd8659.md) [↗](https://luna16.grand-challenge.org/Data/) | 2016 | Det/Cls |
 | [BIMCV COVID-19+](../../dataset-cards/r-53266cf66bba7b0c.md) [↗](https://bimcv.cipf.es/bimcv-projects/bimcv-covid19/) | 2020 | Seg/ Cls/ Loc |
 | [COVID-19-AR](../../dataset-cards/r-f4cc892abbdae0c5.md) [↗](https://www.cancerimagingarchive.net/collection/covid-19-ar/) | 2020 | Cls |
 | [CT Images in COVID-19](../../dataset-cards/r-3da189c62ae6b621.md) [↗](https://www.cancerimagingarchive.net/collection/ct-images-in-covid-19/) | 2020 | Cls |
 | [Chest CT Scans with COVID-19](../../dataset-cards/r-b27f1fce06641862.md) [↗](https://www.kaggle.com/datasets/soham1024/chest-ct-scans-with-covid19) | 2020 | Cls |
-| [MIDRC-RICORD-1a](../../dataset-cards/r-353c34ed8c9c6a91.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=133072661) | 2020 | Seg/Cls |
+| [MIDRC-RICORD-1a](../../dataset-cards/r-353c34ed8c9c6a91.md) [↗](https://www.cancerimagingarchive.net/collection/midrc-ricord-1a/) | 2020 | Seg/Cls |
 | [COVID-19-NY-SBU](../../dataset-cards/r-cd14f5102f5d741d.md) [↗](https://www.cancerimagingarchive.net/collection/covid-19-ny-sbu/) | 2021 | Cls |
 | [COVID19-CT-1000](../../dataset-cards/r-066a5688cdb34d0c.md) [↗](https://doi.org/10.7910/DVN/6ACUZJ) | 2021 | Cls |
 | [MIDRC-RICORD-1B](../../dataset-cards/r-51aaf51ad38d91bf.md) [↗](https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/) | 2021 | Cls |
-| [STOIC2021](../../dataset-cards/r-68cb56e8e37690d7.md) [↗](https://stoic2021.grand-challenge.org/) | 2021 | Cls |
+| [STOIC2021](../../dataset-cards/r-68cb56e8e37690d7.md) [↗](https://stoic2021.grand-challenge.org/stoic-db/) | 2021 | Cls |
 | [COV19-CT-DB](../../dataset-cards/r-e427311cdd12b72b.md) [↗](https://mlearn.lincoln.ac.uk/eccv-2022-ai-mia/) | 2022 | Cls |
-| [LNDb](../../dataset-cards/r-414bc10a7bb29c47.md) [↗](https://lndb.grand-challenge.org/) | 2019 | Cls/Det/Seg |
-| [RibFrac2020](../../dataset-cards/r-4b08a3322ca45e44.md) [↗](https://ribfrac.grand-challenge.org/) | 2020 | Seg/Cls/Det |
+| [LNDb](../../dataset-cards/r-414bc10a7bb29c47.md) [↗](https://lndb.grand-challenge.org/Data/) | 2019 | Cls/Det/Seg |
+| [RibFrac2020](../../dataset-cards/r-4b08a3322ca45e44.md) [↗](https://ribfrac.grand-challenge.org/overview/) | 2020 | Seg/Cls/Det |
 | [ACRIN-HNSCC-FDG-PET-CT (ACRIN 6685)](../../dataset-cards/r-4c306c8c8a6a402d.md) [↗](https://www.cancerimagingarchive.net/collection/acrin-hnscc-fdg-pet-ct/) | 2016 | Cls |
 | [ACRIN-DSC-MR-Brain (ACRIN 6677)](../../dataset-cards/r-8e2097b0c78e9cec.md) [↗](https://www.cancerimagingarchive.net/collection/acrin-dsc-mr-brain/) | 2019 | Cls |
 | [ACRIN-FLT-Breast (ACRIN 6688)](../../dataset-cards/r-8d18216e69775a26.md) [↗](https://www.cancerimagingarchive.net/collection/acrin-flt-breast/) | 2017 | Cls |
@@ -267,7 +267,7 @@
 | [CMB-MML](../../dataset-cards/r-8c0fc47a4848b9d3.md) [↗](https://www.cancerimagingarchive.net/collection/cmb-mml/) | 2022 | Cls |
 | [CMB-PCA](../../dataset-cards/r-a19f0806c5ae12f7.md) [↗](https://www.cancerimagingarchive.net/collection/cmb-pca/) | 2022 | Cls |
 | [QIN-Breast](../../dataset-cards/r-01c915f2d244c340.md) [↗](https://www.cancerimagingarchive.net/collection/qin-breast/) | 2015 | Cls |
-| [QIN LUNG CT](../../dataset-cards/r-84e03e3e77f3bd17.md) [↗](https://www.cancerimagingarchive.net/collection/qin-lung-ct/) | 2015 | Cls |
+| [QIN LUNG CT](../../dataset-cards/r-84e03e3e77f3bd17.md) [↗](https://www.cancerimagingarchive.net/collection/qin-lung-ct/) | 2014 | Cls |
 | [xVertSeg](../../dataset-cards/r-b6fd74b97d7f0404.md) [↗](http://lit.fe.uni-lj.si/xVertSeg/) | 2016 | Seg/Cls |
 | [AHEP0731](../../dataset-cards/r-6130dcd45188bec1.md) [↗](https://www.cancerimagingarchive.net/collection/ahep0731/) | 2021 | Seg/ Cls |
 | [Anti-PD-1 Lung](../../dataset-cards/r-b8b37ca19edb31c9.md) [↗](https://www.cancerimagingarchive.net/collection/anti-pd-1_lung/) | 2019 | Cls |
@@ -283,7 +283,7 @@
 | [Parkinson](../../dataset-cards/r-2bdac9228108093b.md) [↗](https://www.ppmi-info.org/access-data-specimens/download-data) | 2010 | Cls |
 | [QIDW](../../dataset-cards/r-2c95ca8c45d9b1f2.md) [↗](https://qidw.rsna.org/) | 2015 | Cls |
 | [RIDER Lung PET-CT](../../dataset-cards/r-527207dd22f5dd18.md) [↗](https://www.cancerimagingarchive.net/collection/rider-lung-pet-ct/) | 2015 | Cls |
-| [SPIE-AAPM Lung CT Challenge](../../dataset-cards/r-685b2ecb96b7e33f.md) [↗](https://www.cancerimagingarchive.net/collection/spie-aapm-lung-ct-challenge/) | 2015 | Cls |
+| [SPIE-AAPM Lung CT Challenge](../../dataset-cards/r-685b2ecb96b7e33f.md) [↗](https://www.cancerimagingarchive.net/collection/spie-aapm-lung-ct-challenge/) | 2014 | Cls |
 | [Soft-tissue-Sarcoma](../../dataset-cards/r-9e7e02b935d72421.md) [↗](https://www.cancerimagingarchive.net/collection/soft-tissue-sarcoma/) | 2015 | Seg/Cls |
 | [RSNA STR Pulmonary Embolism Detection](../../dataset-cards/r-078c97b6bb456e6f.md) [↗](https://www.kaggle.com/competitions/rsna-str-pulmonary-embolism-detection) | 2020 | Cls/Det |
 | [KNIGHT](../../dataset-cards/r-7e88a6f48dca17c4.md) [↗](https://research.ibm.com/haifa/Workshops/KNIGHT/) | 2021 | Cls |
@@ -559,11 +559,11 @@
 | [VinDr-Mammo](../../dataset-cards/r-4e5f070dbde02dce.md) [↗](https://www.physionet.org/content/vindr-mammo/1.0.0/) | Unknown | Det |
 | [DeepLesion](../../dataset-cards/r-bd39d3adf1204f8d.md) [↗](https://nihcc.app.box.com/v/DeepLesion) | 2018 | Det |
 | [M3D](../../dataset-cards/r-5d79201f59ea149e.md) [↗](https://github.com/BAAI-DCAI/M3D) | 2024 | Seg/Rec/Reg/Loc |
-| [LUNA16](../../dataset-cards/r-aa8a2bf4eadd8659.md) [↗](https://luna16.grand-challenge.org/) | 2016 | Det/Cls |
+| [LUNA16](../../dataset-cards/r-aa8a2bf4eadd8659.md) [↗](https://luna16.grand-challenge.org/Data/) | 2016 | Det/Cls |
 | [BIMCV COVID-19+](../../dataset-cards/r-53266cf66bba7b0c.md) [↗](https://bimcv.cipf.es/bimcv-projects/bimcv-covid19/) | 2020 | Seg/ Cls/ Loc |
-| [LNDb](../../dataset-cards/r-414bc10a7bb29c47.md) [↗](https://lndb.grand-challenge.org/) | 2019 | Cls/Det/Seg |
+| [LNDb](../../dataset-cards/r-414bc10a7bb29c47.md) [↗](https://lndb.grand-challenge.org/Data/) | 2019 | Cls/Det/Seg |
 | [FUMPE](../../dataset-cards/r-f1c9d976761ee838.md) [↗](https://www.kaggle.com/andrewmvd/pulmonary-embolism-in-ct-images) | 2018 | Seg/Det |
-| [RibFrac2020](../../dataset-cards/r-4b08a3322ca45e44.md) [↗](https://ribfrac.grand-challenge.org/) | 2020 | Seg/Cls/Det |
+| [RibFrac2020](../../dataset-cards/r-4b08a3322ca45e44.md) [↗](https://ribfrac.grand-challenge.org/overview/) | 2020 | Seg/Cls/Det |
 | [CT-Lymph-Nodes](../../dataset-cards/r-7d6aaca8528040f8.md) [↗](https://www.cancerimagingarchive.net/collection/ct-lymph-nodes/) | 2015 | Det/Seg |
 | [Crowds-Cure-2017](../../dataset-cards/r-b0b60a6024c15f93.md) [↗](https://www.cancerimagingarchive.net/analysis-result/crowds-cure-2017/) | 2017 | Seg/Det |
 | [Crowds-Cure-2018](../../dataset-cards/r-3215c28a79ae3ce5.md) [↗](https://www.cancerimagingarchive.net/analysis-result/crowds-cure-2018/) | 2019 | Det/Reg |
@@ -579,7 +579,7 @@
 | [MATCH](../../dataset-cards/r-83ed9fe4e5d8fc92.md) [↗](https://www.aapm.org/GrandChallenge/MATCH/) | 2021 | Loc/Trk |
 | [fastPET-LD](../../dataset-cards/r-82bfb95bb32139bf.md) [↗](https://fastpet-ld.grand-challenge.org/) | 2021 | Det |
 | [Low Dose CT](../../dataset-cards/r-0a46cf79534eb47a.md) [↗](https://www.aapm.org/GrandChallenge/LowDoseCT/) | 2016 | Det |
-| [ANODE09](../../dataset-cards/r-ffb93a09738080d5.md) [↗](https://anode09.grand-challenge.org/) | 2009 | Det |
+| [ANODE09](../../dataset-cards/r-ffb93a09738080d5.md) [↗](https://anode09.grand-challenge.org/Home/) | 2009 | Det |
 | [MOOD](../../dataset-cards/r-caf8a5ce94094588.md) [↗](https://www.synapse.org/Synapse:syn21343101/wiki/599515) | 2024 | Det/Loc |
 | [orCaScore](../../dataset-cards/r-b08acb9e8046f102.md) [↗](https://orcascore.grand-challenge.org/) | 2014 | Det/Seg |
 | [Lausanne TOF-MRA Aneurysm Cohort](../../dataset-cards/r-3ace89f8f1057c4c.md) [↗](https://openneuro.org/datasets/ds003949) | 2021 | Det |
@@ -809,17 +809,17 @@
 | [MSD08-HepaticVessel](../../dataset-cards/r-eabf170b18932411.md) [↗](http://medicaldecathlon.com/dataaws/) | 2018 | Seg |
 | [MSD09-Spleen](../../dataset-cards/r-e020c88026b4f715.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg |
 | [MSD10-Colon](../../dataset-cards/r-9c830a93834f354b.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg |
-| [EXACT09](../../dataset-cards/r-f37d3a0826ce36c9.md) [↗](http://image.diku.dk/exact/information.php) | 2009 | Seg |
-| [LOLA11](../../dataset-cards/r-b8a76611beda89e3.md) [↗](https://lola11.grand-challenge.org) | 2011 | Seg |
+| [EXACT09](../../dataset-cards/r-f37d3a0826ce36c9.md) [↗](https://image.diku.dk/exact/information.php) | 2009 | Seg |
+| [LOLA11](../../dataset-cards/r-b8a76611beda89e3.md) [↗](https://lola11.grand-challenge.org/Details/) | 2011 | Seg |
 | [ATM'22](../../dataset-cards/r-faaeb3230649814f.md) [↗](https://atm22.grand-challenge.org) | 2022 | Seg |
 | [AIIB23](../../dataset-cards/r-dd7548803f646b5d.md) [↗](https://codalab.lisn.upsaclay.fr/competitions/13238) | 2023 | Seg |
 | [BIMCV COVID-19+](../../dataset-cards/r-53266cf66bba7b0c.md) [↗](https://bimcv.cipf.es/bimcv-projects/bimcv-covid19/) | 2020 | Seg/ Cls/ Loc |
-| [MIDRC-RICORD-1a](../../dataset-cards/r-353c34ed8c9c6a91.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=133072661) | 2020 | Seg/Cls |
+| [MIDRC-RICORD-1a](../../dataset-cards/r-353c34ed8c9c6a91.md) [↗](https://www.cancerimagingarchive.net/collection/midrc-ricord-1a/) | 2020 | Seg/Cls |
 | [COVID-19-20 Lung CT Lesion Segmentation Challenge](../../dataset-cards/r-006efcb409431999.md) [↗](https://covid-segmentation.grand-challenge.org/COVID-19-20/) | 2020 | Seg |
 | [COVID-19 CT scans](../../dataset-cards/r-86e249431fb99a72.md) [↗](https://tianchi.aliyun.com/dataset/dataDetail?dataId=90014) | 2021 | Seg |
-| [LNQ2023](../../dataset-cards/r-0c7957e51046899e.md) [↗](https://lnq2023.grand-challenge.org/) | 2023 | Seg |
+| [LNQ2023](../../dataset-cards/r-0c7957e51046899e.md) [↗](https://lnqproject.org/datasets/) | 2023 | Seg |
 | [Parse2022](../../dataset-cards/r-f411dc72dbc9feb5.md) [↗](https://parse2022.grand-challenge.org/) | 2022 | Seg |
-| [LNDb](../../dataset-cards/r-414bc10a7bb29c47.md) [↗](https://lndb.grand-challenge.org/) | 2019 | Cls/Det/Seg |
+| [LNDb](../../dataset-cards/r-414bc10a7bb29c47.md) [↗](https://lndb.grand-challenge.org/Data/) | 2019 | Cls/Det/Seg |
 | [FUMPE](../../dataset-cards/r-f1c9d976761ee838.md) [↗](https://www.kaggle.com/andrewmvd/pulmonary-embolism-in-ct-images) | 2018 | Seg/Det |
 | [InSTANCE2022](../../dataset-cards/r-d72d68f9ce1c3d67.md) [↗](https://instance.grand-challenge.org/Instance2022/) | 2022 | Seg |
 | [ISLES 2024](../../dataset-cards/r-5c8c4347796b47c7.md) [↗](https://www.isles-challenge.org/) | 2024 | Seg |
@@ -837,7 +837,7 @@
 | [VerSe20](../../dataset-cards/r-8d8071dc4668d604.md) [↗](https://verse2020.grand-challenge.org/) | 2020 | Seg/Lab |
 | [CTSpine1K](../../dataset-cards/r-d55b5e4f42a5c339.md) [↗](https://github.com/MIRACLE-Center/CTSpine1K) | 2021 | Seg |
 | [CTPelvic1K](../../dataset-cards/r-2dda9da1b6531312.md) [↗](https://github.com/MIRACLE-Center/CTPelvic1K) | 2020 | Seg |
-| [RibFrac2020](../../dataset-cards/r-4b08a3322ca45e44.md) [↗](https://ribfrac.grand-challenge.org/) | 2020 | Seg/Cls/Det |
+| [RibFrac2020](../../dataset-cards/r-4b08a3322ca45e44.md) [↗](https://ribfrac.grand-challenge.org/overview/) | 2020 | Seg/Cls/Det |
 | [BTCV Abdomen](../../dataset-cards/r-6cc77189496164a5.md) [↗](https://www.synapse.org/%5C#%21Synapse:syn3193805/wiki/217752) | 2015 | Seg |
 | [BTCV Cervical](../../dataset-cards/r-d80501602e975ade.md) [↗](https://www.synapse.org/%5C#%21Synapse:syn3193805/wiki/217752) | 2015 | Seg |
 | [ACRIN-FMISO-Brain (ACRIN 6684)](../../dataset-cards/r-0fcd11c5d786320b.md) [↗](https://www.cancerimagingarchive.net/collection/acrin-fmiso-brain/) | 2016 | Seg/Cls |
@@ -888,10 +888,10 @@
 | [LUMIC](../../dataset-cards/r-85a0ad1a8de30978.md) [↗](https://lumic.grand-challenge.org/) | 2018 | Reg/Seg |
 | [CAD-PE](../../dataset-cards/r-c0f6fa7d5c6953f5.md) [↗](https://arxiv.org/abs/2003.13440) | 2013 | Seg |
 | [VESSEL12](../../dataset-cards/r-bf70571a68939fe5.md) [↗](https://vessel12.grand-challenge.org/) | 2012 | Seg |
-| [RIDER Lung CT](../../dataset-cards/r-d0aef039628b45b7.md) [↗](https://www.cancerimagingarchive.net/collection/rider-lung-ct/) | 2015 | Seg |
+| [RIDER Lung CT](../../dataset-cards/r-d0aef039628b45b7.md) [↗](https://www.cancerimagingarchive.net/collection/rider-lung-ct/) | 2012 | Seg |
 | [HCC-TACE-Seg](../../dataset-cards/r-9152a541a7e4d66c.md) [↗](https://www.cancerimagingarchive.net/collection/hcc-tace-seg/) | 2021 | Seg |
 | [MOOD 2022-abdominal](../../dataset-cards/r-045475719e0bd5d6.md) [↗](http://medicalood.dkfz.de/web/) | 2022 | Seg/Cls |
-| [4D-Lung](../../dataset-cards/r-d00a4cba05706b4e.md) [↗](https://www.cancerimagingarchive.net/collection/4d-lung/) | 2016 | Seg |
+| [4D-Lung](../../dataset-cards/r-d00a4cba05706b4e.md) [↗](https://www.cancerimagingarchive.net/collection/4d-lung/) | 2015 | Seg |
 | [Lung Phantom](../../dataset-cards/r-1c6750e115da7040.md) [↗](https://www.cancerimagingarchive.net/collection/lung-phantom/) | 2015 | Seg |
 | [EndoVis 2022 - P2ILF 3D-CT](../../dataset-cards/r-07804dc01f2f694a.md) [↗](https://p2ilf.grand-challenge.org/Data/) | 2022 | Seg |
 | [Finding and Measuring Lungs in CT Data](../../dataset-cards/r-69f5221a9804907a.md) [↗](https://www.kaggle.com/datasets/kmader/finding-lungs-in-ct-data) | 2019 | Seg |
@@ -1252,7 +1252,7 @@
 | [UniMedVL-5M](../../dataset-cards/r-a349f0f6b3ad42a4.md) [↗](https://huggingface.co/datasets/General-Medical-AI/UniMedVL-5M) | 2025 | Unified Understanding & Generation |
 | [AMOS-MM](../../dataset-cards/r-b7a00151d932b583.md) [↗](https://doi.org/10.5281/zenodo.10992155) | 2024 | syn/Rec |
 | [Learn2Reg Lung CT](../../dataset-cards/r-c7a75507d7298935.md) [↗](https://learn2reg.grand-challenge.org/) | 2020 | Reg |
-| [Learn2Reg NLST](../../dataset-cards/r-b2aba8f511fdbb54.md) [↗](https://learn2reg.grand-challenge.org/) | 2022 | Reg |
+| [Learn2Reg NLST](../../dataset-cards/r-b2aba8f511fdbb54.md) [↗](https://learn2reg.grand-challenge.org/learn2reg-2022/) | 2022 | Reg |
 | [Learn2Reg Abdomen CT-CT](../../dataset-cards/r-5d0c7c8070ec09ca.md) [↗](https://learn2reg.grand-challenge.org/) | 2020 | Reg |
 | [Learn2Reg Abdomen MR-CT](../../dataset-cards/r-fc2996915736a0ad.md) [↗](https://learn2reg.grand-challenge.org/) | 2021 | Reg |
 | [Continuous Registration](../../dataset-cards/r-451fc2e7f9d23c4c.md) [↗](https://continuousregistration.grand-challenge.org/home/) | 2019 | Reg |
@@ -1260,7 +1260,7 @@
 | [Continuous Registration EMPIRE](../../dataset-cards/r-b64cf4098595c5b5.md) [↗](https://empire10.grand-challenge.org/) | 2010 | Reg |
 | [CC-Radiomics-Phantom-2](../../dataset-cards/r-4f3a854ebfd05241.md) [↗](https://www.cancerimagingarchive.net/collection/cc-radiomics-phantom-2/) | 2019 | - |
 | [LDCT-and-Projection-data](../../dataset-cards/r-b29df58c2b366b3a.md) [↗](https://www.cancerimagingarchive.net/collection/ldct-and-projection-data/) | 2020 | Rec |
-| [OSIC Pulmonary Fibrosis Progression](../../dataset-cards/r-85c66bd231e96b00.md) [↗](https://www.kaggle.com/competitions/osic-pulmonary-fibrosis-progression) | 2020 | Reg |
+| [OSIC Pulmonary Fibrosis Progression](../../dataset-cards/r-85c66bd231e96b00.md) [↗](https://www.kaggle.com/competitions/osic-pulmonary-fibrosis-progression/data?select=test) | 2020 | Reg |
 | [The Visible Human Project](../../dataset-cards/r-85a57a0b4b7f6f5e.md) [↗](https://www.nlm.nih.gov/research/visible/visible_human.html) | 1994 | Atlas |
 | [OpenKBP](../../dataset-cards/r-1e3f559f8652bad9.md) [↗](https://www.aapm.org/GrandChallenge/OpenKBP/) | 2020 | Reg |
 | [Pseudo-PHI-DICOM-Data](../../dataset-cards/r-23fb0f88611320e3.md) [↗](https://www.cancerimagingarchive.net/collection/pseudo-phi-dicom-data/) | 2021 | Reg |

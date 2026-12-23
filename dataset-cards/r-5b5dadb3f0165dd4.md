@@ -57,6 +57,15 @@ No verified edge recorded.
 - [src-829686ba9bd42d3c](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L9650)
 - [src-eeceb9cf5c81d162](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L929)
 
+## Chest CT screening
+
+Review Queue · unresolved · Source not established
+
+Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals.
+
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)
+
 ## Pathology screening
 
 Mixed · component_only · [1](https://www.cancerimagingarchive.net/collection/cmb-crc/)

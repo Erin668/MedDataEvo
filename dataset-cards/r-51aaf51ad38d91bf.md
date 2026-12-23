@@ -8,38 +8,38 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-51aaf51ad38d91bf | inferred |
 | Dataset family id | f-e4516e83f9ad4456 | inferred |
-| Release year | 2021 | inferred |
+| Release year | 2021 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Radiology | verified_present |
 | Reported anatomy | Chest | reported |
 | Organ | Unknown | unknown |
 | Reported condition | COVID-19 negative | reported |
 | Clinical procedure | Unknown | unknown |
 | Reported modality | CT | reported |
 | Reported scale | 120 | reported |
-| Number of patients | Unknown | unknown |
+| Number of patients | 117 | verified_present |
 | Number of images | Unknown | unknown |
-| Number of volumes | Unknown | unknown |
+| Number of volumes | 120 | verified_present |
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | Negative thoracic CT | verified_present |
+| Output structure | COVID-negative status | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Annotation type | COVID-negative status | verified_present |
+| Annotation granularity | Examination | verified_present |
 | Reported label | True | reported |
 | Reported task | Cls | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Negative control evaluation | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
-| Access type | open | inferred |
-| Licence | Unknown | unknown |
+| Access type | TCIA download under stated file licence | verified_present |
+| Licence | CC BY-NC 4.0 | verified_present |
 | Paper url | Unknown | unknown |
-| Verification status | unverified | inferred |
+| Verification status | partial | inferred |
 | Review notes | Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,5 +54,28 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-23
+
+[MIDRC-RICORD-1B — www.cancerimagingarchive.net](https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/) — Documented medical specialty = &#91;'Radiology'&#93;, imaging modality = &#91;'Chest CT'&#93;, anatomical region = &#91;'Chest'&#93;, input structure = Negative thoracic CT, output structure = COVID-negative status, annotation type = &#91;'COVID-negative status'&#93;, annotation granularity = Examination, original tasks = &#91;'Negative control evaluation'&#93;, number of patients = 117, number of volumes = 120, homepage url = https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/
+
+[MIDRC-RICORD-1B — www.cancerimagingarchive.net](https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/) — Documented release year = 2021
+
+[MIDRC-RICORD-1B — www.cancerimagingarchive.net](https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/) — Documented licence = CC BY-NC 4.0, access type = TCIA download under stated file licence
+
 - [src-0be46f6a4349454d](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L8242)
 - [src-a63fc4ffcf10de9c](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L841)
+
+## Chest CT screening
+
+Thoracic Ct · partial · [1](https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/)
+
+Negative controls. The publication describes scans, the archive counts subjects.
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Negative control evaluation | COVID-negative status | Unknown |
+
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)

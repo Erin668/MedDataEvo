@@ -219,22 +219,94 @@
       ]
     }
   },
-  "all": {
-    "nodes": 45,
-    "confirmed": 51,
-    "suspected": 5,
-    "transformations": 29,
+  "ct": {
+    "nodes": 21,
+    "confirmed": 17,
+    "suspected": 1,
+    "transformations": 12,
     "counts": {
       "New clinical data collection": 0,
-      "Dataset expansion": 2,
-      "Re-annotation": 6,
-      "Annotation enrichment": 21,
-      "Task reformulation": 20,
+      "Dataset expansion": 1,
+      "Re-annotation": 1,
+      "Annotation enrichment": 6,
+      "Task reformulation": 8,
+      "Multimodal integration": 0,
+      "Synthetic annotation generation": 1,
+      "Dataset combination": 3,
+      "Benchmark construction": 7,
+      "Format conversion": 1
+    },
+    "events": {
+      "ct41": [
+        "Benchmark construction",
+        "Task reformulation"
+      ],
+      "ct707": [
+        "Benchmark construction",
+        "Dataset combination",
+        "Task reformulation"
+      ],
+      "ct504": [
+        "Benchmark construction",
+        "Task reformulation"
+      ],
+      "ct687": [
+        "Annotation enrichment",
+        "Format conversion"
+      ],
+      "ct0": [
+        "Benchmark construction",
+        "Task reformulation"
+      ],
+      "ct614": [
+        "Annotation enrichment",
+        "Dataset combination",
+        "Synthetic annotation generation"
+      ],
+      "ct706": [
+        "Annotation enrichment",
+        "Re-annotation"
+      ],
+      "ct696": [
+        "Dataset combination",
+        "Task reformulation"
+      ],
+      "ct533": [
+        "Benchmark construction",
+        "Task reformulation"
+      ],
+      "ct1": [
+        "Annotation enrichment",
+        "Benchmark construction"
+      ],
+      "ct708": [
+        "Annotation enrichment",
+        "Task reformulation"
+      ],
+      "ct662": [
+        "Annotation enrichment",
+        "Benchmark construction",
+        "Dataset expansion",
+        "Task reformulation"
+      ]
+    }
+  },
+  "all": {
+    "nodes": 66,
+    "confirmed": 68,
+    "suspected": 6,
+    "transformations": 41,
+    "counts": {
+      "New clinical data collection": 0,
+      "Dataset expansion": 3,
+      "Re-annotation": 7,
+      "Annotation enrichment": 27,
+      "Task reformulation": 28,
       "Multimodal integration": 7,
-      "Synthetic annotation generation": 6,
-      "Dataset combination": 6,
-      "Benchmark construction": 11,
-      "Format conversion": 3
+      "Synthetic annotation generation": 7,
+      "Dataset combination": 9,
+      "Benchmark construction": 18,
+      "Format conversion": 4
     },
     "events": {
       "jpg": [
@@ -375,6 +447,58 @@
       "ng14": [
         "Annotation enrichment",
         "Re-annotation",
+        "Task reformulation"
+      ],
+      "ct41": [
+        "Benchmark construction",
+        "Task reformulation"
+      ],
+      "ct707": [
+        "Benchmark construction",
+        "Dataset combination",
+        "Task reformulation"
+      ],
+      "ct504": [
+        "Benchmark construction",
+        "Task reformulation"
+      ],
+      "ct687": [
+        "Annotation enrichment",
+        "Format conversion"
+      ],
+      "ct0": [
+        "Benchmark construction",
+        "Task reformulation"
+      ],
+      "ct614": [
+        "Annotation enrichment",
+        "Dataset combination",
+        "Synthetic annotation generation"
+      ],
+      "ct706": [
+        "Annotation enrichment",
+        "Re-annotation"
+      ],
+      "ct696": [
+        "Dataset combination",
+        "Task reformulation"
+      ],
+      "ct533": [
+        "Benchmark construction",
+        "Task reformulation"
+      ],
+      "ct1": [
+        "Annotation enrichment",
+        "Benchmark construction"
+      ],
+      "ct708": [
+        "Annotation enrichment",
+        "Task reformulation"
+      ],
+      "ct662": [
+        "Annotation enrichment",
+        "Benchmark construction",
+        "Dataset expansion",
         "Task reformulation"
       ]
     }

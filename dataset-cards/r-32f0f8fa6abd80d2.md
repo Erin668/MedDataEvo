@@ -67,3 +67,14 @@ Lung archive includes CR and DX. Study counts by projection unavailable.
 
 
 [Methods and open questions](../docs/chest_xray_verification_report.md)
+
+## Chest CT screening
+
+Mixed Collection · component_only · [1](https://www.cancerimagingarchive.net/collection/rider-pilot/)
+
+Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred.
+
+[Collection inventory](https://www.cancerimagingarchive.net/collection/rider-pilot/) — modality CT, subjects 8, version_1_update 2023, imaging_file_licence CC BY 4.0
+
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)

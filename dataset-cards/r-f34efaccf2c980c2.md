@@ -56,3 +56,12 @@ No verified edge recorded.
 
 - [src-49aa86c72ab05432](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L706)
 - [src-7bc35870b2fe00bb](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L234)
+
+## Chest CT screening
+
+Review Queue · unresolved · [1](https://www.kaggle.com/kmader/siim-medical-images/home)
+
+Resource identified, but the inspected listing does not establish the exact CT subset, labels or release agreement.
+
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)

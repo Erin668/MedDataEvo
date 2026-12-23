@@ -66,6 +66,17 @@ Mixed catalogue or projection candidate. No confirmed standalone chest radiograp
 
 [Methods and open questions](../docs/chest_xray_verification_report.md)
 
+## Chest CT screening
+
+Mixed Collection · component_only · [1](https://www.cancerimagingarchive.net/collection/cptac-lscc/)
+
+Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred.
+
+[Collection inventory](https://www.cancerimagingarchive.net/collection/cptac-lscc/) — modality CT, subjects 212, imaging_file_licence CC BY 4.0
+
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)
+
 ## Pathology screening
 
 Mixed · component_only · [1](https://www.cancerimagingarchive.net/collection/cptac-lscc/)

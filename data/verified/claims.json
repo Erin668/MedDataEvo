@@ -20605,5 +20605,3470 @@
       "original_data_source": "Shenzhen No. 3 People's Hospital"
     },
     "evidence_description": "Documented original tasks = ['Tuberculosis classification'], input structure = Shenzhen Hospital chest radiograph, output structure = TB status, annotation type = ['TB status'], annotation granularity = Image, medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], number of images = 662, disease = ['Tuberculosis'], original data source = Shenzhen No. 3 People's Hospital"
+  },
+  {
+    "evidence_id": "ev-3048b95024d1c712",
+    "verification_scope": "release",
+    "target_id": "r-8a5741c21124e3ac",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lidc-idri/",
+    "source_title": "LIDC-IDRI — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Thoracic CT with reader-specific XML",
+      "output_structure": "Lesion marks and contour attributes",
+      "annotation_type": [
+        "Lesion marks and contour attributes"
+      ],
+      "annotation_granularity": "Lesion and reader",
+      "original_tasks": [
+        "Nodule detection",
+        "Nodule characterization"
+      ],
+      "number_of_patients": 1010,
+      "disease": [
+        "Pulmonary nodules"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/lidc-idri/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Thoracic CT with reader-specific XML, output structure = Lesion marks and contour attributes, annotation type = ['Lesion marks and contour attributes'], annotation granularity = Lesion and reader, original tasks = ['Nodule detection', 'Nodule characterization'], number of patients = 1010, disease = ['Pulmonary nodules'], homepage url = https://www.cancerimagingarchive.net/collection/lidc-idri/"
+  },
+  {
+    "evidence_id": "ev-8fb525a401b0e6ed",
+    "verification_scope": "release",
+    "target_id": "r-8a5741c21124e3ac",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lidc-idri/",
+    "source_title": "LIDC-IDRI — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2011
+    },
+    "evidence_description": "Documented release year = 2011"
+  },
+  {
+    "evidence_id": "ev-fb0d46d4a894c58f",
+    "verification_scope": "release",
+    "target_id": "r-8a5741c21124e3ac",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lidc-idri/",
+    "source_title": "LIDC-IDRI — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY 3.0",
+      "access_type": "TCIA download under stated file licence"
+    },
+    "evidence_description": "Documented licence = CC BY 3.0, access type = TCIA download under stated file licence"
+  },
+  {
+    "evidence_id": "ev-447df14a7769742a",
+    "verification_scope": "release",
+    "target_id": "r-8a5741c21124e3ac",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lidc-idri/",
+    "source_title": "LIDC-IDRI — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "number_of_annotators": 4
+    },
+    "evidence_description": "Documented number of annotators = 4"
+  },
+  {
+    "evidence_id": "ev-6c15dc67df1f123e",
+    "verification_scope": "release",
+    "target_id": "r-aa8a2bf4eadd8659",
+    "verified_at": "2026-12-23",
+    "source_url": "https://luna16.grand-challenge.org/Data/",
+    "source_title": "LUNA16 — luna16.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Selected CT volume or supplied candidate coordinates",
+      "output_structure": "Nodule centres and diameters;Candidate labels",
+      "annotation_type": [
+        "Nodule centres and diameters",
+        "Candidate labels"
+      ],
+      "annotation_granularity": "Nodule and candidate",
+      "original_tasks": [
+        "Nodule detection",
+        "False positive reduction"
+      ],
+      "number_of_volumes": 888,
+      "disease": [
+        "Pulmonary nodules"
+      ],
+      "homepage_url": "https://luna16.grand-challenge.org/Data/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Selected CT volume or supplied candidate coordinates, output structure = Nodule centres and diameters;Candidate labels, annotation type = ['Nodule centres and diameters', 'Candidate labels'], annotation granularity = Nodule and candidate, original tasks = ['Nodule detection', 'False positive reduction'], number of volumes = 888, disease = ['Pulmonary nodules'], homepage url = https://luna16.grand-challenge.org/Data/"
+  },
+  {
+    "evidence_id": "ev-13ec7c8b5e20cab9",
+    "verification_scope": "release",
+    "target_id": "r-aa8a2bf4eadd8659",
+    "verified_at": "2026-12-23",
+    "source_url": "https://luna16.grand-challenge.org/Data/",
+    "source_title": "LUNA16 — luna16.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_data_source": "LIDC-IDRI",
+      "licence": "CC BY 4.0",
+      "access_type": "Public under attribution"
+    },
+    "evidence_description": "Documented original data source = LIDC-IDRI, licence = CC BY 4.0, access type = Public under attribution"
+  },
+  {
+    "evidence_id": "ev-10fee6f231c67617",
+    "verification_scope": "release",
+    "target_id": "r-2825936c3afc2d8d",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/",
+    "source_title": "DICOM-LIDC-IDRI-Nodules — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "LIDC XML linked to source CT",
+      "output_structure": "DICOM SEG and structured reports",
+      "annotation_type": [
+        "DICOM SEG and structured reports"
+      ],
+      "annotation_granularity": "Reader annotation",
+      "original_tasks": [
+        "Nodule segmentation",
+        "Nodule characterization"
+      ],
+      "number_of_patients": 875,
+      "disease": [
+        "Pulmonary nodules"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = LIDC XML linked to source CT, output structure = DICOM SEG and structured reports, annotation type = ['DICOM SEG and structured reports'], annotation granularity = Reader annotation, original tasks = ['Nodule segmentation', 'Nodule characterization'], number of patients = 875, disease = ['Pulmonary nodules'], homepage url = https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/"
+  },
+  {
+    "evidence_id": "ev-8f145fa87befe98a",
+    "verification_scope": "release",
+    "target_id": "r-2825936c3afc2d8d",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/",
+    "source_title": "DICOM-LIDC-IDRI-Nodules — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2018
+    },
+    "evidence_description": "Documented release year = 2018"
+  },
+  {
+    "evidence_id": "ev-18a6382c9307d742",
+    "verification_scope": "release",
+    "target_id": "r-2825936c3afc2d8d",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/",
+    "source_title": "DICOM-LIDC-IDRI-Nodules — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY 3.0",
+      "access_type": "TCIA download under stated file licence"
+    },
+    "evidence_description": "Documented licence = CC BY 3.0, access type = TCIA download under stated file licence"
+  },
+  {
+    "evidence_id": "ev-1a13dbb5ee0e2221",
+    "verification_scope": "release",
+    "target_id": "r-afa77b7c4bf75464",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/nlst/",
+    "source_title": "National Lung Screening Trial — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Low-dose chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Longitudinal low-dose CT screening studies",
+      "output_structure": "Diagnosis and follow-up",
+      "annotation_type": [
+        "Diagnosis and follow-up"
+      ],
+      "annotation_granularity": "Participant and screening round",
+      "original_tasks": [
+        "Lung cancer screening"
+      ],
+      "number_of_patients": 26254,
+      "disease": [
+        "Lung cancer"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Low-dose chest CT'], anatomical region = ['Chest'], input structure = Longitudinal low-dose CT screening studies, output structure = Diagnosis and follow-up, annotation type = ['Diagnosis and follow-up'], annotation granularity = Participant and screening round, original tasks = ['Lung cancer screening'], number of patients = 26254, disease = ['Lung cancer']"
+  },
+  {
+    "evidence_id": "ev-621e701c19c437c9",
+    "verification_scope": "release",
+    "target_id": "r-afa77b7c4bf75464",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/nlst/",
+    "source_title": "National Lung Screening Trial — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2013,
+      "licence": "CC BY 4.0",
+      "access_type": "TCIA CT image download"
+    },
+    "evidence_description": "Documented release year = 2013, licence = CC BY 4.0, access type = TCIA CT image download"
+  },
+  {
+    "evidence_id": "ev-4af5b9c6e19e91cb",
+    "verification_scope": "release",
+    "target_id": "r-50a88ba855f11a9a",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/nlst/",
+    "source_title": "National Lung Screening Trial (NLST) — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Low-dose chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Longitudinal low-dose CT screening studies",
+      "output_structure": "Diagnosis and follow-up",
+      "annotation_type": [
+        "Diagnosis and follow-up"
+      ],
+      "annotation_granularity": "Participant and screening round",
+      "original_tasks": [
+        "Lung cancer screening"
+      ],
+      "number_of_patients": 26254,
+      "disease": [
+        "Lung cancer"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/nlst/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Low-dose chest CT'], anatomical region = ['Chest'], input structure = Longitudinal low-dose CT screening studies, output structure = Diagnosis and follow-up, annotation type = ['Diagnosis and follow-up'], annotation granularity = Participant and screening round, original tasks = ['Lung cancer screening'], number of patients = 26254, disease = ['Lung cancer'], homepage url = https://www.cancerimagingarchive.net/collection/nlst/"
+  },
+  {
+    "evidence_id": "ev-38dee757be59ddb0",
+    "verification_scope": "release",
+    "target_id": "r-50a88ba855f11a9a",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/nlst/",
+    "source_title": "National Lung Screening Trial (NLST) — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2013,
+      "licence": "CC BY 4.0",
+      "access_type": "TCIA CT image download"
+    },
+    "evidence_description": "Documented release year = 2013, licence = CC BY 4.0, access type = TCIA CT image download"
+  },
+  {
+    "evidence_id": "ev-d2482328fe11eea1",
+    "verification_scope": "release",
+    "target_id": "r-b2aba8f511fdbb54",
+    "verified_at": "2026-12-23",
+    "source_url": "https://learn2reg.grand-challenge.org/learn2reg-2022/",
+    "source_title": "Learn2Reg NLST — learn2reg.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Paired screening lung CT",
+      "output_structure": "Displacement field",
+      "annotation_type": [
+        "Displacement field"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Image registration"
+      ],
+      "homepage_url": "https://learn2reg.grand-challenge.org/learn2reg-2022/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Paired screening lung CT, output structure = Displacement field, annotation type = ['Displacement field'], annotation granularity = Voxel, original tasks = ['Image registration'], homepage url = https://learn2reg.grand-challenge.org/learn2reg-2022/"
+  },
+  {
+    "evidence_id": "ev-2b85b4dfb784407a",
+    "verification_scope": "release",
+    "target_id": "r-447f19981448a332",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics/",
+    "source_title": "NSCLC-Radiomics — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Pretreatment CT with outcomes",
+      "output_structure": "Manual gross tumour volume and outcomes",
+      "annotation_type": [
+        "Manual gross tumour volume and outcomes"
+      ],
+      "annotation_granularity": "Tumour and patient",
+      "original_tasks": [
+        "Prognostic radiomics"
+      ],
+      "number_of_patients": 422,
+      "disease": [
+        "Non-small cell lung cancer"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Pretreatment CT with outcomes, output structure = Manual gross tumour volume and outcomes, annotation type = ['Manual gross tumour volume and outcomes'], annotation granularity = Tumour and patient, original tasks = ['Prognostic radiomics'], number of patients = 422, disease = ['Non-small cell lung cancer'], homepage url = https://www.cancerimagingarchive.net/collection/nsclc-radiomics/"
+  },
+  {
+    "evidence_id": "ev-4ac4b93894205e7f",
+    "verification_scope": "release",
+    "target_id": "r-447f19981448a332",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics/",
+    "source_title": "NSCLC-Radiomics — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2014
+    },
+    "evidence_description": "Documented release year = 2014"
+  },
+  {
+    "evidence_id": "ev-637db73ba172bdfa",
+    "verification_scope": "release",
+    "target_id": "r-447f19981448a332",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics/",
+    "source_title": "NSCLC-Radiomics — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY-NC 3.0",
+      "access_type": "TCIA download under stated file licence"
+    },
+    "evidence_description": "Documented licence = CC BY-NC 3.0, access type = TCIA download under stated file licence"
+  },
+  {
+    "evidence_id": "ev-41ea4f383233a062",
+    "verification_scope": "release",
+    "target_id": "r-7edcccff57b9063e",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics-genomics/",
+    "source_title": "NSCLC-Radiomics-Genomics — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Preoperative CT and gene expression",
+      "output_structure": "Molecular profiles",
+      "annotation_type": [
+        "Molecular profiles"
+      ],
+      "annotation_granularity": "Patient",
+      "original_tasks": [
+        "Radiogenomic association"
+      ],
+      "number_of_patients": 89,
+      "disease": [
+        "Non-small cell lung cancer"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics-genomics/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Preoperative CT and gene expression, output structure = Molecular profiles, annotation type = ['Molecular profiles'], annotation granularity = Patient, original tasks = ['Radiogenomic association'], number of patients = 89, disease = ['Non-small cell lung cancer'], homepage url = https://www.cancerimagingarchive.net/collection/nsclc-radiomics-genomics/"
+  },
+  {
+    "evidence_id": "ev-99d2d79a09621bb8",
+    "verification_scope": "release",
+    "target_id": "r-7edcccff57b9063e",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics-genomics/",
+    "source_title": "NSCLC-Radiomics-Genomics — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2014
+    },
+    "evidence_description": "Documented release year = 2014"
+  },
+  {
+    "evidence_id": "ev-1375f1bfe2e8d28b",
+    "verification_scope": "release",
+    "target_id": "r-7edcccff57b9063e",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics-genomics/",
+    "source_title": "NSCLC-Radiomics-Genomics — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY-NC 3.0",
+      "access_type": "TCIA download under stated file licence"
+    },
+    "evidence_description": "Documented licence = CC BY-NC 3.0, access type = TCIA download under stated file licence"
+  },
+  {
+    "evidence_id": "ev-f92413e576c3d040",
+    "verification_scope": "release",
+    "target_id": "r-95e667f0643b3761",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiogenomics/",
+    "source_title": "NSCLC-Radiogenomics — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT",
+        "PET/CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "CT and PET with molecular assays",
+      "output_structure": "Tumour maps and semantic attributes",
+      "annotation_type": [
+        "Tumour maps and semantic attributes"
+      ],
+      "annotation_granularity": "Tumour and patient",
+      "original_tasks": [
+        "Radiogenomic association"
+      ],
+      "number_of_patients": 211,
+      "disease": [
+        "Non-small cell lung cancer"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiogenomics/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT', 'PET/CT'], anatomical region = ['Chest'], input structure = CT and PET with molecular assays, output structure = Tumour maps and semantic attributes, annotation type = ['Tumour maps and semantic attributes'], annotation granularity = Tumour and patient, original tasks = ['Radiogenomic association'], number of patients = 211, disease = ['Non-small cell lung cancer'], homepage url = https://www.cancerimagingarchive.net/collection/nsclc-radiogenomics/"
+  },
+  {
+    "evidence_id": "ev-7780b99cc3758aa1",
+    "verification_scope": "release",
+    "target_id": "r-95e667f0643b3761",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiogenomics/",
+    "source_title": "NSCLC-Radiogenomics — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2015
+    },
+    "evidence_description": "Documented release year = 2015"
+  },
+  {
+    "evidence_id": "ev-4333e2a597dec138",
+    "verification_scope": "release",
+    "target_id": "r-95e667f0643b3761",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiogenomics/",
+    "source_title": "NSCLC-Radiogenomics — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY 3.0",
+      "access_type": "TCIA download under stated file licence"
+    },
+    "evidence_description": "Documented licence = CC BY 3.0, access type = TCIA download under stated file licence"
+  },
+  {
+    "evidence_id": "ev-297cff7e96b32122",
+    "verification_scope": "release",
+    "target_id": "r-5bb73d4468524820",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics-interobserver1/",
+    "source_title": "NSCLC-Radiomics-Interobserver1 — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Pretreatment CT",
+      "output_structure": "Manual and assisted tumour contours",
+      "annotation_type": [
+        "Manual and assisted tumour contours"
+      ],
+      "annotation_granularity": "Tumour by reader",
+      "original_tasks": [
+        "Interobserver variability"
+      ],
+      "number_of_patients": 22,
+      "disease": [
+        "Non-small cell lung cancer"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics-interobserver1/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Pretreatment CT, output structure = Manual and assisted tumour contours, annotation type = ['Manual and assisted tumour contours'], annotation granularity = Tumour by reader, original tasks = ['Interobserver variability'], number of patients = 22, disease = ['Non-small cell lung cancer'], homepage url = https://www.cancerimagingarchive.net/collection/nsclc-radiomics-interobserver1/"
+  },
+  {
+    "evidence_id": "ev-4270cb5802cafd4e",
+    "verification_scope": "release",
+    "target_id": "r-5bb73d4468524820",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics-interobserver1/",
+    "source_title": "NSCLC-Radiomics-Interobserver1 — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2019
+    },
+    "evidence_description": "Documented release year = 2019"
+  },
+  {
+    "evidence_id": "ev-2a4db50af3735dd5",
+    "verification_scope": "release",
+    "target_id": "r-5bb73d4468524820",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics-interobserver1/",
+    "source_title": "NSCLC-Radiomics-Interobserver1 — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY-NC 3.0",
+      "access_type": "TCIA download under stated file licence"
+    },
+    "evidence_description": "Documented licence = CC BY-NC 3.0, access type = TCIA download under stated file licence"
+  },
+  {
+    "evidence_id": "ev-e403b78f80f6b3bb",
+    "verification_scope": "release",
+    "target_id": "r-d97284088c252bac",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/plethora/",
+    "source_title": "PleThora — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Lung1 CT linked to NIfTI masks",
+      "output_structure": "Bilateral cavity masks;Pleural effusion masks",
+      "annotation_type": [
+        "Bilateral cavity masks",
+        "Pleural effusion masks"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Thoracic cavity segmentation",
+        "Pleural effusion segmentation"
+      ],
+      "number_of_patients": 402,
+      "disease": [
+        "Non-small cell lung cancer"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/analysis-result/plethora/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Lung1 CT linked to NIfTI masks, output structure = Bilateral cavity masks;Pleural effusion masks, annotation type = ['Bilateral cavity masks', 'Pleural effusion masks'], annotation granularity = Voxel, original tasks = ['Thoracic cavity segmentation', 'Pleural effusion segmentation'], number of patients = 402, disease = ['Non-small cell lung cancer'], homepage url = https://www.cancerimagingarchive.net/analysis-result/plethora/"
+  },
+  {
+    "evidence_id": "ev-bf4dce7578dc9529",
+    "verification_scope": "release",
+    "target_id": "r-d97284088c252bac",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/plethora/",
+    "source_title": "PleThora — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2020
+    },
+    "evidence_description": "Documented release year = 2020"
+  },
+  {
+    "evidence_id": "ev-3921dab12018e90a",
+    "verification_scope": "release",
+    "target_id": "r-d97284088c252bac",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/plethora/",
+    "source_title": "PleThora — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY 3.0",
+      "access_type": "TCIA download under stated file licence"
+    },
+    "evidence_description": "Documented licence = CC BY 3.0, access type = TCIA download under stated file licence"
+  },
+  {
+    "evidence_id": "ev-66b7747d67f6e544",
+    "verification_scope": "release",
+    "target_id": "r-d0aef039628b45b7",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/rider-lung-ct/",
+    "source_title": "RIDER Lung CT — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Same-day repeat CT",
+      "output_structure": "Paired acquisitions",
+      "annotation_type": [
+        "Paired acquisitions"
+      ],
+      "annotation_granularity": "Patient pair",
+      "original_tasks": [
+        "Quantitative imaging repeatability"
+      ],
+      "number_of_patients": 32,
+      "disease": [
+        "Non-small cell lung cancer"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/rider-lung-ct/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Same-day repeat CT, output structure = Paired acquisitions, annotation type = ['Paired acquisitions'], annotation granularity = Patient pair, original tasks = ['Quantitative imaging repeatability'], number of patients = 32, disease = ['Non-small cell lung cancer'], homepage url = https://www.cancerimagingarchive.net/collection/rider-lung-ct/"
+  },
+  {
+    "evidence_id": "ev-4712dc6eef545e96",
+    "verification_scope": "release",
+    "target_id": "r-d0aef039628b45b7",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/rider-lung-ct/",
+    "source_title": "RIDER Lung CT — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2012
+    },
+    "evidence_description": "Documented release year = 2012"
+  },
+  {
+    "evidence_id": "ev-e54098c02f14a2a6",
+    "verification_scope": "release",
+    "target_id": "r-d0aef039628b45b7",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/rider-lung-ct/",
+    "source_title": "RIDER Lung CT — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY 4.0",
+      "access_type": "TCIA download under stated file licence"
+    },
+    "evidence_description": "Documented licence = CC BY 4.0, access type = TCIA download under stated file licence"
+  },
+  {
+    "evidence_id": "ev-5ea3589503562ef6",
+    "verification_scope": "release",
+    "target_id": "r-a1a4b9d7fc11b4bb",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/",
+    "source_title": "RIDER-LungCT-Seg — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "RIDER repeat CT",
+      "output_structure": "Gross tumour delineations",
+      "annotation_type": [
+        "Gross tumour delineations"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Tumour segmentation"
+      ],
+      "number_of_patients": 31,
+      "disease": [
+        "Non-small cell lung cancer"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = RIDER repeat CT, output structure = Gross tumour delineations, annotation type = ['Gross tumour delineations'], annotation granularity = Voxel, original tasks = ['Tumour segmentation'], number of patients = 31, disease = ['Non-small cell lung cancer'], homepage url = https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/"
+  },
+  {
+    "evidence_id": "ev-d8e787f9d6058a91",
+    "verification_scope": "release",
+    "target_id": "r-a1a4b9d7fc11b4bb",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/",
+    "source_title": "RIDER-LungCT-Seg — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2020
+    },
+    "evidence_description": "Documented release year = 2020"
+  },
+  {
+    "evidence_id": "ev-6b80eb04fa4e5e26",
+    "verification_scope": "release",
+    "target_id": "r-a1a4b9d7fc11b4bb",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/",
+    "source_title": "RIDER-LungCT-Seg — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY 3.0",
+      "access_type": "TCIA download under stated file licence"
+    },
+    "evidence_description": "Documented licence = CC BY 3.0, access type = TCIA download under stated file licence"
+  },
+  {
+    "evidence_id": "ev-c7b57e80b35920f4",
+    "verification_scope": "release",
+    "target_id": "r-84e03e3e77f3bd17",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/qin-lung-ct/",
+    "source_title": "QIN LUNG CT — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Moffitt CT examinations",
+      "output_structure": "NSCLC cohort membership",
+      "annotation_type": [
+        "NSCLC cohort membership"
+      ],
+      "annotation_granularity": "Patient",
+      "original_tasks": [
+        "Quantitative imaging"
+      ],
+      "number_of_patients": 47,
+      "disease": [
+        "Non-small cell lung cancer"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/qin-lung-ct/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Moffitt CT examinations, output structure = NSCLC cohort membership, annotation type = ['NSCLC cohort membership'], annotation granularity = Patient, original tasks = ['Quantitative imaging'], number of patients = 47, disease = ['Non-small cell lung cancer'], homepage url = https://www.cancerimagingarchive.net/collection/qin-lung-ct/"
+  },
+  {
+    "evidence_id": "ev-fa1802bf74c1ad52",
+    "verification_scope": "release",
+    "target_id": "r-84e03e3e77f3bd17",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/qin-lung-ct/",
+    "source_title": "QIN LUNG CT — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2014
+    },
+    "evidence_description": "Documented release year = 2014"
+  },
+  {
+    "evidence_id": "ev-b30c09576ca74483",
+    "verification_scope": "release",
+    "target_id": "r-84e03e3e77f3bd17",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/qin-lung-ct/",
+    "source_title": "QIN LUNG CT — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY 3.0",
+      "access_type": "TCIA download under stated file licence"
+    },
+    "evidence_description": "Documented licence = CC BY 3.0, access type = TCIA download under stated file licence"
+  },
+  {
+    "evidence_id": "ev-61253de2ddf731f2",
+    "verification_scope": "release",
+    "target_id": "r-76247babc4cf6acc",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/",
+    "source_title": "QIN-LungCT-Seg — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT",
+        "Phantom CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Clinical and phantom CT",
+      "output_structure": "Repeated DICOM segmentations",
+      "annotation_type": [
+        "Repeated DICOM segmentations"
+      ],
+      "annotation_granularity": "Tumour and algorithm",
+      "original_tasks": [
+        "Segmentation reproducibility"
+      ],
+      "disease": [
+        "Non-small cell lung cancer"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT', 'Phantom CT'], anatomical region = ['Chest'], input structure = Clinical and phantom CT, output structure = Repeated DICOM segmentations, annotation type = ['Repeated DICOM segmentations'], annotation granularity = Tumour and algorithm, original tasks = ['Segmentation reproducibility'], disease = ['Non-small cell lung cancer']"
+  },
+  {
+    "evidence_id": "ev-424eb761a4429942",
+    "verification_scope": "release",
+    "target_id": "r-76247babc4cf6acc",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/",
+    "source_title": "QIN-LungCT-Seg — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2015,
+      "licence": "CC BY 3.0"
+    },
+    "evidence_description": "Documented release year = 2015, licence = CC BY 3.0"
+  },
+  {
+    "evidence_id": "ev-b9fdca713d4ebee7",
+    "verification_scope": "release",
+    "target_id": "r-8a5741c21124e3ac",
+    "verified_at": "2026-12-23",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/21452728/",
+    "source_title": "LIDC-IDRI — pubmed.ncbi.nlm.nih.gov",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "publication_year": 2011,
+      "paper_url": "https://pubmed.ncbi.nlm.nih.gov/21452728/"
+    },
+    "evidence_description": "Documented publication year = 2011, paper url = https://pubmed.ncbi.nlm.nih.gov/21452728/"
+  },
+  {
+    "evidence_id": "ev-b4f1c834f807c693",
+    "verification_scope": "release",
+    "target_id": "r-aa8a2bf4eadd8659",
+    "verified_at": "2026-12-23",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28732268/",
+    "source_title": "LUNA16 — pubmed.ncbi.nlm.nih.gov",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "publication_year": 2017,
+      "paper_url": "https://pubmed.ncbi.nlm.nih.gov/28732268/"
+    },
+    "evidence_description": "Documented publication year = 2017, paper url = https://pubmed.ncbi.nlm.nih.gov/28732268/"
+  },
+  {
+    "evidence_id": "ev-8487f9e705d521fd",
+    "verification_scope": "release",
+    "target_id": "r-50a88ba855f11a9a",
+    "verified_at": "2026-12-23",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/21714641/",
+    "source_title": "National Lung Screening Trial (NLST) — pubmed.ncbi.nlm.nih.gov",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "publication_year": 2011,
+      "paper_url": "https://pubmed.ncbi.nlm.nih.gov/21714641/"
+    },
+    "evidence_description": "Documented publication year = 2011, paper url = https://pubmed.ncbi.nlm.nih.gov/21714641/"
+  },
+  {
+    "evidence_id": "ev-665102a1e686fd3f",
+    "verification_scope": "release",
+    "target_id": "r-afa77b7c4bf75464",
+    "verified_at": "2026-12-23",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/21714641/",
+    "source_title": "National Lung Screening Trial — pubmed.ncbi.nlm.nih.gov",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "publication_year": 2011,
+      "paper_url": "https://pubmed.ncbi.nlm.nih.gov/21714641/"
+    },
+    "evidence_description": "Documented publication year = 2011, paper url = https://pubmed.ncbi.nlm.nih.gov/21714641/"
+  },
+  {
+    "evidence_id": "ev-07e0d0f9dfdd8281",
+    "verification_scope": "release",
+    "target_id": "r-447f19981448a332",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.nature.com/articles/ncomms5006",
+    "source_title": "NSCLC-Radiomics — www.nature.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "publication_year": 2014,
+      "paper_url": "https://www.nature.com/articles/ncomms5006"
+    },
+    "evidence_description": "Documented publication year = 2014, paper url = https://www.nature.com/articles/ncomms5006"
+  },
+  {
+    "evidence_id": "ev-e414ec1dd0e301f3",
+    "verification_scope": "release",
+    "target_id": "r-7edcccff57b9063e",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.nature.com/articles/ncomms5006",
+    "source_title": "NSCLC-Radiomics-Genomics — www.nature.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "publication_year": 2014,
+      "paper_url": "https://www.nature.com/articles/ncomms5006"
+    },
+    "evidence_description": "Documented publication year = 2014, paper url = https://www.nature.com/articles/ncomms5006"
+  },
+  {
+    "evidence_id": "ev-4cae1d0e23813dd7",
+    "verification_scope": "release",
+    "target_id": "r-5bb73d4468524820",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.nature.com/articles/ncomms5006",
+    "source_title": "NSCLC-Radiomics-Interobserver1 — www.nature.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "publication_year": 2014,
+      "paper_url": "https://www.nature.com/articles/ncomms5006"
+    },
+    "evidence_description": "Documented publication year = 2014, paper url = https://www.nature.com/articles/ncomms5006"
+  },
+  {
+    "evidence_id": "ev-b0362d8aa96a7e3f",
+    "verification_scope": "release",
+    "target_id": "r-878b7ea009f94896",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lctsc/",
+    "source_title": "LCTSC — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Radiotherapy planning CT",
+      "output_structure": "Organ contours",
+      "annotation_type": [
+        "Organ contours"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Organs at risk segmentation"
+      ],
+      "number_of_patients": 60,
+      "disease": [
+        "Lung cancer"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/lctsc/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Radiotherapy planning CT, output structure = Organ contours, annotation type = ['Organ contours'], annotation granularity = Voxel, original tasks = ['Organs at risk segmentation'], number of patients = 60, disease = ['Lung cancer'], homepage url = https://www.cancerimagingarchive.net/collection/lctsc/"
+  },
+  {
+    "evidence_id": "ev-75bf85f571e1b5f9",
+    "verification_scope": "release",
+    "target_id": "r-878b7ea009f94896",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lctsc/",
+    "source_title": "LCTSC — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2017
+    },
+    "evidence_description": "Documented release year = 2017"
+  },
+  {
+    "evidence_id": "ev-5d022aed316008f7",
+    "verification_scope": "release",
+    "target_id": "r-878b7ea009f94896",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lctsc/",
+    "source_title": "LCTSC — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY 3.0",
+      "access_type": "TCIA download under stated file licence"
+    },
+    "evidence_description": "Documented licence = CC BY 3.0, access type = TCIA download under stated file licence"
+  },
+  {
+    "evidence_id": "ev-358d188575e54dcf",
+    "verification_scope": "release",
+    "target_id": "r-6c1d95b7682ca8aa",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lung-pet-ct-dx/",
+    "source_title": "Lung-PET-CT-Dx — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT",
+        "PET/CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "CT and PET-CT",
+      "output_structure": "XML tumour boxes",
+      "annotation_type": [
+        "XML tumour boxes"
+      ],
+      "annotation_granularity": "Region",
+      "original_tasks": [
+        "Tumour localization"
+      ],
+      "number_of_patients": 355,
+      "disease": [
+        "Lung cancer"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/lung-pet-ct-dx/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT', 'PET/CT'], anatomical region = ['Chest'], input structure = CT and PET-CT, output structure = XML tumour boxes, annotation type = ['XML tumour boxes'], annotation granularity = Region, original tasks = ['Tumour localization'], number of patients = 355, disease = ['Lung cancer'], homepage url = https://www.cancerimagingarchive.net/collection/lung-pet-ct-dx/"
+  },
+  {
+    "evidence_id": "ev-02d3d9edee9f5c3a",
+    "verification_scope": "release",
+    "target_id": "r-6c1d95b7682ca8aa",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lung-pet-ct-dx/",
+    "source_title": "Lung-PET-CT-Dx — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2020
+    },
+    "evidence_description": "Documented release year = 2020"
+  },
+  {
+    "evidence_id": "ev-3365d24c8cc6262d",
+    "verification_scope": "release",
+    "target_id": "r-6c1d95b7682ca8aa",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lung-pet-ct-dx/",
+    "source_title": "Lung-PET-CT-Dx — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY 4.0",
+      "access_type": "TCIA download under stated file licence"
+    },
+    "evidence_description": "Documented licence = CC BY 4.0, access type = TCIA download under stated file licence"
+  },
+  {
+    "evidence_id": "ev-9227113449d65c07",
+    "verification_scope": "release",
+    "target_id": "r-685b2ecb96b7e33f",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/spie-aapm-lung-ct-challenge/",
+    "source_title": "SPIE-AAPM Lung CT Challenge — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "CT with nodules",
+      "output_structure": "Benign or malignant diagnosis",
+      "annotation_type": [
+        "Benign or malignant diagnosis"
+      ],
+      "annotation_granularity": "Nodule",
+      "original_tasks": [
+        "Nodule classification"
+      ],
+      "number_of_patients": 70,
+      "disease": [
+        "Pulmonary nodules"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/spie-aapm-lung-ct-challenge/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = CT with nodules, output structure = Benign or malignant diagnosis, annotation type = ['Benign or malignant diagnosis'], annotation granularity = Nodule, original tasks = ['Nodule classification'], number of patients = 70, disease = ['Pulmonary nodules'], homepage url = https://www.cancerimagingarchive.net/collection/spie-aapm-lung-ct-challenge/"
+  },
+  {
+    "evidence_id": "ev-26499cbbebe30acc",
+    "verification_scope": "release",
+    "target_id": "r-685b2ecb96b7e33f",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/spie-aapm-lung-ct-challenge/",
+    "source_title": "SPIE-AAPM Lung CT Challenge — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2014
+    },
+    "evidence_description": "Documented release year = 2014"
+  },
+  {
+    "evidence_id": "ev-4245034216ef7d3a",
+    "verification_scope": "release",
+    "target_id": "r-685b2ecb96b7e33f",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/spie-aapm-lung-ct-challenge/",
+    "source_title": "SPIE-AAPM Lung CT Challenge — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY 3.0",
+      "access_type": "TCIA download under stated file licence"
+    },
+    "evidence_description": "Documented licence = CC BY 3.0, access type = TCIA download under stated file licence"
+  },
+  {
+    "evidence_id": "ev-da2d8c1cfddc3306",
+    "verification_scope": "release",
+    "target_id": "r-d00a4cba05706b4e",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/4d-lung/",
+    "source_title": "4D-Lung — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "4D chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Respiratory phases during therapy",
+      "output_structure": "RT structures",
+      "annotation_type": [
+        "RT structures"
+      ],
+      "annotation_granularity": "Phase and structure",
+      "original_tasks": [
+        "Motion analysis"
+      ],
+      "number_of_patients": 20,
+      "disease": [
+        "Non-small cell lung cancer"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/4d-lung/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['4D chest CT'], anatomical region = ['Chest'], input structure = Respiratory phases during therapy, output structure = RT structures, annotation type = ['RT structures'], annotation granularity = Phase and structure, original tasks = ['Motion analysis'], number of patients = 20, disease = ['Non-small cell lung cancer'], homepage url = https://www.cancerimagingarchive.net/collection/4d-lung/"
+  },
+  {
+    "evidence_id": "ev-669810036909b296",
+    "verification_scope": "release",
+    "target_id": "r-d00a4cba05706b4e",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/4d-lung/",
+    "source_title": "4D-Lung — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2015
+    },
+    "evidence_description": "Documented release year = 2015"
+  },
+  {
+    "evidence_id": "ev-04f96f5580d1f4a5",
+    "verification_scope": "release",
+    "target_id": "r-d00a4cba05706b4e",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/4d-lung/",
+    "source_title": "4D-Lung — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY 3.0",
+      "access_type": "TCIA download under stated file licence"
+    },
+    "evidence_description": "Documented licence = CC BY 3.0, access type = TCIA download under stated file licence"
+  },
+  {
+    "evidence_id": "ev-8ac23ad87c6ddba4",
+    "verification_scope": "release",
+    "target_id": "r-32677c53f7409ecf",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/",
+    "source_title": "Lung-Fused-CT-Pathology — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT",
+        "Histopathology"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "CT linked to pathology",
+      "output_structure": "Lesion and vessel segmentations",
+      "annotation_type": [
+        "Lesion and vessel segmentations"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Lesion segmentation"
+      ],
+      "number_of_patients": 6,
+      "disease": [
+        "Lung cancer"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT', 'Histopathology'], anatomical region = ['Chest'], input structure = CT linked to pathology, output structure = Lesion and vessel segmentations, annotation type = ['Lesion and vessel segmentations'], annotation granularity = Voxel, original tasks = ['Lesion segmentation'], number of patients = 6, disease = ['Lung cancer'], homepage url = https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/"
+  },
+  {
+    "evidence_id": "ev-b6dbe18ad2289d49",
+    "verification_scope": "release",
+    "target_id": "r-32677c53f7409ecf",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/",
+    "source_title": "Lung-Fused-CT-Pathology — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2018
+    },
+    "evidence_description": "Documented release year = 2018"
+  },
+  {
+    "evidence_id": "ev-149cf4558fc49fd4",
+    "verification_scope": "release",
+    "target_id": "r-32677c53f7409ecf",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/",
+    "source_title": "Lung-Fused-CT-Pathology — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY 3.0",
+      "access_type": "TCIA download under stated file licence"
+    },
+    "evidence_description": "Documented licence = CC BY 3.0, access type = TCIA download under stated file licence"
+  },
+  {
+    "evidence_id": "ev-13e11b3c630c3141",
+    "verification_scope": "release",
+    "target_id": "r-b98240912f889a48",
+    "verified_at": "2026-12-23",
+    "source_url": "https://huggingface.co/datasets/ibrahimhamamci/CT-RATE",
+    "source_title": "CT-RATE — huggingface.co",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Noncontrast CT with multiple reconstructions",
+      "output_structure": "Report and abnormality labels",
+      "annotation_type": [
+        "Report and abnormality labels"
+      ],
+      "annotation_granularity": "Volume and report",
+      "original_tasks": [
+        "Radiology report generation",
+        "Abnormality classification"
+      ],
+      "number_of_patients": 21304,
+      "number_of_volumes": 25692,
+      "homepage_url": "https://huggingface.co/datasets/ibrahimhamamci/CT-RATE"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Noncontrast CT with multiple reconstructions, output structure = Report and abnormality labels, annotation type = ['Report and abnormality labels'], annotation granularity = Volume and report, original tasks = ['Radiology report generation', 'Abnormality classification'], number of patients = 21304, number of volumes = 25692, homepage url = https://huggingface.co/datasets/ibrahimhamamci/CT-RATE"
+  },
+  {
+    "evidence_id": "ev-963942c5b8df6a61",
+    "verification_scope": "release",
+    "target_id": "r-b98240912f889a48",
+    "verified_at": "2026-12-23",
+    "source_url": "https://huggingface.co/datasets/ibrahimhamamci/CT-RATE",
+    "source_title": "CT-RATE — huggingface.co",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "access_type": "Gated terms, commercial use requires prior permission"
+    },
+    "evidence_description": "Documented access type = Gated terms, commercial use requires prior permission"
+  },
+  {
+    "evidence_id": "ev-839ce80f28688357",
+    "verification_scope": "release",
+    "target_id": "r-219cbc57314c6bc7",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.nature.com/articles/s41467-022-30695-9",
+    "source_title": "MSD06-Lung — www.nature.com",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Preoperative thin-section CT",
+      "output_structure": "Tumour mask",
+      "annotation_type": [
+        "Tumour mask"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Tumour segmentation"
+      ],
+      "number_of_patients": 96,
+      "disease": [
+        "Non-small cell lung cancer"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Preoperative thin-section CT, output structure = Tumour mask, annotation type = ['Tumour mask'], annotation granularity = Voxel, original tasks = ['Tumour segmentation'], number of patients = 96, disease = ['Non-small cell lung cancer']"
+  },
+  {
+    "evidence_id": "ev-d584b402423c2b4d",
+    "verification_scope": "release",
+    "target_id": "r-219cbc57314c6bc7",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.nature.com/articles/s41467-022-30695-9",
+    "source_title": "MSD06-Lung — www.nature.com",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "paper_url": "https://www.nature.com/articles/s41467-022-30695-9",
+      "publication_year": 2022
+    },
+    "evidence_description": "Documented paper url = https://www.nature.com/articles/s41467-022-30695-9, publication year = 2022"
+  },
+  {
+    "evidence_id": "ev-2ec3ce21578505c5",
+    "verification_scope": "release",
+    "target_id": "r-60105cd9528d2c64",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/abs/1912.05950",
+    "source_title": "SegTHOR — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Thoracic CT",
+      "output_structure": "Manual organ contours",
+      "annotation_type": [
+        "Manual organ contours"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Organs at risk segmentation"
+      ],
+      "number_of_volumes": 60
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Thoracic CT, output structure = Manual organ contours, annotation type = ['Manual organ contours'], annotation granularity = Voxel, original tasks = ['Organs at risk segmentation'], number of volumes = 60"
+  },
+  {
+    "evidence_id": "ev-a434ad7e081e6f66",
+    "verification_scope": "release",
+    "target_id": "r-f37d3a0826ce36c9",
+    "verified_at": "2026-12-23",
+    "source_url": "https://image.diku.dk/exact/information.php",
+    "source_title": "EXACT09 — image.diku.dk",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Multicentre volumetric CT",
+      "output_structure": "Airway tree",
+      "annotation_type": [
+        "Airway tree"
+      ],
+      "annotation_granularity": "Airway branch",
+      "original_tasks": [
+        "Airway extraction"
+      ],
+      "homepage_url": "https://image.diku.dk/exact/information.php"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Multicentre volumetric CT, output structure = Airway tree, annotation type = ['Airway tree'], annotation granularity = Airway branch, original tasks = ['Airway extraction'], homepage url = https://image.diku.dk/exact/information.php"
+  },
+  {
+    "evidence_id": "ev-1dfec362b62c62d3",
+    "verification_scope": "release",
+    "target_id": "r-b8a76611beda89e3",
+    "verified_at": "2026-12-23",
+    "source_url": "https://lola11.grand-challenge.org/Details/",
+    "source_title": "LOLA11 — lola11.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "CT with variable abnormalities",
+      "output_structure": "Lung mask;Lobe mask",
+      "annotation_type": [
+        "Lung mask",
+        "Lobe mask"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Lung segmentation",
+        "Lobe segmentation"
+      ],
+      "homepage_url": "https://lola11.grand-challenge.org/Details/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = CT with variable abnormalities, output structure = Lung mask;Lobe mask, annotation type = ['Lung mask', 'Lobe mask'], annotation granularity = Voxel, original tasks = ['Lung segmentation', 'Lobe segmentation'], homepage url = https://lola11.grand-challenge.org/Details/"
+  },
+  {
+    "evidence_id": "ev-99dac6ffd85b87b1",
+    "verification_scope": "release",
+    "target_id": "r-faaeb3230649814f",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/abs/2303.05745",
+    "source_title": "ATM'22 — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Volumetric CT",
+      "output_structure": "Airway annotation",
+      "annotation_type": [
+        "Airway annotation"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Airway segmentation"
+      ],
+      "number_of_volumes": 500
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Volumetric CT, output structure = Airway annotation, annotation type = ['Airway annotation'], annotation granularity = Voxel, original tasks = ['Airway segmentation'], number of volumes = 500"
+  },
+  {
+    "evidence_id": "ev-51e8cbfd2fde7331",
+    "verification_scope": "release",
+    "target_id": "r-4b08a3322ca45e44",
+    "verified_at": "2026-12-23",
+    "source_url": "https://ribfrac.grand-challenge.org/overview/",
+    "source_title": "RibFrac2020 — ribfrac.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "CT with fracture annotations",
+      "output_structure": "Fracture locations;Fracture classes",
+      "annotation_type": [
+        "Fracture locations",
+        "Fracture classes"
+      ],
+      "annotation_granularity": "Rib lesion",
+      "original_tasks": [
+        "Fracture detection",
+        "Fracture classification"
+      ],
+      "number_of_volumes": 660,
+      "disease": [
+        "Rib fracture"
+      ],
+      "homepage_url": "https://ribfrac.grand-challenge.org/overview/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = CT with fracture annotations, output structure = Fracture locations;Fracture classes, annotation type = ['Fracture locations', 'Fracture classes'], annotation granularity = Rib lesion, original tasks = ['Fracture detection', 'Fracture classification'], number of volumes = 660, disease = ['Rib fracture'], homepage url = https://ribfrac.grand-challenge.org/overview/"
+  },
+  {
+    "evidence_id": "ev-8547ff8eb1f4da2c",
+    "verification_scope": "release",
+    "target_id": "r-414bc10a7bb29c47",
+    "verified_at": "2026-12-23",
+    "source_url": "https://lndb.grand-challenge.org/Data/",
+    "source_title": "LNDb — lndb.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Porto CT",
+      "output_structure": "Reader nodule marks",
+      "annotation_type": [
+        "Reader nodule marks"
+      ],
+      "annotation_granularity": "Nodule",
+      "original_tasks": [
+        "Nodule detection"
+      ],
+      "number_of_volumes": 294,
+      "disease": [
+        "Pulmonary nodules"
+      ],
+      "homepage_url": "https://lndb.grand-challenge.org/Data/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Porto CT, output structure = Reader nodule marks, annotation type = ['Reader nodule marks'], annotation granularity = Nodule, original tasks = ['Nodule detection'], number of volumes = 294, disease = ['Pulmonary nodules'], homepage url = https://lndb.grand-challenge.org/Data/"
+  },
+  {
+    "evidence_id": "ev-516538fca1f1ac11",
+    "verification_scope": "release",
+    "target_id": "r-0c7957e51046899e",
+    "verified_at": "2026-12-23",
+    "source_url": "https://lnqproject.org/datasets/",
+    "source_title": "LNQ2023 — lnqproject.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Heterogeneous CT",
+      "output_structure": "Mediastinal node regions",
+      "annotation_type": [
+        "Mediastinal node regions"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Lymph node segmentation"
+      ],
+      "homepage_url": "https://lnqproject.org/datasets/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Heterogeneous CT, output structure = Mediastinal node regions, annotation type = ['Mediastinal node regions'], annotation granularity = Voxel, original tasks = ['Lymph node segmentation'], homepage url = https://lnqproject.org/datasets/"
+  },
+  {
+    "evidence_id": "ev-37bc7a96e5e57a99",
+    "verification_scope": "release",
+    "target_id": "r-ee4b3e148be98538",
+    "verified_at": "2026-12-23",
+    "source_url": "http://www.via.cornell.edu/lungdb.html",
+    "source_title": "ELCAP Public Lung Image Database — www.via.cornell.edu",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Low-dose chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Low-dose whole lung CT",
+      "output_structure": "Nodule locations",
+      "annotation_type": [
+        "Nodule locations"
+      ],
+      "annotation_granularity": "Nodule",
+      "original_tasks": [
+        "Nodule detection"
+      ],
+      "number_of_volumes": 50,
+      "disease": [
+        "Pulmonary nodules"
+      ],
+      "homepage_url": "http://www.via.cornell.edu/lungdb.html"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Low-dose chest CT'], anatomical region = ['Chest'], input structure = Low-dose whole lung CT, output structure = Nodule locations, annotation type = ['Nodule locations'], annotation granularity = Nodule, original tasks = ['Nodule detection'], number of volumes = 50, disease = ['Pulmonary nodules'], homepage url = http://www.via.cornell.edu/lungdb.html"
+  },
+  {
+    "evidence_id": "ev-1ca8a2204be37c31",
+    "verification_scope": "release",
+    "target_id": "r-d33a1f0e914c05f3",
+    "verified_at": "2026-12-23",
+    "source_url": "http://www.via.cornell.edu/crpf.html",
+    "source_title": "Public Lung Database To Address Drug Response — www.via.cornell.edu",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Serial CT",
+      "output_structure": "Lesion measurements",
+      "annotation_type": [
+        "Lesion measurements"
+      ],
+      "annotation_granularity": "Lesion",
+      "original_tasks": [
+        "Drug response assessment"
+      ],
+      "disease": [
+        "Lung cancer"
+      ],
+      "homepage_url": "http://www.via.cornell.edu/crpf.html"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Serial CT, output structure = Lesion measurements, annotation type = ['Lesion measurements'], annotation granularity = Lesion, original tasks = ['Drug response assessment'], disease = ['Lung cancer'], homepage url = http://www.via.cornell.edu/crpf.html"
+  },
+  {
+    "evidence_id": "ev-91c43536c01ee50c",
+    "verification_scope": "release",
+    "target_id": "r-ffb93a09738080d5",
+    "verified_at": "2026-12-23",
+    "source_url": "https://anode09.grand-challenge.org/Home/",
+    "source_title": "ANODE09 — anode09.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Chest CT",
+      "output_structure": "Nodule locations",
+      "annotation_type": [
+        "Nodule locations"
+      ],
+      "annotation_granularity": "Nodule",
+      "original_tasks": [
+        "Nodule detection"
+      ],
+      "disease": [
+        "Pulmonary nodules"
+      ],
+      "homepage_url": "https://anode09.grand-challenge.org/Home/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Chest CT, output structure = Nodule locations, annotation type = ['Nodule locations'], annotation granularity = Nodule, original tasks = ['Nodule detection'], disease = ['Pulmonary nodules'], homepage url = https://anode09.grand-challenge.org/Home/"
+  },
+  {
+    "evidence_id": "ev-a3e0acdd166a2650",
+    "verification_scope": "release",
+    "target_id": "r-bf70571a68939fe5",
+    "verified_at": "2026-12-23",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/25113321/",
+    "source_title": "VESSEL12 — pubmed.ncbi.nlm.nih.gov",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Chest CT",
+      "output_structure": "Vessel references",
+      "annotation_type": [
+        "Vessel references"
+      ],
+      "annotation_granularity": "Vessel",
+      "original_tasks": [
+        "Vessel segmentation"
+      ],
+      "number_of_volumes": 20
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Chest CT, output structure = Vessel references, annotation type = ['Vessel references'], annotation granularity = Vessel, original tasks = ['Vessel segmentation'], number of volumes = 20"
+  },
+  {
+    "evidence_id": "ev-7de22d0607af53f3",
+    "verification_scope": "release",
+    "target_id": "r-353c34ed8c9c6a91",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/midrc-ricord-1a/",
+    "source_title": "MIDRC-RICORD-1a — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Axial CT",
+      "output_structure": "Lesion masks and diagnosis",
+      "annotation_type": [
+        "Lesion masks and diagnosis"
+      ],
+      "annotation_granularity": "Voxel and examination",
+      "original_tasks": [
+        "Lesion segmentation",
+        "Diagnosis"
+      ],
+      "number_of_patients": 110,
+      "number_of_volumes": 120,
+      "disease": [
+        "COVID-19"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/midrc-ricord-1a/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Axial CT, output structure = Lesion masks and diagnosis, annotation type = ['Lesion masks and diagnosis'], annotation granularity = Voxel and examination, original tasks = ['Lesion segmentation', 'Diagnosis'], number of patients = 110, number of volumes = 120, disease = ['COVID-19'], homepage url = https://www.cancerimagingarchive.net/collection/midrc-ricord-1a/"
+  },
+  {
+    "evidence_id": "ev-e43fb944ea9c052e",
+    "verification_scope": "release",
+    "target_id": "r-51aaf51ad38d91bf",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/",
+    "source_title": "MIDRC-RICORD-1B — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Negative thoracic CT",
+      "output_structure": "COVID-negative status",
+      "annotation_type": [
+        "COVID-negative status"
+      ],
+      "annotation_granularity": "Examination",
+      "original_tasks": [
+        "Negative control evaluation"
+      ],
+      "number_of_patients": 117,
+      "number_of_volumes": 120,
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Negative thoracic CT, output structure = COVID-negative status, annotation type = ['COVID-negative status'], annotation granularity = Examination, original tasks = ['Negative control evaluation'], number of patients = 117, number of volumes = 120, homepage url = https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/"
+  },
+  {
+    "evidence_id": "ev-b4a44c1122ec9282",
+    "verification_scope": "release",
+    "target_id": "r-51aaf51ad38d91bf",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/",
+    "source_title": "MIDRC-RICORD-1B — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2021
+    },
+    "evidence_description": "Documented release year = 2021"
+  },
+  {
+    "evidence_id": "ev-a06a7ba96216fe52",
+    "verification_scope": "release",
+    "target_id": "r-51aaf51ad38d91bf",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/",
+    "source_title": "MIDRC-RICORD-1B — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY-NC 4.0",
+      "access_type": "TCIA download under stated file licence"
+    },
+    "evidence_description": "Documented licence = CC BY-NC 4.0, access type = TCIA download under stated file licence"
+  },
+  {
+    "evidence_id": "ev-6901f953acbf07cd",
+    "verification_scope": "release",
+    "target_id": "r-3da189c62ae6b621",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/ct-images-in-covid-19/",
+    "source_title": "CT Images in COVID-19 — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Initial or serial CT",
+      "output_structure": "Infection status",
+      "annotation_type": [
+        "Infection status"
+      ],
+      "annotation_granularity": "Patient and time point",
+      "original_tasks": [
+        "Disease course analysis"
+      ],
+      "number_of_patients": 661,
+      "disease": [
+        "COVID-19"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/ct-images-in-covid-19/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Initial or serial CT, output structure = Infection status, annotation type = ['Infection status'], annotation granularity = Patient and time point, original tasks = ['Disease course analysis'], number of patients = 661, disease = ['COVID-19'], homepage url = https://www.cancerimagingarchive.net/collection/ct-images-in-covid-19/"
+  },
+  {
+    "evidence_id": "ev-5ff4f696a4293f90",
+    "verification_scope": "release",
+    "target_id": "r-3da189c62ae6b621",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/ct-images-in-covid-19/",
+    "source_title": "CT Images in COVID-19 — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2020
+    },
+    "evidence_description": "Documented release year = 2020"
+  },
+  {
+    "evidence_id": "ev-258a3c47657253cb",
+    "verification_scope": "release",
+    "target_id": "r-006efcb409431999",
+    "verified_at": "2026-12-23",
+    "source_url": "https://covid-segmentation.grand-challenge.org/COVID-19-20/",
+    "source_title": "COVID-19-20 Lung CT Lesion Segmentation Challenge — covid-segmentation.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Lung CT",
+      "output_structure": "Lesion mask",
+      "annotation_type": [
+        "Lesion mask"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Lesion segmentation"
+      ],
+      "disease": [
+        "COVID-19"
+      ],
+      "homepage_url": "https://covid-segmentation.grand-challenge.org/COVID-19-20/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Lung CT, output structure = Lesion mask, annotation type = ['Lesion mask'], annotation granularity = Voxel, original tasks = ['Lesion segmentation'], disease = ['COVID-19'], homepage url = https://covid-segmentation.grand-challenge.org/COVID-19-20/"
+  },
+  {
+    "evidence_id": "ev-af38755ed160fb47",
+    "verification_scope": "release",
+    "target_id": "r-68cb56e8e37690d7",
+    "verified_at": "2026-12-23",
+    "source_url": "https://stoic2021.grand-challenge.org/stoic-db/",
+    "source_title": "STOIC2021 — stoic2021.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "One selected CT per participant",
+      "output_structure": "RT-PCR status",
+      "annotation_type": [
+        "RT-PCR status"
+      ],
+      "annotation_granularity": "Participant",
+      "original_tasks": [
+        "COVID-19 classification"
+      ],
+      "number_of_patients": 10735,
+      "disease": [
+        "COVID-19"
+      ],
+      "homepage_url": "https://stoic2021.grand-challenge.org/stoic-db/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = One selected CT per participant, output structure = RT-PCR status, annotation type = ['RT-PCR status'], annotation granularity = Participant, original tasks = ['COVID-19 classification'], number of patients = 10735, disease = ['COVID-19'], homepage url = https://stoic2021.grand-challenge.org/stoic-db/"
+  },
+  {
+    "evidence_id": "ev-cdc84421edc8a879",
+    "verification_scope": "release",
+    "target_id": "r-b9034c7a90151142",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/abs/2003.13865",
+    "source_title": "COVID_CT_COVID-CT — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Published CT slices",
+      "output_structure": "COVID-19 status",
+      "annotation_type": [
+        "COVID-19 status"
+      ],
+      "annotation_granularity": "Slice",
+      "original_tasks": [
+        "COVID-19 classification"
+      ],
+      "disease": [
+        "COVID-19"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Published CT slices, output structure = COVID-19 status, annotation type = ['COVID-19 status'], annotation granularity = Slice, original tasks = ['COVID-19 classification'], disease = ['COVID-19']"
+  },
+  {
+    "evidence_id": "ev-8f49108a7be9a089",
+    "verification_scope": "release",
+    "target_id": "r-386fcc33e6d39bf3",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.medrxiv.org/content/10.1101/2020.04.24.20078584v3",
+    "source_title": "SARS-COV-2 Ct-Scan Dataset — www.medrxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "CT images",
+      "output_structure": "SARS-CoV-2 status",
+      "annotation_type": [
+        "SARS-CoV-2 status"
+      ],
+      "annotation_granularity": "Image",
+      "original_tasks": [
+        "COVID-19 classification"
+      ],
+      "disease": [
+        "COVID-19"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = CT images, output structure = SARS-CoV-2 status, annotation type = ['SARS-CoV-2 status'], annotation granularity = Image, original tasks = ['COVID-19 classification'], disease = ['COVID-19']"
+  },
+  {
+    "evidence_id": "ev-f26c04b50de4172c",
+    "verification_scope": "release",
+    "target_id": "r-85c66bd231e96b00",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.kaggle.com/competitions/osic-pulmonary-fibrosis-progression/data?select=test",
+    "source_title": "OSIC Pulmonary Fibrosis Progression — www.kaggle.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "CT and baseline clinical data",
+      "output_structure": "Lung function decline",
+      "annotation_type": [
+        "Lung function decline"
+      ],
+      "annotation_granularity": "Patient over time",
+      "original_tasks": [
+        "Disease progression prediction"
+      ],
+      "disease": [
+        "Pulmonary fibrosis"
+      ],
+      "homepage_url": "https://www.kaggle.com/competitions/osic-pulmonary-fibrosis-progression/data?select=test"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = CT and baseline clinical data, output structure = Lung function decline, annotation type = ['Lung function decline'], annotation granularity = Patient over time, original tasks = ['Disease progression prediction'], disease = ['Pulmonary fibrosis'], homepage url = https://www.kaggle.com/competitions/osic-pulmonary-fibrosis-progression/data?select=test"
+  },
+  {
+    "evidence_id": "ev-a8be816595c27956",
+    "verification_scope": "release",
+    "target_id": "r-a5cdc9c4fbff2dfb",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.imageclef.org/2018/tuberculosis",
+    "source_title": "ImageCLEFtuberculosis 2018 — www.imageclef.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Chest CT",
+      "output_structure": "Resistance;TB type;Severity",
+      "annotation_type": [
+        "Resistance",
+        "TB type",
+        "Severity"
+      ],
+      "annotation_granularity": "Patient",
+      "original_tasks": [
+        "Drug resistance prediction",
+        "Tuberculosis typing",
+        "Severity scoring"
+      ],
+      "disease": [
+        "Tuberculosis"
+      ],
+      "homepage_url": "https://www.imageclef.org/2018/tuberculosis"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Chest CT, output structure = Resistance;TB type;Severity, annotation type = ['Resistance', 'TB type', 'Severity'], annotation granularity = Patient, original tasks = ['Drug resistance prediction', 'Tuberculosis typing', 'Severity scoring'], disease = ['Tuberculosis'], homepage url = https://www.imageclef.org/2018/tuberculosis"
+  },
+  {
+    "evidence_id": "ev-a565061c1216c833",
+    "verification_scope": "release",
+    "target_id": "r-fec7082b862c58ea",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.imageclef.org/2017/tuberculosis",
+    "source_title": "ImageCLEF 2017 Tuberculosis — www.imageclef.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Chest CT",
+      "output_structure": "Resistance;TB type",
+      "annotation_type": [
+        "Resistance",
+        "TB type"
+      ],
+      "annotation_granularity": "Patient",
+      "original_tasks": [
+        "Drug resistance prediction",
+        "Tuberculosis typing"
+      ],
+      "disease": [
+        "Tuberculosis"
+      ],
+      "homepage_url": "https://www.imageclef.org/2017/tuberculosis"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Chest CT, output structure = Resistance;TB type, annotation type = ['Resistance', 'TB type'], annotation granularity = Patient, original tasks = ['Drug resistance prediction', 'Tuberculosis typing'], disease = ['Tuberculosis'], homepage url = https://www.imageclef.org/2017/tuberculosis"
+  },
+  {
+    "evidence_id": "ev-d4dac98f44b65962",
+    "verification_scope": "release",
+    "target_id": "r-f1c9d976761ee838",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.nature.com/articles/sdata2018180",
+    "source_title": "FUMPE — www.nature.com",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT pulmonary angiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "CT angiogram",
+      "output_structure": "Ground truth and Qanadli score",
+      "annotation_type": [
+        "Ground truth and Qanadli score"
+      ],
+      "annotation_granularity": "Examination",
+      "original_tasks": [
+        "Embolism detection"
+      ],
+      "number_of_patients": 35,
+      "disease": [
+        "Pulmonary embolism"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT pulmonary angiography'], anatomical region = ['Chest'], input structure = CT angiogram, output structure = Ground truth and Qanadli score, annotation type = ['Ground truth and Qanadli score'], annotation granularity = Examination, original tasks = ['Embolism detection'], number of patients = 35, disease = ['Pulmonary embolism']"
+  },
+  {
+    "evidence_id": "ev-d9610304ba7b2ea1",
+    "verification_scope": "release",
+    "target_id": "r-c0f6fa7d5c6953f5",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/abs/2003.13440",
+    "source_title": "CAD-PE — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT pulmonary angiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Annotated angiogram",
+      "output_structure": "Embolus marks",
+      "annotation_type": [
+        "Embolus marks"
+      ],
+      "annotation_granularity": "Examination",
+      "original_tasks": [
+        "Embolism detection"
+      ],
+      "disease": [
+        "Pulmonary embolism"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT pulmonary angiography'], anatomical region = ['Chest'], input structure = Annotated angiogram, output structure = Embolus marks, annotation type = ['Embolus marks'], annotation granularity = Examination, original tasks = ['Embolism detection'], disease = ['Pulmonary embolism']"
+  },
+  {
+    "evidence_id": "ev-6e03eac769002864",
+    "verification_scope": "release",
+    "target_id": "r-c7fcd4c3ff2f044a",
+    "verified_at": "2026-12-23",
+    "source_url": "https://som-shahlab.github.io/inspect-website/",
+    "source_title": "INSPECT — som-shahlab.github.io",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT pulmonary angiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "CTPA with EHR and report",
+      "output_structure": "Diagnosis and outcomes",
+      "annotation_type": [
+        "Diagnosis and outcomes"
+      ],
+      "annotation_granularity": "Examination",
+      "original_tasks": [
+        "Diagnosis",
+        "Prognosis"
+      ],
+      "number_of_patients": 19402,
+      "disease": [
+        "Pulmonary embolism"
+      ],
+      "homepage_url": "https://som-shahlab.github.io/inspect-website/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT pulmonary angiography'], anatomical region = ['Chest'], input structure = CTPA with EHR and report, output structure = Diagnosis and outcomes, annotation type = ['Diagnosis and outcomes'], annotation granularity = Examination, original tasks = ['Diagnosis', 'Prognosis'], number of patients = 19402, disease = ['Pulmonary embolism'], homepage url = https://som-shahlab.github.io/inspect-website/"
+  },
+  {
+    "evidence_id": "ev-2ffe1b983ff5450f",
+    "verification_scope": "release",
+    "target_id": "r-078c97b6bb456e6f",
+    "verified_at": "2026-12-23",
+    "source_url": "https://pubs.rsna.org/doi/pdf/10.1148/ryai.2021200254?download=true#page=3",
+    "source_title": "RSNA STR Pulmonary Embolism Detection — pubs.rsna.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT pulmonary angiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "CT pulmonary angiogram",
+      "output_structure": "Embolism labels",
+      "annotation_type": [
+        "Embolism labels"
+      ],
+      "annotation_granularity": "Examination",
+      "original_tasks": [
+        "Embolism detection"
+      ],
+      "number_of_patients": 12195,
+      "disease": [
+        "Pulmonary embolism"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT pulmonary angiography'], anatomical region = ['Chest'], input structure = CT pulmonary angiogram, output structure = Embolism labels, annotation type = ['Embolism labels'], annotation granularity = Examination, original tasks = ['Embolism detection'], number of patients = 12195, disease = ['Pulmonary embolism']"
+  },
+  {
+    "evidence_id": "ev-899d30f7898898fe",
+    "verification_scope": "release",
+    "target_id": "r-b9034c7a90151142",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/abs/2003.13865",
+    "source_title": "COVID_CT_COVID-CT — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "paper_url": "https://arxiv.org/abs/2003.13865"
+    },
+    "evidence_description": "Documented paper url = https://arxiv.org/abs/2003.13865"
+  },
+  {
+    "evidence_id": "ev-6a07f0a8fa261f69",
+    "verification_scope": "release",
+    "target_id": "r-386fcc33e6d39bf3",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.medrxiv.org/content/10.1101/2020.04.24.20078584v3",
+    "source_title": "SARS-COV-2 Ct-Scan Dataset — www.medrxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "paper_url": "https://www.medrxiv.org/content/10.1101/2020.04.24.20078584v3"
+    },
+    "evidence_description": "Documented paper url = https://www.medrxiv.org/content/10.1101/2020.04.24.20078584v3"
+  },
+  {
+    "evidence_id": "ev-c00132004db911d6",
+    "verification_scope": "release",
+    "target_id": "r-60105cd9528d2c64",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/abs/1912.05950",
+    "source_title": "SegTHOR — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "paper_url": "https://arxiv.org/abs/1912.05950"
+    },
+    "evidence_description": "Documented paper url = https://arxiv.org/abs/1912.05950"
+  },
+  {
+    "evidence_id": "ev-4ce764c07551d1d0",
+    "verification_scope": "release",
+    "target_id": "r-faaeb3230649814f",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/abs/2303.05745",
+    "source_title": "ATM'22 — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "paper_url": "https://arxiv.org/abs/2303.05745"
+    },
+    "evidence_description": "Documented paper url = https://arxiv.org/abs/2303.05745"
+  },
+  {
+    "evidence_id": "ev-3e61f68a51019d9d",
+    "verification_scope": "release",
+    "target_id": "r-f1c9d976761ee838",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.nature.com/articles/sdata2018180",
+    "source_title": "FUMPE — www.nature.com",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "paper_url": "https://www.nature.com/articles/sdata2018180"
+    },
+    "evidence_description": "Documented paper url = https://www.nature.com/articles/sdata2018180"
+  },
+  {
+    "evidence_id": "ev-6491d4651b93ace1",
+    "verification_scope": "release",
+    "target_id": "r-078c97b6bb456e6f",
+    "verified_at": "2026-12-23",
+    "source_url": "https://pubs.rsna.org/doi/pdf/10.1148/ryai.2021200254?download=true#page=3",
+    "source_title": "RSNA STR Pulmonary Embolism Detection — pubs.rsna.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "paper_url": "https://pubs.rsna.org/doi/pdf/10.1148/ryai.2021200254?download=true#page=3"
+    },
+    "evidence_description": "Documented paper url = https://pubs.rsna.org/doi/pdf/10.1148/ryai.2021200254?download=true#page=3"
+  },
+  {
+    "evidence_id": "ev-4735e52ac4a4265c",
+    "verification_scope": "release",
+    "target_id": "r-c0f6fa7d5c6953f5",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/abs/2003.13440",
+    "source_title": "CAD-PE — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "paper_url": "https://arxiv.org/abs/2003.13440"
+    },
+    "evidence_description": "Documented paper url = https://arxiv.org/abs/2003.13440"
+  },
+  {
+    "evidence_id": "ev-039b31014a16e9ba",
+    "verification_scope": "release",
+    "target_id": "r-bf70571a68939fe5",
+    "verified_at": "2026-12-23",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/25113321/",
+    "source_title": "VESSEL12 — pubmed.ncbi.nlm.nih.gov",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "paper_url": "https://pubmed.ncbi.nlm.nih.gov/25113321/"
+    },
+    "evidence_description": "Documented paper url = https://pubmed.ncbi.nlm.nih.gov/25113321/"
+  },
+  {
+    "evidence_id": "ev-1c70429477f63cf8",
+    "verification_scope": "release",
+    "target_id": "r-aa8a2bf4eadd8659",
+    "verified_at": "2026-12-23",
+    "source_url": "https://luna16.grand-challenge.org/Data/",
+    "source_title": "LUNA16 — luna16.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Selection and reader agreement filtering for detection",
+    "relationship": {
+      "target_release_id": "r-8a5741c21124e3ac",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Selection and reader agreement filtering for detection"
+    }
+  },
+  {
+    "evidence_id": "ev-8a59f3a243a7cad5",
+    "verification_scope": "release",
+    "target_id": "r-2825936c3afc2d8d",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/",
+    "source_title": "DICOM-LIDC-IDRI-Nodules — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "DICOM encoding of selected XML findings",
+    "relationship": {
+      "target_release_id": "r-8a5741c21124e3ac",
+      "relationship_type": "derived_from",
+      "newly_added_information": "DICOM encoding of selected XML findings"
+    }
+  },
+  {
+    "evidence_id": "ev-79285db063d150fa",
+    "verification_scope": "release",
+    "target_id": "r-d97284088c252bac",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/plethora/",
+    "source_title": "PleThora — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Cavity and effusion delineation on Lung1 scans",
+    "relationship": {
+      "target_release_id": "r-447f19981448a332",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Cavity and effusion delineation on Lung1 scans"
+    }
+  },
+  {
+    "evidence_id": "ev-1585e0ecac44f7ec",
+    "verification_scope": "release",
+    "target_id": "r-b2aba8f511fdbb54",
+    "verified_at": "2026-12-23",
+    "source_url": "https://learn2reg.grand-challenge.org/learn2reg-2022/",
+    "source_title": "Learn2Reg NLST — learn2reg.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "NLST CT registration benchmark",
+    "relationship": {
+      "target_release_id": "r-50a88ba855f11a9a",
+      "relationship_type": "derived_from",
+      "newly_added_information": "NLST CT registration benchmark"
+    }
+  },
+  {
+    "evidence_id": "ev-96d572955389d4b3",
+    "verification_scope": "release",
+    "target_id": "r-a1a4b9d7fc11b4bb",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/",
+    "source_title": "RIDER-LungCT-Seg — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Tumour contours for a subset of repeat examinations",
+    "relationship": {
+      "target_release_id": "r-d0aef039628b45b7",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Tumour contours for a subset of repeat examinations"
+    }
+  },
+  {
+    "evidence_id": "ev-3408f6606b56724b",
+    "verification_scope": "release",
+    "target_id": "r-76247babc4cf6acc",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/",
+    "source_title": "QIN-LungCT-Seg — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "RIDER input to the multi-source experiment",
+    "relationship": {
+      "target_release_id": "r-d0aef039628b45b7",
+      "relationship_type": "derived_from",
+      "newly_added_information": "RIDER input to the multi-source experiment"
+    }
+  },
+  {
+    "evidence_id": "ev-68d810d7afa467bc",
+    "verification_scope": "release",
+    "target_id": "r-76247babc4cf6acc",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/",
+    "source_title": "QIN-LungCT-Seg — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "LIDC input to the multi-source experiment",
+    "relationship": {
+      "target_release_id": "r-8a5741c21124e3ac",
+      "relationship_type": "derived_from",
+      "newly_added_information": "LIDC input to the multi-source experiment"
+    }
+  },
+  {
+    "evidence_id": "ev-c0903ce0b8233fc1",
+    "verification_scope": "release",
+    "target_id": "r-76247babc4cf6acc",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/",
+    "source_title": "QIN-LungCT-Seg — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "QIN lung input to the segmentation comparison",
+    "relationship": {
+      "target_release_id": "r-84e03e3e77f3bd17",
+      "relationship_type": "derived_from",
+      "newly_added_information": "QIN lung input to the segmentation comparison"
+    }
+  },
+  {
+    "evidence_id": "ev-8ed9084877b26a72",
+    "verification_scope": "release",
+    "target_id": "r-a5cdc9c4fbff2dfb",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.imageclef.org/2018/tuberculosis",
+    "source_title": "ImageCLEFtuberculosis 2018 — www.imageclef.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "TB typing expansion including repeated patients",
+    "relationship": {
+      "target_release_id": "r-fec7082b862c58ea",
+      "relationship_type": "derived_from",
+      "newly_added_information": "TB typing expansion including repeated patients"
+    }
+  },
+  {
+    "evidence_id": "ev-8858f7e7f41f7865",
+    "verification_scope": "release",
+    "target_id": "r-2fb79ef7ab49c834",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lungct-diagnosis/",
+    "source_title": "LungCT-Diagnosis — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Diagnostic contrast-enhanced CT",
+      "output_structure": "Quantitative features and survival",
+      "annotation_type": [
+        "Quantitative features and survival"
+      ],
+      "annotation_granularity": "Tumour and patient",
+      "original_tasks": [
+        "Survival stratification"
+      ],
+      "number_of_patients": 61,
+      "disease": [
+        "Lung adenocarcinoma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/lungct-diagnosis/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Diagnostic contrast-enhanced CT, output structure = Quantitative features and survival, annotation type = ['Quantitative features and survival'], annotation granularity = Tumour and patient, original tasks = ['Survival stratification'], number of patients = 61, disease = ['Lung adenocarcinoma'], homepage url = https://www.cancerimagingarchive.net/collection/lungct-diagnosis/"
+  },
+  {
+    "evidence_id": "ev-d53e36c648945c2a",
+    "verification_scope": "release",
+    "target_id": "r-2fb79ef7ab49c834",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lungct-diagnosis/",
+    "source_title": "LungCT-Diagnosis — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2014
+    },
+    "evidence_description": "Documented release year = 2014"
+  },
+  {
+    "evidence_id": "ev-1142116de3805d5c",
+    "verification_scope": "release",
+    "target_id": "r-2fb79ef7ab49c834",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lungct-diagnosis/",
+    "source_title": "LungCT-Diagnosis — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY 3.0",
+      "access_type": "TCIA download under stated file licence"
+    },
+    "evidence_description": "Documented licence = CC BY 3.0, access type = TCIA download under stated file licence"
+  },
+  {
+    "evidence_id": "ev-0b12014a72d52678",
+    "verification_scope": "release",
+    "target_id": "r-beab487b7d6899b7",
+    "verified_at": "2026-12-23",
+    "source_url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406",
+    "source_title": "LUAD-CT-Survival — wiki.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Presurgical CT and seeded tumour masks",
+      "output_structure": "Survival quartile and radiomic features",
+      "annotation_type": [
+        "Survival quartile and radiomic features"
+      ],
+      "annotation_granularity": "Patient",
+      "original_tasks": [
+        "Survival classification"
+      ],
+      "number_of_patients": 40,
+      "disease": [
+        "Lung adenocarcinoma"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Presurgical CT and seeded tumour masks, output structure = Survival quartile and radiomic features, annotation type = ['Survival quartile and radiomic features'], annotation granularity = Patient, original tasks = ['Survival classification'], number of patients = 40, disease = ['Lung adenocarcinoma']"
+  },
+  {
+    "evidence_id": "ev-ad8b1eb73a64402e",
+    "verification_scope": "release",
+    "target_id": "r-beab487b7d6899b7",
+    "verified_at": "2026-12-23",
+    "source_url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406",
+    "source_title": "LUAD-CT-Survival — wiki.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2017
+    },
+    "evidence_description": "Documented release year = 2017"
+  },
+  {
+    "evidence_id": "ev-26679be63bc0f906",
+    "verification_scope": "release",
+    "target_id": "r-6d9bbbcaf22562b8",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/",
+    "source_title": "Radiomic-Feature-Standards — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT",
+        "Computational phantom"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "LIDC scans and digital reference objects",
+      "output_structure": "Cross-software feature measurements",
+      "annotation_type": [
+        "Cross-software feature measurements"
+      ],
+      "annotation_granularity": "Volume of interest",
+      "original_tasks": [
+        "Radiomic feature agreement"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT', 'Computational phantom'], anatomical region = ['Chest'], input structure = LIDC scans and digital reference objects, output structure = Cross-software feature measurements, annotation type = ['Cross-software feature measurements'], annotation granularity = Volume of interest, original tasks = ['Radiomic feature agreement']"
+  },
+  {
+    "evidence_id": "ev-2f1e3c14f289f752",
+    "verification_scope": "release",
+    "target_id": "r-6d9bbbcaf22562b8",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/",
+    "source_title": "Radiomic-Feature-Standards — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2020
+    },
+    "evidence_description": "Documented release year = 2020"
+  },
+  {
+    "evidence_id": "ev-b440f6bc435e6da7",
+    "verification_scope": "release",
+    "target_id": "r-99cdef724c252d70",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.nature.com/articles/s41597-021-00893-z",
+    "source_title": "LoDoPaB-CT — www.nature.com",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Simulated low-dose CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Simulated low-photon measurements",
+      "output_structure": "Reference CT image",
+      "annotation_type": [
+        "Reference CT image"
+      ],
+      "annotation_granularity": "Slice",
+      "original_tasks": [
+        "Low-dose CT reconstruction"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Simulated low-dose CT'], anatomical region = ['Chest'], input structure = Simulated low-photon measurements, output structure = Reference CT image, annotation type = ['Reference CT image'], annotation granularity = Slice, original tasks = ['Low-dose CT reconstruction']"
+  },
+  {
+    "evidence_id": "ev-0aa6b8ae357d1160",
+    "verification_scope": "release",
+    "target_id": "r-99cdef724c252d70",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.nature.com/articles/s41597-021-00893-z",
+    "source_title": "LoDoPaB-CT — www.nature.com",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "paper_url": "https://www.nature.com/articles/s41597-021-00893-z",
+      "publication_year": 2021,
+      "original_data_source": "LIDC-IDRI"
+    },
+    "evidence_description": "Documented paper url = https://www.nature.com/articles/s41597-021-00893-z, publication year = 2021, original data source = LIDC-IDRI"
+  },
+  {
+    "evidence_id": "ev-64d116c114c15c64",
+    "verification_scope": "release",
+    "target_id": "r-dd7548803f646b5d",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/abs/2506.11677",
+    "source_title": "AIIB23 — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Fibrotic lung CT",
+      "output_structure": "Airway mask;Mortality status",
+      "annotation_type": [
+        "Airway mask",
+        "Mortality status"
+      ],
+      "annotation_granularity": "Voxel and patient",
+      "original_tasks": [
+        "Airway segmentation",
+        "Mortality prediction"
+      ],
+      "disease": [
+        "Pulmonary fibrosis"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Fibrotic lung CT, output structure = Airway mask;Mortality status, annotation type = ['Airway mask', 'Mortality status'], annotation granularity = Voxel and patient, original tasks = ['Airway segmentation', 'Mortality prediction'], disease = ['Pulmonary fibrosis']"
+  },
+  {
+    "evidence_id": "ev-4cb79d7b03e69866",
+    "verification_scope": "release",
+    "target_id": "r-e427311cdd12b72b",
+    "verified_at": "2026-12-23",
+    "source_url": "https://mlearn.lincoln.ac.uk/eccv-2022-ai-mia/",
+    "source_title": "COV19-CT-DB — mlearn.lincoln.ac.uk",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Series of chest CT slices",
+      "output_structure": "COVID status;Severity class",
+      "annotation_type": [
+        "COVID status",
+        "Severity class"
+      ],
+      "annotation_granularity": "Series",
+      "original_tasks": [
+        "COVID-19 detection",
+        "Severity grading"
+      ],
+      "disease": [
+        "COVID-19"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Series of chest CT slices, output structure = COVID status;Severity class, annotation type = ['COVID status', 'Severity class'], annotation granularity = Series, original tasks = ['COVID-19 detection', 'Severity grading'], disease = ['COVID-19']"
+  },
+  {
+    "evidence_id": "ev-a4b6a54345fcc327",
+    "verification_scope": "release",
+    "target_id": "r-f411dc72dbc9feb5",
+    "verified_at": "2026-12-23",
+    "source_url": "https://parse2022.grand-challenge.org/",
+    "source_title": "Parse2022 — parse2022.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Chest CT",
+      "output_structure": "Pulmonary artery masks",
+      "annotation_type": [
+        "Pulmonary artery masks"
+      ],
+      "annotation_granularity": "Vessel",
+      "original_tasks": [
+        "Pulmonary artery segmentation"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Chest CT, output structure = Pulmonary artery masks, annotation type = ['Pulmonary artery masks'], annotation granularity = Vessel, original tasks = ['Pulmonary artery segmentation']"
+  },
+  {
+    "evidence_id": "ev-d1f95662087d6c1f",
+    "verification_scope": "release",
+    "target_id": "r-f58dec11c3b6eb74",
+    "verified_at": "2026-12-23",
+    "source_url": "https://structseg2019.grand-challenge.org/",
+    "source_title": "StructSeg2019 Task 3 — structseg2019.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Radiotherapy planning CT",
+      "output_structure": "Organ at risk contours",
+      "annotation_type": [
+        "Organ at risk contours"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Organ at risk segmentation"
+      ],
+      "disease": [
+        "Lung cancer"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Radiotherapy planning CT, output structure = Organ at risk contours, annotation type = ['Organ at risk contours'], annotation granularity = Voxel, original tasks = ['Organ at risk segmentation'], disease = ['Lung cancer']"
+  },
+  {
+    "evidence_id": "ev-6dfaa21fb5273c7a",
+    "verification_scope": "release",
+    "target_id": "r-0ba9ea65b0ef877a",
+    "verified_at": "2026-12-23",
+    "source_url": "https://structseg2019.grand-challenge.org/",
+    "source_title": "StructSeg2019 Task 4 — structseg2019.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Radiotherapy planning CT",
+      "output_structure": "Gross tumour volume contours",
+      "annotation_type": [
+        "Gross tumour volume contours"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Gross tumour volume segmentation"
+      ],
+      "disease": [
+        "Lung cancer"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Radiotherapy planning CT, output structure = Gross tumour volume contours, annotation type = ['Gross tumour volume contours'], annotation granularity = Voxel, original tasks = ['Gross tumour volume segmentation'], disease = ['Lung cancer']"
+  },
+  {
+    "evidence_id": "ev-2f7665810e5919c6",
+    "verification_scope": "release",
+    "target_id": "r-c7a75507d7298935",
+    "verified_at": "2026-12-23",
+    "source_url": "https://learn2reg.grand-challenge.org/Datasets/",
+    "source_title": "Learn2Reg Lung CT — learn2reg.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Breathing phase CT pair",
+      "output_structure": "Spatial alignment",
+      "annotation_type": [
+        "Spatial alignment"
+      ],
+      "annotation_granularity": "Image pair",
+      "original_tasks": [
+        "Lung registration"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Breathing phase CT pair, output structure = Spatial alignment, annotation type = ['Spatial alignment'], annotation granularity = Image pair, original tasks = ['Lung registration']"
+  },
+  {
+    "evidence_id": "ev-1a7c234585b8477e",
+    "verification_scope": "release",
+    "target_id": "r-b64cf4098595c5b5",
+    "verified_at": "2026-12-23",
+    "source_url": "https://empire10.grand-challenge.org/Details/",
+    "source_title": "Continuous Registration EMPIRE — empire10.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Paired chest CT",
+      "output_structure": "Lung masks and spatial alignment",
+      "annotation_type": [
+        "Lung masks and spatial alignment"
+      ],
+      "annotation_granularity": "Image pair",
+      "original_tasks": [
+        "Lung registration"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Paired chest CT, output structure = Lung masks and spatial alignment, annotation type = ['Lung masks and spatial alignment'], annotation granularity = Image pair, original tasks = ['Lung registration']"
+  },
+  {
+    "evidence_id": "ev-2a08c437adb26a76",
+    "verification_scope": "release",
+    "target_id": "r-968c226d1fe7d7ab",
+    "verified_at": "2026-12-23",
+    "source_url": "https://learn2reg.grand-challenge.org/oncoreg/",
+    "source_title": "Learn2Reg ThoraxCBCT — learn2reg.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT",
+        "Cone-beam CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Diagnostic CT and intraoperative cone-beam CT",
+      "output_structure": "Spatial alignment",
+      "annotation_type": [
+        "Spatial alignment"
+      ],
+      "annotation_granularity": "Image pair",
+      "original_tasks": [
+        "Cross-modality registration"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT', 'Cone-beam CT'], anatomical region = ['Chest'], input structure = Diagnostic CT and intraoperative cone-beam CT, output structure = Spatial alignment, annotation type = ['Spatial alignment'], annotation granularity = Image pair, original tasks = ['Cross-modality registration']"
+  },
+  {
+    "evidence_id": "ev-931257c7ef83b485",
+    "verification_scope": "release",
+    "target_id": "r-b08acb9e8046f102",
+    "verified_at": "2026-12-23",
+    "source_url": "https://orcascore.grand-challenge.org/",
+    "source_title": "orCaScore — orcascore.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Cardiac CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Cardiac CT",
+      "output_structure": "Coronary calcium score",
+      "annotation_type": [
+        "Coronary calcium score"
+      ],
+      "annotation_granularity": "Examination",
+      "original_tasks": [
+        "Calcium scoring"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Cardiac CT'], anatomical region = ['Chest'], input structure = Cardiac CT, output structure = Coronary calcium score, annotation type = ['Coronary calcium score'], annotation granularity = Examination, original tasks = ['Calcium scoring']"
+  },
+  {
+    "evidence_id": "ev-98b05bf272dce5b6",
+    "verification_scope": "release",
+    "target_id": "r-b98240912f889a48",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.nature.com/articles/s41551-025-01599-y",
+    "source_title": "CT-RATE — www.nature.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "paper_url": "https://www.nature.com/articles/s41551-025-01599-y"
+    },
+    "evidence_description": "Documented paper url = https://www.nature.com/articles/s41551-025-01599-y"
+  },
+  {
+    "evidence_id": "ev-75f8f1992115786d",
+    "verification_scope": "release",
+    "target_id": "r-99cdef724c252d70",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.nature.com/articles/s41597-021-00893-z",
+    "source_title": "LoDoPaB-CT — www.nature.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Simulated reconstruction inputs from LIDC-IDRI",
+    "relationship": {
+      "target_release_id": "r-8a5741c21124e3ac",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Simulated reconstruction inputs from LIDC-IDRI"
+    }
+  },
+  {
+    "evidence_id": "ev-11c23dea2ec93898",
+    "verification_scope": "release",
+    "target_id": "r-18e7f0e3d8fa8811",
+    "verified_at": "2026-12-23",
+    "source_url": "https://subsolidnodules.grand-challenge.org/",
+    "source_title": "Subsolid Nodules — subsolidnodules.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Subsolid nodule evaluation list from LIDC",
+    "relationship": {
+      "target_release_id": "r-8a5741c21124e3ac",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Subsolid nodule evaluation list from LIDC"
+    }
+  },
+  {
+    "evidence_id": "ev-53c4c1fe4fdf4494",
+    "verification_scope": "release",
+    "target_id": "r-6d9bbbcaf22562b8",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/",
+    "source_title": "Radiomic-Feature-Standards — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Ten patient scans used in the QIN experiment",
+    "relationship": {
+      "target_release_id": "r-76247babc4cf6acc",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Ten patient scans used in the QIN experiment"
+    }
+  },
+  {
+    "evidence_id": "ev-ddeefa3f9e8df063",
+    "verification_scope": "release",
+    "target_id": "r-6d9bbbcaf22562b8",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/",
+    "source_title": "Radiomic-Feature-Standards — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Ten LIDC scans in feature standardization",
+    "relationship": {
+      "target_release_id": "r-8a5741c21124e3ac",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Ten LIDC scans in feature standardization"
+    }
+  },
+  {
+    "evidence_id": "ev-17afddc46456a058",
+    "verification_scope": "release",
+    "target_id": "r-beab487b7d6899b7",
+    "verified_at": "2026-12-23",
+    "source_url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406",
+    "source_title": "LUAD-CT-Survival — wiki.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Three confirmed subjects for survival analysis",
+    "relationship": {
+      "target_release_id": "r-2fb79ef7ab49c834",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Three confirmed subjects for survival analysis"
+    }
+  },
+  {
+    "evidence_id": "ev-5e7724a5a911a707",
+    "verification_scope": "release",
+    "target_id": "r-beab487b7d6899b7",
+    "verified_at": "2026-12-23",
+    "source_url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406",
+    "source_title": "LUAD-CT-Survival — wiki.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Thirty-seven subjects for survival analysis",
+    "relationship": {
+      "target_release_id": "r-84e03e3e77f3bd17",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Thirty-seven subjects for survival analysis"
+    }
+  },
+  {
+    "evidence_id": "ev-77a24a92f908fd7e",
+    "verification_scope": "release",
+    "target_id": "r-2825936c3afc2d8d",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/",
+    "source_title": "DICOM-LIDC-IDRI-Nodules — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_data_source": "LIDC-IDRI"
+    },
+    "evidence_description": "Documented original data source = LIDC-IDRI"
+  },
+  {
+    "evidence_id": "ev-7c24d864b3e56f39",
+    "verification_scope": "release",
+    "target_id": "r-d97284088c252bac",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/plethora/",
+    "source_title": "PleThora — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_data_source": "NSCLC-Radiomics"
+    },
+    "evidence_description": "Documented original data source = NSCLC-Radiomics"
+  },
+  {
+    "evidence_id": "ev-74cba44be990bccf",
+    "verification_scope": "release",
+    "target_id": "r-b2aba8f511fdbb54",
+    "verified_at": "2026-12-23",
+    "source_url": "https://learn2reg.grand-challenge.org/learn2reg-2022/",
+    "source_title": "Learn2Reg NLST — learn2reg.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_data_source": "NLST"
+    },
+    "evidence_description": "Documented original data source = NLST"
+  },
+  {
+    "evidence_id": "ev-20aa2312a2f39379",
+    "verification_scope": "release",
+    "target_id": "r-a1a4b9d7fc11b4bb",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/",
+    "source_title": "RIDER-LungCT-Seg — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_data_source": "RIDER Lung CT"
+    },
+    "evidence_description": "Documented original data source = RIDER Lung CT"
+  },
+  {
+    "evidence_id": "ev-0b2d4bcea3c0132b",
+    "verification_scope": "release",
+    "target_id": "r-beab487b7d6899b7",
+    "verified_at": "2026-12-23",
+    "source_url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406",
+    "source_title": "LUAD-CT-Survival — wiki.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_data_source": "QIN Lung CT and LungCT-Diagnosis"
+    },
+    "evidence_description": "Documented original data source = QIN Lung CT and LungCT-Diagnosis"
+  },
+  {
+    "evidence_id": "ev-7a5f19e6a1962e7c",
+    "verification_scope": "release",
+    "target_id": "r-6d9bbbcaf22562b8",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/",
+    "source_title": "Radiomic-Feature-Standards — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_data_source": "LIDC-IDRI via QIN and digital reference objects"
+    },
+    "evidence_description": "Documented original data source = LIDC-IDRI via QIN and digital reference objects"
+  },
+  {
+    "evidence_id": "ev-78c97ad330afc0e6",
+    "verification_scope": "release",
+    "target_id": "r-76247babc4cf6acc",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/",
+    "source_title": "QIN-LungCT-Seg — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_data_source": "LIDC, RIDER, Stanford, Moffitt and phantom inputs"
+    },
+    "evidence_description": "Documented original data source = LIDC, RIDER, Stanford, Moffitt and phantom inputs"
+  },
+  {
+    "evidence_id": "ev-8f9b50a214db6a2e",
+    "verification_scope": "release",
+    "target_id": "r-e0333e0869de0ca5",
+    "verified_at": "2026-12-23",
+    "source_url": "https://covid-ct.grand-challenge.org/",
+    "source_title": "CT diagnosis of COVID-19 — covid-ct.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "CT image",
+      "output_structure": "COVID-19 status",
+      "annotation_type": [
+        "COVID-19 status"
+      ],
+      "annotation_granularity": "Image",
+      "original_tasks": [
+        "Image classification"
+      ],
+      "disease": [
+        "COVID-19"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = CT image, output structure = COVID-19 status, annotation type = ['COVID-19 status'], annotation granularity = Image, original tasks = ['Image classification'], disease = ['COVID-19']"
+  },
+  {
+    "evidence_id": "ev-f269467ac0898fb1",
+    "verification_scope": "release",
+    "target_id": "r-25027fcf0e8a32a3",
+    "verified_at": "2026-12-23",
+    "source_url": "https://mela.grand-challenge.org/Task/",
+    "source_title": "MELA22 — mela.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest CT"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Mediastinal CT",
+      "output_structure": "Radiologist bounding boxes",
+      "annotation_type": [
+        "Radiologist bounding boxes"
+      ],
+      "annotation_granularity": "Lesion",
+      "original_tasks": [
+        "Lesion detection"
+      ],
+      "number_of_volumes": 1100,
+      "disease": [
+        "Mediastinal lesions"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest CT'], anatomical region = ['Chest'], input structure = Mediastinal CT, output structure = Radiologist bounding boxes, annotation type = ['Radiologist bounding boxes'], annotation granularity = Lesion, original tasks = ['Lesion detection'], number of volumes = 1100, disease = ['Mediastinal lesions']"
+  },
+  {
+    "evidence_id": "ev-3927e734eb086e24",
+    "verification_scope": "release",
+    "target_id": "r-f0e5be5653fe3387",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.aapm.org/org/history/2019AwardsCeremonyProgram.pdf#page=9",
+    "source_title": "CTVIE19 — www.aapm.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT ventilation imaging"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "CT ventilation images",
+      "output_structure": "Reference ventilation measurements",
+      "annotation_type": [
+        "Reference ventilation measurements"
+      ],
+      "annotation_granularity": "Pulmonary function",
+      "original_tasks": [
+        "Ventilation estimation"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT ventilation imaging'], anatomical region = ['Chest'], input structure = CT ventilation images, output structure = Reference ventilation measurements, annotation type = ['Reference ventilation measurements'], annotation granularity = Pulmonary function, original tasks = ['Ventilation estimation']"
+  },
+  {
+    "evidence_id": "ev-392242589081ee0b",
+    "verification_scope": "release",
+    "target_id": "r-f58dec11c3b6eb74",
+    "verified_at": "2026-12-23",
+    "source_url": "https://structseg2019.grand-challenge.org/",
+    "source_title": "StructSeg2019 Task 3 — structseg2019.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_data_source": "Radiotherapy planning cohort shared by StructSeg tasks 3 and 4"
+    },
+    "evidence_description": "Documented original data source = Radiotherapy planning cohort shared by StructSeg tasks 3 and 4"
+  },
+  {
+    "evidence_id": "ev-047eaf469183a74f",
+    "verification_scope": "release",
+    "target_id": "r-0ba9ea65b0ef877a",
+    "verified_at": "2026-12-23",
+    "source_url": "https://structseg2019.grand-challenge.org/",
+    "source_title": "StructSeg2019 Task 4 — structseg2019.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_data_source": "Radiotherapy planning cohort shared by StructSeg tasks 3 and 4"
+    },
+    "evidence_description": "Documented original data source = Radiotherapy planning cohort shared by StructSeg tasks 3 and 4"
   }
 ]

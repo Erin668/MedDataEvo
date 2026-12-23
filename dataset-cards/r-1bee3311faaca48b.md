@@ -92,3 +92,12 @@ Task scope
 - [related view](r-d9c2f9cd69d954d7.md) — A later study describes an update. Patient totals differ. Subset status unproven. [Source](https://arxiv.org/pdf/2010.03975)
 
 [Methods and open questions](../docs/chest_xray_verification_report.md)
+
+## Chest CT screening
+
+Excluded · Source not established
+
+Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive.
+
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)

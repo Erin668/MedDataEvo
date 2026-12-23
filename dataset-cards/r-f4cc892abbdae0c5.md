@@ -67,3 +67,14 @@ The subject count covers CT, CR and DX together. No chest-only projection count 
 
 
 [Methods and open questions](../docs/chest_xray_verification_report.md)
+
+## Chest CT screening
+
+Mixed Collection · component_only · [1](https://www.cancerimagingarchive.net/collection/covid-19-ar/)
+
+Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred.
+
+[Collection inventory](https://www.cancerimagingarchive.net/collection/covid-19-ar/) — modality CT, subjects 105, version_1_update 2020, imaging_file_licence CC BY 4.0
+
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)

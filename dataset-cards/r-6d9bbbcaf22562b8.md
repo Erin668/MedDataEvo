@@ -8,11 +8,11 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-6d9bbbcaf22562b8 | inferred |
 | Dataset family id | f-3cad3c4cdc0a2a24 | inferred |
-| Release year | 2020 | inferred |
+| Release year | 2020 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Radiology | verified_present |
 | Reported anatomy | Chest | reported |
 | Organ | Unknown | unknown |
 | Reported condition | Lung cancer | reported |
@@ -25,21 +25,21 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | LIDC scans and digital reference objects | verified_present |
+| Output structure | Cross-software feature measurements | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Annotation type | Cross-software feature measurements | verified_present |
+| Annotation granularity | Volume of interest | verified_present |
 | Reported label | True | reported |
 | Reported task | Seg | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Radiomic feature agreement | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
-| Newly added information | Unknown | unknown |
+| Newly added information | Ten LIDC scans in feature standardization | verified_present |
 | Access type | open | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -50,9 +50,43 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 
 ## Lineage
 
-No verified edge recorded.
+| Source | Relation | Target | Evidence |
+|---|---|---|---|
+| [Radiomic-Feature-Standards](../dataset-cards/r-6d9bbbcaf22562b8.md) [↗](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/) | derived_from | [QIN-LungCT-Seg](../dataset-cards/r-76247babc4cf6acc.md) [↗](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) | [Ten patient scans used in the QIN experiment](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/) — Ten patient scans used in the QIN experiment |
+| [Radiomic-Feature-Standards](../dataset-cards/r-6d9bbbcaf22562b8.md) [↗](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/) | derived_from | [LIDC-IDRI](../dataset-cards/r-8a5741c21124e3ac.md) [↗](https://www.cancerimagingarchive.net/collection/lidc-idri/) | [Ten LIDC scans in feature standardization](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/) — Ten LIDC scans in feature standardization |
 
 ## Evidence
 
+Latest verified release field: 2026-12-23
+
+[Radiomic-Feature-Standards — www.cancerimagingarchive.net](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/) — Documented medical specialty = &#91;'Radiology'&#93;, imaging modality = &#91;'Chest CT', 'Computational phantom'&#93;, anatomical region = &#91;'Chest'&#93;, input structure = LIDC scans and digital reference objects, output structure = Cross-software feature measurements, annotation type = &#91;'Cross-software feature measurements'&#93;, annotation granularity = Volume of interest, original tasks = &#91;'Radiomic feature agreement'&#93;
+
+[Radiomic-Feature-Standards — www.cancerimagingarchive.net](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/) — Documented release year = 2020
+
+[Radiomic-Feature-Standards — www.cancerimagingarchive.net](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/) — Ten patient scans used in the QIN experiment
+
+[Radiomic-Feature-Standards — www.cancerimagingarchive.net](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/) — Ten LIDC scans in feature standardization
+
+[Radiomic-Feature-Standards — www.cancerimagingarchive.net](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/) — Documented original data source = LIDC-IDRI via QIN and digital reference objects
+
 - [src-71930d1e3145a215](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L11314)
 - [src-df1632d4b2ee9c09](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1033)
+
+## Chest CT screening
+
+Specialized Ct · partial · [1](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/)
+
+| Reported subset | Unit | Count |
+|---|---|---|
+| LIDC cases previously used by QIN | scans | 10 |
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Radiomic feature agreement | Cross-software feature measurements | Unknown |
+
+- [derived_from](r-76247babc4cf6acc.md) — Ten patient scans used in the QIN experiment [Source](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/)
+- [derived_from](r-8a5741c21124e3ac.md) — Ten LIDC scans in feature standardization [Source](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/)
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)

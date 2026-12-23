@@ -12,34 +12,34 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Radiology | verified_present |
 | Reported anatomy | Lungs | reported |
 | Organ | Unknown | unknown |
 | Reported condition | Pulmonary embolism | reported |
 | Clinical procedure | Unknown | unknown |
 | Reported modality | CT | reported |
 | Reported scale | 23248 | reported |
-| Number of patients | Unknown | unknown |
+| Number of patients | 19402 | verified_present |
 | Number of images | Unknown | unknown |
 | Number of volumes | Unknown | unknown |
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | CTPA with EHR and report | verified_present |
+| Output structure | Diagnosis and outcomes | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Annotation type | Diagnosis and outcomes | verified_present |
+| Annotation granularity | Examination | verified_present |
 | Reported label | True | reported |
 | Reported task | Cls | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Diagnosis, Prognosis | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | Unknown | unknown |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | unverified | inferred |
+| Verification status | partial | inferred |
 | Review notes | Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,5 +54,27 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-23
+
+[INSPECT — som-shahlab.github.io](https://som-shahlab.github.io/inspect-website/) — Documented medical specialty = &#91;'Radiology'&#93;, imaging modality = &#91;'CT pulmonary angiography'&#93;, anatomical region = &#91;'Chest'&#93;, input structure = CTPA with EHR and report, output structure = Diagnosis and outcomes, annotation type = &#91;'Diagnosis and outcomes'&#93;, annotation granularity = Examination, original tasks = &#91;'Diagnosis', 'Prognosis'&#93;, number of patients = 19402, disease = &#91;'Pulmonary embolism'&#93;, homepage url = https://som-shahlab.github.io/inspect-website/
+
 - [src-d75dc298d104efbc](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L11618)
 - [src-3f9d98071848f4eb](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1052)
+
+## Chest CT screening
+
+Specialized Ct · partial · [1](https://som-shahlab.github.io/inspect-website/)
+
+| Reported subset | Unit | Count |
+|---|---|---|
+| CTPA examinations | studies | 23248 |
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Diagnosis | Diagnosis and outcomes | Unknown |
+| Prognosis | Diagnosis and outcomes | Unknown |
+
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)

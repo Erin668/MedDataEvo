@@ -203,6 +203,98 @@
     "CF": {
       "title": "MS-CXR-T 1.0.0, temporal benchmarks",
       "url": "https://physionet.org/content/ms-cxr-t/1.0.0/"
+    },
+    "TA": {
+      "title": "LIDC-IDRI documentation",
+      "url": "https://www.cancerimagingarchive.net/collection/lidc-idri/"
+    },
+    "TB": {
+      "title": "LUNA16 documentation",
+      "url": "https://luna16.grand-challenge.org/Data/"
+    },
+    "TO": {
+      "title": "LUNA16 paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28732268/"
+    },
+    "TC": {
+      "title": "DICOM-LIDC documentation",
+      "url": "https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/"
+    },
+    "TD": {
+      "title": "NoduleMNIST3D documentation",
+      "url": "https://www.nature.com/articles/s41597-022-01721-8"
+    },
+    "TE": {
+      "title": "QIN-LungCT-Seg documentation",
+      "url": "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/"
+    },
+    "TF": {
+      "title": "RIDER Lung CT documentation",
+      "url": "https://www.cancerimagingarchive.net/collection/rider-lung-ct/"
+    },
+    "TG": {
+      "title": "RIDER LungCT-Seg documentation",
+      "url": "https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/"
+    },
+    "TH": {
+      "title": "QIN Lung CT documentation",
+      "url": "https://www.cancerimagingarchive.net/collection/qin-lung-ct/"
+    },
+    "TI": {
+      "title": "NLST documentation",
+      "url": "https://www.cancerimagingarchive.net/collection/nlst/"
+    },
+    "TP": {
+      "title": "NLST paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21714641/"
+    },
+    "TJ": {
+      "title": "Learn2Reg NLST documentation",
+      "url": "https://learn2reg.grand-challenge.org/learn2reg-2022/"
+    },
+    "TK": {
+      "title": "Lung1 documentation",
+      "url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics/"
+    },
+    "TL": {
+      "title": "PleThora documentation",
+      "url": "https://www.cancerimagingarchive.net/analysis-result/plethora/"
+    },
+    "TM": {
+      "title": "ImageCLEF TB 17 documentation",
+      "url": "https://www.imageclef.org/2017/tuberculosis"
+    },
+    "TN": {
+      "title": "ImageCLEF TB 18 documentation",
+      "url": "https://www.imageclef.org/2018/tuberculosis"
+    },
+    "TQ": {
+      "title": "OncoReg NLST documentation",
+      "url": "https://learn2reg.grand-challenge.org/oncoreg/"
+    },
+    "TR": {
+      "title": "LoDoPaB-CT documentation",
+      "url": "https://www.nature.com/articles/s41597-021-00893-z"
+    },
+    "TS": {
+      "title": "Feature Standards documentation",
+      "url": "https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/"
+    },
+    "TT": {
+      "title": "LUAD-CT-Survival documentation",
+      "url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406"
+    },
+    "TU": {
+      "title": "LungCT-Diagnosis documentation",
+      "url": "https://www.cancerimagingarchive.net/collection/lungct-diagnosis/"
+    },
+    "TV": {
+      "title": "StructSeg OAR documentation",
+      "url": "https://structseg2019.grand-challenge.org/"
+    },
+    "TW": {
+      "title": "StructSeg GTV documentation",
+      "url": "https://structseg2019.grand-challenge.org/"
     }
   },
   "cases": [
@@ -309,6 +401,39 @@
         "Which examinations contributed to both NODE21 and CheXmask? Shared parent collections alone cannot identify them. [NH] [NO]"
       ],
       "history": "The NIH eight-label study reported 108,948 images from 32,717 patients [NA]. The fourteen-label distribution contains 112,120 images from 30,805 patients [NB]. CheXNet documents use by 2017 [NC]. A subsequent study describes an update [ND]. The change in patient counts leaves membership unresolved. ChestMNIST reduces spatial resolution while retaining the multilabel problem [L]. ChestX-Det instead provides expert annotations at lesion level [NE] [NF].\n\nAt Stanford, CheXpert represents uncertainty explicitly in labels extracted from reports [NM]. CheXpert Plus links images to narrative text and clinical metadata [NN]. In Spain, PadChest used both medical annotation and a learned text classifier [NJ] [NK]. PadChest-GR adds bilingual statements and positive-finding boxes [NL]. These targets distinguish whether a model can name a finding from whether it can locate the evidence for its statement.\n\nClinical data also move across institutional boundaries. NODE21 pools images for detection and generation [NH] [NI]. CheXmask applies one segmentation method across source collections [NO]. Its source list and reuse conditions changed between releases [NS] [NO]. A shared model can propagate similar errors across institutions. ICG-CXR pairs examinations from within each contributing resource to study change [NR]. A generated change remains a model prediction.\n\nThe MIMIC-CXR and JPG nodes here refer to the same inventory IDs as in the MIMIC case. Only new edges appear in this panel. Codes refer to the source register below.\n\nThe four-finding and PA studies distinguish reference adjudication from task expansion [CB]. CLiP adds device-specific annotations [CA]. CheXlocalize reserves the representative-point benchmark for the test set [CC] [CD]. MS-CXR pairs regions with phrases [CE], whereas MS-CXR-T uses progression states for image pairs and semantic relationships for sentence pairs [CF]. The Chest ImaGenome input is shared with the MIMIC case."
+    },
+    {
+      "id": "ct",
+      "title": "Chest CT from acquisition to derived supervision",
+      "members": [
+        "ct635",
+        "ct504",
+        "ct687",
+        "ct0",
+        "ct614",
+        "ct670",
+        "ct706",
+        "ct613",
+        "ct638",
+        "ct533",
+        "ct1",
+        "ct598",
+        "ct708",
+        "ct41",
+        "ct707",
+        "ct696",
+        "ct637",
+        "ct530",
+        "ct531",
+        "ct663",
+        "ct662"
+      ],
+      "questions": [
+        "How many LUNA16 candidates have corresponding DICOM segmentations? Different selection criteria require a scan and lesion crosswalk [TB] [TC].",
+        "Which NLST rounds entered registration and which participants recur across tasks? Trial membership alone is insufficient [TI] [TJ].",
+        "Which cases survive the change to QIN version 3? Its archive documents the loss of one source subset [TE]."
+      ],
+      "history": "LIDC preserved variation across readers [TA]. The same source supported consensus-filtered detection [TB], interoperable representation [TC] and classification from a cropped field of view [TD]. These targets differ even when the anatomy is shared. QIN also used LIDC material alongside repeat acquisitions and phantom data to examine algorithm variability [TE].\n\nThe screening trial [TI] later supplied registration inputs [TJ]. PleThora [TL] retained Lung1 observations [TK] and introduced new anatomical targets. In contrast, the tuberculosis benchmark explicitly reports both repeat imaging and additional participants for typing [TN]. The expansion is documented, but acquisition specifically commissioned for the benchmark is not established."
     }
   ],
   "nodes": [
@@ -1230,6 +1355,428 @@
         3,
         3
       ]
+    },
+    {
+      "id": "ct635",
+      "name": "LIDC-IDRI",
+      "year": 2011,
+      "event": "Archive v1",
+      "origin": "Clinical and screening centres",
+      "sample": "Thoracic CT with reader-specific XML",
+      "supervision": "Lesion marks and contour attributes",
+      "objective": "Nodule detection, Nodule characterization",
+      "capability": "Reader-aware detection",
+      "observations": "1018 cases",
+      "references": [
+        "TA"
+      ],
+      "inventory_release": "r-8a5741c21124e3ac",
+      "position": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "ct504",
+      "name": "LUNA16",
+      "year": 2017,
+      "event": "Challenge paper",
+      "origin": "LIDC-IDRI",
+      "sample": "Selected CT volume or supplied candidate coordinates",
+      "supervision": "Nodule centres and diameters;Candidate labels",
+      "objective": "Nodule detection, False positive reduction",
+      "capability": "Detection and candidate ranking",
+      "observations": "888 selected scans",
+      "references": [
+        "TB",
+        "TO"
+      ],
+      "inventory_release": "r-aa8a2bf4eadd8659",
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "ct687",
+      "name": "DICOM-LIDC",
+      "year": 2018,
+      "event": "Archive v1",
+      "origin": "LIDC-IDRI XML",
+      "sample": "LIDC XML linked to source CT",
+      "supervision": "DICOM SEG and structured reports",
+      "objective": "Nodule segmentation, Nodule characterization",
+      "capability": "Interoperable measurements",
+      "observations": "Derived objects",
+      "references": [
+        "TC"
+      ],
+      "inventory_release": "r-2825936c3afc2d8d",
+      "position": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "ct0",
+      "name": "NoduleMNIST3D",
+      "year": 2023,
+      "event": "Paper",
+      "origin": "LIDC-IDRI",
+      "sample": "Normalized 28 × 28 × 28 nodule crop",
+      "supervision": "Binary reader rating, level 3 excluded",
+      "objective": "Malignancy rating classification",
+      "capability": "Binary rating prediction",
+      "observations": "Crops only",
+      "references": [
+        "TD"
+      ],
+      "inventory_release": "",
+      "position": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "ct614",
+      "name": "QIN-LungCT-Seg",
+      "year": 2015,
+      "event": "Archive v1",
+      "origin": "Multisite and phantom inputs",
+      "sample": "Clinical and phantom CT",
+      "supervision": "Repeated DICOM segmentations",
+      "objective": "Segmentation reproducibility",
+      "capability": "Repeatability analysis",
+      "observations": "Mixed sources",
+      "references": [
+        "TE"
+      ],
+      "inventory_release": "r-76247babc4cf6acc",
+      "position": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "ct670",
+      "name": "RIDER Lung CT",
+      "year": 2012,
+      "event": "Archive v1",
+      "origin": "Same-day imaging",
+      "sample": "Same-day repeat CT",
+      "supervision": "Paired acquisitions",
+      "objective": "Quantitative imaging repeatability",
+      "capability": "Measurement repeatability",
+      "observations": "Repeat acquisitions",
+      "references": [
+        "TF"
+      ],
+      "inventory_release": "r-d0aef039628b45b7",
+      "position": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "ct706",
+      "name": "RIDER LungCT-Seg",
+      "year": 2020,
+      "event": "Archive v1",
+      "origin": "RIDER Lung CT",
+      "sample": "RIDER repeat CT",
+      "supervision": "Gross tumour delineations",
+      "objective": "Tumour segmentation",
+      "capability": "Tumour contouring",
+      "observations": "31 patients reused",
+      "references": [
+        "TG"
+      ],
+      "inventory_release": "r-a1a4b9d7fc11b4bb",
+      "position": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "ct613",
+      "name": "QIN Lung CT",
+      "year": 2014,
+      "event": "Archive v1",
+      "origin": "Moffitt",
+      "sample": "Moffitt CT examinations",
+      "supervision": "NSCLC cohort membership",
+      "objective": "Quantitative imaging",
+      "capability": "Quantitative analysis",
+      "observations": "47 subjects",
+      "references": [
+        "TH"
+      ],
+      "inventory_release": "r-84e03e3e77f3bd17",
+      "position": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "ct638",
+      "name": "NLST",
+      "year": 2011,
+      "event": "Trial paper",
+      "origin": "Randomized screening trial",
+      "sample": "Longitudinal low-dose CT screening studies",
+      "supervision": "Diagnosis and follow-up",
+      "objective": "Lung cancer screening",
+      "capability": "Outcome comparison",
+      "observations": "Longitudinal screening",
+      "references": [
+        "TI",
+        "TP"
+      ],
+      "inventory_release": "r-50a88ba855f11a9a",
+      "position": [
+        3,
+        0
+      ]
+    },
+    {
+      "id": "ct533",
+      "name": "Learn2Reg NLST",
+      "year": 2022,
+      "event": "Challenge",
+      "origin": "NLST",
+      "sample": "Paired screening lung CT",
+      "supervision": "Displacement field",
+      "objective": "Image registration",
+      "capability": "Spatial correspondence",
+      "observations": "Paired scans",
+      "references": [
+        "TJ"
+      ],
+      "inventory_release": "r-b2aba8f511fdbb54",
+      "position": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "ct1",
+      "name": "OncoReg NLST",
+      "year": 2024,
+      "event": "Final workshop",
+      "origin": "Learn2Reg follow-up",
+      "sample": "Intra-patient follow-up CT",
+      "supervision": "Lesion annotations",
+      "objective": "Registration evaluation",
+      "capability": "Lesion correspondence",
+      "observations": "Added lesion annotation",
+      "references": [
+        "TQ"
+      ],
+      "inventory_release": "",
+      "position": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "ct598",
+      "name": "Lung1",
+      "year": 2014,
+      "event": "Archive v1",
+      "origin": "Radiotherapy cohort",
+      "sample": "Pretreatment CT with outcomes",
+      "supervision": "Manual gross tumour volume and outcomes",
+      "objective": "Prognostic radiomics",
+      "capability": "Prognostic modelling",
+      "observations": "422 patients",
+      "references": [
+        "TK"
+      ],
+      "inventory_release": "r-447f19981448a332",
+      "position": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "ct708",
+      "name": "PleThora",
+      "year": 2020,
+      "event": "Archive v1",
+      "origin": "Lung1",
+      "sample": "Lung1 CT linked to NIfTI masks",
+      "supervision": "Bilateral cavity masks;Pleural effusion masks",
+      "objective": "Thoracic cavity segmentation, Pleural effusion segmentation",
+      "capability": "Anatomy and fluid localization",
+      "observations": "402 scans reused",
+      "references": [
+        "TL"
+      ],
+      "inventory_release": "r-d97284088c252bac",
+      "position": [
+        0,
+        4
+      ]
+    },
+    {
+      "id": "ct41",
+      "name": "LoDoPaB-CT",
+      "year": 2021,
+      "event": "Paper",
+      "origin": "LIDC-IDRI",
+      "sample": "Simulated low-photon measurements",
+      "supervision": "Reference CT image",
+      "objective": "Low-dose CT reconstruction",
+      "capability": "Reconstruction",
+      "observations": "Simulated measurements",
+      "references": [
+        "TR"
+      ],
+      "inventory_release": "r-99cdef724c252d70",
+      "position": [
+        1,
+        -1
+      ]
+    },
+    {
+      "id": "ct707",
+      "name": "Feature Standards",
+      "year": 2020,
+      "event": "Archive v1",
+      "origin": "QIN and digital reference objects",
+      "sample": "LIDC scans and digital reference objects",
+      "supervision": "Cross-software feature measurements",
+      "objective": "Radiomic feature agreement",
+      "capability": "Software agreement",
+      "observations": "Ten clinical CTs and digital objects",
+      "references": [
+        "TS"
+      ],
+      "inventory_release": "r-6d9bbbcaf22562b8",
+      "position": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "ct696",
+      "name": "LUAD-CT-Survival",
+      "year": 2017,
+      "event": "Archive citation",
+      "origin": "Two Moffitt resources",
+      "sample": "Presurgical CT and seeded tumour masks",
+      "supervision": "Survival quartile and radiomic features",
+      "objective": "Survival classification",
+      "capability": "Survival classification",
+      "observations": "40 selected cases",
+      "references": [
+        "TT"
+      ],
+      "inventory_release": "r-beab487b7d6899b7",
+      "position": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "ct637",
+      "name": "LungCT-Diagnosis",
+      "year": 2014,
+      "event": "Archive v1",
+      "origin": "Contrast-enhanced diagnostic CT",
+      "sample": "Diagnostic contrast-enhanced CT",
+      "supervision": "Quantitative features and survival",
+      "objective": "Survival stratification",
+      "capability": "Feature analysis",
+      "observations": "61 subjects",
+      "references": [
+        "TU"
+      ],
+      "inventory_release": "r-2fb79ef7ab49c834",
+      "position": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "ct530",
+      "name": "StructSeg OAR",
+      "year": 2019,
+      "event": "Challenge edition",
+      "origin": "Radiotherapy cohort",
+      "sample": "Radiotherapy planning CT",
+      "supervision": "Organ at risk contours",
+      "objective": "Organ at risk segmentation",
+      "capability": "At-risk organ delineation",
+      "observations": "50 training patients",
+      "references": [
+        "TV"
+      ],
+      "inventory_release": "r-f58dec11c3b6eb74",
+      "position": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "ct531",
+      "name": "StructSeg GTV",
+      "year": 2019,
+      "event": "Challenge edition",
+      "origin": "Radiotherapy cohort",
+      "sample": "Radiotherapy planning CT",
+      "supervision": "Gross tumour volume contours",
+      "objective": "Gross tumour volume segmentation",
+      "capability": "Tumour delineation",
+      "observations": "Same training patients",
+      "references": [
+        "TW"
+      ],
+      "inventory_release": "r-0ba9ea65b0ef877a",
+      "position": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "ct663",
+      "name": "ImageCLEF TB 17",
+      "year": 2017,
+      "event": "Task edition",
+      "origin": "TB benchmark",
+      "sample": "Chest CT",
+      "supervision": "Resistance;TB type",
+      "objective": "Drug resistance prediction, Tuberculosis typing",
+      "capability": "Resistance and typing",
+      "observations": "Patient CT",
+      "references": [
+        "TM"
+      ],
+      "inventory_release": "r-fec7082b862c58ea",
+      "position": [
+        2,
+        -1
+      ]
+    },
+    {
+      "id": "ct662",
+      "name": "ImageCLEF TB 18",
+      "year": 2018,
+      "event": "Task edition",
+      "origin": "2017 benchmark and additions",
+      "sample": "Chest CT",
+      "supervision": "Resistance;TB type;Severity",
+      "objective": "Drug resistance prediction, Tuberculosis typing, Severity scoring",
+      "capability": "Severity scoring",
+      "observations": "Repeat and new patients",
+      "references": [
+        "TN"
+      ],
+      "inventory_release": "r-a5cdc9c4fbff2dfb",
+      "position": [
+        3,
+        -1
+      ]
     }
   ],
   "edges": [
@@ -2103,6 +2650,278 @@
         "CF"
       ],
       "evidence": "The temporal classification task uses reviewed progression labels. The sentence task has additional sources."
+    },
+    {
+      "id": "E57",
+      "source": "ct530",
+      "target": "ct531",
+      "relation": "overlap",
+      "status": "confirmed",
+      "types": [],
+      "references": [
+        "TV",
+        "TW"
+      ],
+      "evidence": "The challenge specifies the same 50 training patients for both tasks. No test overlap inferred."
+    },
+    {
+      "id": "E58",
+      "source": "ct635",
+      "target": "ct41",
+      "relation": "benchmark",
+      "status": "confirmed",
+      "types": [
+        "Task reformulation",
+        "Benchmark construction"
+      ],
+      "references": [
+        "TR"
+      ],
+      "evidence": "Clinical image data supply reference images for simulated low-photon measurements and reconstruction."
+    },
+    {
+      "id": "E59",
+      "source": "ct614",
+      "target": "ct707",
+      "relation": "benchmark",
+      "status": "confirmed",
+      "types": [
+        "Task reformulation",
+        "Dataset combination",
+        "Benchmark construction"
+      ],
+      "references": [
+        "TS"
+      ],
+      "evidence": "The standardization archive names ten LIDC scans previously used by QIN and adds digital reference objects."
+    },
+    {
+      "id": "E60",
+      "source": "ct635",
+      "target": "ct707",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Task reformulation"
+      ],
+      "references": [
+        "TS"
+      ],
+      "evidence": "The authors trace the clinical scans to LIDC. This is the same input path as QIN, not ten additional scans."
+    },
+    {
+      "id": "E61",
+      "source": "ct613",
+      "target": "ct696",
+      "relation": "integration",
+      "status": "confirmed",
+      "types": [
+        "Task reformulation",
+        "Dataset combination"
+      ],
+      "references": [
+        "TT"
+      ],
+      "evidence": "The survival study attributes 37 subjects to QIN Lung CT."
+    },
+    {
+      "id": "E62",
+      "source": "ct637",
+      "target": "ct696",
+      "relation": "integration",
+      "status": "confirmed",
+      "types": [
+        "Task reformulation",
+        "Dataset combination"
+      ],
+      "references": [
+        "TT"
+      ],
+      "evidence": "Three named cases from LungCT-Diagnosis complete the survival sample."
+    },
+    {
+      "id": "E63",
+      "source": "ct635",
+      "target": "ct504",
+      "relation": "benchmark",
+      "status": "confirmed",
+      "types": [
+        "Task reformulation",
+        "Benchmark construction"
+      ],
+      "references": [
+        "TB",
+        "TO"
+      ],
+      "evidence": "Selection and reader agreement define the detection target. Candidates form a second track."
+    },
+    {
+      "id": "E64",
+      "source": "ct635",
+      "target": "ct687",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Format conversion"
+      ],
+      "references": [
+        "TC"
+      ],
+      "evidence": "XML annotations are reconstructed and converted to SEG and SR with computed measurements."
+    },
+    {
+      "id": "E65",
+      "source": "ct635",
+      "target": "ct0",
+      "relation": "benchmark",
+      "status": "confirmed",
+      "types": [
+        "Task reformulation",
+        "Benchmark construction"
+      ],
+      "references": [
+        "TD"
+      ],
+      "evidence": "The authors crop LIDC nodules and binarize reader suspicion, excluding intermediate ratings."
+    },
+    {
+      "id": "E66",
+      "source": "ct504",
+      "target": "ct0",
+      "relation": "candidate",
+      "status": "suspected",
+      "types": [],
+      "references": [
+        "TB",
+        "TD"
+      ],
+      "evidence": "Both select from LIDC. No matched lesion identifiers establish overlap or direct reuse."
+    },
+    {
+      "id": "E67",
+      "source": "ct635",
+      "target": "ct614",
+      "relation": "integration",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Synthetic annotation generation",
+        "Dataset combination"
+      ],
+      "references": [
+        "TE"
+      ],
+      "evidence": "LIDC is one named input. Repeated algorithm runs supply additional masks."
+    },
+    {
+      "id": "E68",
+      "source": "ct670",
+      "target": "ct614",
+      "relation": "integration",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Synthetic annotation generation",
+        "Dataset combination"
+      ],
+      "references": [
+        "TE"
+      ],
+      "evidence": "The archive lists RIDER CT as an input to the comparison."
+    },
+    {
+      "id": "E69",
+      "source": "ct613",
+      "target": "ct614",
+      "relation": "integration",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Synthetic annotation generation",
+        "Dataset combination"
+      ],
+      "references": [
+        "TE"
+      ],
+      "evidence": "The archive identifies QIN Lung CT among the source collections."
+    },
+    {
+      "id": "E70",
+      "source": "ct670",
+      "target": "ct706",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Re-annotation",
+        "Annotation enrichment"
+      ],
+      "references": [
+        "TG"
+      ],
+      "evidence": "A blinded reader delineated tumour volumes on repeat CT from 31 participants."
+    },
+    {
+      "id": "E71",
+      "source": "ct638",
+      "target": "ct533",
+      "relation": "benchmark",
+      "status": "confirmed",
+      "types": [
+        "Task reformulation",
+        "Benchmark construction"
+      ],
+      "references": [
+        "TJ"
+      ],
+      "evidence": "Learn2Reg identifies NLST screening data for registration rather than outcome prediction."
+    },
+    {
+      "id": "E72",
+      "source": "ct533",
+      "target": "ct1",
+      "relation": "benchmark",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Benchmark construction"
+      ],
+      "references": [
+        "TQ"
+      ],
+      "evidence": "Organizers explicitly extend the existing NLST registration task with lesion supervision."
+    },
+    {
+      "id": "E73",
+      "source": "ct598",
+      "target": "ct708",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Task reformulation"
+      ],
+      "references": [
+        "TL"
+      ],
+      "evidence": "The same CT data support new thoracic cavity and effusion masks."
+    },
+    {
+      "id": "E74",
+      "source": "ct663",
+      "target": "ct662",
+      "relation": "benchmark",
+      "status": "confirmed",
+      "types": [
+        "Dataset expansion",
+        "Annotation enrichment",
+        "Task reformulation",
+        "Benchmark construction"
+      ],
+      "references": [
+        "TN"
+      ],
+      "evidence": "The organizers explicitly describe additional patients and scans for typing and a severity task."
     }
   ]
 }

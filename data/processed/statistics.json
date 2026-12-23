@@ -23,11 +23,11 @@
   "documented_corrections": 1,
   "families": 1009,
   "releases": 1143,
-  "task_assertions": 1821,
+  "task_assertions": 1898,
   "subsets": 2,
-  "verified_edges": 71,
+  "verified_edges": 86,
   "fully_verified": 0,
-  "partially_verified": 368,
+  "partially_verified": 431,
   "provisional_matches": 0,
   "unresolved": 919,
   "manual_review": 1143,
@@ -35,8 +35,8 @@
   "releases_with_inference": 1106,
   "provisional_families": 1008,
   "release_status_counts": {
-    "partial": 368,
-    "requires_manual_review": 649,
-    "unverified": 126
+    "partial": 431,
+    "requires_manual_review": 605,
+    "unverified": 107
   }
 }

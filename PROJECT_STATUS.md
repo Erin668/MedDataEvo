@@ -28,21 +28,25 @@ The existing inventory now supports scoped evidence, independent family membersh
 | documented corrections | 1 |
 | families | 1009 |
 | releases | 1143 |
-| task assertions | 1821 |
+| task assertions | 1898 |
 | subsets | 2 |
-| verified edges | 71 |
+| verified edges | 86 |
 | fully verified | 0 |
-| partially verified | 368 |
+| partially verified | 431 |
 | provisional matches | 0 |
 | unresolved | 919 |
 | manual review | 1143 |
 | inferred labels | 2637 |
 | releases with inference | 1106 |
 | provisional families | 1008 |
-| release status counts | {'partial': 368, 'requires_manual_review': 649, 'unverified': 126} |
+| release status counts | {'partial': 431, 'requires_manual_review': 605, 'unverified': 107} |
 
 
 The [Dataset Evolution Graph](docs/evolution/README.md) tracks documented reuse and uncertain overlaps independently of canonical release verification.
+
+## Chest CT evidence review
+
+[Verification](docs/chest_ct_verification_report.md) · [Evolution](docs/chest_ct_evolution.md) · [Graph](docs/evolution/ct.md) · [Records](data/exports/chest_ct_verified.jsonl) · [Corrections](data/exports/chest_ct_corrections.csv) · [Lineage](data/exports/chest_ct_lineage.jsonl)
 
 ## Chest radiography evidence review
 

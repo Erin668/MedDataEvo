@@ -1,0 +1,219 @@
+release_id,name,source_id,imported_field,original,reviewed_field,reviewed_value,source_url
+r-99cdef724c252d70,LoDoPaB-CT,src-f9d61205008a89a0,modality,CT,imaging_modality,Simulated low-dose CT,https://www.nature.com/articles/s41597-021-00893-z
+r-99cdef724c252d70,LoDoPaB-CT,src-f9d61205008a89a0,structure,Lung,anatomical_region,Chest,https://www.nature.com/articles/s41597-021-00893-z
+r-99cdef724c252d70,LoDoPaB-CT,src-f9d61205008a89a0,task,Recon,original_tasks,Low-dose CT reconstruction,https://www.nature.com/articles/s41597-021-00893-z
+r-afa77b7c4bf75464,National Lung Screening Trial,src-3508e43325aaa2aa,modality,"CT, Pathology",imaging_modality,Low-dose chest CT,https://www.cancerimagingarchive.net/collection/nlst/
+r-afa77b7c4bf75464,National Lung Screening Trial,src-3508e43325aaa2aa,structure,Lung,anatomical_region,Chest,https://www.cancerimagingarchive.net/collection/nlst/
+r-afa77b7c4bf75464,National Lung Screening Trial,src-3508e43325aaa2aa,diseases,Lung Cancer,disease,Lung cancer,https://www.cancerimagingarchive.net/collection/nlst/
+r-afa77b7c4bf75464,National Lung Screening Trial,src-3508e43325aaa2aa,task,Cls,original_tasks,Lung cancer screening,https://www.cancerimagingarchive.net/collection/nlst/
+r-e0333e0869de0ca5,CT diagnosis of COVID-19,src-b64eb32048e0d195,modality,CT,imaging_modality,Chest CT,https://covid-ct.grand-challenge.org/
+r-e0333e0869de0ca5,CT diagnosis of COVID-19,src-b64eb32048e0d195,structure,Lung,anatomical_region,Chest,https://covid-ct.grand-challenge.org/
+r-e0333e0869de0ca5,CT diagnosis of COVID-19,src-b64eb32048e0d195,diseases,Lung COVID-19,disease,COVID-19,https://covid-ct.grand-challenge.org/
+r-e0333e0869de0ca5,CT diagnosis of COVID-19,src-b64eb32048e0d195,task,Cls,original_tasks,Image classification,https://covid-ct.grand-challenge.org/
+r-b9034c7a90151142,COVID_CT_COVID-CT,src-a5a230c43f0ebe02,modality,CT,imaging_modality,Chest CT,https://arxiv.org/abs/2003.13865
+r-b9034c7a90151142,COVID_CT_COVID-CT,src-a5a230c43f0ebe02,structure,Lung,anatomical_region,Chest,https://arxiv.org/abs/2003.13865
+r-b9034c7a90151142,COVID_CT_COVID-CT,src-a5a230c43f0ebe02,diseases,Lung COVID-19,disease,COVID-19,https://arxiv.org/abs/2003.13865
+r-b9034c7a90151142,COVID_CT_COVID-CT,src-a5a230c43f0ebe02,task,Cls,original_tasks,COVID-19 classification,https://arxiv.org/abs/2003.13865
+r-386fcc33e6d39bf3,SARS-COV-2 Ct-Scan Dataset,src-115fd4c273496dcc,modality,CT,imaging_modality,Chest CT,https://www.medrxiv.org/content/10.1101/2020.04.24.20078584v3
+r-386fcc33e6d39bf3,SARS-COV-2 Ct-Scan Dataset,src-115fd4c273496dcc,structure,Lung,anatomical_region,Chest,https://www.medrxiv.org/content/10.1101/2020.04.24.20078584v3
+r-386fcc33e6d39bf3,SARS-COV-2 Ct-Scan Dataset,src-115fd4c273496dcc,diseases,Lung Disease,disease,COVID-19,https://www.medrxiv.org/content/10.1101/2020.04.24.20078584v3
+r-386fcc33e6d39bf3,SARS-COV-2 Ct-Scan Dataset,src-115fd4c273496dcc,task,Cls,original_tasks,COVID-19 classification,https://www.medrxiv.org/content/10.1101/2020.04.24.20078584v3
+r-60105cd9528d2c64,SegTHOR,src-98baf5c31f98c357,modality,CT,imaging_modality,Chest CT,https://arxiv.org/abs/1912.05950
+r-60105cd9528d2c64,SegTHOR,src-98baf5c31f98c357,structure,"Heart, Aorta, Trachea, Esophagus",anatomical_region,Chest,https://arxiv.org/abs/1912.05950
+r-60105cd9528d2c64,SegTHOR,src-98baf5c31f98c357,task,Seg,original_tasks,Organs at risk segmentation,https://arxiv.org/abs/1912.05950
+r-b98240912f889a48,CT-RATE,src-0268d657dc8a9c49,modality,CT,imaging_modality,Chest CT,https://huggingface.co/datasets/ibrahimhamamci/CT-RATE
+r-b98240912f889a48,CT-RATE,src-0268d657dc8a9c49,task,Cls,original_tasks,"Radiology report generation, Abnormality classification",https://huggingface.co/datasets/ibrahimhamamci/CT-RATE
+r-219cbc57314c6bc7,MSD06-Lung,src-b5e49fff82fffd10,modality,CT,imaging_modality,Chest CT,https://www.nature.com/articles/s41467-022-30695-9
+r-219cbc57314c6bc7,MSD06-Lung,src-b5e49fff82fffd10,structure,Lung,anatomical_region,Chest,https://www.nature.com/articles/s41467-022-30695-9
+r-219cbc57314c6bc7,MSD06-Lung,src-b5e49fff82fffd10,diseases,Lung cancer,disease,Non-small cell lung cancer,https://www.nature.com/articles/s41467-022-30695-9
+r-219cbc57314c6bc7,MSD06-Lung,src-b5e49fff82fffd10,task,Seg,original_tasks,Tumour segmentation,https://www.nature.com/articles/s41467-022-30695-9
+r-f37d3a0826ce36c9,EXACT09,src-785156ccfb84a6f1,modality,CT,imaging_modality,Chest CT,https://image.diku.dk/exact/information.php
+r-f37d3a0826ce36c9,EXACT09,src-785156ccfb84a6f1,structure,Lung,anatomical_region,Chest,https://image.diku.dk/exact/information.php
+r-f37d3a0826ce36c9,EXACT09,src-785156ccfb84a6f1,task,Seg,original_tasks,Airway extraction,https://image.diku.dk/exact/information.php
+r-f37d3a0826ce36c9,EXACT09,src-785156ccfb84a6f1,url,http://image.diku.dk/exact/information.php,homepage_url,https://image.diku.dk/exact/information.php,https://image.diku.dk/exact/information.php
+r-b8a76611beda89e3,LOLA11,src-8fb666b82122a8a3,modality,CT,imaging_modality,Chest CT,https://lola11.grand-challenge.org/Details/
+r-b8a76611beda89e3,LOLA11,src-8fb666b82122a8a3,task,Seg,original_tasks,"Lung segmentation, Lobe segmentation",https://lola11.grand-challenge.org/Details/
+r-b8a76611beda89e3,LOLA11,src-8fb666b82122a8a3,url,https://lola11.grand-challenge.org,homepage_url,https://lola11.grand-challenge.org/Details/,https://lola11.grand-challenge.org/Details/
+r-aa8a2bf4eadd8659,LUNA16,src-90c896cc31b50199,modality,CT,imaging_modality,Chest CT,https://luna16.grand-challenge.org/Data/
+r-aa8a2bf4eadd8659,LUNA16,src-90c896cc31b50199,structure,Lung,anatomical_region,Chest,https://luna16.grand-challenge.org/Data/
+r-aa8a2bf4eadd8659,LUNA16,src-90c896cc31b50199,diseases,Lung cancer,disease,Pulmonary nodules,https://luna16.grand-challenge.org/Data/
+r-aa8a2bf4eadd8659,LUNA16,src-90c896cc31b50199,task,Det/Cls,original_tasks,"Nodule detection, False positive reduction",https://luna16.grand-challenge.org/Data/
+r-aa8a2bf4eadd8659,LUNA16,src-90c896cc31b50199,url,https://luna16.grand-challenge.org/,homepage_url,https://luna16.grand-challenge.org/Data/,https://luna16.grand-challenge.org/Data/
+r-faaeb3230649814f,ATM'22,src-69c757a73ff3dfcc,modality,CT,imaging_modality,Chest CT,https://arxiv.org/abs/2303.05745
+r-faaeb3230649814f,ATM'22,src-69c757a73ff3dfcc,structure,Lung,anatomical_region,Chest,https://arxiv.org/abs/2303.05745
+r-faaeb3230649814f,ATM'22,src-69c757a73ff3dfcc,task,Seg,original_tasks,Airway segmentation,https://arxiv.org/abs/2303.05745
+r-dd7548803f646b5d,AIIB23,src-b299bc8d1a4555c3,modality,CT,imaging_modality,Chest CT,https://arxiv.org/abs/2506.11677
+r-dd7548803f646b5d,AIIB23,src-b299bc8d1a4555c3,structure,Airway,anatomical_region,Chest,https://arxiv.org/abs/2506.11677
+r-dd7548803f646b5d,AIIB23,src-b299bc8d1a4555c3,diseases,Fibrotic lung disease,disease,Pulmonary fibrosis,https://arxiv.org/abs/2506.11677
+r-dd7548803f646b5d,AIIB23,src-b299bc8d1a4555c3,task,Seg,original_tasks,"Airway segmentation, Mortality prediction",https://arxiv.org/abs/2506.11677
+r-3da189c62ae6b621,CT Images in COVID-19,src-fd425473793dada3,modality,CT,imaging_modality,Chest CT,https://www.cancerimagingarchive.net/collection/ct-images-in-covid-19/
+r-3da189c62ae6b621,CT Images in COVID-19,src-fd425473793dada3,diseases,COVID-19 pneumonia,disease,COVID-19,https://www.cancerimagingarchive.net/collection/ct-images-in-covid-19/
+r-3da189c62ae6b621,CT Images in COVID-19,src-fd425473793dada3,task,Cls,original_tasks,Disease course analysis,https://www.cancerimagingarchive.net/collection/ct-images-in-covid-19/
+r-353c34ed8c9c6a91,MIDRC-RICORD-1a,src-1e563ca8ecb61efa,modality,CT,imaging_modality,Chest CT,https://www.cancerimagingarchive.net/collection/midrc-ricord-1a/
+r-353c34ed8c9c6a91,MIDRC-RICORD-1a,src-1e563ca8ecb61efa,task,Seg/Cls,original_tasks,"Lesion segmentation, Diagnosis",https://www.cancerimagingarchive.net/collection/midrc-ricord-1a/
+r-353c34ed8c9c6a91,MIDRC-RICORD-1a,src-1e563ca8ecb61efa,url,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=133072661,homepage_url,https://www.cancerimagingarchive.net/collection/midrc-ricord-1a/,https://www.cancerimagingarchive.net/collection/midrc-ricord-1a/
+r-006efcb409431999,COVID-19-20 Lung CT Lesion Segmentation Challenge,src-96407e8a24fe7609,modality,CT,imaging_modality,Chest CT,https://covid-segmentation.grand-challenge.org/COVID-19-20/
+r-006efcb409431999,COVID-19-20 Lung CT Lesion Segmentation Challenge,src-96407e8a24fe7609,structure,Lung,anatomical_region,Chest,https://covid-segmentation.grand-challenge.org/COVID-19-20/
+r-006efcb409431999,COVID-19-20 Lung CT Lesion Segmentation Challenge,src-96407e8a24fe7609,task,Seg,original_tasks,Lesion segmentation,https://covid-segmentation.grand-challenge.org/COVID-19-20/
+r-51aaf51ad38d91bf,MIDRC-RICORD-1B,src-0be46f6a4349454d,modality,CT,imaging_modality,Chest CT,https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/
+r-51aaf51ad38d91bf,MIDRC-RICORD-1B,src-0be46f6a4349454d,task,Cls,original_tasks,Negative control evaluation,https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/
+r-68cb56e8e37690d7,STOIC2021,src-b22678c8929bd643,modality,CT,imaging_modality,Chest CT,https://stoic2021.grand-challenge.org/stoic-db/
+r-68cb56e8e37690d7,STOIC2021,src-b22678c8929bd643,structure,Lung,anatomical_region,Chest,https://stoic2021.grand-challenge.org/stoic-db/
+r-68cb56e8e37690d7,STOIC2021,src-b22678c8929bd643,task,Cls,original_tasks,COVID-19 classification,https://stoic2021.grand-challenge.org/stoic-db/
+r-68cb56e8e37690d7,STOIC2021,src-b22678c8929bd643,url,https://stoic2021.grand-challenge.org/,homepage_url,https://stoic2021.grand-challenge.org/stoic-db/,https://stoic2021.grand-challenge.org/stoic-db/
+r-e427311cdd12b72b,COV19-CT-DB,src-e045f92506f501d4,modality,CT,imaging_modality,Chest CT,https://mlearn.lincoln.ac.uk/eccv-2022-ai-mia/
+r-e427311cdd12b72b,COV19-CT-DB,src-e045f92506f501d4,task,Cls,original_tasks,"COVID-19 detection, Severity grading",https://mlearn.lincoln.ac.uk/eccv-2022-ai-mia/
+r-0c7957e51046899e,LNQ2023,src-c887593f2a40d9bd,modality,CT,imaging_modality,Chest CT,https://lnqproject.org/datasets/
+r-0c7957e51046899e,LNQ2023,src-c887593f2a40d9bd,task,Seg,original_tasks,Lymph node segmentation,https://lnqproject.org/datasets/
+r-0c7957e51046899e,LNQ2023,src-c887593f2a40d9bd,url,https://lnq2023.grand-challenge.org/,homepage_url,https://lnqproject.org/datasets/,https://lnqproject.org/datasets/
+r-f411dc72dbc9feb5,Parse2022,src-7ce1173547d3a50d,modality,CT,imaging_modality,Chest CT,https://parse2022.grand-challenge.org/
+r-f411dc72dbc9feb5,Parse2022,src-7ce1173547d3a50d,structure,Pulmonary artery,anatomical_region,Chest,https://parse2022.grand-challenge.org/
+r-f411dc72dbc9feb5,Parse2022,src-7ce1173547d3a50d,task,Seg,original_tasks,Pulmonary artery segmentation,https://parse2022.grand-challenge.org/
+r-414bc10a7bb29c47,LNDb,src-fcbedfd128cc6bcf,modality,CT,imaging_modality,Chest CT,https://lndb.grand-challenge.org/Data/
+r-414bc10a7bb29c47,LNDb,src-fcbedfd128cc6bcf,structure,Lung,anatomical_region,Chest,https://lndb.grand-challenge.org/Data/
+r-414bc10a7bb29c47,LNDb,src-fcbedfd128cc6bcf,diseases,Lung cancer,disease,Pulmonary nodules,https://lndb.grand-challenge.org/Data/
+r-414bc10a7bb29c47,LNDb,src-fcbedfd128cc6bcf,task,Cls/Det/Seg,original_tasks,Nodule detection,https://lndb.grand-challenge.org/Data/
+r-414bc10a7bb29c47,LNDb,src-fcbedfd128cc6bcf,url,https://lndb.grand-challenge.org/,homepage_url,https://lndb.grand-challenge.org/Data/,https://lndb.grand-challenge.org/Data/
+r-f1c9d976761ee838,FUMPE,src-38ecf7839189978a,modality,CT,imaging_modality,CT pulmonary angiography,https://www.nature.com/articles/sdata2018180
+r-f1c9d976761ee838,FUMPE,src-38ecf7839189978a,structure,Lung,anatomical_region,Chest,https://www.nature.com/articles/sdata2018180
+r-f1c9d976761ee838,FUMPE,src-38ecf7839189978a,task,Seg/Det,original_tasks,Embolism detection,https://www.nature.com/articles/sdata2018180
+r-f58dec11c3b6eb74,StructSeg2019 Task 3,src-9e6c2e38f1e77786,modality,CT,imaging_modality,Chest CT,https://structseg2019.grand-challenge.org/
+r-f58dec11c3b6eb74,StructSeg2019 Task 3,src-9e6c2e38f1e77786,task,Seg,original_tasks,Organ at risk segmentation,https://structseg2019.grand-challenge.org/
+r-0ba9ea65b0ef877a,StructSeg2019 Task 4,src-b11121269723e93e,modality,CT,imaging_modality,Chest CT,https://structseg2019.grand-challenge.org/
+r-0ba9ea65b0ef877a,StructSeg2019 Task 4,src-b11121269723e93e,structure,Lung,anatomical_region,Chest,https://structseg2019.grand-challenge.org/
+r-0ba9ea65b0ef877a,StructSeg2019 Task 4,src-b11121269723e93e,task,Seg,original_tasks,Gross tumour volume segmentation,https://structseg2019.grand-challenge.org/
+r-c7a75507d7298935,Learn2Reg Lung CT,src-d03872434bb135e6,modality,CT,imaging_modality,Chest CT,https://learn2reg.grand-challenge.org/Datasets/
+r-c7a75507d7298935,Learn2Reg Lung CT,src-d03872434bb135e6,structure,Thorax,anatomical_region,Chest,https://learn2reg.grand-challenge.org/Datasets/
+r-c7a75507d7298935,Learn2Reg Lung CT,src-d03872434bb135e6,task,Reg,original_tasks,Lung registration,https://learn2reg.grand-challenge.org/Datasets/
+r-b2aba8f511fdbb54,Learn2Reg NLST,src-9b2791e6003b6b80,modality,CT,imaging_modality,Chest CT,https://learn2reg.grand-challenge.org/learn2reg-2022/
+r-b2aba8f511fdbb54,Learn2Reg NLST,src-9b2791e6003b6b80,structure,Thorax,anatomical_region,Chest,https://learn2reg.grand-challenge.org/learn2reg-2022/
+r-b2aba8f511fdbb54,Learn2Reg NLST,src-9b2791e6003b6b80,task,Reg,original_tasks,Image registration,https://learn2reg.grand-challenge.org/learn2reg-2022/
+r-b2aba8f511fdbb54,Learn2Reg NLST,src-9b2791e6003b6b80,url,https://learn2reg.grand-challenge.org/,homepage_url,https://learn2reg.grand-challenge.org/learn2reg-2022/,https://learn2reg.grand-challenge.org/learn2reg-2022/
+r-b64cf4098595c5b5,Continuous Registration EMPIRE,src-e6f7c421d684826e,modality,CT,imaging_modality,Chest CT,https://empire10.grand-challenge.org/Details/
+r-b64cf4098595c5b5,Continuous Registration EMPIRE,src-e6f7c421d684826e,structure,Lungs,anatomical_region,Chest,https://empire10.grand-challenge.org/Details/
+r-b64cf4098595c5b5,Continuous Registration EMPIRE,src-e6f7c421d684826e,task,Reg,original_tasks,Lung registration,https://empire10.grand-challenge.org/Details/
+r-4b08a3322ca45e44,RibFrac2020,src-73a473509842ba58,modality,CT,imaging_modality,Chest CT,https://ribfrac.grand-challenge.org/overview/
+r-4b08a3322ca45e44,RibFrac2020,src-73a473509842ba58,structure,Ribs,anatomical_region,Chest,https://ribfrac.grand-challenge.org/overview/
+r-4b08a3322ca45e44,RibFrac2020,src-73a473509842ba58,diseases,Rib fractures,disease,Rib fracture,https://ribfrac.grand-challenge.org/overview/
+r-4b08a3322ca45e44,RibFrac2020,src-73a473509842ba58,task,Seg/Cls/Det,original_tasks,"Fracture detection, Fracture classification",https://ribfrac.grand-challenge.org/overview/
+r-4b08a3322ca45e44,RibFrac2020,src-73a473509842ba58,url,https://ribfrac.grand-challenge.org/,homepage_url,https://ribfrac.grand-challenge.org/overview/,https://ribfrac.grand-challenge.org/overview/
+r-447f19981448a332,NSCLC-Radiomics,src-778ae743acc17abf,modality,CT,imaging_modality,Chest CT,https://www.cancerimagingarchive.net/collection/nsclc-radiomics/
+r-447f19981448a332,NSCLC-Radiomics,src-778ae743acc17abf,structure,Lung,anatomical_region,Chest,https://www.cancerimagingarchive.net/collection/nsclc-radiomics/
+r-447f19981448a332,NSCLC-Radiomics,src-778ae743acc17abf,diseases,Lung cancer,disease,Non-small cell lung cancer,https://www.cancerimagingarchive.net/collection/nsclc-radiomics/
+r-447f19981448a332,NSCLC-Radiomics,src-778ae743acc17abf,task,Seg/Cls,original_tasks,Prognostic radiomics,https://www.cancerimagingarchive.net/collection/nsclc-radiomics/
+r-7edcccff57b9063e,NSCLC-Radiomics-Genomics,src-fc74330f382a4ade,modality,CT,imaging_modality,Chest CT,https://www.cancerimagingarchive.net/collection/nsclc-radiomics-genomics/
+r-7edcccff57b9063e,NSCLC-Radiomics-Genomics,src-fc74330f382a4ade,structure,Lung,anatomical_region,Chest,https://www.cancerimagingarchive.net/collection/nsclc-radiomics-genomics/
+r-7edcccff57b9063e,NSCLC-Radiomics-Genomics,src-fc74330f382a4ade,diseases,Lung cancer,disease,Non-small cell lung cancer,https://www.cancerimagingarchive.net/collection/nsclc-radiomics-genomics/
+r-7edcccff57b9063e,NSCLC-Radiomics-Genomics,src-fc74330f382a4ade,task,Cls,original_tasks,Radiogenomic association,https://www.cancerimagingarchive.net/collection/nsclc-radiomics-genomics/
+r-95e667f0643b3761,NSCLC-Radiogenomics,src-217df356e252ff88,modality,CT/ PET,imaging_modality,"Chest CT, PET/CT",https://www.cancerimagingarchive.net/collection/nsclc-radiogenomics/
+r-95e667f0643b3761,NSCLC-Radiogenomics,src-217df356e252ff88,diseases,Lung cancer,disease,Non-small cell lung cancer,https://www.cancerimagingarchive.net/collection/nsclc-radiogenomics/
+r-95e667f0643b3761,NSCLC-Radiogenomics,src-217df356e252ff88,task,Seg/ Cls,original_tasks,Radiogenomic association,https://www.cancerimagingarchive.net/collection/nsclc-radiogenomics/
+r-5bb73d4468524820,NSCLC-Radiomics-Interobserver1,src-1319210bacaf43d0,modality,CT,imaging_modality,Chest CT,https://www.cancerimagingarchive.net/collection/nsclc-radiomics-interobserver1/
+r-5bb73d4468524820,NSCLC-Radiomics-Interobserver1,src-1319210bacaf43d0,structure,Lung,anatomical_region,Chest,https://www.cancerimagingarchive.net/collection/nsclc-radiomics-interobserver1/
+r-5bb73d4468524820,NSCLC-Radiomics-Interobserver1,src-1319210bacaf43d0,diseases,Lung cancer,disease,Non-small cell lung cancer,https://www.cancerimagingarchive.net/collection/nsclc-radiomics-interobserver1/
+r-5bb73d4468524820,NSCLC-Radiomics-Interobserver1,src-1319210bacaf43d0,task,Seg,original_tasks,Interobserver variability,https://www.cancerimagingarchive.net/collection/nsclc-radiomics-interobserver1/
+r-84e03e3e77f3bd17,QIN LUNG CT,src-611716b9837fd5f6,modality,CT,imaging_modality,Chest CT,https://www.cancerimagingarchive.net/collection/qin-lung-ct/
+r-84e03e3e77f3bd17,QIN LUNG CT,src-611716b9837fd5f6,structure,Lung,anatomical_region,Chest,https://www.cancerimagingarchive.net/collection/qin-lung-ct/
+r-84e03e3e77f3bd17,QIN LUNG CT,src-611716b9837fd5f6,diseases,Lung cancer,disease,Non-small cell lung cancer,https://www.cancerimagingarchive.net/collection/qin-lung-ct/
+r-84e03e3e77f3bd17,QIN LUNG CT,src-611716b9837fd5f6,task,Cls,original_tasks,Quantitative imaging,https://www.cancerimagingarchive.net/collection/qin-lung-ct/
+r-84e03e3e77f3bd17,QIN LUNG CT,src-611716b9837fd5f6,year,2015,release_year,2014,https://www.cancerimagingarchive.net/collection/qin-lung-ct/
+r-76247babc4cf6acc,QIN-LungCT-Seg,src-28c6687ce1b3560b,modality,CT,imaging_modality,"Chest CT, Phantom CT",https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/
+r-76247babc4cf6acc,QIN-LungCT-Seg,src-28c6687ce1b3560b,diseases,Lung cancer,disease,Non-small cell lung cancer,https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/
+r-76247babc4cf6acc,QIN-LungCT-Seg,src-28c6687ce1b3560b,task,Seg,original_tasks,Segmentation reproducibility,https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/
+r-ee4b3e148be98538,ELCAP Public Lung Image Database,src-20d4fbff3fb97994,modality,CT,imaging_modality,Low-dose chest CT,http://www.via.cornell.edu/lungdb.html
+r-ee4b3e148be98538,ELCAP Public Lung Image Database,src-20d4fbff3fb97994,structure,Lung,anatomical_region,Chest,http://www.via.cornell.edu/lungdb.html
+r-ee4b3e148be98538,ELCAP Public Lung Image Database,src-20d4fbff3fb97994,diseases,Lung nodules,disease,Pulmonary nodules,http://www.via.cornell.edu/lungdb.html
+r-ee4b3e148be98538,ELCAP Public Lung Image Database,src-20d4fbff3fb97994,task,Det,original_tasks,Nodule detection,http://www.via.cornell.edu/lungdb.html
+r-878b7ea009f94896,LCTSC,src-38f18343eb908fb9,modality,CT,imaging_modality,Chest CT,https://www.cancerimagingarchive.net/collection/lctsc/
+r-878b7ea009f94896,LCTSC,src-38f18343eb908fb9,structure,Lung,anatomical_region,Chest,https://www.cancerimagingarchive.net/collection/lctsc/
+r-878b7ea009f94896,LCTSC,src-38f18343eb908fb9,task,Seg,original_tasks,Organs at risk segmentation,https://www.cancerimagingarchive.net/collection/lctsc/
+r-8a5741c21124e3ac,LIDC-IDRI,src-e3f8e22b1b003856,modality,CT,imaging_modality,Chest CT,https://www.cancerimagingarchive.net/collection/lidc-idri/
+r-8a5741c21124e3ac,LIDC-IDRI,src-e3f8e22b1b003856,structure,Lung,anatomical_region,Chest,https://www.cancerimagingarchive.net/collection/lidc-idri/
+r-8a5741c21124e3ac,LIDC-IDRI,src-e3f8e22b1b003856,diseases,Lung cancer,disease,Pulmonary nodules,https://www.cancerimagingarchive.net/collection/lidc-idri/
+r-8a5741c21124e3ac,LIDC-IDRI,src-e3f8e22b1b003856,task,Seg/Det,original_tasks,"Nodule detection, Nodule characterization",https://www.cancerimagingarchive.net/collection/lidc-idri/
+r-6c1d95b7682ca8aa,Lung-PET-CT-Dx,src-05aea0868cea3913,modality,CT/ PET,imaging_modality,"Chest CT, PET/CT",https://www.cancerimagingarchive.net/collection/lung-pet-ct-dx/
+r-6c1d95b7682ca8aa,Lung-PET-CT-Dx,src-05aea0868cea3913,structure,Lung,anatomical_region,Chest,https://www.cancerimagingarchive.net/collection/lung-pet-ct-dx/
+r-6c1d95b7682ca8aa,Lung-PET-CT-Dx,src-05aea0868cea3913,task,Cls/ Det,original_tasks,Tumour localization,https://www.cancerimagingarchive.net/collection/lung-pet-ct-dx/
+r-2fb79ef7ab49c834,LungCT-Diagnosis,src-3a90792f9394ea23,modality,CT,imaging_modality,Chest CT,https://www.cancerimagingarchive.net/collection/lungct-diagnosis/
+r-2fb79ef7ab49c834,LungCT-Diagnosis,src-3a90792f9394ea23,structure,Lung,anatomical_region,Chest,https://www.cancerimagingarchive.net/collection/lungct-diagnosis/
+r-2fb79ef7ab49c834,LungCT-Diagnosis,src-3a90792f9394ea23,diseases,Lung cancer,disease,Lung adenocarcinoma,https://www.cancerimagingarchive.net/collection/lungct-diagnosis/
+r-2fb79ef7ab49c834,LungCT-Diagnosis,src-3a90792f9394ea23,task,Cls,original_tasks,Survival stratification,https://www.cancerimagingarchive.net/collection/lungct-diagnosis/
+r-50a88ba855f11a9a,National Lung Screening Trial (NLST),src-815efca62d7325c2,modality,CT/ MICROSCOPY,imaging_modality,Low-dose chest CT,https://www.cancerimagingarchive.net/collection/nlst/
+r-50a88ba855f11a9a,National Lung Screening Trial (NLST),src-815efca62d7325c2,task,Cls,original_tasks,Lung cancer screening,https://www.cancerimagingarchive.net/collection/nlst/
+r-d33a1f0e914c05f3,Public Lung Database To Address Drug Response,src-04c543192e506627,modality,CT,imaging_modality,Chest CT,http://www.via.cornell.edu/crpf.html
+r-d33a1f0e914c05f3,Public Lung Database To Address Drug Response,src-04c543192e506627,structure,Lung,anatomical_region,Chest,http://www.via.cornell.edu/crpf.html
+r-d33a1f0e914c05f3,Public Lung Database To Address Drug Response,src-04c543192e506627,task,Seg/Det,original_tasks,Drug response assessment,http://www.via.cornell.edu/crpf.html
+r-685b2ecb96b7e33f,SPIE-AAPM Lung CT Challenge,src-94f084f6b143c46f,modality,CT,imaging_modality,Chest CT,https://www.cancerimagingarchive.net/collection/spie-aapm-lung-ct-challenge/
+r-685b2ecb96b7e33f,SPIE-AAPM Lung CT Challenge,src-94f084f6b143c46f,structure,Lung,anatomical_region,Chest,https://www.cancerimagingarchive.net/collection/spie-aapm-lung-ct-challenge/
+r-685b2ecb96b7e33f,SPIE-AAPM Lung CT Challenge,src-94f084f6b143c46f,diseases,Lung cancer,disease,Pulmonary nodules,https://www.cancerimagingarchive.net/collection/spie-aapm-lung-ct-challenge/
+r-685b2ecb96b7e33f,SPIE-AAPM Lung CT Challenge,src-94f084f6b143c46f,task,Cls,original_tasks,Nodule classification,https://www.cancerimagingarchive.net/collection/spie-aapm-lung-ct-challenge/
+r-685b2ecb96b7e33f,SPIE-AAPM Lung CT Challenge,src-94f084f6b143c46f,year,2015,release_year,2014,https://www.cancerimagingarchive.net/collection/spie-aapm-lung-ct-challenge/
+r-25027fcf0e8a32a3,MELA22,src-da4626a8181024d1,modality,CT,imaging_modality,Chest CT,https://mela.grand-challenge.org/Task/
+r-25027fcf0e8a32a3,MELA22,src-da4626a8181024d1,structure,Mediastinum,anatomical_region,Chest,https://mela.grand-challenge.org/Task/
+r-25027fcf0e8a32a3,MELA22,src-da4626a8181024d1,task,Det,original_tasks,Lesion detection,https://mela.grand-challenge.org/Task/
+r-078c97b6bb456e6f,RSNA STR Pulmonary Embolism Detection,src-61b80c3476a3ab59,modality,CT,imaging_modality,CT pulmonary angiography,https://pubs.rsna.org/doi/pdf/10.1148/ryai.2021200254?download=true#page=3
+r-078c97b6bb456e6f,RSNA STR Pulmonary Embolism Detection,src-61b80c3476a3ab59,structure,Lung,anatomical_region,Chest,https://pubs.rsna.org/doi/pdf/10.1148/ryai.2021200254?download=true#page=3
+r-078c97b6bb456e6f,RSNA STR Pulmonary Embolism Detection,src-61b80c3476a3ab59,task,Cls/Det,original_tasks,Embolism detection,https://pubs.rsna.org/doi/pdf/10.1148/ryai.2021200254?download=true#page=3
+r-85c66bd231e96b00,OSIC Pulmonary Fibrosis Progression,src-c8fdcb8e2e0923d7,modality,CT,imaging_modality,Chest CT,https://www.kaggle.com/competitions/osic-pulmonary-fibrosis-progression/data?select=test
+r-85c66bd231e96b00,OSIC Pulmonary Fibrosis Progression,src-c8fdcb8e2e0923d7,structure,Lung,anatomical_region,Chest,https://www.kaggle.com/competitions/osic-pulmonary-fibrosis-progression/data?select=test
+r-85c66bd231e96b00,OSIC Pulmonary Fibrosis Progression,src-c8fdcb8e2e0923d7,task,Reg,original_tasks,Disease progression prediction,https://www.kaggle.com/competitions/osic-pulmonary-fibrosis-progression/data?select=test
+r-85c66bd231e96b00,OSIC Pulmonary Fibrosis Progression,src-c8fdcb8e2e0923d7,url,https://www.kaggle.com/competitions/osic-pulmonary-fibrosis-progression,homepage_url,https://www.kaggle.com/competitions/osic-pulmonary-fibrosis-progression/data?select=test,https://www.kaggle.com/competitions/osic-pulmonary-fibrosis-progression/data?select=test
+r-f0e5be5653fe3387,CTVIE19,src-ea2a828a867c8ab3,modality,CT,imaging_modality,CT ventilation imaging,https://www.aapm.org/org/history/2019AwardsCeremonyProgram.pdf#page=9
+r-f0e5be5653fe3387,CTVIE19,src-ea2a828a867c8ab3,structure,Lung,anatomical_region,Chest,https://www.aapm.org/org/history/2019AwardsCeremonyProgram.pdf#page=9
+r-f0e5be5653fe3387,CTVIE19,src-ea2a828a867c8ab3,task,Seg,original_tasks,Ventilation estimation,https://www.aapm.org/org/history/2019AwardsCeremonyProgram.pdf#page=9
+r-a5cdc9c4fbff2dfb,ImageCLEFtuberculosis 2018,src-04ec639941476005,modality,CT,imaging_modality,Chest CT,https://www.imageclef.org/2018/tuberculosis
+r-a5cdc9c4fbff2dfb,ImageCLEFtuberculosis 2018,src-04ec639941476005,task,Cls,original_tasks,"Drug resistance prediction, Tuberculosis typing, Severity scoring",https://www.imageclef.org/2018/tuberculosis
+r-fec7082b862c58ea,ImageCLEF 2017 Tuberculosis,src-76575986235740a5,modality,CT,imaging_modality,Chest CT,https://www.imageclef.org/2017/tuberculosis
+r-fec7082b862c58ea,ImageCLEF 2017 Tuberculosis,src-76575986235740a5,task,Cls,original_tasks,"Drug resistance prediction, Tuberculosis typing",https://www.imageclef.org/2017/tuberculosis
+r-c0f6fa7d5c6953f5,CAD-PE,src-72c58062445c00f1,modality,CT,imaging_modality,CT pulmonary angiography,https://arxiv.org/abs/2003.13440
+r-c0f6fa7d5c6953f5,CAD-PE,src-72c58062445c00f1,structure,Liver,anatomical_region,Chest,https://arxiv.org/abs/2003.13440
+r-c0f6fa7d5c6953f5,CAD-PE,src-72c58062445c00f1,diseases,Pulmonary Embolism,disease,Pulmonary embolism,https://arxiv.org/abs/2003.13440
+r-c0f6fa7d5c6953f5,CAD-PE,src-72c58062445c00f1,task,Seg,original_tasks,Embolism detection,https://arxiv.org/abs/2003.13440
+r-ffb93a09738080d5,ANODE09,src-ed80849a6bc4a83d,modality,CT,imaging_modality,Chest CT,https://anode09.grand-challenge.org/Home/
+r-ffb93a09738080d5,ANODE09,src-ed80849a6bc4a83d,structure,Lung,anatomical_region,Chest,https://anode09.grand-challenge.org/Home/
+r-ffb93a09738080d5,ANODE09,src-ed80849a6bc4a83d,diseases,Lung cancer,disease,Pulmonary nodules,https://anode09.grand-challenge.org/Home/
+r-ffb93a09738080d5,ANODE09,src-ed80849a6bc4a83d,task,Det,original_tasks,Nodule detection,https://anode09.grand-challenge.org/Home/
+r-ffb93a09738080d5,ANODE09,src-ed80849a6bc4a83d,url,https://anode09.grand-challenge.org/,homepage_url,https://anode09.grand-challenge.org/Home/,https://anode09.grand-challenge.org/Home/
+r-bf70571a68939fe5,VESSEL12,src-90368416d3391668,modality,CT,imaging_modality,Chest CT,https://pubmed.ncbi.nlm.nih.gov/25113321/
+r-bf70571a68939fe5,VESSEL12,src-90368416d3391668,structure,Lung,anatomical_region,Chest,https://pubmed.ncbi.nlm.nih.gov/25113321/
+r-bf70571a68939fe5,VESSEL12,src-90368416d3391668,task,Seg,original_tasks,Vessel segmentation,https://pubmed.ncbi.nlm.nih.gov/25113321/
+r-d0aef039628b45b7,RIDER Lung CT,src-88eeeb49e471c42e,modality,CT,imaging_modality,Chest CT,https://www.cancerimagingarchive.net/collection/rider-lung-ct/
+r-d0aef039628b45b7,RIDER Lung CT,src-88eeeb49e471c42e,structure,Lung,anatomical_region,Chest,https://www.cancerimagingarchive.net/collection/rider-lung-ct/
+r-d0aef039628b45b7,RIDER Lung CT,src-88eeeb49e471c42e,diseases,Lung cancer,disease,Non-small cell lung cancer,https://www.cancerimagingarchive.net/collection/rider-lung-ct/
+r-d0aef039628b45b7,RIDER Lung CT,src-88eeeb49e471c42e,task,Seg,original_tasks,Quantitative imaging repeatability,https://www.cancerimagingarchive.net/collection/rider-lung-ct/
+r-d0aef039628b45b7,RIDER Lung CT,src-88eeeb49e471c42e,year,2015,release_year,2012,https://www.cancerimagingarchive.net/collection/rider-lung-ct/
+r-d00a4cba05706b4e,4D-Lung,src-3dce615f46d591a4,modality,CT,imaging_modality,4D chest CT,https://www.cancerimagingarchive.net/collection/4d-lung/
+r-d00a4cba05706b4e,4D-Lung,src-3dce615f46d591a4,structure,Lung,anatomical_region,Chest,https://www.cancerimagingarchive.net/collection/4d-lung/
+r-d00a4cba05706b4e,4D-Lung,src-3dce615f46d591a4,diseases,Lung cancer,disease,Non-small cell lung cancer,https://www.cancerimagingarchive.net/collection/4d-lung/
+r-d00a4cba05706b4e,4D-Lung,src-3dce615f46d591a4,task,Seg,original_tasks,Motion analysis,https://www.cancerimagingarchive.net/collection/4d-lung/
+r-d00a4cba05706b4e,4D-Lung,src-3dce615f46d591a4,year,2016,release_year,2015,https://www.cancerimagingarchive.net/collection/4d-lung/
+r-2825936c3afc2d8d,DICOM-LIDC-IDRI-Nodules,src-dc1596b6ae6dc695,modality,CT,imaging_modality,Chest CT,https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/
+r-2825936c3afc2d8d,DICOM-LIDC-IDRI-Nodules,src-dc1596b6ae6dc695,structure,Lung,anatomical_region,Chest,https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/
+r-2825936c3afc2d8d,DICOM-LIDC-IDRI-Nodules,src-dc1596b6ae6dc695,diseases,Lung cancer,disease,Pulmonary nodules,https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/
+r-2825936c3afc2d8d,DICOM-LIDC-IDRI-Nodules,src-dc1596b6ae6dc695,task,Seg,original_tasks,"Nodule segmentation, Nodule characterization",https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/
+r-32677c53f7409ecf,Lung-Fused-CT-Pathology,src-33e4a0fab7b629a5,modality,CT/MICROSCOPY,imaging_modality,"Chest CT, Histopathology",https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/
+r-32677c53f7409ecf,Lung-Fused-CT-Pathology,src-33e4a0fab7b629a5,structure,Lung,anatomical_region,Chest,https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/
+r-32677c53f7409ecf,Lung-Fused-CT-Pathology,src-33e4a0fab7b629a5,task,Seg,original_tasks,Lesion segmentation,https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/
+r-beab487b7d6899b7,LUAD-CT-Survival,src-7cf92716f739fbe8,modality,CT,imaging_modality,Chest CT,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406
+r-beab487b7d6899b7,LUAD-CT-Survival,src-7cf92716f739fbe8,structure,Lung (Thorax),anatomical_region,Chest,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406
+r-beab487b7d6899b7,LUAD-CT-Survival,src-7cf92716f739fbe8,diseases,Lung Adenocarcinoma,disease,Lung adenocarcinoma,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406
+r-beab487b7d6899b7,LUAD-CT-Survival,src-7cf92716f739fbe8,task,Seg,original_tasks,Survival classification,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406
+r-a1a4b9d7fc11b4bb,RIDER-LungCT-Seg,src-13855d08e7f875ca,modality,CT,imaging_modality,Chest CT,https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/
+r-a1a4b9d7fc11b4bb,RIDER-LungCT-Seg,src-13855d08e7f875ca,structure,Lung,anatomical_region,Chest,https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/
+r-a1a4b9d7fc11b4bb,RIDER-LungCT-Seg,src-13855d08e7f875ca,diseases,Lung cancer,disease,Non-small cell lung cancer,https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/
+r-a1a4b9d7fc11b4bb,RIDER-LungCT-Seg,src-13855d08e7f875ca,task,Seg,original_tasks,Tumour segmentation,https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/
+r-6d9bbbcaf22562b8,Radiomic-Feature-Standards,src-71930d1e3145a215,modality,CT,imaging_modality,"Chest CT, Computational phantom",https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/
+r-6d9bbbcaf22562b8,Radiomic-Feature-Standards,src-71930d1e3145a215,task,Seg,original_tasks,Radiomic feature agreement,https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/
+r-d97284088c252bac,PleThora,src-d3865276310e05ba,modality,CT,imaging_modality,Chest CT,https://www.cancerimagingarchive.net/analysis-result/plethora/
+r-d97284088c252bac,PleThora,src-d3865276310e05ba,structure,Thoracic,anatomical_region,Chest,https://www.cancerimagingarchive.net/analysis-result/plethora/
+r-d97284088c252bac,PleThora,src-d3865276310e05ba,diseases,Lung cancer,disease,Non-small cell lung cancer,https://www.cancerimagingarchive.net/analysis-result/plethora/
+r-d97284088c252bac,PleThora,src-d3865276310e05ba,task,Seg,original_tasks,"Thoracic cavity segmentation, Pleural effusion segmentation",https://www.cancerimagingarchive.net/analysis-result/plethora/
+r-b08acb9e8046f102,orCaScore,src-91e5062d18911e93,modality,CT,imaging_modality,Cardiac CT,https://orcascore.grand-challenge.org/
+r-b08acb9e8046f102,orCaScore,src-91e5062d18911e93,structure,Heart,anatomical_region,Chest,https://orcascore.grand-challenge.org/
+r-b08acb9e8046f102,orCaScore,src-91e5062d18911e93,task,Det/Seg,original_tasks,Calcium scoring,https://orcascore.grand-challenge.org/
+r-c7fcd4c3ff2f044a,INSPECT,src-d75dc298d104efbc,modality,CT,imaging_modality,CT pulmonary angiography,https://som-shahlab.github.io/inspect-website/
+r-c7fcd4c3ff2f044a,INSPECT,src-d75dc298d104efbc,structure,Lungs,anatomical_region,Chest,https://som-shahlab.github.io/inspect-website/
+r-c7fcd4c3ff2f044a,INSPECT,src-d75dc298d104efbc,task,Cls,original_tasks,"Diagnosis, Prognosis",https://som-shahlab.github.io/inspect-website/
+r-968c226d1fe7d7ab,Learn2Reg ThoraxCBCT,src-1fdb08d5bd6c9216,modality,CBCT/FBCT,imaging_modality,"Chest CT, Cone-beam CT",https://learn2reg.grand-challenge.org/oncoreg/
+r-968c226d1fe7d7ab,Learn2Reg ThoraxCBCT,src-1fdb08d5bd6c9216,structure,Thorax,anatomical_region,Chest,https://learn2reg.grand-challenge.org/oncoreg/
+r-968c226d1fe7d7ab,Learn2Reg ThoraxCBCT,src-1fdb08d5bd6c9216,task,Reg,original_tasks,Cross-modality registration,https://learn2reg.grand-challenge.org/oncoreg/

@@ -95,3 +95,12 @@ Task scope
 - [derived_from](r-1bee3311faaca48b.md) — NIH collection named in the source list. [Source](https://data.mendeley.com/datasets/jctsfj2sfn/1)
 
 [Methods and open questions](../docs/chest_xray_verification_report.md)
+
+## Chest CT screening
+
+Excluded · Source not established
+
+Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive.
+
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)

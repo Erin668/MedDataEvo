@@ -67,3 +67,12 @@ Phantom projection data are outside the diagnostic film denominator.
 
 
 [Methods and open questions](../docs/chest_xray_verification_report.md)
+
+## Chest CT screening
+
+Review Queue · unresolved · Source not established
+
+Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals.
+
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)

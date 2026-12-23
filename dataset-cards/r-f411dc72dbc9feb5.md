@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Radiology | verified_present |
 | Reported anatomy | Pulmonary artery | reported |
 | Organ | Unknown | unknown |
 | Reported condition | Pulmonary hypertension | reported |
@@ -25,21 +25,21 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | Chest CT | verified_present |
+| Output structure | Pulmonary artery masks | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Annotation type | Pulmonary artery masks | verified_present |
+| Annotation granularity | Vessel | verified_present |
 | Reported label | True | reported |
 | Reported task | Seg | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Pulmonary artery segmentation | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | registration | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,5 +54,22 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-23
+
+[Parse2022 — parse2022.grand-challenge.org](https://parse2022.grand-challenge.org/) — Documented medical specialty = &#91;'Radiology'&#93;, imaging modality = &#91;'Chest CT'&#93;, anatomical region = &#91;'Chest'&#93;, input structure = Chest CT, output structure = Pulmonary artery masks, annotation type = &#91;'Pulmonary artery masks'&#93;, annotation granularity = Vessel, original tasks = &#91;'Pulmonary artery segmentation'&#93;
+
 - [src-7ce1173547d3a50d](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L8322)
 - [src-40ae659d27957f8b](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L846)
+
+## Chest CT screening
+
+Thoracic Ct · partial · [1](https://parse2022.grand-challenge.org/)
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Pulmonary artery segmentation | Pulmonary artery masks | Unknown |
+
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)

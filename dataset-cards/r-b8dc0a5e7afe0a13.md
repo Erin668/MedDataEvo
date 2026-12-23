@@ -56,3 +56,12 @@ No verified edge recorded.
 
 - [src-281a40a4ae26c0ed](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L9938)
 - [src-6e2d4cb19a618c43](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L947)
+
+## Chest CT screening
+
+Excluded · Source not established
+
+Imported target is non-thoracic or phantom-only. No clinical chest cohort counted.
+
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)

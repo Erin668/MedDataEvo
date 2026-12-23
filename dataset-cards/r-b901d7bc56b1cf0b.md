@@ -56,3 +56,14 @@ No verified edge recorded.
 
 - [src-0d3a6d00d0d1cc72](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L16002)
 - [src-173dedc35e1eb5c6](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1352)
+
+## Chest CT screening
+
+Mixed Collection · component_only · [1](https://www.cancerimagingarchive.net/collection/calgb50303/)
+
+Chest acquisition or region is listed. The full archive denominator is not a chest-only sample count.
+
+[Mixed collection or subset](https://www.cancerimagingarchive.net/collection/calgb50303/) — modality CT
+
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)

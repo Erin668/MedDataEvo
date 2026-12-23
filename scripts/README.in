@@ -12,6 +12,10 @@ This research inventory follows changes in what a model observes, what supervisi
 
 [Comparative study](docs/evolution/README.md) · [MIMIC-CXR](docs/evolution/mimic.md) · [ISIC and HAM10000](docs/evolution/isic.md) · [Cholec80](docs/evolution/cholec.md) · [Interactive HTML download](assets/figures/evolution/all.html) · [GraphML](data/exports/evolution/all.graphml)
 
+## Chest CT evidence review
+
+[Verification](docs/chest_ct_verification_report.md) · [Evolution](docs/chest_ct_evolution.md) · [Graph](docs/evolution/ct.md) · [Records](data/exports/chest_ct_verified.jsonl) · [Corrections](data/exports/chest_ct_corrections.csv) · [Lineage](data/exports/chest_ct_lineage.jsonl)
+
 ## Chest radiography evidence review
 
 [Verification](docs/chest_xray_verification_report.md) · [Evolution](docs/chest_xray_evolution.md) · [Graph](docs/evolution/chest.md) · [Records](data/exports/chest_xray_verified.jsonl) · [Corrections](data/exports/chest_xray_corrections.csv) · [Lineage](data/exports/chest_xray_lineage.jsonl)

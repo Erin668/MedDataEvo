@@ -8,11 +8,11 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-76247babc4cf6acc | inferred |
 | Dataset family id | f-bf5da8a8751360a7 | inferred |
-| Release year | 2015 | inferred |
+| Release year | 2015 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Radiology | verified_present |
 | Reported anatomy | Chest | reported |
 | Organ | Unknown | unknown |
 | Reported condition | Lung cancer | reported |
@@ -25,21 +25,21 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | Clinical and phantom CT | verified_present |
+| Output structure | Repeated DICOM segmentations | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Annotation type | Repeated DICOM segmentations | verified_present |
+| Annotation granularity | Tumour and algorithm | verified_present |
 | Reported label | True | reported |
 | Reported task | Seg | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Segmentation reproducibility | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
-| Newly added information | Unknown | unknown |
+| Newly added information | QIN lung input to the segmentation comparison | verified_present |
 | Access type | open | inferred |
-| Licence | Unknown | unknown |
+| Licence | CC BY 3.0 | verified_present |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -50,9 +50,54 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 
 ## Lineage
 
-No verified edge recorded.
+| Source | Relation | Target | Evidence |
+|---|---|---|---|
+| [QIN-LungCT-Seg](../dataset-cards/r-76247babc4cf6acc.md) [↗](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) | derived_from | [RIDER Lung CT](../dataset-cards/r-d0aef039628b45b7.md) [↗](https://www.cancerimagingarchive.net/collection/rider-lung-ct/) | [RIDER input to the multi-source experiment](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) — RIDER input to the multi-source experiment |
+| [QIN-LungCT-Seg](../dataset-cards/r-76247babc4cf6acc.md) [↗](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) | derived_from | [LIDC-IDRI](../dataset-cards/r-8a5741c21124e3ac.md) [↗](https://www.cancerimagingarchive.net/collection/lidc-idri/) | [LIDC input to the multi-source experiment](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) — LIDC input to the multi-source experiment |
+| [QIN-LungCT-Seg](../dataset-cards/r-76247babc4cf6acc.md) [↗](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) | derived_from | [QIN LUNG CT](../dataset-cards/r-84e03e3e77f3bd17.md) [↗](https://www.cancerimagingarchive.net/collection/qin-lung-ct/) | [QIN lung input to the segmentation comparison](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) — QIN lung input to the segmentation comparison |
+| [Radiomic-Feature-Standards](../dataset-cards/r-6d9bbbcaf22562b8.md) [↗](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/) | derived_from | [QIN-LungCT-Seg](../dataset-cards/r-76247babc4cf6acc.md) [↗](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) | [Ten patient scans used in the QIN experiment](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/) — Ten patient scans used in the QIN experiment |
 
 ## Evidence
 
+Latest verified release field: 2026-12-23
+
+[QIN-LungCT-Seg — www.cancerimagingarchive.net](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) — Documented medical specialty = &#91;'Radiology'&#93;, imaging modality = &#91;'Chest CT', 'Phantom CT'&#93;, anatomical region = &#91;'Chest'&#93;, input structure = Clinical and phantom CT, output structure = Repeated DICOM segmentations, annotation type = &#91;'Repeated DICOM segmentations'&#93;, annotation granularity = Tumour and algorithm, original tasks = &#91;'Segmentation reproducibility'&#93;, disease = &#91;'Non-small cell lung cancer'&#93;
+
+[QIN-LungCT-Seg — www.cancerimagingarchive.net](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) — Documented release year = 2015, licence = CC BY 3.0
+
+[QIN-LungCT-Seg — www.cancerimagingarchive.net](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) — RIDER input to the multi-source experiment
+
+[QIN-LungCT-Seg — www.cancerimagingarchive.net](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) — LIDC input to the multi-source experiment
+
+[QIN-LungCT-Seg — www.cancerimagingarchive.net](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) — QIN lung input to the segmentation comparison
+
+[QIN-LungCT-Seg — www.cancerimagingarchive.net](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) — Documented original data source = LIDC, RIDER, Stanford, Moffitt and phantom inputs
+
 - [src-28c6687ce1b3560b](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L9826)
 - [src-8ef4b15043fe8e1b](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L940)
+
+## Chest CT screening
+
+Specialized Ct · partial · [1](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) [2](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/)
+
+Version 3 excludes the Stanford subset. Human and phantom inputs must be separated.
+
+| Reported subset | Unit | Count |
+|---|---|---|
+| Original experiment | scans | 41 |
+| Tumour volumes | volumes | 52 |
+| Original nine per volume | segmentations | 468 |
+| Version 3 SEG table | objects | 378 |
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Segmentation reproducibility | Repeated DICOM segmentations | Unknown |
+
+- [Documented use](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/) — Ten patient scans used in the QIN experiment
+- [derived_from](r-d0aef039628b45b7.md) — RIDER input to the multi-source experiment [Source](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/)
+- [derived_from](r-8a5741c21124e3ac.md) — LIDC input to the multi-source experiment [Source](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/)
+- [derived_from](r-84e03e3e77f3bd17.md) — QIN lung input to the segmentation comparison [Source](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/)
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)

@@ -56,3 +56,14 @@ No verified edge recorded.
 
 - [src-5e7605dbc33a4f57](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L11458)
 - [src-7f940205466576f7](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1042)
+
+## Chest CT screening
+
+Mixed Collection · component_only · [1](https://multicenteraorta.grand-challenge.org/multicenteraorta/)
+
+Full thoracic coverage of individual angiograms is not confirmed.
+
+[Aortic vessel tree](https://multicenteraorta.grand-challenge.org/multicenteraorta/) — modality CT angiography
+
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)

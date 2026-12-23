@@ -1,4 +1,4 @@
-# [Learn2Reg NLST](../dataset-cards/r-b2aba8f511fdbb54.md) [↗](https://learn2reg.grand-challenge.org/)
+# [Learn2Reg NLST](../dataset-cards/r-b2aba8f511fdbb54.md) [↗](https://learn2reg.grand-challenge.org/learn2reg-2022/)
 
 [Home](../README.md) · [Interpretation](../docs/methodology.md) · [Inventory](../browse/by-year/README.md)
 
@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Radiology | verified_present |
 | Reported anatomy | Thorax | reported |
 | Organ | Unknown | unknown |
 | Reported condition | Lung cancer | reported |
@@ -25,21 +25,21 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | Paired screening lung CT | verified_present |
+| Output structure | Displacement field | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Annotation type | Displacement field | verified_present |
+| Annotation granularity | Voxel | verified_present |
 | Reported label | True | reported |
 | Reported task | Reg | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Image registration | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
-| Newly added information | Unknown | unknown |
+| Newly added information | NLST CT registration benchmark | verified_present |
 | Access type | registration | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Shared url; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -50,9 +50,19 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 
 ## Lineage
 
-No verified edge recorded.
+| Source | Relation | Target | Evidence |
+|---|---|---|---|
+| [Learn2Reg NLST](../dataset-cards/r-b2aba8f511fdbb54.md) [↗](https://learn2reg.grand-challenge.org/learn2reg-2022/) | derived_from | [National Lung Screening Trial (NLST)](../dataset-cards/r-50a88ba855f11a9a.md) [↗](https://www.cancerimagingarchive.net/collection/nlst/) | [NLST CT registration benchmark](https://learn2reg.grand-challenge.org/learn2reg-2022/) — NLST CT registration benchmark |
 
 ## Evidence
+
+Latest verified release field: 2026-12-23
+
+[Learn2Reg NLST — learn2reg.grand-challenge.org](https://learn2reg.grand-challenge.org/learn2reg-2022/) — Documented medical specialty = &#91;'Radiology'&#93;, imaging modality = &#91;'Chest CT'&#93;, anatomical region = &#91;'Chest'&#93;, input structure = Paired screening lung CT, output structure = Displacement field, annotation type = &#91;'Displacement field'&#93;, annotation granularity = Voxel, original tasks = &#91;'Image registration'&#93;, homepage url = https://learn2reg.grand-challenge.org/learn2reg-2022/
+
+[Learn2Reg NLST — learn2reg.grand-challenge.org](https://learn2reg.grand-challenge.org/learn2reg-2022/) — NLST CT registration benchmark
+
+[Learn2Reg NLST — learn2reg.grand-challenge.org](https://learn2reg.grand-challenge.org/learn2reg-2022/) — Documented original data source = NLST
 
 - [src-9b2791e6003b6b80](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L8530)
 - [src-e9f8e42421f8117b](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L859)
@@ -65,3 +75,20 @@ Imported scope identifies a different anatomical target, procedure or imaging mo
 
 
 [Methods and open questions](../docs/chest_xray_verification_report.md)
+
+## Chest CT screening
+
+Thoracic Ct · partial · [1](https://learn2reg.grand-challenge.org/learn2reg-2022/) [2](https://learn2reg.grand-challenge.org/oncoreg/)
+
+Learn2Reg 2022 Task 1. No published one-to-one crosswalk assumed.
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Image registration | Displacement field | Unknown |
+
+- [Documented use](https://learn2reg.grand-challenge.org/oncoreg/) — OncoReg lesion evaluation
+- [derived_from](r-50a88ba855f11a9a.md) — NLST CT registration benchmark [Source](https://learn2reg.grand-challenge.org/learn2reg-2022/)
+
+[Methods and open questions](../docs/chest_ct_verification_report.md)

@@ -1,0 +1,629 @@
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d30" for="edge" attr.name="evidence_urls" attr.type="string" />
+  <key id="d29" for="edge" attr.name="evidence" attr.type="string" />
+  <key id="d28" for="edge" attr.name="references" attr.type="string" />
+  <key id="d27" for="edge" attr.name="types" attr.type="string" />
+  <key id="d26" for="edge" attr.name="status" attr.type="string" />
+  <key id="d25" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d24" for="edge" attr.name="target" attr.type="string" />
+  <key id="d23" for="edge" attr.name="source" attr.type="string" />
+  <key id="d22" for="edge" attr.name="id" attr.type="string" />
+  <key id="d21" for="edge" attr.name="case" attr.type="string" />
+  <key id="d20" for="edge" attr.name="directional" attr.type="boolean" />
+  <key id="d19" for="node" attr.name="evidence_urls" attr.type="string" />
+  <key id="d18" for="node" attr.name="position" attr.type="string" />
+  <key id="d17" for="node" attr.name="inventory_release" attr.type="string" />
+  <key id="d16" for="node" attr.name="references" attr.type="string" />
+  <key id="d15" for="node" attr.name="observations" attr.type="string" />
+  <key id="d14" for="node" attr.name="capability" attr.type="string" />
+  <key id="d13" for="node" attr.name="objective" attr.type="string" />
+  <key id="d12" for="node" attr.name="supervision" attr.type="string" />
+  <key id="d11" for="node" attr.name="sample" attr.type="string" />
+  <key id="d10" for="node" attr.name="origin" attr.type="string" />
+  <key id="d9" for="node" attr.name="event" attr.type="string" />
+  <key id="d8" for="node" attr.name="year" attr.type="long" />
+  <key id="d7" for="node" attr.name="name" attr.type="string" />
+  <key id="d6" for="node" attr.name="id" attr.type="string" />
+  <key id="d5" for="node" attr.name="case" attr.type="string" />
+  <key id="d4" for="graph" attr.name="sources" attr.type="string" />
+  <key id="d3" for="graph" attr.name="taxonomy" attr.type="string" />
+  <key id="d2" for="graph" attr.name="ledger" attr.type="string" />
+  <key id="d1" for="graph" attr.name="scope" attr.type="string" />
+  <key id="d0" for="graph" attr.name="directed" attr.type="boolean" />
+  <graph edgedefault="directed">
+    <node id="ct635">
+      <data key="d5">ct</data>
+      <data key="d6">ct635</data>
+      <data key="d7">LIDC-IDRI</data>
+      <data key="d8">2011</data>
+      <data key="d9">Archive v1</data>
+      <data key="d10">Clinical and screening centres</data>
+      <data key="d11">Thoracic CT with reader-specific XML</data>
+      <data key="d12">Lesion marks and contour attributes</data>
+      <data key="d13">Nodule detection, Nodule characterization</data>
+      <data key="d14">Reader-aware detection</data>
+      <data key="d15">1018 cases</data>
+      <data key="d16">["TA"]</data>
+      <data key="d17">r-8a5741c21124e3ac</data>
+      <data key="d18">[1, 0]</data>
+      <data key="d19">["https://www.cancerimagingarchive.net/collection/lidc-idri/"]</data>
+    </node>
+    <node id="ct504">
+      <data key="d5">ct</data>
+      <data key="d6">ct504</data>
+      <data key="d7">LUNA16</data>
+      <data key="d8">2017</data>
+      <data key="d9">Challenge paper</data>
+      <data key="d10">LIDC-IDRI</data>
+      <data key="d11">Selected CT volume or supplied candidate coordinates</data>
+      <data key="d12">Nodule centres and diameters;Candidate labels</data>
+      <data key="d13">Nodule detection, False positive reduction</data>
+      <data key="d14">Detection and candidate ranking</data>
+      <data key="d15">888 selected scans</data>
+      <data key="d16">["TB", "TO"]</data>
+      <data key="d17">r-aa8a2bf4eadd8659</data>
+      <data key="d18">[0, 0]</data>
+      <data key="d19">["https://luna16.grand-challenge.org/Data/", "https://pubmed.ncbi.nlm.nih.gov/28732268/"]</data>
+    </node>
+    <node id="ct687">
+      <data key="d5">ct</data>
+      <data key="d6">ct687</data>
+      <data key="d7">DICOM-LIDC</data>
+      <data key="d8">2018</data>
+      <data key="d9">Archive v1</data>
+      <data key="d10">LIDC-IDRI XML</data>
+      <data key="d11">LIDC XML linked to source CT</data>
+      <data key="d12">DICOM SEG and structured reports</data>
+      <data key="d13">Nodule segmentation, Nodule characterization</data>
+      <data key="d14">Interoperable measurements</data>
+      <data key="d15">Derived objects</data>
+      <data key="d16">["TC"]</data>
+      <data key="d17">r-2825936c3afc2d8d</data>
+      <data key="d18">[2, 0]</data>
+      <data key="d19">["https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/"]</data>
+    </node>
+    <node id="ct0">
+      <data key="d5">ct</data>
+      <data key="d6">ct0</data>
+      <data key="d7">NoduleMNIST3D</data>
+      <data key="d8">2023</data>
+      <data key="d9">Paper</data>
+      <data key="d10">LIDC-IDRI</data>
+      <data key="d11">Normalized 28 &#215; 28 &#215; 28 nodule crop</data>
+      <data key="d12">Binary reader rating, level 3 excluded</data>
+      <data key="d13">Malignancy rating classification</data>
+      <data key="d14">Binary rating prediction</data>
+      <data key="d15">Crops only</data>
+      <data key="d16">["TD"]</data>
+      <data key="d18">[0, 2]</data>
+      <data key="d19">["https://www.nature.com/articles/s41597-022-01721-8"]</data>
+    </node>
+    <node id="ct614">
+      <data key="d5">ct</data>
+      <data key="d6">ct614</data>
+      <data key="d7">QIN-LungCT-Seg</data>
+      <data key="d8">2015</data>
+      <data key="d9">Archive v1</data>
+      <data key="d10">Multisite and phantom inputs</data>
+      <data key="d11">Clinical and phantom CT</data>
+      <data key="d12">Repeated DICOM segmentations</data>
+      <data key="d13">Segmentation reproducibility</data>
+      <data key="d14">Repeatability analysis</data>
+      <data key="d15">Mixed sources</data>
+      <data key="d16">["TE"]</data>
+      <data key="d17">r-76247babc4cf6acc</data>
+      <data key="d18">[1, 2]</data>
+      <data key="d19">["https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/"]</data>
+    </node>
+    <node id="ct670">
+      <data key="d5">ct</data>
+      <data key="d6">ct670</data>
+      <data key="d7">RIDER Lung CT</data>
+      <data key="d8">2012</data>
+      <data key="d9">Archive v1</data>
+      <data key="d10">Same-day imaging</data>
+      <data key="d11">Same-day repeat CT</data>
+      <data key="d12">Paired acquisitions</data>
+      <data key="d13">Quantitative imaging repeatability</data>
+      <data key="d14">Measurement repeatability</data>
+      <data key="d15">Repeat acquisitions</data>
+      <data key="d16">["TF"]</data>
+      <data key="d17">r-d0aef039628b45b7</data>
+      <data key="d18">[2, 2]</data>
+      <data key="d19">["https://www.cancerimagingarchive.net/collection/rider-lung-ct/"]</data>
+    </node>
+    <node id="ct706">
+      <data key="d5">ct</data>
+      <data key="d6">ct706</data>
+      <data key="d7">RIDER LungCT-Seg</data>
+      <data key="d8">2020</data>
+      <data key="d9">Archive v1</data>
+      <data key="d10">RIDER Lung CT</data>
+      <data key="d11">RIDER repeat CT</data>
+      <data key="d12">Gross tumour delineations</data>
+      <data key="d13">Tumour segmentation</data>
+      <data key="d14">Tumour contouring</data>
+      <data key="d15">31 patients reused</data>
+      <data key="d16">["TG"]</data>
+      <data key="d17">r-a1a4b9d7fc11b4bb</data>
+      <data key="d18">[2, 3]</data>
+      <data key="d19">["https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/"]</data>
+    </node>
+    <node id="ct613">
+      <data key="d5">ct</data>
+      <data key="d6">ct613</data>
+      <data key="d7">QIN Lung CT</data>
+      <data key="d8">2014</data>
+      <data key="d9">Archive v1</data>
+      <data key="d10">Moffitt</data>
+      <data key="d11">Moffitt CT examinations</data>
+      <data key="d12">NSCLC cohort membership</data>
+      <data key="d13">Quantitative imaging</data>
+      <data key="d14">Quantitative analysis</data>
+      <data key="d15">47 subjects</data>
+      <data key="d16">["TH"]</data>
+      <data key="d17">r-84e03e3e77f3bd17</data>
+      <data key="d18">[1, 3]</data>
+      <data key="d19">["https://www.cancerimagingarchive.net/collection/qin-lung-ct/"]</data>
+    </node>
+    <node id="ct638">
+      <data key="d5">ct</data>
+      <data key="d6">ct638</data>
+      <data key="d7">NLST</data>
+      <data key="d8">2011</data>
+      <data key="d9">Trial paper</data>
+      <data key="d10">Randomized screening trial</data>
+      <data key="d11">Longitudinal low-dose CT screening studies</data>
+      <data key="d12">Diagnosis and follow-up</data>
+      <data key="d13">Lung cancer screening</data>
+      <data key="d14">Outcome comparison</data>
+      <data key="d15">Longitudinal screening</data>
+      <data key="d16">["TI", "TP"]</data>
+      <data key="d17">r-50a88ba855f11a9a</data>
+      <data key="d18">[3, 0]</data>
+      <data key="d19">["https://www.cancerimagingarchive.net/collection/nlst/", "https://pubmed.ncbi.nlm.nih.gov/21714641/"]</data>
+    </node>
+    <node id="ct533">
+      <data key="d5">ct</data>
+      <data key="d6">ct533</data>
+      <data key="d7">Learn2Reg NLST</data>
+      <data key="d8">2022</data>
+      <data key="d9">Challenge</data>
+      <data key="d10">NLST</data>
+      <data key="d11">Paired screening lung CT</data>
+      <data key="d12">Displacement field</data>
+      <data key="d13">Image registration</data>
+      <data key="d14">Spatial correspondence</data>
+      <data key="d15">Paired scans</data>
+      <data key="d16">["TJ"]</data>
+      <data key="d17">r-b2aba8f511fdbb54</data>
+      <data key="d18">[3, 1]</data>
+      <data key="d19">["https://learn2reg.grand-challenge.org/learn2reg-2022/"]</data>
+    </node>
+    <node id="ct1">
+      <data key="d5">ct</data>
+      <data key="d6">ct1</data>
+      <data key="d7">OncoReg NLST</data>
+      <data key="d8">2024</data>
+      <data key="d9">Final workshop</data>
+      <data key="d10">Learn2Reg follow-up</data>
+      <data key="d11">Intra-patient follow-up CT</data>
+      <data key="d12">Lesion annotations</data>
+      <data key="d13">Registration evaluation</data>
+      <data key="d14">Lesion correspondence</data>
+      <data key="d15">Added lesion annotation</data>
+      <data key="d16">["TQ"]</data>
+      <data key="d18">[3, 2]</data>
+      <data key="d19">["https://learn2reg.grand-challenge.org/oncoreg/"]</data>
+    </node>
+    <node id="ct598">
+      <data key="d5">ct</data>
+      <data key="d6">ct598</data>
+      <data key="d7">Lung1</data>
+      <data key="d8">2014</data>
+      <data key="d9">Archive v1</data>
+      <data key="d10">Radiotherapy cohort</data>
+      <data key="d11">Pretreatment CT with outcomes</data>
+      <data key="d12">Manual gross tumour volume and outcomes</data>
+      <data key="d13">Prognostic radiomics</data>
+      <data key="d14">Prognostic modelling</data>
+      <data key="d15">422 patients</data>
+      <data key="d16">["TK"]</data>
+      <data key="d17">r-447f19981448a332</data>
+      <data key="d18">[0, 3]</data>
+      <data key="d19">["https://www.cancerimagingarchive.net/collection/nsclc-radiomics/"]</data>
+    </node>
+    <node id="ct708">
+      <data key="d5">ct</data>
+      <data key="d6">ct708</data>
+      <data key="d7">PleThora</data>
+      <data key="d8">2020</data>
+      <data key="d9">Archive v1</data>
+      <data key="d10">Lung1</data>
+      <data key="d11">Lung1 CT linked to NIfTI masks</data>
+      <data key="d12">Bilateral cavity masks;Pleural effusion masks</data>
+      <data key="d13">Thoracic cavity segmentation, Pleural effusion segmentation</data>
+      <data key="d14">Anatomy and fluid localization</data>
+      <data key="d15">402 scans reused</data>
+      <data key="d16">["TL"]</data>
+      <data key="d17">r-d97284088c252bac</data>
+      <data key="d18">[0, 4]</data>
+      <data key="d19">["https://www.cancerimagingarchive.net/analysis-result/plethora/"]</data>
+    </node>
+    <node id="ct41">
+      <data key="d5">ct</data>
+      <data key="d6">ct41</data>
+      <data key="d7">LoDoPaB-CT</data>
+      <data key="d8">2021</data>
+      <data key="d9">Paper</data>
+      <data key="d10">LIDC-IDRI</data>
+      <data key="d11">Simulated low-photon measurements</data>
+      <data key="d12">Reference CT image</data>
+      <data key="d13">Low-dose CT reconstruction</data>
+      <data key="d14">Reconstruction</data>
+      <data key="d15">Simulated measurements</data>
+      <data key="d16">["TR"]</data>
+      <data key="d17">r-99cdef724c252d70</data>
+      <data key="d18">[1, -1]</data>
+      <data key="d19">["https://www.nature.com/articles/s41597-021-00893-z"]</data>
+    </node>
+    <node id="ct707">
+      <data key="d5">ct</data>
+      <data key="d6">ct707</data>
+      <data key="d7">Feature Standards</data>
+      <data key="d8">2020</data>
+      <data key="d9">Archive v1</data>
+      <data key="d10">QIN and digital reference objects</data>
+      <data key="d11">LIDC scans and digital reference objects</data>
+      <data key="d12">Cross-software feature measurements</data>
+      <data key="d13">Radiomic feature agreement</data>
+      <data key="d14">Software agreement</data>
+      <data key="d15">Ten clinical CTs and digital objects</data>
+      <data key="d16">["TS"]</data>
+      <data key="d17">r-6d9bbbcaf22562b8</data>
+      <data key="d18">[2, 1]</data>
+      <data key="d19">["https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/"]</data>
+    </node>
+    <node id="ct696">
+      <data key="d5">ct</data>
+      <data key="d6">ct696</data>
+      <data key="d7">LUAD-CT-Survival</data>
+      <data key="d8">2017</data>
+      <data key="d9">Archive citation</data>
+      <data key="d10">Two Moffitt resources</data>
+      <data key="d11">Presurgical CT and seeded tumour masks</data>
+      <data key="d12">Survival quartile and radiomic features</data>
+      <data key="d13">Survival classification</data>
+      <data key="d14">Survival classification</data>
+      <data key="d15">40 selected cases</data>
+      <data key="d16">["TT"]</data>
+      <data key="d17">r-beab487b7d6899b7</data>
+      <data key="d18">[1, 4]</data>
+      <data key="d19">["https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406"]</data>
+    </node>
+    <node id="ct637">
+      <data key="d5">ct</data>
+      <data key="d6">ct637</data>
+      <data key="d7">LungCT-Diagnosis</data>
+      <data key="d8">2014</data>
+      <data key="d9">Archive v1</data>
+      <data key="d10">Contrast-enhanced diagnostic CT</data>
+      <data key="d11">Diagnostic contrast-enhanced CT</data>
+      <data key="d12">Quantitative features and survival</data>
+      <data key="d13">Survival stratification</data>
+      <data key="d14">Feature analysis</data>
+      <data key="d15">61 subjects</data>
+      <data key="d16">["TU"]</data>
+      <data key="d17">r-2fb79ef7ab49c834</data>
+      <data key="d18">[2, 4]</data>
+      <data key="d19">["https://www.cancerimagingarchive.net/collection/lungct-diagnosis/"]</data>
+    </node>
+    <node id="ct530">
+      <data key="d5">ct</data>
+      <data key="d6">ct530</data>
+      <data key="d7">StructSeg OAR</data>
+      <data key="d8">2019</data>
+      <data key="d9">Challenge edition</data>
+      <data key="d10">Radiotherapy cohort</data>
+      <data key="d11">Radiotherapy planning CT</data>
+      <data key="d12">Organ at risk contours</data>
+      <data key="d13">Organ at risk segmentation</data>
+      <data key="d14">At-risk organ delineation</data>
+      <data key="d15">50 training patients</data>
+      <data key="d16">["TV"]</data>
+      <data key="d17">r-f58dec11c3b6eb74</data>
+      <data key="d18">[3, 3]</data>
+      <data key="d19">["https://structseg2019.grand-challenge.org/"]</data>
+    </node>
+    <node id="ct531">
+      <data key="d5">ct</data>
+      <data key="d6">ct531</data>
+      <data key="d7">StructSeg GTV</data>
+      <data key="d8">2019</data>
+      <data key="d9">Challenge edition</data>
+      <data key="d10">Radiotherapy cohort</data>
+      <data key="d11">Radiotherapy planning CT</data>
+      <data key="d12">Gross tumour volume contours</data>
+      <data key="d13">Gross tumour volume segmentation</data>
+      <data key="d14">Tumour delineation</data>
+      <data key="d15">Same training patients</data>
+      <data key="d16">["TW"]</data>
+      <data key="d17">r-0ba9ea65b0ef877a</data>
+      <data key="d18">[3, 4]</data>
+      <data key="d19">["https://structseg2019.grand-challenge.org/"]</data>
+    </node>
+    <node id="ct663">
+      <data key="d5">ct</data>
+      <data key="d6">ct663</data>
+      <data key="d7">ImageCLEF TB 17</data>
+      <data key="d8">2017</data>
+      <data key="d9">Task edition</data>
+      <data key="d10">TB benchmark</data>
+      <data key="d11">Chest CT</data>
+      <data key="d12">Resistance;TB type</data>
+      <data key="d13">Drug resistance prediction, Tuberculosis typing</data>
+      <data key="d14">Resistance and typing</data>
+      <data key="d15">Patient CT</data>
+      <data key="d16">["TM"]</data>
+      <data key="d17">r-fec7082b862c58ea</data>
+      <data key="d18">[2, -1]</data>
+      <data key="d19">["https://www.imageclef.org/2017/tuberculosis"]</data>
+    </node>
+    <node id="ct662">
+      <data key="d5">ct</data>
+      <data key="d6">ct662</data>
+      <data key="d7">ImageCLEF TB 18</data>
+      <data key="d8">2018</data>
+      <data key="d9">Task edition</data>
+      <data key="d10">2017 benchmark and additions</data>
+      <data key="d11">Chest CT</data>
+      <data key="d12">Resistance;TB type;Severity</data>
+      <data key="d13">Drug resistance prediction, Tuberculosis typing, Severity scoring</data>
+      <data key="d14">Severity scoring</data>
+      <data key="d15">Repeat and new patients</data>
+      <data key="d16">["TN"]</data>
+      <data key="d17">r-a5cdc9c4fbff2dfb</data>
+      <data key="d18">[3, -1]</data>
+      <data key="d19">["https://www.imageclef.org/2018/tuberculosis"]</data>
+    </node>
+    <edge source="ct635" target="ct41">
+      <data key="d20">True</data>
+      <data key="d21">ct</data>
+      <data key="d22">E58</data>
+      <data key="d23">ct635</data>
+      <data key="d24">ct41</data>
+      <data key="d25">benchmark</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Task reformulation", "Benchmark construction"]</data>
+      <data key="d28">["TR"]</data>
+      <data key="d29">Clinical image data supply reference images for simulated low-photon measurements and reconstruction.</data>
+      <data key="d30">["https://www.nature.com/articles/s41597-021-00893-z"]</data>
+    </edge>
+    <edge source="ct635" target="ct707">
+      <data key="d20">True</data>
+      <data key="d21">ct</data>
+      <data key="d22">E60</data>
+      <data key="d23">ct635</data>
+      <data key="d24">ct707</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Task reformulation"]</data>
+      <data key="d28">["TS"]</data>
+      <data key="d29">The authors trace the clinical scans to LIDC. This is the same input path as QIN, not ten additional scans.</data>
+      <data key="d30">["https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/"]</data>
+    </edge>
+    <edge source="ct635" target="ct504">
+      <data key="d20">True</data>
+      <data key="d21">ct</data>
+      <data key="d22">E63</data>
+      <data key="d23">ct635</data>
+      <data key="d24">ct504</data>
+      <data key="d25">benchmark</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Task reformulation", "Benchmark construction"]</data>
+      <data key="d28">["TB", "TO"]</data>
+      <data key="d29">Selection and reader agreement define the detection target. Candidates form a second track.</data>
+      <data key="d30">["https://luna16.grand-challenge.org/Data/", "https://pubmed.ncbi.nlm.nih.gov/28732268/"]</data>
+    </edge>
+    <edge source="ct635" target="ct687">
+      <data key="d20">True</data>
+      <data key="d21">ct</data>
+      <data key="d22">E64</data>
+      <data key="d23">ct635</data>
+      <data key="d24">ct687</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Format conversion"]</data>
+      <data key="d28">["TC"]</data>
+      <data key="d29">XML annotations are reconstructed and converted to SEG and SR with computed measurements.</data>
+      <data key="d30">["https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/"]</data>
+    </edge>
+    <edge source="ct635" target="ct0">
+      <data key="d20">True</data>
+      <data key="d21">ct</data>
+      <data key="d22">E65</data>
+      <data key="d23">ct635</data>
+      <data key="d24">ct0</data>
+      <data key="d25">benchmark</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Task reformulation", "Benchmark construction"]</data>
+      <data key="d28">["TD"]</data>
+      <data key="d29">The authors crop LIDC nodules and binarize reader suspicion, excluding intermediate ratings.</data>
+      <data key="d30">["https://www.nature.com/articles/s41597-022-01721-8"]</data>
+    </edge>
+    <edge source="ct635" target="ct614">
+      <data key="d20">True</data>
+      <data key="d21">ct</data>
+      <data key="d22">E67</data>
+      <data key="d23">ct635</data>
+      <data key="d24">ct614</data>
+      <data key="d25">integration</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Synthetic annotation generation", "Dataset combination"]</data>
+      <data key="d28">["TE"]</data>
+      <data key="d29">LIDC is one named input. Repeated algorithm runs supply additional masks.</data>
+      <data key="d30">["https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/"]</data>
+    </edge>
+    <edge source="ct504" target="ct0">
+      <data key="d20">False</data>
+      <data key="d21">ct</data>
+      <data key="d22">E66</data>
+      <data key="d23">ct504</data>
+      <data key="d24">ct0</data>
+      <data key="d25">candidate</data>
+      <data key="d26">suspected</data>
+      <data key="d27">[]</data>
+      <data key="d28">["TB", "TD"]</data>
+      <data key="d29">Both select from LIDC. No matched lesion identifiers establish overlap or direct reuse.</data>
+      <data key="d30">["https://luna16.grand-challenge.org/Data/", "https://www.nature.com/articles/s41597-022-01721-8"]</data>
+    </edge>
+    <edge source="ct614" target="ct707">
+      <data key="d20">True</data>
+      <data key="d21">ct</data>
+      <data key="d22">E59</data>
+      <data key="d23">ct614</data>
+      <data key="d24">ct707</data>
+      <data key="d25">benchmark</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Task reformulation", "Dataset combination", "Benchmark construction"]</data>
+      <data key="d28">["TS"]</data>
+      <data key="d29">The standardization archive names ten LIDC scans previously used by QIN and adds digital reference objects.</data>
+      <data key="d30">["https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/"]</data>
+    </edge>
+    <edge source="ct670" target="ct614">
+      <data key="d20">True</data>
+      <data key="d21">ct</data>
+      <data key="d22">E68</data>
+      <data key="d23">ct670</data>
+      <data key="d24">ct614</data>
+      <data key="d25">integration</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Synthetic annotation generation", "Dataset combination"]</data>
+      <data key="d28">["TE"]</data>
+      <data key="d29">The archive lists RIDER CT as an input to the comparison.</data>
+      <data key="d30">["https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/"]</data>
+    </edge>
+    <edge source="ct670" target="ct706">
+      <data key="d20">True</data>
+      <data key="d21">ct</data>
+      <data key="d22">E70</data>
+      <data key="d23">ct670</data>
+      <data key="d24">ct706</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Re-annotation", "Annotation enrichment"]</data>
+      <data key="d28">["TG"]</data>
+      <data key="d29">A blinded reader delineated tumour volumes on repeat CT from 31 participants.</data>
+      <data key="d30">["https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/"]</data>
+    </edge>
+    <edge source="ct613" target="ct696">
+      <data key="d20">True</data>
+      <data key="d21">ct</data>
+      <data key="d22">E61</data>
+      <data key="d23">ct613</data>
+      <data key="d24">ct696</data>
+      <data key="d25">integration</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Task reformulation", "Dataset combination"]</data>
+      <data key="d28">["TT"]</data>
+      <data key="d29">The survival study attributes 37 subjects to QIN Lung CT.</data>
+      <data key="d30">["https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406"]</data>
+    </edge>
+    <edge source="ct613" target="ct614">
+      <data key="d20">True</data>
+      <data key="d21">ct</data>
+      <data key="d22">E69</data>
+      <data key="d23">ct613</data>
+      <data key="d24">ct614</data>
+      <data key="d25">integration</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Synthetic annotation generation", "Dataset combination"]</data>
+      <data key="d28">["TE"]</data>
+      <data key="d29">The archive identifies QIN Lung CT among the source collections.</data>
+      <data key="d30">["https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/"]</data>
+    </edge>
+    <edge source="ct638" target="ct533">
+      <data key="d20">True</data>
+      <data key="d21">ct</data>
+      <data key="d22">E71</data>
+      <data key="d23">ct638</data>
+      <data key="d24">ct533</data>
+      <data key="d25">benchmark</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Task reformulation", "Benchmark construction"]</data>
+      <data key="d28">["TJ"]</data>
+      <data key="d29">Learn2Reg identifies NLST screening data for registration rather than outcome prediction.</data>
+      <data key="d30">["https://learn2reg.grand-challenge.org/learn2reg-2022/"]</data>
+    </edge>
+    <edge source="ct533" target="ct1">
+      <data key="d20">True</data>
+      <data key="d21">ct</data>
+      <data key="d22">E72</data>
+      <data key="d23">ct533</data>
+      <data key="d24">ct1</data>
+      <data key="d25">benchmark</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Benchmark construction"]</data>
+      <data key="d28">["TQ"]</data>
+      <data key="d29">Organizers explicitly extend the existing NLST registration task with lesion supervision.</data>
+      <data key="d30">["https://learn2reg.grand-challenge.org/oncoreg/"]</data>
+    </edge>
+    <edge source="ct598" target="ct708">
+      <data key="d20">True</data>
+      <data key="d21">ct</data>
+      <data key="d22">E73</data>
+      <data key="d23">ct598</data>
+      <data key="d24">ct708</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Task reformulation"]</data>
+      <data key="d28">["TL"]</data>
+      <data key="d29">The same CT data support new thoracic cavity and effusion masks.</data>
+      <data key="d30">["https://www.cancerimagingarchive.net/analysis-result/plethora/"]</data>
+    </edge>
+    <edge source="ct637" target="ct696">
+      <data key="d20">True</data>
+      <data key="d21">ct</data>
+      <data key="d22">E62</data>
+      <data key="d23">ct637</data>
+      <data key="d24">ct696</data>
+      <data key="d25">integration</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Task reformulation", "Dataset combination"]</data>
+      <data key="d28">["TT"]</data>
+      <data key="d29">Three named cases from LungCT-Diagnosis complete the survival sample.</data>
+      <data key="d30">["https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406"]</data>
+    </edge>
+    <edge source="ct530" target="ct531">
+      <data key="d20">False</data>
+      <data key="d21">ct</data>
+      <data key="d22">E57</data>
+      <data key="d23">ct530</data>
+      <data key="d24">ct531</data>
+      <data key="d25">overlap</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">[]</data>
+      <data key="d28">["TV", "TW"]</data>
+      <data key="d29">The challenge specifies the same 50 training patients for both tasks. No test overlap inferred.</data>
+      <data key="d30">["https://structseg2019.grand-challenge.org/", "https://structseg2019.grand-challenge.org/"]</data>
+    </edge>
+    <edge source="ct663" target="ct662">
+      <data key="d20">True</data>
+      <data key="d21">ct</data>
+      <data key="d22">E74</data>
+      <data key="d23">ct663</data>
+      <data key="d24">ct662</data>
+      <data key="d25">benchmark</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Dataset expansion", "Annotation enrichment", "Task reformulation", "Benchmark construction"]</data>
+      <data key="d28">["TN"]</data>
+      <data key="d29">The organizers explicitly describe additional patients and scans for typing and a severity task.</data>
+      <data key="d30">["https://www.imageclef.org/2018/tuberculosis"]</data>
+    </edge>
+    <data key="d0">True</data>
+    <data key="d1">ct</data>
+    <data key="d2">data/verified/evolution.json</data>
+    <data key="d3">{"New clinical data collection": "Newly acquired patient imaging or procedures documented for a derivative. Reader studies count separately from acquisition.", "Dataset expansion": "Additional observations relative to a specified parent, including previously recorded material.", "Re-annotation": "A fresh reading of an existing clinical observation, including independently dictated interpretations.", "Annotation enrichment": "Additional target information or finer granularity on observations, including a new localization layer.", "Task reformulation": "A different prediction target or prediction unit. A change in input alone is insufficient.", "Multimodal integration": "A distinct linked signal such as gaze, audio or clinical covariates is introduced.", "Synthetic annotation generation": "Software generates labels, relations or questions. Generated pixels are not implied.", "Dataset combination": "Several documented source collections or partitions are assembled for the target.", "Benchmark construction": "An explicit evaluation protocol or challenge track is constructed.", "Format conversion": "Re-encoding or resizing existing observations into a standardized image representation."}</data>
+    <data key="d4">{"TA": {"title": "LIDC-IDRI documentation", "url": "https://www.cancerimagingarchive.net/collection/lidc-idri/"}, "TB": {"title": "LUNA16 documentation", "url": "https://luna16.grand-challenge.org/Data/"}, "TC": {"title": "DICOM-LIDC documentation", "url": "https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/"}, "TD": {"title": "NoduleMNIST3D documentation", "url": "https://www.nature.com/articles/s41597-022-01721-8"}, "TE": {"title": "QIN-LungCT-Seg documentation", "url": "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/"}, "TF": {"title": "RIDER Lung CT documentation", "url": "https://www.cancerimagingarchive.net/collection/rider-lung-ct/"}, "TG": {"title": "RIDER LungCT-Seg documentation", "url": "https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/"}, "TH": {"title": "QIN Lung CT documentation", "url": "https://www.cancerimagingarchive.net/collection/qin-lung-ct/"}, "TI": {"title": "NLST documentation", "url": "https://www.cancerimagingarchive.net/collection/nlst/"}, "TJ": {"title": "Learn2Reg NLST documentation", "url": "https://learn2reg.grand-challenge.org/learn2reg-2022/"}, "TK": {"title": "Lung1 documentation", "url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics/"}, "TL": {"title": "PleThora documentation", "url": "https://www.cancerimagingarchive.net/analysis-result/plethora/"}, "TM": {"title": "ImageCLEF TB 17 documentation", "url": "https://www.imageclef.org/2017/tuberculosis"}, "TN": {"title": "ImageCLEF TB 18 documentation", "url": "https://www.imageclef.org/2018/tuberculosis"}, "TO": {"title": "LUNA16 paper", "url": "https://pubmed.ncbi.nlm.nih.gov/28732268/"}, "TP": {"title": "NLST paper", "url": "https://pubmed.ncbi.nlm.nih.gov/21714641/"}, "TQ": {"title": "OncoReg NLST documentation", "url": "https://learn2reg.grand-challenge.org/oncoreg/"}, "TR": {"title": "LoDoPaB-CT documentation", "url": "https://www.nature.com/articles/s41597-021-00893-z"}, "TS": {"title": "Feature Standards documentation", "url": "https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/"}, "TT": {"title": "LUAD-CT-Survival documentation", "url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406"}, "TU": {"title": "LungCT-Diagnosis documentation", "url": "https://www.cancerimagingarchive.net/collection/lungct-diagnosis/"}, "TV": {"title": "StructSeg OAR documentation", "url": "https://structseg2019.grand-challenge.org/"}, "TW": {"title": "StructSeg GTV documentation", "url": "https://structseg2019.grand-challenge.org/"}}</data>
+  </graph>
+</graphml>
