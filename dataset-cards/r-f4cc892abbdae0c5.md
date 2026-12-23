@@ -56,3 +56,14 @@ No verified edge recorded.
 
 - [src-99e5097a9a6cc4b0](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L8130)
 - [src-a7b7aa44b035a505](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L834)
+
+## Chest X-ray screening
+
+Mixed Collection · component_only · [1](https://www.cancerimagingarchive.net/collection/covid-19-ar/)
+
+The subject count covers CT, CR and DX together. No chest-only projection count inferred.
+
+[COVID-19-AR](https://www.cancerimagingarchive.net/collection/covid-19-ar/) — subjects 105, modality CT, CR and DX
+
+
+[Methods and open questions](../docs/chest_xray_verification_report.md)

@@ -20,7 +20,7 @@ Dates denote the stated event. Edition names and paper dates do not establish re
 | 2023 | Public release | [CholecT50](../../dataset-cards/r-cec623fed2d14156.md) | 45 Cholec80 videos plus five from the larger Cholec120 pool | [F](https://camma.unistra.fr/datasets/) [T](https://github.com/CAMMA-public/cholect50) |
 | 2023 | Edition label | [Endoscapes2023](../../dataset-cards/r-736bae8333ef7e3a.md) | 201 laparoscopic procedures with documented CAMMA overlap | [U](https://github.com/CAMMA-public/Endoscapes) [X](https://github.com/CAMMA-public/camma_dataset_overlaps) |
 | 2023 | Edition subset | [Endoscapes BBox201](../../dataset-cards/r-736bae8333ef7e3a.md) | Endoscapes dissection regions | [U](https://github.com/CAMMA-public/Endoscapes) |
-| 2023 | Edition subset | [Endoscapes Seg50](../../dataset-cards/r-736bae8333ef7e3a.md) | Public subset of BBox201 | [U](https://github.com/CAMMA-public/Endoscapes) |
+| 2023 | Edition subset | [Endoscapes Seg50](../../dataset-cards/r-967b0c42455a0cc6.md) | Public subset of BBox201 | [U](https://github.com/CAMMA-public/Endoscapes) |
 | 2025 | Dataset paper | [CholecInstanceSeg](../../dataset-cards/r-137eb5483194e203.md) | CholecSeg8k, CholecT50 and additional Cholec80 videos | [Z](https://github.com/cai4cai/cholec_instance_seg) |
 
 ## Documented relationships

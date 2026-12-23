@@ -56,3 +56,14 @@ No verified edge recorded.
 
 - [src-1d427ad2f0667263](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L11378)
 - [src-8b9b72eabe53e26a](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1037)
+
+## Chest X-ray screening
+
+Mixed Collection · component_only · [1](https://www.cancerimagingarchive.net/collection/rider-pilot/)
+
+Lung archive includes CR and DX. Study counts by projection unavailable.
+
+[RIDER Pilot](https://www.cancerimagingarchive.net/collection/rider-pilot/) — subjects 8
+
+
+[Methods and open questions](../docs/chest_xray_verification_report.md)

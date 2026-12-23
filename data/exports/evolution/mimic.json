@@ -60,7 +60,7 @@
       "references": [
         "C"
       ],
-      "inventory_release": "",
+      "inventory_release": "r-7c17108a9049e653",
       "position": [
         0,
         0
@@ -84,7 +84,7 @@
       "references": [
         "J"
       ],
-      "inventory_release": "",
+      "inventory_release": "r-61c7bb9c296df102",
       "position": [
         1,
         0
@@ -108,7 +108,7 @@
       "references": [
         "R"
       ],
-      "inventory_release": "",
+      "inventory_release": "r-4192e9a062efd2f9",
       "position": [
         2,
         0
@@ -132,7 +132,7 @@
       "references": [
         "E"
       ],
-      "inventory_release": "",
+      "inventory_release": "r-b871a602d150fc0d",
       "position": [
         1,
         2
@@ -182,7 +182,7 @@
       "references": [
         "I"
       ],
-      "inventory_release": "",
+      "inventory_release": "r-54a291876ddcaac6",
       "position": [
         0,
         1
@@ -206,7 +206,7 @@
       "references": [
         "V"
       ],
-      "inventory_release": "",
+      "inventory_release": "r-35be90875c607d30",
       "position": [
         1,
         1

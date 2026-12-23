@@ -1542,9 +1542,19 @@
       "members": [
         "r-5b581482ff4244e1",
         "r-840eaf05fefececd",
-        "r-2dcad31f54d1e268"
+        "r-2dcad31f54d1e268",
+        "r-14331ba64490f49a",
+        "r-e9bf4227ff44329e"
       ],
       "variation": [
+        "name",
+        "year",
+        "dim",
+        "modality",
+        "structure",
+        "samples",
+        "label",
+        "task",
         "diseases"
       ]
     },
@@ -3317,6 +3327,17 @@
         "structure",
         "task",
         "diseases"
+      ]
+    },
+    {
+      "match": "url",
+      "key": "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest",
+      "members": [
+        "r-2794ded36d36ff0e",
+        "r-a1fb7b3f6f8e435d"
+      ],
+      "variation": [
+        "name"
       ]
     }
   ]

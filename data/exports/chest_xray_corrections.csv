@@ -1,0 +1,95 @@
+release_id,name,source_id,imported_field,original,reviewed_field,reviewed_value,source_url
+r-1bee3311faaca48b,NIH Chest X-ray 14,src-393fb62d187c2611,modality,X-Ray,imaging_modality,Chest radiography,https://www.kaggle.com/nih-chest-xrays/data
+r-1bee3311faaca48b,NIH Chest X-ray 14,src-393fb62d187c2611,structure,Lung,anatomical_region,Chest,https://www.kaggle.com/nih-chest-xrays/data
+r-1bee3311faaca48b,NIH Chest X-ray 14,src-393fb62d187c2611,task,Cls,original_tasks,Multi-label classification,https://www.kaggle.com/nih-chest-xrays/data
+r-1bee3311faaca48b,NIH Chest X-ray 14,src-393fb62d187c2611,samples,112.1k,number_of_images,112120,https://www.kaggle.com/nih-chest-xrays/data
+r-21d28687d0910ad2,CheXpert,src-4b7085f7caffb30c,modality,X-Ray,imaging_modality,Chest radiography,https://arxiv.org/pdf/1901.07031
+r-21d28687d0910ad2,CheXpert,src-4b7085f7caffb30c,structure,Lung,anatomical_region,Chest,https://arxiv.org/pdf/1901.07031
+r-21d28687d0910ad2,CheXpert,src-4b7085f7caffb30c,task,Cls,original_tasks,Uncertainty-aware classification,https://arxiv.org/pdf/1901.07031
+r-21d28687d0910ad2,CheXpert,src-4b7085f7caffb30c,samples,224.3k,number_of_images,224316,https://arxiv.org/pdf/1901.07031
+r-c85457b5a9611bca,CheXmask,src-b334c170ce3a999a,modality,X-Ray,imaging_modality,Chest radiography,https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/
+r-c85457b5a9611bca,CheXmask,src-b334c170ce3a999a,structure,NA,anatomical_region,Chest,https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/
+r-c85457b5a9611bca,CheXmask,src-b334c170ce3a999a,task,Seg,original_tasks,Anatomical segmentation,https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/
+r-d4e257d968768d11,CXR-LT,src-9a9f2170736d7a36,modality,X-Ray,imaging_modality,Chest radiography,https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/
+r-d4e257d968768d11,CXR-LT,src-9a9f2170736d7a36,structure,"Breast, Lung",anatomical_region,Chest,https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/
+r-d4e257d968768d11,CXR-LT,src-9a9f2170736d7a36,task,Cls,original_tasks,"Long-tailed classification, Expert-set classification, Zero-shot generalization",https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/
+r-d4e257d968768d11,CXR-LT,src-9a9f2170736d7a36,year,2023,release_year,2025,https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/
+r-d4e257d968768d11,CXR-LT,src-9a9f2170736d7a36,samples,377.1k,number_of_images,377110,https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/
+r-6dcabae90405662e,ICG-CXR,src-d2b097413be61764,modality,X-Ray,imaging_modality,Chest radiography,https://arxiv.org/pdf/2503.23149
+r-6dcabae90405662e,ICG-CXR,src-d2b097413be61764,structure,Lung,anatomical_region,Chest,https://arxiv.org/pdf/2503.23149
+r-6dcabae90405662e,ICG-CXR,src-d2b097413be61764,task,Gen,original_tasks,Counterfactual generation,https://arxiv.org/pdf/2503.23149
+r-df729c8b50341745,Chest X-ray,src-4a9f93d8dfe7261b,modality,X-Ray,imaging_modality,Chest radiography,https://www.kaggle.com/paultimothymooney/chest-xray-pneumonia
+r-df729c8b50341745,Chest X-ray,src-4a9f93d8dfe7261b,structure,Lung,anatomical_region,Chest,https://www.kaggle.com/paultimothymooney/chest-xray-pneumonia
+r-df729c8b50341745,Chest X-ray,src-4a9f93d8dfe7261b,task,Cls,original_tasks,Pneumonia classification,https://www.kaggle.com/paultimothymooney/chest-xray-pneumonia
+r-df729c8b50341745,Chest X-ray,src-4a9f93d8dfe7261b,samples,5.9k,number_of_images,5863,https://www.kaggle.com/paultimothymooney/chest-xray-pneumonia
+r-2e9aa495475ee6a5,COVIDx CXR-2,src-2dea7bd56e8ed1a2,modality,X-Ray,imaging_modality,Chest radiography,https://www.kaggle.com/andyczhao/COVIDx-cxr2
+r-2e9aa495475ee6a5,COVIDx CXR-2,src-2dea7bd56e8ed1a2,structure,Lung,anatomical_region,Chest,https://www.kaggle.com/andyczhao/COVIDx-cxr2
+r-2e9aa495475ee6a5,COVIDx CXR-2,src-2dea7bd56e8ed1a2,task,Cls,original_tasks,COVID-19 detection,https://www.kaggle.com/andyczhao/COVIDx-cxr2
+r-0011e4c825fa8db3,Pneumothorax Masks X-Ray,src-6592bb997e94cab6,modality,X-Ray,imaging_modality,Chest radiography,https://www.kaggle.com/vbookshelf/pneumothorax-chest-xray-images-and-masks
+r-0011e4c825fa8db3,Pneumothorax Masks X-Ray,src-6592bb997e94cab6,structure,Lung,anatomical_region,Chest,https://www.kaggle.com/vbookshelf/pneumothorax-chest-xray-images-and-masks
+r-0011e4c825fa8db3,Pneumothorax Masks X-Ray,src-6592bb997e94cab6,task,Seg,original_tasks,Pneumothorax segmentation,https://www.kaggle.com/vbookshelf/pneumothorax-chest-xray-images-and-masks
+r-0011e4c825fa8db3,Pneumothorax Masks X-Ray,src-6592bb997e94cab6,samples,12.0k,number_of_images,12047,https://www.kaggle.com/vbookshelf/pneumothorax-chest-xray-images-and-masks
+r-fefbdd1d913f8206,Chest XR COVID-19,src-0b3db8ef8ce15477,modality,X-Ray,imaging_modality,Chest radiography,https://cxr-covid19.grand-challenge.org/CXR-COVID19/
+r-fefbdd1d913f8206,Chest XR COVID-19,src-0b3db8ef8ce15477,structure,Lung,anatomical_region,Chest,https://cxr-covid19.grand-challenge.org/CXR-COVID19/
+r-fefbdd1d913f8206,Chest XR COVID-19,src-0b3db8ef8ce15477,diseases,COVID-19,disease,"COVID-19, Pneumonia",https://cxr-covid19.grand-challenge.org/CXR-COVID19/
+r-fefbdd1d913f8206,Chest XR COVID-19,src-0b3db8ef8ce15477,task,Cls,original_tasks,Three-class classification,https://cxr-covid19.grand-challenge.org/CXR-COVID19/
+r-2ab7f7bba0b9658c,Chest X-ray PA Dataset,src-0c80f81d781e6015,modality,X-Ray,imaging_modality,Chest radiography,https://data.mendeley.com/datasets/jctsfj2sfn/1
+r-2ab7f7bba0b9658c,Chest X-ray PA Dataset,src-0c80f81d781e6015,structure,Lung,anatomical_region,Chest,https://data.mendeley.com/datasets/jctsfj2sfn/1
+r-2ab7f7bba0b9658c,Chest X-ray PA Dataset,src-0c80f81d781e6015,task,Cls,original_tasks,Three-class classification,https://data.mendeley.com/datasets/jctsfj2sfn/1
+r-2ab7f7bba0b9658c,Chest X-ray PA Dataset,src-0c80f81d781e6015,samples,4.6k,number_of_images,4575,https://data.mendeley.com/datasets/jctsfj2sfn/1
+r-5d962faa93ba864f,RSNA Pneumonia Detection,src-451ea40841681a5a,modality,X-Ray,imaging_modality,Chest radiography,https://www.rsna.org/education/ai-resources-and-training/-/media/Files/RSNA/Education/AI%20resources%20and%20training/AI%20image%20challenge/RSNA-2018-Pneumonia-Detection-Challenge-Dataset-Description.ashx?hash=8331DDFA52AA5EE9C3C99B5983BB680D7BD2ABBF&la=en
+r-5d962faa93ba864f,RSNA Pneumonia Detection,src-451ea40841681a5a,structure,Lung,anatomical_region,Chest,https://www.rsna.org/education/ai-resources-and-training/-/media/Files/RSNA/Education/AI%20resources%20and%20training/AI%20image%20challenge/RSNA-2018-Pneumonia-Detection-Challenge-Dataset-Description.ashx?hash=8331DDFA52AA5EE9C3C99B5983BB680D7BD2ABBF&la=en
+r-5d962faa93ba864f,RSNA Pneumonia Detection,src-451ea40841681a5a,diseases,Lung diseases,disease,Pneumonia,https://www.rsna.org/education/ai-resources-and-training/-/media/Files/RSNA/Education/AI%20resources%20and%20training/AI%20image%20challenge/RSNA-2018-Pneumonia-Detection-Challenge-Dataset-Description.ashx?hash=8331DDFA52AA5EE9C3C99B5983BB680D7BD2ABBF&la=en
+r-5d962faa93ba864f,RSNA Pneumonia Detection,src-451ea40841681a5a,task,Det,original_tasks,"Pneumonia detection, Opacity localization",https://www.rsna.org/education/ai-resources-and-training/-/media/Files/RSNA/Education/AI%20resources%20and%20training/AI%20image%20challenge/RSNA-2018-Pneumonia-Detection-Challenge-Dataset-Description.ashx?hash=8331DDFA52AA5EE9C3C99B5983BB680D7BD2ABBF&la=en
+r-d0490ad6d3932e6f,VinBigData Chest X-ray,src-96fdbf435d2e9f9f,modality,X-Ray,imaging_modality,Chest radiography,https://physionet.org/content/vindr-cxr/1.0.0/
+r-d0490ad6d3932e6f,VinBigData Chest X-ray,src-96fdbf435d2e9f9f,structure,Lung,anatomical_region,Chest,https://physionet.org/content/vindr-cxr/1.0.0/
+r-d0490ad6d3932e6f,VinBigData Chest X-ray,src-96fdbf435d2e9f9f,task,Det,original_tasks,Abnormality detection,https://physionet.org/content/vindr-cxr/1.0.0/
+r-a545624ed40a05b4,SIIM-FISABIO-RSNA COVID-19,src-970c171eed7b4e88,modality,X-Ray,imaging_modality,Chest radiography,https://www.rsna.org/artificial-intelligence/ai-image-challenge/covid-19-al-detection-challenge-2021
+r-a545624ed40a05b4,SIIM-FISABIO-RSNA COVID-19,src-970c171eed7b4e88,structure,Lung,anatomical_region,Chest,https://www.rsna.org/artificial-intelligence/ai-image-challenge/covid-19-al-detection-challenge-2021
+r-a545624ed40a05b4,SIIM-FISABIO-RSNA COVID-19,src-970c171eed7b4e88,diseases,Tuberculosis,disease,COVID-19,https://www.rsna.org/artificial-intelligence/ai-image-challenge/covid-19-al-detection-challenge-2021
+r-a545624ed40a05b4,SIIM-FISABIO-RSNA COVID-19,src-970c171eed7b4e88,task,Det,original_tasks,COVID-19 detection,https://www.rsna.org/artificial-intelligence/ai-image-challenge/covid-19-al-detection-challenge-2021
+r-6f7cb3a02d8ac530,NODE21,src-7d7128a5a92e2dea,modality,X-Ray,imaging_modality,Chest radiography,https://node21.grand-challenge.org/Data/
+r-6f7cb3a02d8ac530,NODE21,src-7d7128a5a92e2dea,structure,Lung,anatomical_region,Chest,https://node21.grand-challenge.org/Data/
+r-6f7cb3a02d8ac530,NODE21,src-7d7128a5a92e2dea,diseases,Breast cancer,disease,Pulmonary nodules,https://node21.grand-challenge.org/Data/
+r-6f7cb3a02d8ac530,NODE21,src-7d7128a5a92e2dea,task,Det,original_tasks,"Nodule detection, Nodule generation",https://node21.grand-challenge.org/Data/
+r-d056a3f530f42d64,CRASS,src-123887e6ffdcac31,modality,X-Ray,imaging_modality,Chest radiography,https://crass.grand-challenge.org/Details/
+r-d056a3f530f42d64,CRASS,src-123887e6ffdcac31,task,Seg,original_tasks,Clavicle segmentation,https://crass.grand-challenge.org/Details/
+r-d67aa9898a9fd357,COVIDGR,src-8aef0b15b7cebb53,modality,X-Ray,imaging_modality,Chest radiography,https://github.com/ari-dasci/OD-covidgr
+r-d67aa9898a9fd357,COVIDGR,src-8aef0b15b7cebb53,structure,Lung,anatomical_region,Chest,https://github.com/ari-dasci/OD-covidgr
+r-d67aa9898a9fd357,COVIDGR,src-8aef0b15b7cebb53,task,Cls,original_tasks,COVID-19 detection,https://github.com/ari-dasci/OD-covidgr
+r-259bd33b08cabbe0,ChestX-Det,src-ebce18a817e1461a,modality,X-Ray,imaging_modality,Chest radiography,https://github.com/Deepwise-AILab/ChestX-Det-Dataset
+r-259bd33b08cabbe0,ChestX-Det,src-ebce18a817e1461a,structure,Lung,anatomical_region,Chest,https://github.com/Deepwise-AILab/ChestX-Det-Dataset
+r-259bd33b08cabbe0,ChestX-Det,src-ebce18a817e1461a,task,Seg,original_tasks,"Abnormality detection, Region delineation",https://github.com/Deepwise-AILab/ChestX-Det-Dataset
+r-259bd33b08cabbe0,ChestX-Det,src-ebce18a817e1461a,samples,3.6k,number_of_images,3578,https://github.com/Deepwise-AILab/ChestX-Det-Dataset
+r-7a91f4fcf86c0671,JSRT,src-c71f1916c9f2d893,modality,X-Ray,imaging_modality,Chest radiography,https://pubmed.ncbi.nlm.nih.gov/10628457/
+r-7a91f4fcf86c0671,JSRT,src-c71f1916c9f2d893,structure,Lung,anatomical_region,Chest,https://pubmed.ncbi.nlm.nih.gov/10628457/
+r-7a91f4fcf86c0671,JSRT,src-c71f1916c9f2d893,diseases,Lung nodule,disease,Pulmonary nodules,https://pubmed.ncbi.nlm.nih.gov/10628457/
+r-7a91f4fcf86c0671,JSRT,src-c71f1916c9f2d893,task,Cls,original_tasks,Lung nodule detection,https://pubmed.ncbi.nlm.nih.gov/10628457/
+r-a4bb476fc9246db7,Synthetic COVID-19 CXR,src-fb332f7f9f915740,modality,X-Ray,imaging_modality,Synthetic chest radiograph,https://github.com/hasibzunair/synthetic-covid-cxr-dataset
+r-a4bb476fc9246db7,Synthetic COVID-19 CXR,src-fb332f7f9f915740,structure,Lung,anatomical_region,Chest,https://github.com/hasibzunair/synthetic-covid-cxr-dataset
+r-a4bb476fc9246db7,Synthetic COVID-19 CXR,src-fb332f7f9f915740,task,"Cls, Gen",original_tasks,Computer-aided diagnosis,https://github.com/hasibzunair/synthetic-covid-cxr-dataset
+r-a4bb476fc9246db7,Synthetic COVID-19 CXR,src-fb332f7f9f915740,samples,21.3k,number_of_images,21295,https://github.com/hasibzunair/synthetic-covid-cxr-dataset
+r-e0b0ac20e2d0fa0c,MIDRC-RICORD-1c,src-9fa8cbb3e6678bc1,modality,X-Ray,imaging_modality,Chest radiography,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230281
+r-e0b0ac20e2d0fa0c,MIDRC-RICORD-1c,src-9fa8cbb3e6678bc1,structure,Lung,anatomical_region,Chest,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230281
+r-e0b0ac20e2d0fa0c,MIDRC-RICORD-1c,src-9fa8cbb3e6678bc1,diseases,NA,disease,COVID-19,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230281
+r-e0b0ac20e2d0fa0c,MIDRC-RICORD-1c,src-9fa8cbb3e6678bc1,task,Cls,original_tasks,COVID-19 assessment,https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230281
+r-f04d4215a0a0db6a,VinDr-PCXR,src-2a29a83a018f785b,modality,X-ray,imaging_modality,Chest radiography,https://physionet.org/content/vindr-pcxr/1.0.0/
+r-f04d4215a0a0db6a,VinDr-PCXR,src-2a29a83a018f785b,task,NA,original_tasks,"Finding localization, Disease classification",https://physionet.org/content/vindr-pcxr/1.0.0/
+r-f04d4215a0a0db6a,VinDr-PCXR,src-2a29a83a018f785b,year,NA,release_year,2022,https://physionet.org/content/vindr-pcxr/1.0.0/
+r-f04d4215a0a0db6a,VinDr-PCXR,src-2a29a83a018f785b,samples,"9,125",number_of_images,9125,https://physionet.org/content/vindr-pcxr/1.0.0/
+r-5acc218b1843cb36,VinDr-CXR,src-b1071b7c8f76e7ac,modality,X-ray,imaging_modality,Chest radiography,https://physionet.org/content/vindr-cxr/1.0.0/
+r-5acc218b1843cb36,VinDr-CXR,src-b1071b7c8f76e7ac,task,NA,original_tasks,"Abnormality localization, Disease classification",https://physionet.org/content/vindr-cxr/1.0.0/
+r-5acc218b1843cb36,VinDr-CXR,src-b1071b7c8f76e7ac,year,NA,release_year,2021,https://physionet.org/content/vindr-cxr/1.0.0/
+r-5acc218b1843cb36,VinDr-CXR,src-b1071b7c8f76e7ac,samples,"18,000",number_of_images,18000,https://physionet.org/content/vindr-cxr/1.0.0/
+r-c5dc89cd4cb470b6,SZ-CXR,src-46394cbba1f9b499,modality,X-Ray,imaging_modality,Chest radiography,https://arxiv.org/pdf/1803.01199
+r-c5dc89cd4cb470b6,SZ-CXR,src-46394cbba1f9b499,structure,Lung,anatomical_region,Chest,https://arxiv.org/pdf/1803.01199
+r-c5dc89cd4cb470b6,SZ-CXR,src-46394cbba1f9b499,diseases,NA,disease,Tuberculosis,https://arxiv.org/pdf/1803.01199
+r-c5dc89cd4cb470b6,SZ-CXR,src-46394cbba1f9b499,task,Seg,original_tasks,Tuberculosis classification,https://arxiv.org/pdf/1803.01199
+r-c5dc89cd4cb470b6,SZ-CXR,src-46394cbba1f9b499,samples,566,number_of_images,662,https://arxiv.org/pdf/1803.01199
+r-f25f0e130c945a51,SIIM-ACR Pneumothorax Seg,src-733f208f55473b53,modality,X-Ray,imaging_modality,Chest radiography,https://siim.org/research-journal/siim-machine-learning-challenges/
+r-f25f0e130c945a51,SIIM-ACR Pneumothorax Seg,src-733f208f55473b53,structure,Lung,anatomical_region,Chest,https://siim.org/research-journal/siim-machine-learning-challenges/
+r-f25f0e130c945a51,SIIM-ACR Pneumothorax Seg,src-733f208f55473b53,task,Seg,original_tasks,"Pneumothorax classification, Pneumothorax segmentation",https://siim.org/research-journal/siim-machine-learning-challenges/
+r-4495369308418dbc,RANZCR CLiP,src-1ce1835d562a901e,modality,X-Ray,imaging_modality,Chest radiography,https://www.nature.com/articles/s41597-021-01066-8
+r-4495369308418dbc,RANZCR CLiP,src-1ce1835d562a901e,structure,Breast,anatomical_region,Chest,https://www.nature.com/articles/s41597-021-01066-8
+r-4495369308418dbc,RANZCR CLiP,src-1ce1835d562a901e,task,Cls,original_tasks,"Device position classification, Line segmentation",https://www.nature.com/articles/s41597-021-01066-8
+r-4495369308418dbc,RANZCR CLiP,src-1ce1835d562a901e,samples,30.1k,number_of_images,30083,https://www.nature.com/articles/s41597-021-01066-8

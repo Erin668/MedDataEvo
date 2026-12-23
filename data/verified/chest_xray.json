@@ -1,0 +1,3004 @@
+{
+  "records": [
+    {
+      "name": "MIMIC-CXR v2.0.0",
+      "release_id": "r-7c17108a9049e653",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "Image interpretation",
+          "annotation": "Free-text radiology report",
+          "scope": null,
+          "evidence_url": "https://physionet.org/content/mimic-cxr/2.0.0/"
+        },
+        {
+          "objective": "Clinical language processing",
+          "annotation": "Free-text radiology report",
+          "scope": null,
+          "evidence_url": "https://physionet.org/content/mimic-cxr/2.0.0/"
+        }
+      ],
+      "claims": [
+        "ev-220e43acbead31cb",
+        "ev-82625598734a1366",
+        "ev-61c0b77ba79b5feb",
+        "ev-e9942a7d27c3fd99",
+        "ev-7ee7f4b707c8bab4",
+        "ev-ff2871c51ecb885a",
+        "ev-fcb859b4f590536b"
+      ],
+      "sources": [
+        "https://physionet.org/content/mimic-cxr/2.0.0/",
+        "https://physionet.org/content/mimic-cxr-jpg/2.0.0/",
+        "https://physionet.org/content/cad-chest/1.0/",
+        "https://physionet.org/content/chest-imagenome/1.0.0/",
+        "https://physionet.org/content/reflacx-xray-localization/1.0.0/",
+        "https://physionet.org/content/egd-cxr/1.0.0/",
+        "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/",
+        "https://arxiv.org/pdf/2503.23149",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6908718/",
+        "https://physionet.org/content/ms-cxr/0.1/"
+      ],
+      "note": "BIDMC, Boston. Emergency imaging selected patients whose hospital studies were retrieved for 2011–2016.",
+      "observations": [
+        {
+          "unit": "studies",
+          "scope": "PhysioNet description",
+          "count": 227835,
+          "url": "https://physionet.org/content/mimic-cxr/2.0.0/"
+        }
+      ],
+      "uses": [
+        {
+          "task": "Structured image classification",
+          "url": "https://physionet.org/content/mimic-cxr-jpg/2.0.0/"
+        },
+        {
+          "task": "Uncertainty annotation",
+          "url": "https://physionet.org/content/cad-chest/1.0/"
+        },
+        {
+          "task": "Localized scene graphs",
+          "url": "https://physionet.org/content/chest-imagenome/1.0.0/"
+        },
+        {
+          "task": "Attention and localization",
+          "url": "https://physionet.org/content/reflacx-xray-localization/1.0.0/"
+        },
+        {
+          "task": "Reader behaviour modelling",
+          "url": "https://physionet.org/content/egd-cxr/1.0.0/"
+        },
+        {
+          "task": "Rare disease mining",
+          "url": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/"
+        },
+        {
+          "task": "Counterfactual generation",
+          "url": "https://arxiv.org/pdf/2503.23149"
+        },
+        {
+          "task": "Localized vision-language learning",
+          "url": "https://physionet.org/content/ms-cxr/0.1/"
+        }
+      ]
+    },
+    {
+      "name": "MIMIC-CXR-JPG v2.0.0",
+      "release_id": "r-61c7bb9c296df102",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "Finding classification",
+          "annotation": "Fourteen report-derived labels",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/pdf/1901.07042"
+        }
+      ],
+      "claims": [
+        "ev-3bcb6bf1bc20352a",
+        "ev-336d9195ff97c918",
+        "ev-f7f9d17928a55de8",
+        "ev-0b9f8dcbc5db9e83",
+        "ev-0f6d1c5e9068f8a6"
+      ],
+      "sources": [
+        "https://arxiv.org/pdf/1901.07042",
+        "https://physionet.org/content/mimic-cxr-jpg/2.0.0/",
+        "https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/",
+        "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/",
+        "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/",
+        "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/"
+      ],
+      "note": "Use the label row once per study. Paper abstract and report processing denominators differ.",
+      "observations": [
+        {
+          "unit": "studies",
+          "scope": "Abstract",
+          "count": 227827,
+          "url": "https://arxiv.org/pdf/1901.07042"
+        },
+        {
+          "unit": "reports",
+          "scope": "Processing denominator",
+          "count": 227835,
+          "url": "https://arxiv.org/pdf/1901.07042"
+        }
+      ],
+      "uses": [
+        {
+          "task": "Visual question answering",
+          "url": "https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/"
+        },
+        {
+          "task": "Long-tailed recognition",
+          "url": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/"
+        },
+        {
+          "task": "Automated anatomical segmentation",
+          "url": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/"
+        },
+        {
+          "task": "Automated anatomical segmentation",
+          "url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/"
+        }
+      ]
+    },
+    {
+      "name": "Chest ImaGenome v1.0.0",
+      "release_id": "r-54a291876ddcaac6",
+      "group": "linked annotations",
+      "tasks": [
+        {
+          "objective": "Anatomy localization",
+          "annotation": "Anatomy boxes",
+          "scope": null,
+          "evidence_url": "https://physionet.org/content/chest-imagenome/1.0.0/"
+        },
+        {
+          "objective": "Attribute prediction",
+          "annotation": "Relations",
+          "scope": null,
+          "evidence_url": "https://physionet.org/content/chest-imagenome/1.0.0/"
+        },
+        {
+          "objective": "Temporal comparison",
+          "annotation": "Comparison labels",
+          "scope": null,
+          "evidence_url": "https://physionet.org/content/chest-imagenome/1.0.0/"
+        }
+      ],
+      "claims": [
+        "ev-949a83ead186c3bd",
+        "ev-fd98e29f469bf369",
+        "ev-834e975f67caaa19",
+        "ev-800b22ed72c2af4f",
+        "ev-f07ac8c63650623b",
+        "ev-1c37720c0f9c2962"
+      ],
+      "sources": [
+        "https://physionet.org/content/chest-imagenome/1.0.0/",
+        "https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/",
+        "https://physionet.org/content/ms-cxr/0.1/",
+        "https://physionet.org/content/ms-cxr-t/1.0.0/"
+      ],
+      "note": "Atlas localization and rule-based report processing. Graphs are not studies.",
+      "observations": [
+        {
+          "unit": "graphs",
+          "scope": "Automated frontal scene graphs",
+          "count": 242072,
+          "url": "https://physionet.org/content/chest-imagenome/1.0.0/"
+        },
+        {
+          "unit": "reports",
+          "scope": "NLP input",
+          "count": 217013,
+          "url": "https://physionet.org/content/chest-imagenome/1.0.0/"
+        },
+        {
+          "unit": "images",
+          "scope": "Box validation or correction",
+          "count": 1071,
+          "url": "https://physionet.org/content/chest-imagenome/1.0.0/"
+        }
+      ],
+      "uses": [
+        {
+          "task": "Visual question answering",
+          "url": "https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/"
+        },
+        {
+          "task": "Phrase grounding",
+          "url": "https://physionet.org/content/ms-cxr/0.1/"
+        },
+        {
+          "task": "Progression classification",
+          "url": "https://physionet.org/content/ms-cxr-t/1.0.0/"
+        }
+      ]
+    },
+    {
+      "name": "REFLACX v1.0.0",
+      "release_id": "r-4192e9a062efd2f9",
+      "group": "linked annotations",
+      "tasks": [
+        {
+          "objective": "Abnormality localization",
+          "annotation": "Anomaly ellipses",
+          "scope": null,
+          "evidence_url": "https://physionet.org/content/reflacx-xray-localization/1.0.0/"
+        },
+        {
+          "objective": "Attention analysis",
+          "annotation": "Gaze traces and transcript",
+          "scope": null,
+          "evidence_url": "https://physionet.org/content/reflacx-xray-localization/1.0.0/"
+        }
+      ],
+      "claims": [
+        "ev-349968aab996f1f0",
+        "ev-b6d0a35a3e0d6ccb",
+        "ev-d22b4b9c0c7102db",
+        "ev-344465df881959d5",
+        "ev-dd7f4c63c413af34"
+      ],
+      "sources": [
+        "https://physionet.org/content/reflacx-xray-localization/1.0.0/"
+      ],
+      "note": "Five readers. A new reading does not imply a new examination.",
+      "observations": [
+        {
+          "unit": "readings",
+          "scope": "Synchronized cases",
+          "count": 3032,
+          "url": "https://physionet.org/content/reflacx-xray-localization/1.0.0/"
+        }
+      ]
+    },
+    {
+      "name": "Eye Gaze Data for Chest X-rays",
+      "release_id": "r-b871a602d150fc0d",
+      "group": "linked annotations",
+      "tasks": [
+        {
+          "objective": "Disease classification",
+          "annotation": "Clinical groups",
+          "scope": null,
+          "evidence_url": "https://physionet.org/content/egd-cxr/1.0.0/"
+        },
+        {
+          "objective": "Multimodal explanation",
+          "annotation": "Reader attention",
+          "scope": null,
+          "evidence_url": "https://physionet.org/content/egd-cxr/1.0.0/"
+        }
+      ],
+      "claims": [
+        "ev-afcfb35cc1b5f1b4",
+        "ev-02e8aa60bc311ea4",
+        "ev-1e78f8429f715439",
+        "ev-f610ae39a70f1ea4"
+      ],
+      "sources": [
+        "https://physionet.org/content/egd-cxr/1.0.0/"
+      ],
+      "note": "Emergency notes from MIMIC-IV informed selection.",
+      "observations": [
+        {
+          "unit": "cases",
+          "scope": "Clinical selection",
+          "count": 1083,
+          "url": "https://physionet.org/content/egd-cxr/1.0.0/"
+        }
+      ]
+    },
+    {
+      "name": "MIMIC-Ext-MIMIC-CXR-VQA",
+      "release_id": "r-35be90875c607d30",
+      "group": "linked annotations",
+      "tasks": [
+        {
+          "objective": "Visual question answering",
+          "annotation": "Template-derived answer",
+          "scope": null,
+          "evidence_url": "https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/"
+        }
+      ],
+      "claims": [
+        "ev-64f1703c57d43f70",
+        "ev-28dfd1e7d03c0e2b",
+        "ev-d0054a750ab75b50",
+        "ev-da3de8d814c2da49"
+      ],
+      "sources": [
+        "https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/"
+      ],
+      "note": "48 question templates with paraphrases. Silver labels for development and gold-source testing.",
+      "observations": [
+        {
+          "unit": "templates",
+          "scope": "Question generation",
+          "count": 48,
+          "url": "https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/"
+        }
+      ]
+    },
+    {
+      "name": "CAD-Chest v1.0",
+      "release_id": "r-e7e31222acb46487",
+      "group": "linked annotations",
+      "tasks": [
+        {
+          "objective": "Disease annotation",
+          "annotation": "Disease uncertainty scores",
+          "scope": null,
+          "evidence_url": "https://physionet.org/content/cad-chest/1.0/"
+        }
+      ],
+      "claims": [
+        "ev-868c1208e37cc73c",
+        "ev-3b3e0f8f6a54941f",
+        "ev-9df4868f2f314e93",
+        "ev-05fad1744bb7ed28",
+        "ev-063f902eeb2d5647"
+      ],
+      "sources": [
+        "https://physionet.org/content/cad-chest/1.0/"
+      ],
+      "note": "18 diseases in the uncertainty analysis. Counts refer to subject and study identifiers.",
+      "observations": [
+        {
+          "unit": "studies",
+          "scope": "All study IDs",
+          "count": 227827,
+          "url": "https://physionet.org/content/cad-chest/1.0/"
+        },
+        {
+          "unit": "studies",
+          "scope": "AP or PA",
+          "count": 217982,
+          "url": "https://physionet.org/content/cad-chest/1.0/"
+        }
+      ]
+    },
+    {
+      "name": "ChestX-ray8 (CVPR paper)",
+      "release_id": "r-d9c2f9cd69d954d7",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "Weakly supervised classification",
+          "annotation": "Eight text-mined disease labels",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/pdf/1705.02315"
+        },
+        {
+          "objective": "Disease localization",
+          "annotation": "Manual reference boxes",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/pdf/1705.02315"
+        }
+      ],
+      "claims": [
+        "ev-6ee59670a1ca6b80",
+        "ev-9707c5e9dcaad43c",
+        "ev-937c7219becafc54"
+      ],
+      "sources": [
+        "https://arxiv.org/pdf/1705.02315",
+        "https://openaccess.thecvf.com/content_cvpr_2017/papers/Wang_ChestX-ray8_Hospital-Scale_Chest_CVPR_2017_paper.pdf",
+        "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/",
+        "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/"
+      ],
+      "note": "Original paper cohort. No automatic patient mapping to the expanded resource.",
+      "uses": [
+        {
+          "task": "Automated anatomical segmentation",
+          "url": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/"
+        },
+        {
+          "task": "Automated anatomical segmentation",
+          "url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/"
+        }
+      ]
+    },
+    {
+      "name": "NIH Chest X-ray 14",
+      "release_id": "r-1bee3311faaca48b",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "Multi-label classification",
+          "annotation": "Report-mined disease indicators",
+          "scope": null,
+          "evidence_url": "https://www.kaggle.com/nih-chest-xrays/data"
+        }
+      ],
+      "claims": [
+        "ev-be3ab4e5e9d48d3d",
+        "ev-e7958eb516c67a43"
+      ],
+      "sources": [
+        "https://www.kaggle.com/nih-chest-xrays/data",
+        "https://github.com/Deepwise-AILab/ChestX-Det-Dataset",
+        "https://arxiv.org/pdf/2010.14925",
+        "https://data.mendeley.com/datasets/jctsfj2sfn/1",
+        "https://node21.grand-challenge.org/Data/",
+        "https://arxiv.org/pdf/2010.03975",
+        "https://arxiv.org/abs/1711.05225",
+        "https://www.nature.com/articles/s41597-021-01066-8",
+        "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest"
+      ],
+      "note": "NIH distribution. Patient denominators differ from the eight-label paper.",
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields.",
+      "uses": [
+        {
+          "task": "Lesion delineation",
+          "url": "https://github.com/Deepwise-AILab/ChestX-Det-Dataset"
+        },
+        {
+          "task": "Compact classification benchmark",
+          "url": "https://arxiv.org/pdf/2010.14925"
+        },
+        {
+          "task": "Three-class classification",
+          "url": "https://data.mendeley.com/datasets/jctsfj2sfn/1"
+        },
+        {
+          "task": "Nodule detection and generation",
+          "url": "https://node21.grand-challenge.org/Data/"
+        },
+        {
+          "task": "CheXNet pneumonia detection",
+          "url": "https://arxiv.org/abs/1711.05225"
+        },
+        {
+          "task": "Device position assessment",
+          "url": "https://www.nature.com/articles/s41597-021-01066-8"
+        },
+        {
+          "task": "Reference standard evaluation",
+          "url": "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest"
+        }
+      ]
+    },
+    {
+      "name": "CheXpert",
+      "release_id": "r-21d28687d0910ad2",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "Uncertainty-aware classification",
+          "annotation": "Fourteen observations with uncertainty",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/pdf/1901.07031"
+        }
+      ],
+      "claims": [
+        "ev-1a6b1e2f0157f2de",
+        "ev-944ac77ef967aa8d",
+        "ev-81efe7cc3af1f832"
+      ],
+      "sources": [
+        "https://arxiv.org/pdf/1901.07031",
+        "https://arxiv.org/abs/1901.07031",
+        "https://arxiv.org/pdf/2405.19538",
+        "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/",
+        "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/",
+        "https://stanfordmlgroup.github.io/competitions/chexpert/",
+        "https://github.com/rajpurkarlab/cheXlocalize"
+      ],
+      "note": "Stanford Hospital, October 2002 to July 2017. Consensus reference studies are separate from automatic training labels.",
+      "observations": [
+        {
+          "unit": "studies",
+          "scope": "Validation",
+          "count": 200,
+          "url": "https://arxiv.org/abs/1901.07031"
+        },
+        {
+          "unit": "readers",
+          "scope": "Validation",
+          "count": 3,
+          "url": "https://arxiv.org/abs/1901.07031"
+        },
+        {
+          "unit": "studies",
+          "scope": "Test",
+          "count": 500,
+          "url": "https://arxiv.org/abs/1901.07031"
+        },
+        {
+          "unit": "readers",
+          "scope": "Test",
+          "count": 5,
+          "url": "https://arxiv.org/abs/1901.07031"
+        }
+      ],
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields.",
+      "uses": [
+        {
+          "task": "Image and report modelling",
+          "url": "https://arxiv.org/pdf/2405.19538"
+        },
+        {
+          "task": "Automated anatomical segmentation",
+          "url": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/"
+        },
+        {
+          "task": "Automated anatomical segmentation",
+          "url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/"
+        },
+        {
+          "task": "Saliency evaluation",
+          "url": "https://github.com/rajpurkarlab/cheXlocalize"
+        }
+      ]
+    },
+    {
+      "name": "CheXpert Plus",
+      "release_id": "r-1709263e9943fa5f",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "Finding classification",
+          "annotation": "CheXbert labels",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/pdf/2405.19538"
+        },
+        {
+          "objective": "Structured report analysis",
+          "annotation": "RadGraph annotations",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/pdf/2405.19538"
+        }
+      ],
+      "claims": [
+        "ev-789a679673f1b0fa",
+        "ev-99f24f2a9e5e5495",
+        "ev-075f87a365c3b27a",
+        "ev-5da6e185bea40011",
+        "ev-2026f172963e6dca"
+      ],
+      "sources": [
+        "https://arxiv.org/pdf/2405.19538",
+        "https://arxiv.org/pdf/2503.23149"
+      ],
+      "note": "Sections 3.1–3.2 report 223228 unique images. Table 1 lists 223462. The total is withheld pending reconciliation.",
+      "observations": [
+        {
+          "unit": "images",
+          "scope": "Unique images in sections 3.1 and 3.2",
+          "count": 223228,
+          "url": "https://arxiv.org/pdf/2405.19538"
+        },
+        {
+          "unit": "images",
+          "scope": "Table 1 comparison",
+          "count": 223462,
+          "url": "https://arxiv.org/pdf/2405.19538"
+        },
+        {
+          "unit": "reports",
+          "scope": "Distinct study reports",
+          "count": 187711,
+          "url": "https://arxiv.org/pdf/2405.19538"
+        },
+        {
+          "unit": "annotations",
+          "scope": "CheXbert",
+          "count": 187711,
+          "url": "https://arxiv.org/pdf/2405.19538"
+        },
+        {
+          "unit": "annotations",
+          "scope": "RadGraph impressions",
+          "count": 187575,
+          "url": "https://arxiv.org/pdf/2405.19538"
+        },
+        {
+          "unit": "annotations",
+          "scope": "RadGraph findings",
+          "count": 47328,
+          "url": "https://arxiv.org/pdf/2405.19538"
+        }
+      ],
+      "uses": [
+        {
+          "task": "Counterfactual generation",
+          "url": "https://arxiv.org/pdf/2503.23149"
+        }
+      ]
+    },
+    {
+      "name": "PadChest",
+      "release_id": "r-3e83a57966a8368d",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "Multi-label report classification",
+          "annotation": "UMLS findings/Differential diagnoses/Anatomical locations",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/abs/1901.07441"
+        }
+      ],
+      "claims": [
+        "ev-117fc63e0a97dce0",
+        "ev-6155e3a37d5cc069",
+        "ev-06f28df8c09cd518",
+        "ev-08ec837292eacdcb",
+        "ev-b8c2e4d687ca8eea",
+        "ev-51d2197483e2b4b6"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/1901.07441",
+        "https://bimcv.cipf.es/bimcv-projects/padchest/",
+        "https://pubmed.ncbi.nlm.nih.gov/32877839/",
+        "https://bimcv.cipf.es/bimcv-projects/padchest/padchest-dataset-research-use-agreement/",
+        "https://arxiv.org/pdf/1901.07441",
+        "https://arxiv.org/abs/2411.05085",
+        "https://node21.grand-challenge.org/Data/",
+        "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/",
+        "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/"
+      ],
+      "note": "Original final labeled set. Later sources may count usable files differently. Manual physician annotations and machine predictions coexist.",
+      "observations": [
+        {
+          "unit": "reports",
+          "scope": "Initial pool",
+          "count": 206222,
+          "url": "https://arxiv.org/pdf/1901.07441"
+        },
+        {
+          "unit": "reports",
+          "scope": "Matched subset",
+          "count": 109931,
+          "url": "https://arxiv.org/pdf/1901.07441"
+        },
+        {
+          "unit": "images",
+          "scope": "Matched DICOM pipeline",
+          "count": 160868,
+          "url": "https://arxiv.org/pdf/1901.07441"
+        },
+        {
+          "unit": "reports",
+          "scope": "Physician training subset",
+          "count": 27593,
+          "url": "https://arxiv.org/pdf/1901.07441"
+        },
+        {
+          "unit": "findings",
+          "scope": "Vocabulary",
+          "count": 174,
+          "url": "https://arxiv.org/abs/1901.07441"
+        },
+        {
+          "unit": "diagnoses",
+          "scope": "Differential vocabulary",
+          "count": 19,
+          "url": "https://arxiv.org/abs/1901.07441"
+        },
+        {
+          "unit": "locations",
+          "scope": "Anatomical vocabulary",
+          "count": 104,
+          "url": "https://arxiv.org/abs/1901.07441"
+        }
+      ],
+      "uses": [
+        {
+          "task": "Grounded report generation",
+          "url": "https://arxiv.org/abs/2411.05085"
+        },
+        {
+          "task": "Nodule detection and generation",
+          "url": "https://node21.grand-challenge.org/Data/"
+        },
+        {
+          "task": "Automated anatomical segmentation",
+          "url": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/"
+        },
+        {
+          "task": "Automated anatomical segmentation",
+          "url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/"
+        }
+      ]
+    },
+    {
+      "name": "PadChest-GR",
+      "release_id": "r-46c89bc7da716bf1",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "Grounded report generation",
+          "annotation": "Positive and negative statements",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/abs/2411.05085"
+        },
+        {
+          "objective": "Finding localization",
+          "annotation": "Reader bounding boxes",
+          "scope": "Positive sentences only, up to two box sets",
+          "evidence_url": "https://arxiv.org/abs/2411.05085"
+        }
+      ],
+      "claims": [
+        "ev-572bf6be9f218a96",
+        "ev-0d2077545edd0de9",
+        "ev-99c7db2d970e12a5",
+        "ev-83a4c8c4ddc1733d",
+        "ev-0720d3cea8799eb7"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2411.05085",
+        "https://bimcv.cipf.es/bimcv-projects/padchest-gr/"
+      ],
+      "note": "Positive sentences have up to two independently drawn box sets. No count of distinct patients inferred.",
+      "observations": [
+        {
+          "unit": "studies",
+          "scope": "Total",
+          "count": 4555,
+          "url": "https://arxiv.org/abs/2411.05085"
+        },
+        {
+          "unit": "studies",
+          "scope": "Abnormal",
+          "count": 3099,
+          "url": "https://arxiv.org/abs/2411.05085"
+        },
+        {
+          "unit": "studies",
+          "scope": "Normal",
+          "count": 1456,
+          "url": "https://arxiv.org/abs/2411.05085"
+        },
+        {
+          "unit": "sentences",
+          "scope": "Positive",
+          "count": 7037,
+          "url": "https://arxiv.org/abs/2411.05085"
+        },
+        {
+          "unit": "sentences",
+          "scope": "Negative",
+          "count": 3422,
+          "url": "https://arxiv.org/abs/2411.05085"
+        }
+      ]
+    },
+    {
+      "name": "CheXmask v1.0.0",
+      "release_id": "r-967b0c42455a0cc6",
+      "group": "linked annotations",
+      "tasks": [
+        {
+          "objective": "Anatomical segmentation",
+          "annotation": "Run-length masks and quality scores",
+          "scope": null,
+          "evidence_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/"
+        }
+      ],
+      "claims": [
+        "ev-367b75914dec8798",
+        "ev-c6f201e2bc3daf77",
+        "ev-226b35481732021f",
+        "ev-69ea52afbd96079a"
+      ],
+      "sources": [
+        "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/"
+      ],
+      "note": "Five sources in this version. Mask licence does not authorize redistribution of parent images.",
+      "observations": [
+        {
+          "unit": "masks",
+          "scope": "Version 1.0.0 aggregate",
+          "count": 657566,
+          "url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/"
+        }
+      ]
+    },
+    {
+      "name": "CheXmask",
+      "release_id": "r-c85457b5a9611bca",
+      "group": "linked annotations",
+      "tasks": [
+        {
+          "objective": "Anatomical segmentation",
+          "annotation": "Run-length masks and quality scores",
+          "scope": null,
+          "evidence_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/"
+        }
+      ],
+      "claims": [
+        "ev-1d5075aec76e215a",
+        "ev-0db3395b8f61a426",
+        "ev-13d6990ee369838b"
+      ],
+      "sources": [
+        "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/"
+      ],
+      "note": "Six sources including CANDID-PTX. The aggregate is a mask count. The 1.0.0 licence differs.",
+      "observations": [
+        {
+          "unit": "masks",
+          "scope": "Version 0.1 aggregate",
+          "count": 676803,
+          "url": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/"
+        }
+      ],
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "CXR-LT",
+      "release_id": "r-d4e257d968768d11",
+      "group": "linked annotations",
+      "tasks": [
+        {
+          "objective": "Long-tailed classification",
+          "annotation": "Noisy labels",
+          "scope": "40 training labels, noisy test",
+          "evidence_url": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/"
+        },
+        {
+          "objective": "Expert-set classification",
+          "annotation": "Manual reference labels",
+          "scope": "26 labels, 406 expert images",
+          "evidence_url": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/"
+        },
+        {
+          "objective": "Zero-shot generalization",
+          "annotation": "Held-out disease labels",
+          "scope": "5 unseen labels",
+          "evidence_url": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/"
+        }
+      ],
+      "claims": [
+        "ev-2dcb94022ef956fe",
+        "ev-66dd6da958b98867",
+        "ev-b66e17a493682341",
+        "ev-c3e0fac8b2255771"
+      ],
+      "sources": [
+        "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/"
+      ],
+      "note": "The imported link targets 2.0.0 for the 2024 challenge, published in 2025. The 2023 edition used fewer labels.",
+      "observations": [
+        {
+          "unit": "labels",
+          "scope": "Total vocabulary",
+          "count": 45,
+          "url": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/"
+        },
+        {
+          "unit": "images",
+          "scope": "Expert reference subset",
+          "count": 406,
+          "url": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/"
+        }
+      ],
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "ICG-CXR",
+      "release_id": "r-6dcabae90405662e",
+      "group": "linked annotations",
+      "tasks": [
+        {
+          "objective": "Counterfactual generation",
+          "annotation": "Subsequent image and explanation",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/pdf/2503.23149"
+        }
+      ],
+      "claims": [
+        "ev-a6c167a719ff23d2",
+        "ev-579cac3aa57a89e9",
+        "ev-f2d658c15f86bba6"
+      ],
+      "sources": [
+        "https://arxiv.org/pdf/2503.23149",
+        "https://progemu.github.io/"
+      ],
+      "note": "Clinical image pairs are reused. Generated examples cannot establish causal patient outcomes. Count unit is a quadruple.",
+      "observations": [
+        {
+          "unit": "quadruples",
+          "scope": "Total",
+          "count": 11439,
+          "url": "https://arxiv.org/pdf/2503.23149"
+        },
+        {
+          "unit": "quadruples",
+          "scope": "MIMIC-CXR",
+          "count": 7784,
+          "url": "https://arxiv.org/pdf/2503.23149"
+        },
+        {
+          "unit": "quadruples",
+          "scope": "CheXpert Plus",
+          "count": 3655,
+          "url": "https://arxiv.org/pdf/2503.23149"
+        }
+      ],
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "ChestMNIST v1",
+      "release_id": "r-14331ba64490f49a",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "Multi-label classification",
+          "annotation": "Fourteen disease indicators",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/pdf/2010.14925"
+        }
+      ],
+      "claims": [
+        "ev-529d09ee1e7bf339",
+        "ev-688b9ace49dfd359",
+        "ev-6a43d00de66a67df",
+        "ev-d1a6fff12a76936e"
+      ],
+      "sources": [
+        "https://arxiv.org/pdf/2010.14925",
+        "https://medmnist.com/v1"
+      ],
+      "note": "Only the ChestMNIST component of MedMNIST v1.",
+      "observations": [
+        {
+          "unit": "images",
+          "scope": "Training",
+          "count": 78468,
+          "url": "https://medmnist.com/v1"
+        },
+        {
+          "unit": "images",
+          "scope": "Validation",
+          "count": 11219,
+          "url": "https://medmnist.com/v1"
+        },
+        {
+          "unit": "images",
+          "scope": "Test",
+          "count": 22433,
+          "url": "https://medmnist.com/v1"
+        }
+      ]
+    },
+    {
+      "name": "PneumoniaMNIST v1",
+      "release_id": "r-e9bf4227ff44329e",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "Binary classification",
+          "annotation": "Pneumonia or normal",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/pdf/2010.14925"
+        }
+      ],
+      "claims": [
+        "ev-a02939900f960947",
+        "ev-e18c6dd7fa97fee0",
+        "ev-1907b6b271de9271"
+      ],
+      "sources": [
+        "https://arxiv.org/pdf/2010.14925",
+        "https://medmnist.com/v1"
+      ],
+      "note": "Only the PneumoniaMNIST component. Do not equate processed splits with an uploader total.",
+      "observations": [
+        {
+          "unit": "images",
+          "scope": "Training",
+          "count": 4708,
+          "url": "https://medmnist.com/v1"
+        },
+        {
+          "unit": "images",
+          "scope": "Validation",
+          "count": 524,
+          "url": "https://medmnist.com/v1"
+        },
+        {
+          "unit": "images",
+          "scope": "Test",
+          "count": 624,
+          "url": "https://medmnist.com/v1"
+        }
+      ]
+    },
+    {
+      "name": "Chest X-ray",
+      "release_id": "r-df729c8b50341745",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "Pneumonia classification",
+          "annotation": "Pneumonia or normal",
+          "scope": null,
+          "evidence_url": "https://www.kaggle.com/paultimothymooney/chest-xray-pneumonia"
+        }
+      ],
+      "claims": [
+        "ev-01a00e0f341719d7",
+        "ev-595b44de53dc1d59"
+      ],
+      "sources": [
+        "https://www.kaggle.com/paultimothymooney/chest-xray-pneumonia",
+        "https://data.mendeley.com/datasets/jctsfj2sfn/1"
+      ],
+      "note": "Guangzhou. Uploader count differs from the derivative benchmark and may include different file selections.",
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields.",
+      "uses": [
+        {
+          "task": "Three-class classification",
+          "url": "https://data.mendeley.com/datasets/jctsfj2sfn/1"
+        }
+      ]
+    },
+    {
+      "name": "COVIDx CXR-2",
+      "release_id": "r-2e9aa495475ee6a5",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "COVID-19 detection",
+          "annotation": "COVID-19 status",
+          "scope": null,
+          "evidence_url": "https://www.kaggle.com/andyczhao/COVIDx-cxr2"
+        }
+      ],
+      "claims": [
+        "ev-72baa53f2232eff1"
+      ],
+      "sources": [
+        "https://www.kaggle.com/andyczhao/COVIDx-cxr2"
+      ],
+      "note": "The CXR-2 link now displays CXR-4. Only shared task context is asserted. An edition-specific total remains unresolved.",
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "Pneumothorax Masks X-Ray",
+      "release_id": "r-0011e4c825fa8db3",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "Pneumothorax segmentation",
+          "annotation": "Pneumothorax mask",
+          "scope": null,
+          "evidence_url": "https://www.kaggle.com/vbookshelf/pneumothorax-chest-xray-images-and-masks"
+        }
+      ],
+      "claims": [
+        "ev-db93d2e4818956d4"
+      ],
+      "sources": [
+        "https://www.kaggle.com/vbookshelf/pneumothorax-chest-xray-images-and-masks"
+      ],
+      "note": "Repackaged SIIM-ACR training and test material, including negatives.",
+      "observations": [
+        {
+          "unit": "masks",
+          "scope": "Including negative cases",
+          "count": 12047,
+          "url": "https://www.kaggle.com/vbookshelf/pneumothorax-chest-xray-images-and-masks"
+        }
+      ],
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "Chest XR COVID-19",
+      "release_id": "r-fefbdd1d913f8206",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "Three-class classification",
+          "annotation": "COVID-19, pneumonia or healthy",
+          "scope": null,
+          "evidence_url": "https://cxr-covid19.grand-challenge.org/CXR-COVID19/"
+        }
+      ],
+      "claims": [
+        "ev-65a7ee6a8ed9e6f3"
+      ],
+      "sources": [
+        "https://cxr-covid19.grand-challenge.org/CXR-COVID19/"
+      ],
+      "note": "Registration closed.",
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "Chest X-ray PA Dataset",
+      "release_id": "r-2ab7f7bba0b9658c",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "Three-class classification",
+          "annotation": "COVID-19, pneumonia or normal",
+          "scope": null,
+          "evidence_url": "https://data.mendeley.com/datasets/jctsfj2sfn/1"
+        }
+      ],
+      "claims": [
+        "ev-14310fa74da92024",
+        "ev-d77b1447187ae8f3",
+        "ev-67008a0cf6fe9f46"
+      ],
+      "sources": [
+        "https://data.mendeley.com/datasets/jctsfj2sfn/1"
+      ],
+      "note": "Includes 912 already augmented examples. These are not additional patients.",
+      "observations": [
+        {
+          "unit": "images",
+          "scope": "COVID sources",
+          "count": 613,
+          "url": "https://data.mendeley.com/datasets/jctsfj2sfn/1"
+        },
+        {
+          "unit": "images",
+          "scope": "Previously augmented",
+          "count": 912,
+          "url": "https://data.mendeley.com/datasets/jctsfj2sfn/1"
+        },
+        {
+          "unit": "images",
+          "scope": "Pneumonia",
+          "count": 1525,
+          "url": "https://data.mendeley.com/datasets/jctsfj2sfn/1"
+        },
+        {
+          "unit": "images",
+          "scope": "Normal",
+          "count": 1525,
+          "url": "https://data.mendeley.com/datasets/jctsfj2sfn/1"
+        }
+      ],
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "RSNA Pneumonia Detection",
+      "release_id": "r-5d962faa93ba864f",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "Pneumonia detection",
+          "annotation": "Study and image labels",
+          "scope": null,
+          "evidence_url": "https://www.rsna.org/education/ai-resources-and-training/-/media/Files/RSNA/Education/AI%20resources%20and%20training/AI%20image%20challenge/RSNA-2018-Pneumonia-Detection-Challenge-Dataset-Description.ashx?hash=8331DDFA52AA5EE9C3C99B5983BB680D7BD2ABBF&la=en"
+        },
+        {
+          "objective": "Opacity localization",
+          "annotation": "Opacity regions",
+          "scope": null,
+          "evidence_url": "https://www.rsna.org/education/ai-resources-and-training/-/media/Files/RSNA/Education/AI%20resources%20and%20training/AI%20image%20challenge/RSNA-2018-Pneumonia-Detection-Challenge-Dataset-Description.ashx?hash=8331DDFA52AA5EE9C3C99B5983BB680D7BD2ABBF&la=en"
+        }
+      ],
+      "claims": [
+        "ev-7a7d6007d1a6588a",
+        "ev-4b0a6d9142c59579"
+      ],
+      "sources": [
+        "https://www.rsna.org/education/ai-resources-and-training/-/media/Files/RSNA/Education/AI%20resources%20and%20training/AI%20image%20challenge/RSNA-2018-Pneumonia-Detection-Challenge-Dataset-Description.ashx?hash=8331DDFA52AA5EE9C3C99B5983BB680D7BD2ABBF&la=en",
+        "https://pubmed.ncbi.nlm.nih.gov/33937785/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10881372/"
+      ],
+      "note": "RSNA describes 30000 selected radiographs. This is not the number of training files.",
+      "observations": [
+        {
+          "unit": "radiographs",
+          "scope": "Selection",
+          "count": 30000,
+          "url": "https://www.rsna.org/education/ai-resources-and-training/-/media/Files/RSNA/Education/AI%20resources%20and%20training/AI%20image%20challenge/RSNA-2018-Pneumonia-Detection-Challenge-Dataset-Description.ashx?hash=8331DDFA52AA5EE9C3C99B5983BB680D7BD2ABBF&la=en"
+        },
+        {
+          "unit": "radiographs",
+          "scope": "PA",
+          "count": 16248,
+          "url": "https://www.rsna.org/education/ai-resources-and-training/-/media/Files/RSNA/Education/AI%20resources%20and%20training/AI%20image%20challenge/RSNA-2018-Pneumonia-Detection-Challenge-Dataset-Description.ashx?hash=8331DDFA52AA5EE9C3C99B5983BB680D7BD2ABBF&la=en"
+        },
+        {
+          "unit": "radiographs",
+          "scope": "AP",
+          "count": 13752,
+          "url": "https://www.rsna.org/education/ai-resources-and-training/-/media/Files/RSNA/Education/AI%20resources%20and%20training/AI%20image%20challenge/RSNA-2018-Pneumonia-Detection-Challenge-Dataset-Description.ashx?hash=8331DDFA52AA5EE9C3C99B5983BB680D7BD2ABBF&la=en"
+        },
+        {
+          "unit": "radiographs",
+          "scope": "Test",
+          "count": 4527,
+          "url": "https://www.rsna.org/education/ai-resources-and-training/-/media/Files/RSNA/Education/AI%20resources%20and%20training/AI%20image%20challenge/RSNA-2018-Pneumonia-Detection-Challenge-Dataset-Description.ashx?hash=8331DDFA52AA5EE9C3C99B5983BB680D7BD2ABBF&la=en"
+        }
+      ],
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "VinBigData Chest X-ray",
+      "release_id": "r-d0490ad6d3932e6f",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "Abnormality detection",
+          "annotation": "Thoracic finding regions",
+          "scope": null,
+          "evidence_url": "https://physionet.org/content/vindr-cxr/1.0.0/"
+        }
+      ],
+      "claims": [
+        "ev-4db3a66b9e900a20"
+      ],
+      "sources": [
+        "https://physionet.org/content/vindr-cxr/1.0.0/"
+      ],
+      "note": "VinDr authors confirm competition reuse. No transfer of the 28-label schema.",
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "SIIM-FISABIO-RSNA COVID-19",
+      "release_id": "r-a545624ed40a05b4",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "COVID-19 detection",
+          "annotation": "Augmented COVID-19 annotations",
+          "scope": null,
+          "evidence_url": "https://www.rsna.org/artificial-intelligence/ai-image-challenge/covid-19-al-detection-challenge-2021"
+        }
+      ],
+      "claims": [
+        "ev-5120809cd8ec4729"
+      ],
+      "sources": [
+        "https://www.rsna.org/artificial-intelligence/ai-image-challenge/covid-19-al-detection-challenge-2021"
+      ],
+      "note": "RSNA names RICORD and BIMCV. Exact release and patient mapping remain unresolved.",
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "NODE21",
+      "release_id": "r-6f7cb3a02d8ac530",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "Nodule detection",
+          "annotation": "Nodule bounding boxes",
+          "scope": "4882 public training images",
+          "evidence_url": "https://node21.grand-challenge.org/Data/"
+        },
+        {
+          "objective": "Nodule generation",
+          "annotation": "Nodule bounding boxes",
+          "scope": null,
+          "evidence_url": "https://node21.grand-challenge.org/Data/"
+        }
+      ],
+      "claims": [
+        "ev-e529893242a7f4b8",
+        "ev-4483d9eae2e2c3ca",
+        "ev-53467bdaed582d39"
+      ],
+      "sources": [
+        "https://node21.grand-challenge.org/Data/",
+        "https://arxiv.org/abs/2401.02192"
+      ],
+      "note": "Training set only. Test images have a separate release policy.",
+      "observations": [
+        {
+          "unit": "images",
+          "scope": "Training",
+          "count": 4882,
+          "url": "https://node21.grand-challenge.org/Data/"
+        },
+        {
+          "unit": "images",
+          "scope": "Training positive",
+          "count": 1134,
+          "url": "https://node21.grand-challenge.org/Data/"
+        },
+        {
+          "unit": "nodules",
+          "scope": "Training",
+          "count": 1476,
+          "url": "https://node21.grand-challenge.org/Data/"
+        },
+        {
+          "unit": "images",
+          "scope": "Training negative",
+          "count": 3748,
+          "url": "https://node21.grand-challenge.org/Data/"
+        }
+      ],
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "CRASS",
+      "release_id": "r-d056a3f530f42d64",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "Clavicle segmentation",
+          "annotation": "Clavicle contours",
+          "scope": null,
+          "evidence_url": "https://crass.grand-challenge.org/Details/"
+        }
+      ],
+      "claims": [
+        "ev-77bbab0fab1b7a7a"
+      ],
+      "sources": [
+        "https://crass.grand-challenge.org/Details/"
+      ],
+      "note": "Segmentation challenge. Training and evaluation counts unresolved.",
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "COVIDGR",
+      "release_id": "r-d67aa9898a9fd357",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "COVID-19 detection",
+          "annotation": "COVID-19 status and severity",
+          "scope": null,
+          "evidence_url": "https://github.com/ari-dasci/OD-covidgr"
+        }
+      ],
+      "claims": [
+        "ev-06fbadeebf43f0be"
+      ],
+      "sources": [
+        "https://github.com/ari-dasci/OD-covidgr"
+      ],
+      "note": "Positive cases had a positive PCR test within 24 hours of imaging.",
+      "observations": [
+        {
+          "unit": "images",
+          "scope": "COVID positive",
+          "count": 426,
+          "url": "https://github.com/ari-dasci/OD-covidgr"
+        },
+        {
+          "unit": "images",
+          "scope": "Negative",
+          "count": 426,
+          "url": "https://github.com/ari-dasci/OD-covidgr"
+        }
+      ],
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "ChestX-Det",
+      "release_id": "r-259bd33b08cabbe0",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "Abnormality detection",
+          "annotation": "Bounding boxes",
+          "scope": null,
+          "evidence_url": "https://github.com/Deepwise-AILab/ChestX-Det-Dataset"
+        },
+        {
+          "objective": "Region delineation",
+          "annotation": "Polygons",
+          "scope": null,
+          "evidence_url": "https://github.com/Deepwise-AILab/ChestX-Det-Dataset"
+        }
+      ],
+      "claims": [
+        "ev-41cc23cd96bed18e",
+        "ev-e15bdcef3aabcedb",
+        "ev-2223792e404d899e"
+      ],
+      "sources": [
+        "https://github.com/Deepwise-AILab/ChestX-Det-Dataset",
+        "https://arxiv.org/abs/2104.10326"
+      ],
+      "note": "Thirteen categories. The author source supports the dataset, not independent mirror integrity.",
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "JSRT",
+      "release_id": "r-7a91f4fcf86c0671",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "Lung nodule detection",
+          "annotation": "Nodule status",
+          "scope": null,
+          "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/10628457/"
+        }
+      ],
+      "claims": [
+        "ev-1c2876035226feb6",
+        "ev-ec7c356ad404f391",
+        "ev-e0c69a50d568bd48"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/10628457/",
+        "https://node21.grand-challenge.org/Data/"
+      ],
+      "note": "Original reader study. Readers are not distinct patients.",
+      "observations": [
+        {
+          "unit": "radiographs",
+          "scope": "With nodule",
+          "count": 154,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10628457/"
+        },
+        {
+          "unit": "radiographs",
+          "scope": "Without nodule",
+          "count": 93,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10628457/"
+        }
+      ],
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields.",
+      "uses": [
+        {
+          "task": "Nodule detection and generation",
+          "url": "https://node21.grand-challenge.org/Data/"
+        }
+      ]
+    },
+    {
+      "name": "Synthetic COVID-19 CXR",
+      "release_id": "r-a4bb476fc9246db7",
+      "group": "synthetic",
+      "tasks": [
+        {
+          "objective": "Computer-aided diagnosis",
+          "annotation": "Generated COVID-19 appearance",
+          "scope": null,
+          "evidence_url": "https://github.com/hasibzunair/synthetic-covid-cxr-dataset"
+        }
+      ],
+      "claims": [
+        "ev-a7871ccc46790cb4",
+        "ev-608d9872f8b1e814"
+      ],
+      "sources": [
+        "https://github.com/hasibzunair/synthetic-covid-cxr-dataset",
+        "https://arxiv.org/abs/2106.09759"
+      ],
+      "note": "Image synthesis. No clinical patient total inferred.",
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "MIDRC-RICORD-1c",
+      "release_id": "r-e0b0ac20e2d0fa0c",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "COVID-19 assessment",
+          "annotation": "Diagnostic annotations",
+          "scope": null,
+          "evidence_url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230281"
+        }
+      ],
+      "claims": [
+        "ev-8e9639bcc644e975",
+        "ev-70f8130b9305288a",
+        "ev-aa3c555d900c5f66"
+      ],
+      "sources": [
+        "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230281"
+      ],
+      "note": "TCIA release table distinguishes 998 studies and 1257 DICOM images. Challenge descriptions may round to 1000.",
+      "observations": [
+        {
+          "unit": "studies",
+          "scope": "TCIA release",
+          "count": 998,
+          "url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230281"
+        },
+        {
+          "unit": "images",
+          "scope": "DICOM table",
+          "count": 1257,
+          "url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230281"
+        }
+      ],
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "VinDr-PCXR",
+      "release_id": "r-f04d4215a0a0db6a",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "Finding localization",
+          "annotation": "Finding boxes",
+          "scope": null,
+          "evidence_url": "https://physionet.org/content/vindr-pcxr/1.0.0/"
+        },
+        {
+          "objective": "Disease classification",
+          "annotation": "Disease labels",
+          "scope": null,
+          "evidence_url": "https://physionet.org/content/vindr-pcxr/1.0.0/"
+        }
+      ],
+      "claims": [
+        "ev-37279f95db2a5637",
+        "ev-2e22a578962271ca",
+        "ev-9d47ad188d97d2b0",
+        "ev-c8821c19ad66ca5f"
+      ],
+      "sources": [
+        "https://physionet.org/content/vindr-pcxr/1.0.0/"
+      ],
+      "note": "Vietnamese pediatric cohort under ten years of age. 36 critical findings and 15 diseases.",
+      "observations": [
+        {
+          "unit": "studies",
+          "scope": "Training",
+          "count": 7728,
+          "url": "https://physionet.org/content/vindr-pcxr/1.0.0/"
+        },
+        {
+          "unit": "studies",
+          "scope": "Test",
+          "count": 1397,
+          "url": "https://physionet.org/content/vindr-pcxr/1.0.0/"
+        }
+      ]
+    },
+    {
+      "name": "VinDr-CXR",
+      "release_id": "r-5acc218b1843cb36",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "Abnormality localization",
+          "annotation": "Local finding boxes",
+          "scope": null,
+          "evidence_url": "https://physionet.org/content/vindr-cxr/1.0.0/"
+        },
+        {
+          "objective": "Disease classification",
+          "annotation": "Global labels",
+          "scope": null,
+          "evidence_url": "https://physionet.org/content/vindr-cxr/1.0.0/"
+        }
+      ],
+      "claims": [
+        "ev-89f4e55cbacbb2ff",
+        "ev-b5a70ccb7a5798f1",
+        "ev-e47e01de71cdbbcd",
+        "ev-34dc210ccae61d2d",
+        "ev-eb6be2cec8bcb49a"
+      ],
+      "sources": [
+        "https://physionet.org/content/vindr-cxr/1.0.0/",
+        "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/",
+        "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/"
+      ],
+      "note": "Two hospitals in Vietnam. 22 local and six global labels. Test adjudication differs from training.",
+      "observations": [
+        {
+          "unit": "images",
+          "scope": "Training",
+          "count": 15000,
+          "url": "https://physionet.org/content/vindr-cxr/1.0.0/"
+        },
+        {
+          "unit": "images",
+          "scope": "Test",
+          "count": 3000,
+          "url": "https://physionet.org/content/vindr-cxr/1.0.0/"
+        }
+      ],
+      "uses": [
+        {
+          "task": "Competition detection",
+          "url": "https://physionet.org/content/vindr-cxr/1.0.0/"
+        },
+        {
+          "task": "Automated anatomical segmentation",
+          "url": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/"
+        },
+        {
+          "task": "Automated anatomical segmentation",
+          "url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/"
+        }
+      ]
+    },
+    {
+      "name": "MedMNIST",
+      "release_id": "r-5b581482ff4244e1",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://medmnist.com/v1"
+      ],
+      "note": "ChestMNIST and PneumoniaMNIST are distinct components. No parent totals transferred.",
+      "component": {
+        "scope": "MedMNIST v1",
+        "url": "https://medmnist.com/v1",
+        "chestmnist_images": 112120,
+        "pneumoniamnist_images": 5856
+      },
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "MedMNIST",
+      "release_id": "r-840eaf05fefececd",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://medmnist.com/v1"
+      ],
+      "note": "ChestMNIST and PneumoniaMNIST are distinct components. No parent totals transferred.",
+      "component": {
+        "scope": "MedMNIST v1",
+        "url": "https://medmnist.com/v1",
+        "chestmnist_images": 112120,
+        "pneumoniamnist_images": 5856
+      },
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "MedMNIST",
+      "release_id": "r-2dcad31f54d1e268",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://medmnist.com/v1"
+      ],
+      "note": "ChestMNIST and PneumoniaMNIST are distinct components. No parent totals transferred.",
+      "component": {
+        "scope": "MedMNIST v1",
+        "url": "https://medmnist.com/v1",
+        "chestmnist_images": 112120,
+        "pneumoniamnist_images": 5856
+      },
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "National Lung Screening Trial",
+      "release_id": "r-afa77b7c4bf75464",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/nlst/"
+      ],
+      "note": "Trial enrollment does not establish downloadable radiograph counts.",
+      "component": {
+        "scope": "NLST screening arm",
+        "url": "https://www.cancerimagingarchive.net/collection/nlst/",
+        "participants": 26732
+      },
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "National Lung Screening Trial (NLST)",
+      "release_id": "r-50a88ba855f11a9a",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/nlst/"
+      ],
+      "note": "Trial enrollment does not establish downloadable radiograph counts.",
+      "component": {
+        "scope": "NLST screening arm",
+        "url": "https://www.cancerimagingarchive.net/collection/nlst/",
+        "participants": 26732
+      }
+    },
+    {
+      "name": "LIDC-IDRI",
+      "release_id": "r-8a5741c21124e3ac",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/lidc-idri/"
+      ],
+      "note": "CT nodule annotations are not automatically transferable to radiographs.",
+      "component": {
+        "scope": "LIDC-IDRI radiographs",
+        "url": "https://www.cancerimagingarchive.net/collection/lidc-idri/",
+        "radiographs": 290
+      }
+    },
+    {
+      "name": "COVID-19-NY-SBU",
+      "release_id": "r-cd14f5102f5d741d",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/covid-19-ny-sbu/"
+      ],
+      "note": "Chest radiographs documented alongside CT and MRI. No modality-specific total verified.",
+      "component": {
+        "scope": "COVID-19-NY-SBU",
+        "url": "https://www.cancerimagingarchive.net/collection/covid-19-ny-sbu/",
+        "modality": "Chest radiography"
+      }
+    },
+    {
+      "name": "COVID-19-NY-SBU",
+      "release_id": "r-394e381474a2c33a",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/covid-19-ny-sbu/"
+      ],
+      "note": "Chest radiographs documented alongside CT and MRI. No modality-specific total verified.",
+      "component": {
+        "scope": "COVID-19-NY-SBU",
+        "url": "https://www.cancerimagingarchive.net/collection/covid-19-ny-sbu/",
+        "modality": "Chest radiography"
+      }
+    },
+    {
+      "name": "COVID-19-AR",
+      "release_id": "r-f4cc892abbdae0c5",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/covid-19-ar/"
+      ],
+      "note": "The subject count covers CT, CR and DX together. No chest-only projection count inferred.",
+      "component": {
+        "scope": "COVID-19-AR",
+        "url": "https://www.cancerimagingarchive.net/collection/covid-19-ar/",
+        "subjects": 105,
+        "modality": "CT, CR and DX"
+      }
+    },
+    {
+      "name": "BIMCV COVID-19+",
+      "release_id": "r-53266cf66bba7b0c",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://arxiv.org/abs/2006.01174"
+      ],
+      "note": "Reports, tests, CR, DX and CT. No CT slices counted as chest films.",
+      "component": {
+        "scope": "BIMCV COVID-19+",
+        "url": "https://arxiv.org/abs/2006.01174",
+        "modality": "Chest radiography and CT"
+      }
+    },
+    {
+      "name": "COVID-19-Image",
+      "release_id": "r-e8f2c6c281d2d46e",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://github.com/ieee8023/covid-chestxray-dataset/",
+        "https://arxiv.org/abs/2006.11988"
+      ],
+      "note": "Continuously updated mix of CT and radiographs. No pooled image count.",
+      "component": {
+        "scope": "COVID-19 Image Data Collection",
+        "url": "https://github.com/ieee8023/covid-chestxray-dataset/",
+        "modality": "Chest X-ray and CT"
+      },
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "MedFM2023",
+      "release_id": "r-fb71d41480f6484f",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://medfm2023.grand-challenge.org/medfm2023/"
+      ],
+      "note": "The challenge also uses colon pathology and endoscopy. Aggregate counts withheld.",
+      "component": {
+        "scope": "ChestDR",
+        "url": "https://medfm2023.grand-challenge.org/medfm2023/",
+        "task": "Thoracic disease screening"
+      },
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "Pulmonary Chest X-Ray (ChinaSet)",
+      "release_id": "r-606c3d02c24d17ed",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://lhncbc.nlm.nih.gov/LHC-publications/PDF/pub9356.pdf"
+      ],
+      "note": "Reference counts only. Mirror or segmentation subset identity and mask coverage remain unresolved.",
+      "component": {
+        "scope": "Shenzhen reference cohort",
+        "url": "https://lhncbc.nlm.nih.gov/LHC-publications/PDF/pub9356.pdf",
+        "frontal_images": 662,
+        "normal": 326,
+        "tuberculosis": 336
+      },
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "Pulmonary Chest X-Ray Seg",
+      "release_id": "r-c712cef6bf196ff4",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://lhncbc.nlm.nih.gov/LHC-publications/PDF/pub9356.pdf"
+      ],
+      "note": "Reference counts only. Mirror or segmentation subset identity and mask coverage remain unresolved.",
+      "component": {
+        "scope": "Shenzhen reference cohort",
+        "url": "https://lhncbc.nlm.nih.gov/LHC-publications/PDF/pub9356.pdf",
+        "frontal_images": 662,
+        "normal": 326,
+        "tuberculosis": 336
+      },
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "SZ-CXR",
+      "release_id": "r-c5dc89cd4cb470b6",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "Tuberculosis classification",
+          "annotation": "TB status",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/pdf/1803.01199"
+        }
+      ],
+      "claims": [
+        "ev-fa4b05cdde76bca7"
+      ],
+      "sources": [
+        "https://lhncbc.nlm.nih.gov/LHC-publications/PDF/pub9356.pdf",
+        "https://arxiv.org/abs/1803.01199",
+        "https://arxiv.org/pdf/1803.01199"
+      ],
+      "note": "The paper studies lung segmentation and augmentation as preprocessing. Original masks and augmented counts are not inferred.",
+      "observations": [
+        {
+          "unit": "images",
+          "scope": "TB present",
+          "count": 336,
+          "url": "https://arxiv.org/pdf/1803.01199"
+        },
+        {
+          "unit": "images",
+          "scope": "TB absent",
+          "count": 326,
+          "url": "https://arxiv.org/pdf/1803.01199"
+        }
+      ]
+    },
+    {
+      "name": "CoronaHack",
+      "release_id": "r-a94ffedce010c392",
+      "group": "uncertain",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://arxiv.org/pdf/2012.08333"
+      ],
+      "note": "A secondary inventory reports 5910 cases. Primary provenance and exact file counts remain unresolved.",
+      "context_only": "https://www.kaggle.com/praveengovi/coronahack-chest-xraydataset"
+    },
+    {
+      "name": "IRMA X-ray",
+      "release_id": "r-e4645f5775149f62",
+      "group": "uncertain",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://publications.rwth-aachen.de/record/667225"
+      ],
+      "note": "The institutional 15363-image IRMA record differs from the imported scale. Chest subset not authenticated.",
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "Covid-19 Image Dataset",
+      "release_id": "r-86ca53b46a1353e0",
+      "group": "uncertain",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Chest candidate. Original labels, counts and provenance need source confirmation.",
+      "context_only": "https://www.kaggle.com/datasets/pranavraikokte/covid19-image-dataset"
+    },
+    {
+      "name": "SIIM-ACR Pneumothorax Seg",
+      "release_id": "r-f25f0e130c945a51",
+      "group": "chest radiography",
+      "tasks": [
+        {
+          "objective": "Pneumothorax classification",
+          "annotation": "Class label",
+          "scope": null,
+          "evidence_url": "https://siim.org/research-journal/siim-machine-learning-challenges/"
+        },
+        {
+          "objective": "Pneumothorax segmentation",
+          "annotation": "Segmentation",
+          "scope": null,
+          "evidence_url": "https://siim.org/research-journal/siim-machine-learning-challenges/"
+        }
+      ],
+      "claims": [
+        "ev-51c37866410f5741"
+      ],
+      "sources": [
+        "https://www.kaggle.com/vbookshelf/pneumothorax-chest-xray-images-and-masks",
+        "https://siim.org/research-journal/siim-machine-learning-challenges/"
+      ],
+      "note": "Organizer task description. Repackaged stage counts excluded.",
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields.",
+      "uses": [
+        {
+          "task": "Mask segmentation",
+          "url": "https://www.kaggle.com/vbookshelf/pneumothorax-chest-xray-images-and-masks"
+        }
+      ]
+    },
+    {
+      "name": "ImageCLEF 2016",
+      "release_id": "r-8199174b7886c34a",
+      "group": "uncertain",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.imageclef.org/2016/medical"
+      ],
+      "note": "The organizer cancelled the 2016 X-ray classification subtask. No separate chest resource established.",
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "RANZCR CLiP",
+      "release_id": "r-4495369308418dbc",
+      "group": "linked annotations",
+      "tasks": [
+        {
+          "objective": "Device position classification",
+          "annotation": "Device position/Line delineation",
+          "scope": null,
+          "evidence_url": "https://www.nature.com/articles/s41597-021-01066-8"
+        },
+        {
+          "objective": "Line segmentation",
+          "annotation": "Device position/Line delineation",
+          "scope": null,
+          "evidence_url": "https://www.nature.com/articles/s41597-021-01066-8"
+        }
+      ],
+      "claims": [
+        "ev-fe3d9b37b05b7fec"
+      ],
+      "sources": [
+        "https://proceedings.mlr.press/v227/hwang24a/hwang24a.pdf",
+        "https://www.nature.com/articles/s41597-021-01066-8",
+        "https://pubmed.ncbi.nlm.nih.gov/34711836/"
+      ],
+      "note": "Article cohort. Challenge file partitions should be checked independently.",
+      "observations": [
+        {
+          "unit": "annotations",
+          "scope": "Image level",
+          "count": 50612,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34711836/"
+        },
+        {
+          "unit": "annotations",
+          "scope": "Additional manual annotations",
+          "count": 17999,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34711836/"
+        }
+      ]
+    },
+    {
+      "name": "CPCXR",
+      "release_id": "r-a187c03981019787",
+      "group": "uncertain",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Chest candidate. Original labels, counts and provenance need source confirmation.",
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "CMB-CRC",
+      "release_id": "r-163b5e01970b507f",
+      "group": "uncertain",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93257955"
+      ],
+      "note": "No authenticated chest-only release or denominator established. See original record.",
+      "context_only": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93257955"
+    },
+    {
+      "name": "Chest X-ray Imaging",
+      "release_id": "r-92407a6812863e09",
+      "group": "uncertain",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Chest candidate. Original labels, counts and provenance need source confirmation.",
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "COVID-19 Chest X-ray DB",
+      "release_id": "r-ef4624f72c9f17ce",
+      "group": "uncertain",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Chest candidate. Original labels, counts and provenance need source confirmation.",
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "APOLLO-5",
+      "release_id": "r-730708513544dd78",
+      "group": "uncertain",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://wiki.cancerimagingarchive.net/display/Public/APOLLO-5"
+      ],
+      "note": "No authenticated chest-only release or denominator established. See original record.",
+      "context_only": "Imported URL in original_records. Only field_evidence establishes reviewed fields."
+    },
+    {
+      "name": "CMB-LCA",
+      "release_id": "r-15aa74b94a2a0db9",
+      "group": "uncertain",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93258420"
+      ],
+      "note": "Lung collection includes DX alongside other modalities. Exact projection anatomy is unverified.",
+      "context_only": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93258420"
+    },
+    {
+      "name": "AHOD0831",
+      "release_id": "r-57157a76a16122eb",
+      "group": "uncertain",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/ahod0831/"
+      ],
+      "note": "Hodgkin lymphoma collection. CR or DX coding alone cannot establish an anatomical chest subset.",
+      "context_only": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=119705284"
+    },
+    {
+      "name": "ACRIN-NSCLC-FDG-PET (ACRIN 6668)",
+      "release_id": "r-3d1c7df26234a722",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/acrin-nsclc-fdg-pet/"
+      ],
+      "note": "Lung archive includes CR and DX. Chest projection count unresolved.",
+      "component": {
+        "scope": "ACRIN NSCLC multimodal archive",
+        "url": "https://www.cancerimagingarchive.net/collection/acrin-nsclc-fdg-pet/",
+        "subjects": 242
+      }
+    },
+    {
+      "name": "AHOD0831",
+      "release_id": "r-93c95405f4c3e6a5",
+      "group": "uncertain",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/ahod0831/"
+      ],
+      "note": "Hodgkin lymphoma collection. CR or DX coding alone cannot establish an anatomical chest subset."
+    },
+    {
+      "name": "RIDER Pilot",
+      "release_id": "r-32f0f8fa6abd80d2",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/rider-pilot/"
+      ],
+      "note": "Lung archive includes CR and DX. Study counts by projection unavailable.",
+      "component": {
+        "scope": "RIDER Pilot",
+        "url": "https://www.cancerimagingarchive.net/collection/rider-pilot/",
+        "subjects": 8
+      }
+    },
+    {
+      "name": "ACRIN-NSCLC-FDG-PET (ACRIN 6668)",
+      "release_id": "r-7fb470e87d8f7499",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/acrin-nsclc-fdg-pet/"
+      ],
+      "note": "Lung archive includes CR and DX. Chest projection count unresolved.",
+      "component": {
+        "scope": "ACRIN NSCLC multimodal archive",
+        "url": "https://www.cancerimagingarchive.net/collection/acrin-nsclc-fdg-pet/",
+        "subjects": 242
+      }
+    },
+    {
+      "name": "AHOD0831",
+      "release_id": "r-c7ee7033ac8e1999",
+      "group": "uncertain",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/ahod0831/"
+      ],
+      "note": "Hodgkin lymphoma collection. CR or DX coding alone cannot establish an anatomical chest subset."
+    },
+    {
+      "name": "MATCH",
+      "release_id": "r-83ed9fe4e5d8fc92",
+      "group": "phantom",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://aapm.org/GrandChallenge/MATCH/"
+      ],
+      "note": "Phantom projection data are outside the diagnostic film denominator.",
+      "component": {
+        "scope": "Markerless tracking",
+        "url": "https://aapm.org/GrandChallenge/MATCH/",
+        "modality": "kV X-ray and CT"
+      }
+    },
+    {
+      "name": "NHANES II X-ray",
+      "release_id": "r-96f2b7b5b8fe014d",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported scope identifies a different anatomical target, procedure or imaging modality."
+    },
+    {
+      "name": "KNOAP2020",
+      "release_id": "r-dd23ac8ba8f561e5",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported scope identifies a different anatomical target, procedure or imaging modality."
+    },
+    {
+      "name": "AASCE",
+      "release_id": "r-a4007b977e56f074",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported scope identifies a different anatomical target, procedure or imaging modality."
+    },
+    {
+      "name": "MURA",
+      "release_id": "r-29b55c75aa9e06d9",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported scope identifies a different anatomical target, procedure or imaging modality."
+    },
+    {
+      "name": "MIAS Mammography",
+      "release_id": "r-c978b1b155026317",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported scope identifies a different anatomical target, procedure or imaging modality."
+    },
+    {
+      "name": "TCB-Challenge",
+      "release_id": "r-bb2d3d8f7406c50e",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported scope identifies a different anatomical target, procedure or imaging modality."
+    },
+    {
+      "name": "Cephalometric X-ray Image",
+      "release_id": "r-a6c8f316f3744b12",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported scope identifies a different anatomical target, procedure or imaging modality."
+    },
+    {
+      "name": "DENTEX",
+      "release_id": "r-8e26574f23eb4d55",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported scope identifies a different anatomical target, procedure or imaging modality."
+    },
+    {
+      "name": "CL-Detection2023",
+      "release_id": "r-71eadc71f7a28d0d",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported scope identifies a different anatomical target, procedure or imaging modality."
+    },
+    {
+      "name": "ISBI2023 CEPHA29",
+      "release_id": "r-367769178ec35f3b",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported scope identifies a different anatomical target, procedure or imaging modality."
+    },
+    {
+      "name": "ARCADE",
+      "release_id": "r-08556ee7794836d9",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported scope identifies a different anatomical target, procedure or imaging modality."
+    },
+    {
+      "name": "CoronARe",
+      "release_id": "r-56b883b4e409fd57",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported scope identifies a different anatomical target, procedure or imaging modality."
+    },
+    {
+      "name": "VICTRE",
+      "release_id": "r-760fdb5495ec5bd8",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported scope identifies a different anatomical target, procedure or imaging modality."
+    },
+    {
+      "name": "Knee Osteoarthritis Dataset",
+      "release_id": "r-29e7ea4528258cac",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported scope identifies a different anatomical target, procedure or imaging modality."
+    },
+    {
+      "name": "RUS_CHN",
+      "release_id": "r-3fd9559a71cdb8f6",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported scope identifies a different anatomical target, procedure or imaging modality."
+    },
+    {
+      "name": "RSNA Bone Age",
+      "release_id": "r-b902ee374080d7d1",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported scope identifies a different anatomical target, procedure or imaging modality."
+    },
+    {
+      "name": "PENGWIN2024-Task2",
+      "release_id": "r-b65b28d0056daddc",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported scope identifies a different anatomical target, procedure or imaging modality."
+    },
+    {
+      "name": "Tuberculosis Image",
+      "release_id": "r-d40e8870ccd8929a",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported scope identifies a different anatomical target, procedure or imaging modality."
+    },
+    {
+      "name": "Learn2Reg NLST",
+      "release_id": "r-b2aba8f511fdbb54",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported scope identifies a different anatomical target, procedure or imaging modality."
+    },
+    {
+      "name": "DICOM-LIDC-IDRI-Nodules",
+      "release_id": "r-2825936c3afc2d8d",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported scope identifies a different anatomical target, procedure or imaging modality."
+    },
+    {
+      "name": "National Lung Screening Trial (NLST) 2D-Pathology",
+      "release_id": "r-a9e61c2f00389070",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported scope identifies a different anatomical target, procedure or imaging modality."
+    },
+    {
+      "name": "NIH four-finding adjudication",
+      "release_id": "r-2794ded36d36ff0e",
+      "group": "linked annotations",
+      "tasks": [
+        {
+          "objective": "Finding classification",
+          "annotation": "Adjudicated labels",
+          "scope": null,
+          "evidence_url": "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest"
+        }
+      ],
+      "claims": [
+        "ev-56bb8745db1f302d"
+      ],
+      "sources": [
+        "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest"
+      ],
+      "note": "Three readers per image. Uncertainty permitted for nodule or mass and pneumothorax.",
+      "observations": [
+        {
+          "unit": "images",
+          "scope": "Validation",
+          "count": 2412,
+          "url": "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest"
+        },
+        {
+          "unit": "images",
+          "scope": "Test",
+          "count": 1962,
+          "url": "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest"
+        }
+      ],
+      "uses": [
+        {
+          "task": "Normality assessment",
+          "url": "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest"
+        }
+      ]
+    },
+    {
+      "name": "NIH PA expert test labels",
+      "release_id": "r-a1fb7b3f6f8e435d",
+      "group": "linked annotations",
+      "tasks": [
+        {
+          "objective": "Finding classification",
+          "annotation": "Fourteen findings/Normality",
+          "scope": null,
+          "evidence_url": "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest"
+        },
+        {
+          "objective": "Normality assessment",
+          "annotation": "Fourteen findings/Normality",
+          "scope": null,
+          "evidence_url": "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest"
+        }
+      ],
+      "claims": [
+        "ev-1564cf83f8dd1942"
+      ],
+      "sources": [
+        "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest"
+      ],
+      "note": "Three readers form the reference vote within a five-reader study."
+    },
+    {
+      "name": "CheXlocalize",
+      "release_id": "r-19de5cc05fe484a2",
+      "group": "linked annotations",
+      "tasks": [
+        {
+          "objective": "Pathology localization",
+          "annotation": "Reference segmentations/Representative points",
+          "scope": "Validation and test masks",
+          "evidence_url": "https://aimi.stanford.edu/datasets/chexlocalize"
+        },
+        {
+          "objective": "Saliency evaluation",
+          "annotation": "Reference segmentations/Representative points",
+          "scope": "Test masks and representative points",
+          "evidence_url": "https://aimi.stanford.edu/datasets/chexlocalize"
+        }
+      ],
+      "claims": [
+        "ev-263924dbb7aae305"
+      ],
+      "sources": [
+        "https://aimi.stanford.edu/datasets/chexlocalize",
+        "https://github.com/rajpurkarlab/cheXlocalize"
+      ],
+      "note": "Ten pathologies. Two reference readers and three independent benchmark readers.",
+      "observations": [
+        {
+          "unit": "images",
+          "scope": "Validation",
+          "count": 234,
+          "url": "https://aimi.stanford.edu/datasets/chexlocalize"
+        },
+        {
+          "unit": "patients",
+          "scope": "Validation",
+          "count": 200,
+          "url": "https://aimi.stanford.edu/datasets/chexlocalize"
+        },
+        {
+          "unit": "images",
+          "scope": "Test",
+          "count": 668,
+          "url": "https://aimi.stanford.edu/datasets/chexlocalize"
+        },
+        {
+          "unit": "patients",
+          "scope": "Test",
+          "count": 500,
+          "url": "https://aimi.stanford.edu/datasets/chexlocalize"
+        }
+      ]
+    },
+    {
+      "name": "MS-CXR v0.1",
+      "release_id": "r-46658e99671c7865",
+      "group": "linked annotations",
+      "tasks": [
+        {
+          "objective": "Phrase grounding",
+          "annotation": "Phrase-linked bounding boxes",
+          "scope": null,
+          "evidence_url": "https://physionet.org/content/ms-cxr/0.1/"
+        }
+      ],
+      "claims": [
+        "ev-33394692fc1799a5",
+        "ev-cf482fe399abfeb7"
+      ],
+      "sources": [
+        "https://physionet.org/content/ms-cxr/0.1/"
+      ],
+      "note": "Eight findings. Pairs do not count unique radiographs.",
+      "observations": [
+        {
+          "unit": "pairs",
+          "scope": "Image and sentence",
+          "count": 1162,
+          "url": "https://physionet.org/content/ms-cxr/0.1/"
+        },
+        {
+          "unit": "pairs",
+          "scope": "Reviewed or edited",
+          "count": 1026,
+          "url": "https://physionet.org/content/ms-cxr/0.1/"
+        },
+        {
+          "unit": "pairs",
+          "scope": "Newly drawn boxes",
+          "count": 136,
+          "url": "https://physionet.org/content/ms-cxr/0.1/"
+        }
+      ]
+    },
+    {
+      "name": "MS-CXR-T v1.0.0",
+      "release_id": "r-c3fa70e0084f34ae",
+      "group": "linked annotations",
+      "tasks": [
+        {
+          "objective": "Progression classification",
+          "annotation": "Progression state",
+          "scope": "1326 image task samples",
+          "evidence_url": "https://physionet.org/content/ms-cxr-t/1.0.0/"
+        },
+        {
+          "objective": "Temporal sentence similarity",
+          "annotation": "Paraphrase or contradiction",
+          "scope": "361 sentence pairs",
+          "evidence_url": "https://physionet.org/content/ms-cxr-t/1.0.0/"
+        }
+      ],
+      "claims": [
+        "ev-bae420a310e3b90c",
+        "ev-3cafcddb57c83b55"
+      ],
+      "sources": [
+        "https://physionet.org/content/ms-cxr-t/1.0.0/"
+      ],
+      "note": "Five findings and three progression states. Subject counts concern the image benchmark.",
+      "observations": [
+        {
+          "unit": "samples",
+          "scope": "Progression",
+          "count": 1326,
+          "url": "https://physionet.org/content/ms-cxr-t/1.0.0/"
+        },
+        {
+          "unit": "subjects",
+          "scope": "Progression",
+          "count": 800,
+          "url": "https://physionet.org/content/ms-cxr-t/1.0.0/"
+        },
+        {
+          "unit": "pairs",
+          "scope": "Sentence similarity",
+          "count": 361,
+          "url": "https://physionet.org/content/ms-cxr-t/1.0.0/"
+        }
+      ]
+    },
+    {
+      "name": "CMB-LCA",
+      "release_id": "r-42fded8d1bcb7458",
+      "group": "uncertain",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93258420"
+      ],
+      "note": "Lung collection includes DX alongside other modalities. Exact projection anatomy is unverified."
+    },
+    {
+      "name": "CMB-LCA",
+      "release_id": "r-c334e71e65bb40f7",
+      "group": "uncertain",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93258420"
+      ],
+      "note": "Lung collection includes DX alongside other modalities. Exact projection anatomy is unverified."
+    },
+    {
+      "name": "CMB-LCA",
+      "release_id": "r-f396338e698ca0f4",
+      "group": "uncertain",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93258420"
+      ],
+      "note": "Lung collection includes DX alongside other modalities. Exact projection anatomy is unverified."
+    },
+    {
+      "name": "CMB-LCA",
+      "release_id": "r-0d8a2af2113048b6",
+      "group": "uncertain",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93258420"
+      ],
+      "note": "Lung collection includes DX alongside other modalities. Exact projection anatomy is unverified."
+    },
+    {
+      "name": "Pseudo-PHI-DICOM-Data",
+      "release_id": "r-23fb0f88611320e3",
+      "group": "uncertain",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/pseudo-phi-dicom-data/"
+      ],
+      "note": "Mixed catalogue or projection candidate. No confirmed standalone chest radiograph denominator."
+    },
+    {
+      "name": "Pseudo-PHI-DICOM-Data",
+      "release_id": "r-568b077ac981df1a",
+      "group": "uncertain",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/pseudo-phi-dicom-data/"
+      ],
+      "note": "Mixed catalogue or projection candidate. No confirmed standalone chest radiograph denominator."
+    },
+    {
+      "name": "CPTAC-LSCC",
+      "release_id": "r-ae4a89eeb373ae47",
+      "group": "uncertain",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Mixed catalogue or projection candidate. No confirmed standalone chest radiograph denominator."
+    },
+    {
+      "name": "CPTAC-LSCC",
+      "release_id": "r-f69661d44aa1e489",
+      "group": "uncertain",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Mixed catalogue or projection candidate. No confirmed standalone chest radiograph denominator."
+    },
+    {
+      "name": "VinDr-SpineXR",
+      "release_id": "r-b5b5359ebd8b8b45",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Spinal or volumetric acquisition outside the diagnostic chest radiograph screen."
+    },
+    {
+      "name": "XPRESS2023",
+      "release_id": "r-e438129205a3f103",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Spinal or volumetric acquisition outside the diagnostic chest radiograph screen."
+    }
+  ],
+  "edges": [
+    {
+      "from_release": "r-61c7bb9c296df102",
+      "to_release": "r-7c17108a9049e653",
+      "relation": "derived_from",
+      "description": "DICOM conversion and automated report labels.",
+      "source_url": "https://physionet.org/content/mimic-cxr-jpg/2.0.0/"
+    },
+    {
+      "from_release": "r-e7e31222acb46487",
+      "to_release": "r-7c17108a9049e653",
+      "relation": "derived_from",
+      "description": "Report-derived disease uncertainty.",
+      "source_url": "https://physionet.org/content/cad-chest/1.0/"
+    },
+    {
+      "from_release": "r-54a291876ddcaac6",
+      "to_release": "r-7c17108a9049e653",
+      "relation": "derived_from",
+      "description": "Image and report scene graphs.",
+      "source_url": "https://physionet.org/content/chest-imagenome/1.0.0/"
+    },
+    {
+      "from_release": "r-4192e9a062efd2f9",
+      "to_release": "r-7c17108a9049e653",
+      "relation": "reannotated_from",
+      "description": "New gaze and reader annotations.",
+      "source_url": "https://physionet.org/content/reflacx-xray-localization/1.0.0/"
+    },
+    {
+      "from_release": "r-b871a602d150fc0d",
+      "to_release": "r-7c17108a9049e653",
+      "relation": "reannotated_from",
+      "description": "New gaze and dictation on selected images.",
+      "source_url": "https://physionet.org/content/egd-cxr/1.0.0/"
+    },
+    {
+      "from_release": "r-35be90875c607d30",
+      "to_release": "r-54a291876ddcaac6",
+      "relation": "derived_from",
+      "description": "Structured relations supply answer supervision.",
+      "source_url": "https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/"
+    },
+    {
+      "from_release": "r-35be90875c607d30",
+      "to_release": "r-61c7bb9c296df102",
+      "relation": "derived_from",
+      "description": "Representative frontal views for questions.",
+      "source_url": "https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/"
+    },
+    {
+      "from_release": "r-d4e257d968768d11",
+      "to_release": "r-61c7bb9c296df102",
+      "relation": "derived_from",
+      "description": "Reused JPG images for rare findings.",
+      "source_url": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/"
+    },
+    {
+      "from_release": "r-d4e257d968768d11",
+      "to_release": "r-7c17108a9049e653",
+      "relation": "derived_from",
+      "description": "Free-text reports supply labels.",
+      "source_url": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/"
+    },
+    {
+      "from_release": "r-6dcabae90405662e",
+      "to_release": "r-7c17108a9049e653",
+      "relation": "derived_from",
+      "description": "7784 longitudinal examples.",
+      "source_url": "https://arxiv.org/pdf/2503.23149"
+    },
+    {
+      "from_release": "r-6dcabae90405662e",
+      "to_release": "r-1709263e9943fa5f",
+      "relation": "derived_from",
+      "description": "3655 longitudinal examples.",
+      "source_url": "https://arxiv.org/pdf/2503.23149"
+    },
+    {
+      "from_release": "r-1709263e9943fa5f",
+      "to_release": "r-21d28687d0910ad2",
+      "relation": "derived_from",
+      "description": "Report and demographic augmentation. Exact image intersection unresolved.",
+      "source_url": "https://arxiv.org/pdf/2405.19538"
+    },
+    {
+      "from_release": "r-46c89bc7da716bf1",
+      "to_release": "r-3e83a57966a8368d",
+      "relation": "derived_from",
+      "description": "Bilingual sentences with positive-finding boxes.",
+      "source_url": "https://arxiv.org/abs/2411.05085"
+    },
+    {
+      "from_release": "r-259bd33b08cabbe0",
+      "to_release": "r-1bee3311faaca48b",
+      "relation": "reannotated_from",
+      "description": "3578 images with expert boxes and polygons.",
+      "source_url": "https://github.com/Deepwise-AILab/ChestX-Det-Dataset"
+    },
+    {
+      "from_release": "r-14331ba64490f49a",
+      "to_release": "r-1bee3311faaca48b",
+      "relation": "derived_from",
+      "description": "28 by 28 images and inherited labels.",
+      "source_url": "https://arxiv.org/pdf/2010.14925"
+    },
+    {
+      "from_release": "r-d0490ad6d3932e6f",
+      "to_release": "r-5acc218b1843cb36",
+      "relation": "overlaps_with",
+      "description": "Competition and full release share source data.",
+      "source_url": "https://physionet.org/content/vindr-cxr/1.0.0/"
+    },
+    {
+      "from_release": "r-0011e4c825fa8db3",
+      "to_release": "r-f25f0e130c945a51",
+      "relation": "derived_from",
+      "description": "Stage 1 repackaging.",
+      "source_url": "https://www.kaggle.com/vbookshelf/pneumothorax-chest-xray-images-and-masks"
+    },
+    {
+      "from_release": "r-2ab7f7bba0b9658c",
+      "to_release": "r-df729c8b50341745",
+      "relation": "derived_from",
+      "description": "Kaggle collection named in the source list.",
+      "source_url": "https://data.mendeley.com/datasets/jctsfj2sfn/1"
+    },
+    {
+      "from_release": "r-2ab7f7bba0b9658c",
+      "to_release": "r-1bee3311faaca48b",
+      "relation": "derived_from",
+      "description": "NIH collection named in the source list.",
+      "source_url": "https://data.mendeley.com/datasets/jctsfj2sfn/1"
+    },
+    {
+      "from_release": "r-6f7cb3a02d8ac530",
+      "to_release": "r-7a91f4fcf86c0671",
+      "relation": "derived_from",
+      "description": "Contributes to the pooled NODE21 training data.",
+      "source_url": "https://node21.grand-challenge.org/Data/"
+    },
+    {
+      "from_release": "r-6f7cb3a02d8ac530",
+      "to_release": "r-3e83a57966a8368d",
+      "relation": "derived_from",
+      "description": "Contributes to the pooled NODE21 training data.",
+      "source_url": "https://node21.grand-challenge.org/Data/"
+    },
+    {
+      "from_release": "r-6f7cb3a02d8ac530",
+      "to_release": "r-1bee3311faaca48b",
+      "relation": "derived_from",
+      "description": "Contributes to the pooled NODE21 training data.",
+      "source_url": "https://node21.grand-challenge.org/Data/"
+    },
+    {
+      "from_release": "r-c85457b5a9611bca",
+      "to_release": "r-61c7bb9c296df102",
+      "relation": "derived_from",
+      "description": "Source named by the mask authors. Edition and exact image inclusion require identifier matching.",
+      "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/"
+    },
+    {
+      "from_release": "r-c85457b5a9611bca",
+      "to_release": "r-21d28687d0910ad2",
+      "relation": "derived_from",
+      "description": "Source named by the mask authors. Edition and exact image inclusion require identifier matching.",
+      "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/"
+    },
+    {
+      "from_release": "r-c85457b5a9611bca",
+      "to_release": "r-3e83a57966a8368d",
+      "relation": "derived_from",
+      "description": "Source named by the mask authors. Edition and exact image inclusion require identifier matching.",
+      "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/"
+    },
+    {
+      "from_release": "r-c85457b5a9611bca",
+      "to_release": "r-5acc218b1843cb36",
+      "relation": "derived_from",
+      "description": "Source named by the mask authors. Edition and exact image inclusion require identifier matching.",
+      "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/"
+    },
+    {
+      "from_release": "r-c85457b5a9611bca",
+      "to_release": "r-d9c2f9cd69d954d7",
+      "relation": "derived_from",
+      "description": "Source named by the mask authors. Edition and exact image inclusion require identifier matching.",
+      "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/"
+    },
+    {
+      "from_release": "r-967b0c42455a0cc6",
+      "to_release": "r-61c7bb9c296df102",
+      "relation": "derived_from",
+      "description": "Source named by the mask authors. Edition and exact image inclusion require identifier matching.",
+      "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/"
+    },
+    {
+      "from_release": "r-967b0c42455a0cc6",
+      "to_release": "r-21d28687d0910ad2",
+      "relation": "derived_from",
+      "description": "Source named by the mask authors. Edition and exact image inclusion require identifier matching.",
+      "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/"
+    },
+    {
+      "from_release": "r-967b0c42455a0cc6",
+      "to_release": "r-3e83a57966a8368d",
+      "relation": "derived_from",
+      "description": "Source named by the mask authors. Edition and exact image inclusion require identifier matching.",
+      "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/"
+    },
+    {
+      "from_release": "r-967b0c42455a0cc6",
+      "to_release": "r-5acc218b1843cb36",
+      "relation": "derived_from",
+      "description": "Source named by the mask authors. Edition and exact image inclusion require identifier matching.",
+      "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/"
+    },
+    {
+      "from_release": "r-967b0c42455a0cc6",
+      "to_release": "r-d9c2f9cd69d954d7",
+      "relation": "derived_from",
+      "description": "Source named by the mask authors. Edition and exact image inclusion require identifier matching.",
+      "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/"
+    },
+    {
+      "from_release": "r-967b0c42455a0cc6",
+      "to_release": "r-c85457b5a9611bca",
+      "relation": "related view",
+      "description": "Different source lists and licences. Do not infer exact mask correspondence.",
+      "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/"
+    },
+    {
+      "from_release": "r-5d962faa93ba864f",
+      "to_release": "r-1bee3311faaca48b",
+      "relation": "related view",
+      "description": "RSNA names a 112000-image NIH pool as CXR8. Exact edition unresolved.",
+      "source_url": "https://www.rsna.org/education/ai-resources-and-training/-/media/Files/RSNA/Education/AI%20resources%20and%20training/AI%20image%20challenge/RSNA-2018-Pneumonia-Detection-Challenge-Dataset-Description.ashx?hash=8331DDFA52AA5EE9C3C99B5983BB680D7BD2ABBF&la=en"
+    },
+    {
+      "from_release": "r-1bee3311faaca48b",
+      "to_release": "r-d9c2f9cd69d954d7",
+      "relation": "related view",
+      "description": "A later study describes an update. Patient totals differ. Subset status unproven.",
+      "source_url": "https://arxiv.org/pdf/2010.03975"
+    },
+    {
+      "from_release": "r-a545624ed40a05b4",
+      "to_release": "r-e0b0ac20e2d0fa0c",
+      "relation": "related view",
+      "description": "RICORD is credited at collection level. Exact release mapping remains open.",
+      "source_url": "https://www.rsna.org/artificial-intelligence/ai-image-challenge/covid-19-al-detection-challenge-2021"
+    },
+    {
+      "from_release": "r-a545624ed40a05b4",
+      "to_release": "r-53266cf66bba7b0c",
+      "relation": "related view",
+      "description": "BIMCV is credited at family level. Positive-only edition identity is not guaranteed.",
+      "source_url": "https://www.rsna.org/artificial-intelligence/ai-image-challenge/covid-19-al-detection-challenge-2021"
+    },
+    {
+      "from_release": "r-e9bf4227ff44329e",
+      "to_release": "r-df729c8b50341745",
+      "relation": "related view",
+      "description": "Different file counts across benchmark and mirror. No file-level match asserted.",
+      "source_url": "https://arxiv.org/pdf/2010.14925"
+    },
+    {
+      "from_release": "r-4495369308418dbc",
+      "to_release": "r-1bee3311faaca48b",
+      "relation": "derived_from",
+      "description": "Catheter annotations on NIH radiographs.",
+      "source_url": "https://www.nature.com/articles/s41597-021-01066-8"
+    },
+    {
+      "from_release": "r-2794ded36d36ff0e",
+      "to_release": "r-1bee3311faaca48b",
+      "relation": "derived_from",
+      "description": "Four-finding reference adjudication.",
+      "source_url": "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest"
+    },
+    {
+      "from_release": "r-a1fb7b3f6f8e435d",
+      "to_release": "r-2794ded36d36ff0e",
+      "relation": "derived_from",
+      "description": "PA test subset with new expert labels.",
+      "source_url": "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest"
+    },
+    {
+      "from_release": "r-19de5cc05fe484a2",
+      "to_release": "r-21d28687d0910ad2",
+      "relation": "derived_from",
+      "description": "Uses the CheXpert validation and test partitions.",
+      "source_url": "https://github.com/rajpurkarlab/cheXlocalize"
+    },
+    {
+      "from_release": "r-46658e99671c7865",
+      "to_release": "r-54a291876ddcaac6",
+      "relation": "derived_from",
+      "description": "ImaGenome candidate phrases inform annotation.",
+      "source_url": "https://physionet.org/content/ms-cxr/0.1/"
+    },
+    {
+      "from_release": "r-c3fa70e0084f34ae",
+      "to_release": "r-54a291876ddcaac6",
+      "relation": "derived_from",
+      "description": "Temporal image supervision builds on progression annotations.",
+      "source_url": "https://physionet.org/content/ms-cxr-t/1.0.0/"
+    },
+    {
+      "from_release": "r-46658e99671c7865",
+      "to_release": "r-7c17108a9049e653",
+      "relation": "derived_from",
+      "description": "Phrase grounding references MIMIC-CXR v2.",
+      "source_url": "https://physionet.org/content/ms-cxr/0.1/"
+    },
+    {
+      "from_release": "r-606c3d02c24d17ed",
+      "to_release": "r-c5dc89cd4cb470b6",
+      "relation": "related view",
+      "description": "Possible Shenzhen mirror. Name alone cannot establish identity.",
+      "source_url": "https://lhncbc.nlm.nih.gov/LHC-publications/PDF/pub9356.pdf"
+    },
+    {
+      "from_release": "r-c712cef6bf196ff4",
+      "to_release": "r-c5dc89cd4cb470b6",
+      "relation": "related view",
+      "description": "Possible Shenzhen mirror. Name alone cannot establish identity.",
+      "source_url": "https://lhncbc.nlm.nih.gov/LHC-publications/PDF/pub9356.pdf"
+    }
+  ]
+}

@@ -7,12 +7,12 @@ The existing inventory now supports scoped evidence, independent family membersh
 | readme rows | 1152 |
 | json rows | 1152 |
 | imported source occurrences | 2304 |
-| combined occurrences | 2304 |
+| combined occurrences | 2323 |
 | conflicting assertions | 0 |
 | original releases | 1124 |
-| independent releases | 0 |
-| independent datasets | 0 |
-| datasets | 994 |
+| independent releases | 19 |
+| independent datasets | 19 |
+| datasets | 1013 |
 | verified families | 1 |
 | conflicting releases | 0 |
 | repeated names | 106 |
@@ -22,27 +22,31 @@ The existing inventory now supports scoped evidence, independent family membersh
 | reconciliation disagreements | 0 |
 | exact duplicate groups | 19 |
 | confirmed redundant rows | 28 |
-| candidate groups | 249 |
-| candidate releases | 378 |
+| candidate groups | 250 |
+| candidate releases | 382 |
 | conflicting identity groups | 108 |
 | documented corrections | 1 |
-| families | 990 |
-| releases | 1124 |
-| task assertions | 1753 |
+| families | 1009 |
+| releases | 1143 |
+| task assertions | 1821 |
 | subsets | 2 |
-| verified edges | 32 |
+| verified edges | 71 |
 | fully verified | 0 |
-| partially verified | 324 |
+| partially verified | 368 |
 | provisional matches | 0 |
-| unresolved | 900 |
-| manual review | 1124 |
+| unresolved | 919 |
+| manual review | 1143 |
 | inferred labels | 2637 |
 | releases with inference | 1106 |
-| provisional families | 989 |
-| release status counts | {'partial': 324, 'requires_manual_review': 663, 'unverified': 137} |
+| provisional families | 1008 |
+| release status counts | {'partial': 368, 'requires_manual_review': 649, 'unverified': 126} |
 
 
 The [Dataset Evolution Graph](docs/evolution/README.md) tracks documented reuse and uncertain overlaps independently of canonical release verification.
+
+## Chest radiography evidence review
+
+[Verification](docs/chest_xray_verification_report.md) · [Evolution](docs/chest_xray_evolution.md) · [Graph](docs/evolution/chest.md) · [Records](data/exports/chest_xray_verified.jsonl) · [Corrections](data/exports/chest_xray_corrections.csv) · [Lineage](data/exports/chest_xray_lineage.jsonl)
 
 ## Endoscopy evidence review
 

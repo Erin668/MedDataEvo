@@ -24,7 +24,7 @@ function show(id){
  put('b','SOURCES');for(const r of o.references){const s=data.sources[r],a=put('a',r+' · '+s.title);a.href=s.url;a.target='_blank';a.rel='noopener';put('br','')}
  put('b','CONNECTED RECORDS');if(o.name){for(const e of data.edges)if(near.has(e.id))jump(e)}else{jump(objects.get(o.source));jump(objects.get(o.target))}
 }
-for(const o of objects.values())for(const part of ['node','date','title','edge','tag']){const el=byId(part+'-'+o.id);if(el){el.dataset.key=o.id;el.onclick=()=>show(o.id)}}
+for(const o of objects.values())for(const part of ['node','date','title','node-copy','date-copy','title-copy','edge','tag']){const el=byId(part+'-'+o.id);if(el){el.dataset.key=o.id;el.onclick=()=>show(o.id)}}
 function reset(){pick.replaceChildren(new Option('All resources and links',''));for(const o of objects.values())if(!filter.checked||o.status!=='suspected')pick.add(new Option(caption(o),o.id));show('')}
 pick.onchange=()=>show(pick.value);filter.onchange=reset;byId('reset').onclick=()=>{filter.checked=false;reset()};reset()
 </script></html>

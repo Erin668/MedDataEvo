@@ -27,7 +27,9 @@ def graph(d, releases):
     assert len({e["id"] for e in d["edges"]}) == len(d["edges"])
     for e in d["edges"]:
         a, b = e["source"], e["target"]
-        assert a != b and not g.has_edge(a, b) and membership[a] == membership[b]
+        assert a != b and not g.has_edge(a, b)
+        dest = next(c for c in d["cases"] if c["id"] == membership[b])
+        assert membership[a] == membership[b] or a in dest.get("inputs", {})
         assert e["status"] == (
             "suspected" if e["relation"] == "candidate" else "confirmed"
         )
@@ -35,7 +37,7 @@ def graph(d, releases):
         directed = e["relation"] not in SYMMETRIC
         if not directed:
             assert not e["types"]
-        g.add_edge(a, b, directional=directed, case=membership[a], **e)
+        g.add_edge(a, b, directional=directed, case=membership[b], **e)
     for x in [*g.nodes.values(), *g.edges.values()]:
         assert x["references"]
         x["evidence_urls"] = [d["sources"][r]["url"] for r in x["references"]]
@@ -109,10 +111,13 @@ def report(c, g, doc, table):
     k = c["id"]
 
     def cite(r):
-        return " ".join(f"[{i}]({doc['sources'][i]['url']})" for i in r)
+        return " ".join(
+            f"[{i}]({doc['sources'][i]['url']})"
+            for i in ([r] if isinstance(r, str) else r)
+        )
 
     def prose(s):
-        return re.sub(r"\[([A-Z])\]", lambda m: cite(m[1]), s)
+        return re.sub(r"\[([A-Z]+)\]", lambda m: cite(m[1]), s)
 
     nodes = sorted(g.nodes.values(), key=lambda n: n["year"])
     edges = sorted(g.edges.values(), key=lambda e: e["id"])
@@ -246,7 +251,11 @@ def build(tables, table):
     ]:
         k = c["id"]
         h = g.copy()
-        h.remove_nodes_from(set(g) - set(c["members"]))
+        h.remove_nodes_from(set(g) - set(c["members"]) - set(c.get("inputs", {})))
+        if k != "all":
+            h.remove_edges_from(
+                [(a, b) for a, b, e in h.edges(data=True) if e["case"] != k]
+            )
         doc = export(h, d, k)
         stats[k] = summarize(h, d["taxonomy"])
         if k != "all":
@@ -257,7 +266,7 @@ def build(tables, table):
     n = total["transformations"]
     ranked = sorted(total["counts"].items(), key=lambda x: -x[1])
     md = "# Dataset Evolution Graph\n\n" + links("all") + "\n\n"
-    md += f"The three case studies contain {len(g)} resources or task views, {total['confirmed']} confirmed relationships and {total['suspected']} candidate overlaps. Clinical independence is assessed separately from supervision. A new label, a fresh reading and a new patient encounter have different meanings.\n\n"
+    md += f"The {len(d['cases'])} case studies contain {len(g)} resources or task views, {total['confirmed']} confirmed relationships and {total['suspected']} candidate overlaps. Clinical independence is assessed separately from supervision. A new label, a fresh reading and a new patient encounter have different meanings.\n\n"
     for i, c in enumerate(d["cases"], 1):
         md += f"{i}. [{c['title']}]({c['id']}.md) · {links(c['id'])}\n"
     md += f"\n## Frequency of transformations\n\nThe denominator is **{n} distinct transformed targets**. Each target contributes at most once per category across all confirmed incoming edges. A target can contribute to several categories. Counts exclude standalone sources, selection-only links, redundant membership, overlaps and hypotheses. Multiple task views can belong to a single release.\n\n"

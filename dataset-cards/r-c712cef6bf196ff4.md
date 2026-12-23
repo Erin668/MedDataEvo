@@ -56,3 +56,15 @@ No verified edge recorded.
 
 - [src-7d0d256d5d013561](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L1842)
 - [src-590d9e6817cd4f2d](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L318)
+
+## Chest X-ray screening
+
+Mixed Collection · component_only · [1](https://lhncbc.nlm.nih.gov/LHC-publications/PDF/pub9356.pdf)
+
+Reference counts only. Mirror or segmentation subset identity and mask coverage remain unresolved.
+
+[Shenzhen reference cohort](https://lhncbc.nlm.nih.gov/LHC-publications/PDF/pub9356.pdf) — frontal_images 662, normal 326, tuberculosis 336
+
+- [related view](r-c5dc89cd4cb470b6.md) — Possible Shenzhen mirror. Name alone cannot establish identity. [Source](https://lhncbc.nlm.nih.gov/LHC-publications/PDF/pub9356.pdf)
+
+[Methods and open questions](../docs/chest_xray_verification_report.md)

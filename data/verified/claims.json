@@ -17221,5 +17221,3389 @@
       "paper_url": "https://arxiv.org/abs/2307.11261"
     },
     "evidence_description": "Source reports paper url: https://arxiv.org/abs/2307.11261"
+  },
+  {
+    "evidence_id": "ev-220e43acbead31cb",
+    "verification_scope": "release",
+    "target_id": "r-7c17108a9049e653",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/mimic-cxr/2.0.0/",
+    "source_title": "MIMIC-CXR v2.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "One or more DICOM views per study",
+      "output_structure": "Free-text radiology report",
+      "annotation_type": [
+        "Free-text radiology report"
+      ],
+      "annotation_granularity": "Study",
+      "original_tasks": [
+        "Image interpretation",
+        "Clinical language processing"
+      ],
+      "number_of_images": 377110
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = One or more DICOM views per study, output structure = Free-text radiology report, annotation type = ['Free-text radiology report'], annotation granularity = Study, original tasks = ['Image interpretation', 'Clinical language processing'], number of images = 377110"
+  },
+  {
+    "evidence_id": "ev-3bcb6bf1bc20352a",
+    "verification_scope": "release",
+    "target_id": "r-61c7bb9c296df102",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/1901.07042",
+    "source_title": "MIMIC-CXR-JPG v2.0.0 — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "JPEG radiograph linked by study",
+      "output_structure": "Fourteen report-derived labels",
+      "annotation_type": [
+        "Fourteen report-derived labels"
+      ],
+      "annotation_granularity": "Study",
+      "original_tasks": [
+        "Finding classification"
+      ],
+      "number_of_images": 377110
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = JPEG radiograph linked by study, output structure = Fourteen report-derived labels, annotation type = ['Fourteen report-derived labels'], annotation granularity = Study, original tasks = ['Finding classification'], number of images = 377110"
+  },
+  {
+    "evidence_id": "ev-949a83ead186c3bd",
+    "verification_scope": "release",
+    "target_id": "r-54a291876ddcaac6",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/chest-imagenome/1.0.0/",
+    "source_title": "Chest ImaGenome v1.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Frontal radiograph and linked text",
+      "output_structure": "Anatomy boxes/Relations/Comparison labels",
+      "annotation_type": [
+        "Anatomy boxes",
+        "Relations",
+        "Comparison labels"
+      ],
+      "annotation_granularity": "Region and relation",
+      "original_tasks": [
+        "Anatomy localization",
+        "Attribute prediction",
+        "Temporal comparison"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = Frontal radiograph and linked text, output structure = Anatomy boxes/Relations/Comparison labels, annotation type = ['Anatomy boxes', 'Relations', 'Comparison labels'], annotation granularity = Region and relation, original tasks = ['Anatomy localization', 'Attribute prediction', 'Temporal comparison']"
+  },
+  {
+    "evidence_id": "ev-349968aab996f1f0",
+    "verification_scope": "release",
+    "target_id": "r-4192e9a062efd2f9",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/reflacx-xray-localization/1.0.0/",
+    "source_title": "REFLACX v1.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Frontal radiograph and synchronized dictation",
+      "output_structure": "Anomaly ellipses/Gaze traces and transcript",
+      "annotation_type": [
+        "Anomaly ellipses",
+        "Gaze traces and transcript"
+      ],
+      "annotation_granularity": "Region and reading session",
+      "original_tasks": [
+        "Abnormality localization",
+        "Attention analysis"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = Frontal radiograph and synchronized dictation, output structure = Anomaly ellipses/Gaze traces and transcript, annotation type = ['Anomaly ellipses', 'Gaze traces and transcript'], annotation granularity = Region and reading session, original tasks = ['Abnormality localization', 'Attention analysis']"
+  },
+  {
+    "evidence_id": "ev-afcfb35cc1b5f1b4",
+    "verification_scope": "release",
+    "target_id": "r-b871a602d150fc0d",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/egd-cxr/1.0.0/",
+    "source_title": "Eye Gaze Data for Chest X-rays — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Radiograph with gaze, dictation audio and transcript",
+      "output_structure": "Clinical groups/Reader attention",
+      "annotation_type": [
+        "Clinical groups",
+        "Reader attention"
+      ],
+      "annotation_granularity": "Case and fixation",
+      "original_tasks": [
+        "Disease classification",
+        "Multimodal explanation"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = Radiograph with gaze, dictation audio and transcript, output structure = Clinical groups/Reader attention, annotation type = ['Clinical groups', 'Reader attention'], annotation granularity = Case and fixation, original tasks = ['Disease classification', 'Multimodal explanation']"
+  },
+  {
+    "evidence_id": "ev-64f1703c57d43f70",
+    "verification_scope": "release",
+    "target_id": "r-35be90875c607d30",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/",
+    "source_title": "MIMIC-Ext-MIMIC-CXR-VQA — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Frontal radiograph with question",
+      "output_structure": "Template-derived answer",
+      "annotation_type": [
+        "Template-derived answer"
+      ],
+      "annotation_granularity": "Question",
+      "original_tasks": [
+        "Visual question answering"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = Frontal radiograph with question, output structure = Template-derived answer, annotation type = ['Template-derived answer'], annotation granularity = Question, original tasks = ['Visual question answering']"
+  },
+  {
+    "evidence_id": "ev-868c1208e37cc73c",
+    "verification_scope": "release",
+    "target_id": "r-e7e31222acb46487",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/cad-chest/1.0/",
+    "source_title": "CAD-Chest v1.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "MIMIC-CXR radiology report",
+      "output_structure": "Disease uncertainty scores",
+      "annotation_type": [
+        "Disease uncertainty scores"
+      ],
+      "annotation_granularity": "Study",
+      "original_tasks": [
+        "Disease annotation"
+      ],
+      "number_of_patients": 65379
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = MIMIC-CXR radiology report, output structure = Disease uncertainty scores, annotation type = ['Disease uncertainty scores'], annotation granularity = Study, original tasks = ['Disease annotation'], number of patients = 65379"
+  },
+  {
+    "evidence_id": "ev-6ee59670a1ca6b80",
+    "verification_scope": "release",
+    "target_id": "r-d9c2f9cd69d954d7",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/1705.02315",
+    "source_title": "ChestX-ray8 (CVPR paper) — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Frontal radiograph",
+      "output_structure": "Eight text-mined disease labels/Manual reference boxes",
+      "annotation_type": [
+        "Eight text-mined disease labels",
+        "Manual reference boxes"
+      ],
+      "annotation_granularity": "Image and region",
+      "original_tasks": [
+        "Weakly supervised classification",
+        "Disease localization"
+      ],
+      "number_of_images": 108948,
+      "number_of_patients": 32717
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = Frontal radiograph, output structure = Eight text-mined disease labels/Manual reference boxes, annotation type = ['Eight text-mined disease labels', 'Manual reference boxes'], annotation granularity = Image and region, original tasks = ['Weakly supervised classification', 'Disease localization'], number of images = 108948, number of patients = 32717"
+  },
+  {
+    "evidence_id": "ev-be3ab4e5e9d48d3d",
+    "verification_scope": "release",
+    "target_id": "r-1bee3311faaca48b",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.kaggle.com/nih-chest-xrays/data",
+    "source_title": "NIH Chest X-ray 14 — www.kaggle.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Frontal radiograph",
+      "output_structure": "Report-mined disease indicators",
+      "annotation_type": [
+        "Report-mined disease indicators"
+      ],
+      "annotation_granularity": "Image",
+      "original_tasks": [
+        "Multi-label classification"
+      ],
+      "number_of_images": 112120,
+      "number_of_patients": 30805
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = Frontal radiograph, output structure = Report-mined disease indicators, annotation type = ['Report-mined disease indicators'], annotation granularity = Image, original tasks = ['Multi-label classification'], number of images = 112120, number of patients = 30805"
+  },
+  {
+    "evidence_id": "ev-1a6b1e2f0157f2de",
+    "verification_scope": "release",
+    "target_id": "r-21d28687d0910ad2",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/1901.07031",
+    "source_title": "CheXpert — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Frontal and lateral radiographs grouped by examination",
+      "output_structure": "Fourteen observations with uncertainty",
+      "annotation_type": [
+        "Fourteen observations with uncertainty"
+      ],
+      "annotation_granularity": "Study",
+      "original_tasks": [
+        "Uncertainty-aware classification"
+      ],
+      "number_of_images": 224316,
+      "number_of_patients": 65240
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = Frontal and lateral radiographs grouped by examination, output structure = Fourteen observations with uncertainty, annotation type = ['Fourteen observations with uncertainty'], annotation granularity = Study, original tasks = ['Uncertainty-aware classification'], number of images = 224316, number of patients = 65240"
+  },
+  {
+    "evidence_id": "ev-789a679673f1b0fa",
+    "verification_scope": "release",
+    "target_id": "r-1709263e9943fa5f",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2405.19538",
+    "source_title": "CheXpert Plus — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "DICOM or PNG radiograph with report and demographic metadata",
+      "output_structure": "CheXbert labels/RadGraph annotations",
+      "annotation_type": [
+        "CheXbert labels",
+        "RadGraph annotations"
+      ],
+      "annotation_granularity": "Study and report section",
+      "original_tasks": [
+        "Finding classification",
+        "Structured report analysis"
+      ],
+      "number_of_patients": 64725
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = DICOM or PNG radiograph with report and demographic metadata, output structure = CheXbert labels/RadGraph annotations, annotation type = ['CheXbert labels', 'RadGraph annotations'], annotation granularity = Study and report section, original tasks = ['Finding classification', 'Structured report analysis'], number of patients = 64725"
+  },
+  {
+    "evidence_id": "ev-117fc63e0a97dce0",
+    "verification_scope": "release",
+    "target_id": "r-3e83a57966a8368d",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/abs/1901.07441",
+    "source_title": "PadChest — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Multiple projection views with Spanish reports and demographics",
+      "output_structure": "UMLS findings/Differential diagnoses/Anatomical locations",
+      "annotation_type": [
+        "UMLS findings",
+        "Differential diagnoses",
+        "Anatomical locations"
+      ],
+      "annotation_granularity": "Report and concept",
+      "original_tasks": [
+        "Multi-label report classification"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = Multiple projection views with Spanish reports and demographics, output structure = UMLS findings/Differential diagnoses/Anatomical locations, annotation type = ['UMLS findings', 'Differential diagnoses', 'Anatomical locations'], annotation granularity = Report and concept, original tasks = ['Multi-label report classification']"
+  },
+  {
+    "evidence_id": "ev-572bf6be9f218a96",
+    "verification_scope": "release",
+    "target_id": "r-46c89bc7da716bf1",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/abs/2411.05085",
+    "source_title": "PadChest-GR — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Radiograph paired with bilingual finding sentences",
+      "output_structure": "Positive and negative statements/Reader bounding boxes",
+      "annotation_type": [
+        "Positive and negative statements",
+        "Reader bounding boxes"
+      ],
+      "annotation_granularity": "Sentence and region",
+      "original_tasks": [
+        "Grounded report generation",
+        "Finding localization"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = Radiograph paired with bilingual finding sentences, output structure = Positive and negative statements/Reader bounding boxes, annotation type = ['Positive and negative statements', 'Reader bounding boxes'], annotation granularity = Sentence and region, original tasks = ['Grounded report generation', 'Finding localization']"
+  },
+  {
+    "evidence_id": "ev-367b75914dec8798",
+    "verification_scope": "release",
+    "target_id": "r-967b0c42455a0cc6",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/",
+    "source_title": "CheXmask v1.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Source image identifier and anatomy contours",
+      "output_structure": "Run-length masks and quality scores",
+      "annotation_type": [
+        "Run-length masks and quality scores"
+      ],
+      "annotation_granularity": "Pixel and image",
+      "original_tasks": [
+        "Anatomical segmentation"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = Source image identifier and anatomy contours, output structure = Run-length masks and quality scores, annotation type = ['Run-length masks and quality scores'], annotation granularity = Pixel and image, original tasks = ['Anatomical segmentation']"
+  },
+  {
+    "evidence_id": "ev-1d5075aec76e215a",
+    "verification_scope": "release",
+    "target_id": "r-c85457b5a9611bca",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/",
+    "source_title": "CheXmask — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Source image identifier and anatomy contours",
+      "output_structure": "Run-length masks and quality scores",
+      "annotation_type": [
+        "Run-length masks and quality scores"
+      ],
+      "annotation_granularity": "Pixel and image",
+      "original_tasks": [
+        "Anatomical segmentation"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = Source image identifier and anatomy contours, output structure = Run-length masks and quality scores, annotation type = ['Run-length masks and quality scores'], annotation granularity = Pixel and image, original tasks = ['Anatomical segmentation']"
+  },
+  {
+    "evidence_id": "ev-2dcb94022ef956fe",
+    "verification_scope": "release",
+    "target_id": "r-d4e257d968768d11",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/",
+    "source_title": "CXR-LT — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "MIMIC-CXR-JPG images with report-derived findings",
+      "output_structure": "Noisy labels/Manual reference labels/Held-out disease labels",
+      "annotation_type": [
+        "Noisy labels",
+        "Manual reference labels",
+        "Held-out disease labels"
+      ],
+      "annotation_granularity": "Image",
+      "original_tasks": [
+        "Long-tailed classification",
+        "Expert-set classification",
+        "Zero-shot generalization"
+      ],
+      "number_of_images": 377110
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = MIMIC-CXR-JPG images with report-derived findings, output structure = Noisy labels/Manual reference labels/Held-out disease labels, annotation type = ['Noisy labels', 'Manual reference labels', 'Held-out disease labels'], annotation granularity = Image, original tasks = ['Long-tailed classification', 'Expert-set classification', 'Zero-shot generalization'], number of images = 377110"
+  },
+  {
+    "evidence_id": "ev-a6c167a719ff23d2",
+    "verification_scope": "release",
+    "target_id": "r-6dcabae90405662e",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2503.23149",
+    "source_title": "ICG-CXR — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Prior image with a progression prompt",
+      "output_structure": "Subsequent image and explanation",
+      "annotation_type": [
+        "Subsequent image and explanation"
+      ],
+      "annotation_granularity": "Longitudinal pair",
+      "original_tasks": [
+        "Counterfactual generation"
+      ],
+      "number_of_patients": 7388
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = Prior image with a progression prompt, output structure = Subsequent image and explanation, annotation type = ['Subsequent image and explanation'], annotation granularity = Longitudinal pair, original tasks = ['Counterfactual generation'], number of patients = 7388"
+  },
+  {
+    "evidence_id": "ev-529d09ee1e7bf339",
+    "verification_scope": "release",
+    "target_id": "r-14331ba64490f49a",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2010.14925",
+    "source_title": "ChestMNIST v1 — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "28 by 28 grayscale image",
+      "output_structure": "Fourteen disease indicators",
+      "annotation_type": [
+        "Fourteen disease indicators"
+      ],
+      "annotation_granularity": "Image",
+      "original_tasks": [
+        "Multi-label classification"
+      ],
+      "number_of_images": 112120,
+      "number_of_patients": 30805
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = 28 by 28 grayscale image, output structure = Fourteen disease indicators, annotation type = ['Fourteen disease indicators'], annotation granularity = Image, original tasks = ['Multi-label classification'], number of images = 112120, number of patients = 30805"
+  },
+  {
+    "evidence_id": "ev-a02939900f960947",
+    "verification_scope": "release",
+    "target_id": "r-e9bf4227ff44329e",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2010.14925",
+    "source_title": "PneumoniaMNIST v1 — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Resized pediatric radiograph",
+      "output_structure": "Pneumonia or normal",
+      "annotation_type": [
+        "Pneumonia or normal"
+      ],
+      "annotation_granularity": "Image",
+      "original_tasks": [
+        "Binary classification"
+      ],
+      "number_of_images": 5856,
+      "disease": [
+        "Pneumonia"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = Resized pediatric radiograph, output structure = Pneumonia or normal, annotation type = ['Pneumonia or normal'], annotation granularity = Image, original tasks = ['Binary classification'], number of images = 5856, disease = ['Pneumonia']"
+  },
+  {
+    "evidence_id": "ev-01a00e0f341719d7",
+    "verification_scope": "release",
+    "target_id": "r-df729c8b50341745",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.kaggle.com/paultimothymooney/chest-xray-pneumonia",
+    "source_title": "Chest X-ray — www.kaggle.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Pediatric AP radiograph in JPEG format",
+      "output_structure": "Pneumonia or normal",
+      "annotation_type": [
+        "Pneumonia or normal"
+      ],
+      "annotation_granularity": "Image",
+      "original_tasks": [
+        "Pneumonia classification"
+      ],
+      "number_of_images": 5863,
+      "disease": [
+        "Pneumonia"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = Pediatric AP radiograph in JPEG format, output structure = Pneumonia or normal, annotation type = ['Pneumonia or normal'], annotation granularity = Image, original tasks = ['Pneumonia classification'], number of images = 5863, disease = ['Pneumonia']"
+  },
+  {
+    "evidence_id": "ev-72baa53f2232eff1",
+    "verification_scope": "release",
+    "target_id": "r-2e9aa495475ee6a5",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.kaggle.com/andyczhao/COVIDx-cxr2",
+    "source_title": "COVIDx CXR-2 — www.kaggle.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Multi-source chest radiograph",
+      "output_structure": "COVID-19 status",
+      "annotation_type": [
+        "COVID-19 status"
+      ],
+      "annotation_granularity": "Image",
+      "original_tasks": [
+        "COVID-19 detection"
+      ],
+      "disease": [
+        "COVID-19"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = Multi-source chest radiograph, output structure = COVID-19 status, annotation type = ['COVID-19 status'], annotation granularity = Image, original tasks = ['COVID-19 detection'], disease = ['COVID-19']"
+  },
+  {
+    "evidence_id": "ev-db93d2e4818956d4",
+    "verification_scope": "release",
+    "target_id": "r-0011e4c825fa8db3",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.kaggle.com/vbookshelf/pneumothorax-chest-xray-images-and-masks",
+    "source_title": "Pneumothorax Masks X-Ray — www.kaggle.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Stage 1 chest radiograph",
+      "output_structure": "Pneumothorax mask",
+      "annotation_type": [
+        "Pneumothorax mask"
+      ],
+      "annotation_granularity": "Pixel",
+      "original_tasks": [
+        "Pneumothorax segmentation"
+      ],
+      "number_of_images": 12047,
+      "disease": [
+        "Pneumothorax"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = Stage 1 chest radiograph, output structure = Pneumothorax mask, annotation type = ['Pneumothorax mask'], annotation granularity = Pixel, original tasks = ['Pneumothorax segmentation'], number of images = 12047, disease = ['Pneumothorax']"
+  },
+  {
+    "evidence_id": "ev-65a7ee6a8ed9e6f3",
+    "verification_scope": "release",
+    "target_id": "r-fefbdd1d913f8206",
+    "verified_at": "2026-12-23",
+    "source_url": "https://cxr-covid19.grand-challenge.org/CXR-COVID19/",
+    "source_title": "Chest XR COVID-19 — cxr-covid19.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Chest radiograph",
+      "output_structure": "COVID-19, pneumonia or healthy",
+      "annotation_type": [
+        "COVID-19, pneumonia or healthy"
+      ],
+      "annotation_granularity": "Image",
+      "original_tasks": [
+        "Three-class classification"
+      ],
+      "disease": [
+        "COVID-19",
+        "Pneumonia"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = Chest radiograph, output structure = COVID-19, pneumonia or healthy, annotation type = ['COVID-19, pneumonia or healthy'], annotation granularity = Image, original tasks = ['Three-class classification'], disease = ['COVID-19', 'Pneumonia']"
+  },
+  {
+    "evidence_id": "ev-14310fa74da92024",
+    "verification_scope": "release",
+    "target_id": "r-2ab7f7bba0b9658c",
+    "verified_at": "2026-12-23",
+    "source_url": "https://data.mendeley.com/datasets/jctsfj2sfn/1",
+    "source_title": "Chest X-ray PA Dataset — data.mendeley.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "PA image with metadata",
+      "output_structure": "COVID-19, pneumonia or normal",
+      "annotation_type": [
+        "COVID-19, pneumonia or normal"
+      ],
+      "annotation_granularity": "Image",
+      "original_tasks": [
+        "Three-class classification"
+      ],
+      "number_of_images": 4575,
+      "disease": [
+        "COVID-19",
+        "Pneumonia"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = PA image with metadata, output structure = COVID-19, pneumonia or normal, annotation type = ['COVID-19, pneumonia or normal'], annotation granularity = Image, original tasks = ['Three-class classification'], number of images = 4575, disease = ['COVID-19', 'Pneumonia']"
+  },
+  {
+    "evidence_id": "ev-7a7d6007d1a6588a",
+    "verification_scope": "release",
+    "target_id": "r-5d962faa93ba864f",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.rsna.org/education/ai-resources-and-training/-/media/Files/RSNA/Education/AI%20resources%20and%20training/AI%20image%20challenge/RSNA-2018-Pneumonia-Detection-Challenge-Dataset-Description.ashx?hash=8331DDFA52AA5EE9C3C99B5983BB680D7BD2ABBF&la=en",
+    "source_title": "RSNA Pneumonia Detection — www.rsna.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Frontal DICOM converted from PNG",
+      "output_structure": "Study and image labels/Opacity regions",
+      "annotation_type": [
+        "Study and image labels",
+        "Opacity regions"
+      ],
+      "annotation_granularity": "Study, image and region",
+      "original_tasks": [
+        "Pneumonia detection",
+        "Opacity localization"
+      ],
+      "disease": [
+        "Pneumonia"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = Frontal DICOM converted from PNG, output structure = Study and image labels/Opacity regions, annotation type = ['Study and image labels', 'Opacity regions'], annotation granularity = Study, image and region, original tasks = ['Pneumonia detection', 'Opacity localization'], disease = ['Pneumonia']"
+  },
+  {
+    "evidence_id": "ev-4db3a66b9e900a20",
+    "verification_scope": "release",
+    "target_id": "r-d0490ad6d3932e6f",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/vindr-cxr/1.0.0/",
+    "source_title": "VinBigData Chest X-ray — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Competition chest radiograph",
+      "output_structure": "Thoracic finding regions",
+      "annotation_type": [
+        "Thoracic finding regions"
+      ],
+      "annotation_granularity": "Region",
+      "original_tasks": [
+        "Abnormality detection"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = Competition chest radiograph, output structure = Thoracic finding regions, annotation type = ['Thoracic finding regions'], annotation granularity = Region, original tasks = ['Abnormality detection']"
+  },
+  {
+    "evidence_id": "ev-5120809cd8ec4729",
+    "verification_scope": "release",
+    "target_id": "r-a545624ed40a05b4",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.rsna.org/artificial-intelligence/ai-image-challenge/covid-19-al-detection-challenge-2021",
+    "source_title": "SIIM-FISABIO-RSNA COVID-19 — www.rsna.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Radiograph from public COVID-19 collections",
+      "output_structure": "Augmented COVID-19 annotations",
+      "annotation_type": [
+        "Augmented COVID-19 annotations"
+      ],
+      "annotation_granularity": "Image",
+      "original_tasks": [
+        "COVID-19 detection"
+      ],
+      "disease": [
+        "COVID-19"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = Radiograph from public COVID-19 collections, output structure = Augmented COVID-19 annotations, annotation type = ['Augmented COVID-19 annotations'], annotation granularity = Image, original tasks = ['COVID-19 detection'], disease = ['COVID-19']"
+  },
+  {
+    "evidence_id": "ev-e529893242a7f4b8",
+    "verification_scope": "release",
+    "target_id": "r-6f7cb3a02d8ac530",
+    "verified_at": "2026-12-23",
+    "source_url": "https://node21.grand-challenge.org/Data/",
+    "source_title": "NODE21 — node21.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Frontal radiograph",
+      "output_structure": "Nodule bounding boxes",
+      "annotation_type": [
+        "Nodule bounding boxes"
+      ],
+      "annotation_granularity": "Lesion",
+      "original_tasks": [
+        "Nodule detection",
+        "Nodule generation"
+      ],
+      "disease": [
+        "Pulmonary nodules"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = Frontal radiograph, output structure = Nodule bounding boxes, annotation type = ['Nodule bounding boxes'], annotation granularity = Lesion, original tasks = ['Nodule detection', 'Nodule generation'], disease = ['Pulmonary nodules']"
+  },
+  {
+    "evidence_id": "ev-77bbab0fab1b7a7a",
+    "verification_scope": "release",
+    "target_id": "r-d056a3f530f42d64",
+    "verified_at": "2026-12-23",
+    "source_url": "https://crass.grand-challenge.org/Details/",
+    "source_title": "CRASS — crass.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Clavicle"
+      ],
+      "input_structure": "Chest radiograph in MHD/RAW format",
+      "output_structure": "Clavicle contours",
+      "annotation_type": [
+        "Clavicle contours"
+      ],
+      "annotation_granularity": "Pixel",
+      "original_tasks": [
+        "Clavicle segmentation"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Clavicle'], input structure = Chest radiograph in MHD/RAW format, output structure = Clavicle contours, annotation type = ['Clavicle contours'], annotation granularity = Pixel, original tasks = ['Clavicle segmentation']"
+  },
+  {
+    "evidence_id": "ev-06fbadeebf43f0be",
+    "verification_scope": "release",
+    "target_id": "r-d67aa9898a9fd357",
+    "verified_at": "2026-12-23",
+    "source_url": "https://github.com/ari-dasci/OD-covidgr",
+    "source_title": "COVIDGR — github.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Chest radiograph",
+      "output_structure": "COVID-19 status and severity",
+      "annotation_type": [
+        "COVID-19 status and severity"
+      ],
+      "annotation_granularity": "Image",
+      "original_tasks": [
+        "COVID-19 detection"
+      ],
+      "number_of_images": 852,
+      "disease": [
+        "COVID-19"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = Chest radiograph, output structure = COVID-19 status and severity, annotation type = ['COVID-19 status and severity'], annotation granularity = Image, original tasks = ['COVID-19 detection'], number of images = 852, disease = ['COVID-19']"
+  },
+  {
+    "evidence_id": "ev-41cc23cd96bed18e",
+    "verification_scope": "release",
+    "target_id": "r-259bd33b08cabbe0",
+    "verified_at": "2026-12-23",
+    "source_url": "https://github.com/Deepwise-AILab/ChestX-Det-Dataset",
+    "source_title": "ChestX-Det — github.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "NIH chest radiograph",
+      "output_structure": "Bounding boxes/Polygons",
+      "annotation_type": [
+        "Bounding boxes",
+        "Polygons"
+      ],
+      "annotation_granularity": "Lesion",
+      "original_tasks": [
+        "Abnormality detection",
+        "Region delineation"
+      ],
+      "number_of_images": 3578
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = NIH chest radiograph, output structure = Bounding boxes/Polygons, annotation type = ['Bounding boxes', 'Polygons'], annotation granularity = Lesion, original tasks = ['Abnormality detection', 'Region delineation'], number of images = 3578"
+  },
+  {
+    "evidence_id": "ev-1c2876035226feb6",
+    "verification_scope": "release",
+    "target_id": "r-7a91f4fcf86c0671",
+    "verified_at": "2026-12-23",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/10628457/",
+    "source_title": "JSRT — pubmed.ncbi.nlm.nih.gov",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Digitized radiograph",
+      "output_structure": "Nodule status",
+      "annotation_type": [
+        "Nodule status"
+      ],
+      "annotation_granularity": "Image",
+      "original_tasks": [
+        "Lung nodule detection"
+      ],
+      "number_of_images": 247,
+      "disease": [
+        "Pulmonary nodules"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = Digitized radiograph, output structure = Nodule status, annotation type = ['Nodule status'], annotation granularity = Image, original tasks = ['Lung nodule detection'], number of images = 247, disease = ['Pulmonary nodules']"
+  },
+  {
+    "evidence_id": "ev-a7871ccc46790cb4",
+    "verification_scope": "release",
+    "target_id": "r-a4bb476fc9246db7",
+    "verified_at": "2026-12-23",
+    "source_url": "https://github.com/hasibzunair/synthetic-covid-cxr-dataset",
+    "source_title": "Synthetic COVID-19 CXR — github.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Synthetic chest radiograph"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Synthetic chest radiograph",
+      "output_structure": "Generated COVID-19 appearance",
+      "annotation_type": [
+        "Generated COVID-19 appearance"
+      ],
+      "annotation_granularity": "Image",
+      "original_tasks": [
+        "Computer-aided diagnosis"
+      ],
+      "number_of_images": 21295,
+      "disease": [
+        "COVID-19"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Synthetic chest radiograph'], anatomical region = ['Chest'], input structure = Synthetic chest radiograph, output structure = Generated COVID-19 appearance, annotation type = ['Generated COVID-19 appearance'], annotation granularity = Image, original tasks = ['Computer-aided diagnosis'], number of images = 21295, disease = ['COVID-19']"
+  },
+  {
+    "evidence_id": "ev-8e9639bcc644e975",
+    "verification_scope": "release",
+    "target_id": "r-e0b0ac20e2d0fa0c",
+    "verified_at": "2026-12-23",
+    "source_url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230281",
+    "source_title": "MIDRC-RICORD-1c — wiki.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Digital or computed radiograph",
+      "output_structure": "Diagnostic annotations",
+      "annotation_type": [
+        "Diagnostic annotations"
+      ],
+      "annotation_granularity": "Study",
+      "original_tasks": [
+        "COVID-19 assessment"
+      ],
+      "number_of_patients": 361,
+      "disease": [
+        "COVID-19"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = Digital or computed radiograph, output structure = Diagnostic annotations, annotation type = ['Diagnostic annotations'], annotation granularity = Study, original tasks = ['COVID-19 assessment'], number of patients = 361, disease = ['COVID-19']"
+  },
+  {
+    "evidence_id": "ev-37279f95db2a5637",
+    "verification_scope": "release",
+    "target_id": "r-f04d4215a0a0db6a",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/vindr-pcxr/1.0.0/",
+    "source_title": "VinDr-PCXR — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Pediatric PA radiograph",
+      "output_structure": "Finding boxes/Disease labels",
+      "annotation_type": [
+        "Finding boxes",
+        "Disease labels"
+      ],
+      "annotation_granularity": "Region and study",
+      "original_tasks": [
+        "Finding localization",
+        "Disease classification"
+      ],
+      "number_of_images": 9125
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = Pediatric PA radiograph, output structure = Finding boxes/Disease labels, annotation type = ['Finding boxes', 'Disease labels'], annotation granularity = Region and study, original tasks = ['Finding localization', 'Disease classification'], number of images = 9125"
+  },
+  {
+    "evidence_id": "ev-89f4e55cbacbb2ff",
+    "verification_scope": "release",
+    "target_id": "r-5acc218b1843cb36",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/vindr-cxr/1.0.0/",
+    "source_title": "VinDr-CXR — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "input_structure": "Adult chest radiograph",
+      "output_structure": "Local finding boxes/Global labels",
+      "annotation_type": [
+        "Local finding boxes",
+        "Global labels"
+      ],
+      "annotation_granularity": "Region and study",
+      "original_tasks": [
+        "Abnormality localization",
+        "Disease classification"
+      ],
+      "number_of_images": 18000
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], input structure = Adult chest radiograph, output structure = Local finding boxes/Global labels, annotation type = ['Local finding boxes', 'Global labels'], annotation granularity = Region and study, original tasks = ['Abnormality localization', 'Disease classification'], number of images = 18000"
+  },
+  {
+    "evidence_id": "ev-82625598734a1366",
+    "verification_scope": "release",
+    "target_id": "r-7c17108a9049e653",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/mimic-cxr/2.0.0/",
+    "source_title": "MIMIC-CXR v2.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://physionet.org/content/mimic-cxr/2.0.0/"
+    },
+    "evidence_description": "Documented homepage url = https://physionet.org/content/mimic-cxr/2.0.0/"
+  },
+  {
+    "evidence_id": "ev-336d9195ff97c918",
+    "verification_scope": "release",
+    "target_id": "r-61c7bb9c296df102",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/mimic-cxr-jpg/2.0.0/",
+    "source_title": "MIMIC-CXR-JPG v2.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://physionet.org/content/mimic-cxr-jpg/2.0.0/"
+    },
+    "evidence_description": "Documented homepage url = https://physionet.org/content/mimic-cxr-jpg/2.0.0/"
+  },
+  {
+    "evidence_id": "ev-fd98e29f469bf369",
+    "verification_scope": "release",
+    "target_id": "r-54a291876ddcaac6",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/chest-imagenome/1.0.0/",
+    "source_title": "Chest ImaGenome v1.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://physionet.org/content/chest-imagenome/1.0.0/"
+    },
+    "evidence_description": "Documented homepage url = https://physionet.org/content/chest-imagenome/1.0.0/"
+  },
+  {
+    "evidence_id": "ev-02e8aa60bc311ea4",
+    "verification_scope": "release",
+    "target_id": "r-b871a602d150fc0d",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/egd-cxr/1.0.0/",
+    "source_title": "Eye Gaze Data for Chest X-rays — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://physionet.org/content/egd-cxr/1.0.0/"
+    },
+    "evidence_description": "Documented homepage url = https://physionet.org/content/egd-cxr/1.0.0/"
+  },
+  {
+    "evidence_id": "ev-b6d0a35a3e0d6ccb",
+    "verification_scope": "release",
+    "target_id": "r-4192e9a062efd2f9",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/reflacx-xray-localization/1.0.0/",
+    "source_title": "REFLACX v1.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://physionet.org/content/reflacx-xray-localization/1.0.0/"
+    },
+    "evidence_description": "Documented homepage url = https://physionet.org/content/reflacx-xray-localization/1.0.0/"
+  },
+  {
+    "evidence_id": "ev-28dfd1e7d03c0e2b",
+    "verification_scope": "release",
+    "target_id": "r-35be90875c607d30",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/",
+    "source_title": "MIMIC-Ext-MIMIC-CXR-VQA — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/"
+    },
+    "evidence_description": "Documented homepage url = https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/"
+  },
+  {
+    "evidence_id": "ev-6155e3a37d5cc069",
+    "verification_scope": "release",
+    "target_id": "r-3e83a57966a8368d",
+    "verified_at": "2026-12-23",
+    "source_url": "https://bimcv.cipf.es/bimcv-projects/padchest/",
+    "source_title": "PadChest — bimcv.cipf.es",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://bimcv.cipf.es/bimcv-projects/padchest/"
+    },
+    "evidence_description": "Documented homepage url = https://bimcv.cipf.es/bimcv-projects/padchest/"
+  },
+  {
+    "evidence_id": "ev-0d2077545edd0de9",
+    "verification_scope": "release",
+    "target_id": "r-46c89bc7da716bf1",
+    "verified_at": "2026-12-23",
+    "source_url": "https://bimcv.cipf.es/bimcv-projects/padchest-gr/",
+    "source_title": "PadChest-GR — bimcv.cipf.es",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://bimcv.cipf.es/bimcv-projects/padchest-gr/"
+    },
+    "evidence_description": "Documented homepage url = https://bimcv.cipf.es/bimcv-projects/padchest-gr/"
+  },
+  {
+    "evidence_id": "ev-99f24f2a9e5e5495",
+    "verification_scope": "release",
+    "target_id": "r-1709263e9943fa5f",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2405.19538",
+    "source_title": "CheXpert Plus — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://arxiv.org/pdf/2405.19538"
+    },
+    "evidence_description": "Documented homepage url = https://arxiv.org/pdf/2405.19538"
+  },
+  {
+    "evidence_id": "ev-9707c5e9dcaad43c",
+    "verification_scope": "release",
+    "target_id": "r-d9c2f9cd69d954d7",
+    "verified_at": "2026-12-23",
+    "source_url": "https://openaccess.thecvf.com/content_cvpr_2017/papers/Wang_ChestX-ray8_Hospital-Scale_Chest_CVPR_2017_paper.pdf",
+    "source_title": "ChestX-ray8 (CVPR paper) — openaccess.thecvf.com",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://openaccess.thecvf.com/content_cvpr_2017/papers/Wang_ChestX-ray8_Hospital-Scale_Chest_CVPR_2017_paper.pdf"
+    },
+    "evidence_description": "Documented homepage url = https://openaccess.thecvf.com/content_cvpr_2017/papers/Wang_ChestX-ray8_Hospital-Scale_Chest_CVPR_2017_paper.pdf"
+  },
+  {
+    "evidence_id": "ev-c6f201e2bc3daf77",
+    "verification_scope": "release",
+    "target_id": "r-967b0c42455a0cc6",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/",
+    "source_title": "CheXmask v1.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/"
+    },
+    "evidence_description": "Documented homepage url = https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/"
+  },
+  {
+    "evidence_id": "ev-3b3e0f8f6a54941f",
+    "verification_scope": "release",
+    "target_id": "r-e7e31222acb46487",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/cad-chest/1.0/",
+    "source_title": "CAD-Chest v1.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://physionet.org/content/cad-chest/1.0/"
+    },
+    "evidence_description": "Documented homepage url = https://physionet.org/content/cad-chest/1.0/"
+  },
+  {
+    "evidence_id": "ev-688b9ace49dfd359",
+    "verification_scope": "release",
+    "target_id": "r-14331ba64490f49a",
+    "verified_at": "2026-12-23",
+    "source_url": "https://medmnist.com/v1",
+    "source_title": "ChestMNIST v1 — medmnist.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://medmnist.com/v1"
+    },
+    "evidence_description": "Documented homepage url = https://medmnist.com/v1"
+  },
+  {
+    "evidence_id": "ev-e18c6dd7fa97fee0",
+    "verification_scope": "release",
+    "target_id": "r-e9bf4227ff44329e",
+    "verified_at": "2026-12-23",
+    "source_url": "https://medmnist.com/v1",
+    "source_title": "PneumoniaMNIST v1 — medmnist.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://medmnist.com/v1"
+    },
+    "evidence_description": "Documented homepage url = https://medmnist.com/v1"
+  },
+  {
+    "evidence_id": "ev-937c7219becafc54",
+    "verification_scope": "release",
+    "target_id": "r-d9c2f9cd69d954d7",
+    "verified_at": "2026-12-23",
+    "source_url": "https://openaccess.thecvf.com/content_cvpr_2017/papers/Wang_ChestX-ray8_Hospital-Scale_Chest_CVPR_2017_paper.pdf",
+    "source_title": "ChestX-ray8 (CVPR paper) — openaccess.thecvf.com",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "publication_year": 2017,
+      "paper_url": "https://openaccess.thecvf.com/content_cvpr_2017/papers/Wang_ChestX-ray8_Hospital-Scale_Chest_CVPR_2017_paper.pdf"
+    },
+    "evidence_description": "Documented publication year = 2017, paper url = https://openaccess.thecvf.com/content_cvpr_2017/papers/Wang_ChestX-ray8_Hospital-Scale_Chest_CVPR_2017_paper.pdf"
+  },
+  {
+    "evidence_id": "ev-61c0b77ba79b5feb",
+    "verification_scope": "release",
+    "target_id": "r-7c17108a9049e653",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/mimic-cxr/2.0.0/",
+    "source_title": "MIMIC-CXR v2.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "publication_year": 2019
+    },
+    "evidence_description": "Documented publication year = 2019"
+  },
+  {
+    "evidence_id": "ev-f7f9d17928a55de8",
+    "verification_scope": "release",
+    "target_id": "r-61c7bb9c296df102",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/1901.07042",
+    "source_title": "MIMIC-CXR-JPG v2.0.0 — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "publication_year": 2019,
+      "paper_url": "https://arxiv.org/pdf/1901.07042"
+    },
+    "evidence_description": "Documented publication year = 2019, paper url = https://arxiv.org/pdf/1901.07042"
+  },
+  {
+    "evidence_id": "ev-06f28df8c09cd518",
+    "verification_scope": "release",
+    "target_id": "r-3e83a57966a8368d",
+    "verified_at": "2026-12-23",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/32877839/",
+    "source_title": "PadChest — pubmed.ncbi.nlm.nih.gov",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "publication_year": 2020,
+      "paper_url": "https://pubmed.ncbi.nlm.nih.gov/32877839/"
+    },
+    "evidence_description": "Documented publication year = 2020, paper url = https://pubmed.ncbi.nlm.nih.gov/32877839/"
+  },
+  {
+    "evidence_id": "ev-99c7db2d970e12a5",
+    "verification_scope": "release",
+    "target_id": "r-46c89bc7da716bf1",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/abs/2411.05085",
+    "source_title": "PadChest-GR — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "publication_year": 2024,
+      "paper_url": "https://arxiv.org/abs/2411.05085"
+    },
+    "evidence_description": "Documented publication year = 2024, paper url = https://arxiv.org/abs/2411.05085"
+  },
+  {
+    "evidence_id": "ev-075f87a365c3b27a",
+    "verification_scope": "release",
+    "target_id": "r-1709263e9943fa5f",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2405.19538",
+    "source_title": "CheXpert Plus — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "publication_year": 2024,
+      "paper_url": "https://arxiv.org/pdf/2405.19538"
+    },
+    "evidence_description": "Documented publication year = 2024, paper url = https://arxiv.org/pdf/2405.19538"
+  },
+  {
+    "evidence_id": "ev-6a43d00de66a67df",
+    "verification_scope": "release",
+    "target_id": "r-14331ba64490f49a",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2010.14925",
+    "source_title": "ChestMNIST v1 — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "publication_year": 2020,
+      "paper_url": "https://arxiv.org/pdf/2010.14925"
+    },
+    "evidence_description": "Documented publication year = 2020, paper url = https://arxiv.org/pdf/2010.14925"
+  },
+  {
+    "evidence_id": "ev-1907b6b271de9271",
+    "verification_scope": "release",
+    "target_id": "r-e9bf4227ff44329e",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2010.14925",
+    "source_title": "PneumoniaMNIST v1 — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "publication_year": 2020,
+      "paper_url": "https://arxiv.org/pdf/2010.14925"
+    },
+    "evidence_description": "Documented publication year = 2020, paper url = https://arxiv.org/pdf/2010.14925"
+  },
+  {
+    "evidence_id": "ev-944ac77ef967aa8d",
+    "verification_scope": "release",
+    "target_id": "r-21d28687d0910ad2",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/abs/1901.07031",
+    "source_title": "CheXpert — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "publication_year": 2019,
+      "paper_url": "https://arxiv.org/abs/1901.07031"
+    },
+    "evidence_description": "Documented publication year = 2019, paper url = https://arxiv.org/abs/1901.07031"
+  },
+  {
+    "evidence_id": "ev-4b0a6d9142c59579",
+    "verification_scope": "release",
+    "target_id": "r-5d962faa93ba864f",
+    "verified_at": "2026-12-23",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/33937785/",
+    "source_title": "RSNA Pneumonia Detection — pubmed.ncbi.nlm.nih.gov",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "publication_year": 2019,
+      "paper_url": "https://pubmed.ncbi.nlm.nih.gov/33937785/"
+    },
+    "evidence_description": "Documented publication year = 2019, paper url = https://pubmed.ncbi.nlm.nih.gov/33937785/"
+  },
+  {
+    "evidence_id": "ev-ec7c356ad404f391",
+    "verification_scope": "release",
+    "target_id": "r-7a91f4fcf86c0671",
+    "verified_at": "2026-12-23",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/10628457/",
+    "source_title": "JSRT — pubmed.ncbi.nlm.nih.gov",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "publication_year": 2000,
+      "paper_url": "https://pubmed.ncbi.nlm.nih.gov/10628457/"
+    },
+    "evidence_description": "Documented publication year = 2000, paper url = https://pubmed.ncbi.nlm.nih.gov/10628457/"
+  },
+  {
+    "evidence_id": "ev-608d9872f8b1e814",
+    "verification_scope": "release",
+    "target_id": "r-a4bb476fc9246db7",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/abs/2106.09759",
+    "source_title": "Synthetic COVID-19 CXR — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "publication_year": 2021,
+      "paper_url": "https://arxiv.org/abs/2106.09759"
+    },
+    "evidence_description": "Documented publication year = 2021, paper url = https://arxiv.org/abs/2106.09759"
+  },
+  {
+    "evidence_id": "ev-579cac3aa57a89e9",
+    "verification_scope": "release",
+    "target_id": "r-6dcabae90405662e",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2503.23149",
+    "source_title": "ICG-CXR — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "publication_year": 2025,
+      "paper_url": "https://arxiv.org/pdf/2503.23149"
+    },
+    "evidence_description": "Documented publication year = 2025, paper url = https://arxiv.org/pdf/2503.23149"
+  },
+  {
+    "evidence_id": "ev-e9942a7d27c3fd99",
+    "verification_scope": "release",
+    "target_id": "r-7c17108a9049e653",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/mimic-cxr/2.0.0/",
+    "source_title": "MIMIC-CXR v2.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2019
+    },
+    "evidence_description": "Documented release year = 2019"
+  },
+  {
+    "evidence_id": "ev-0b9f8dcbc5db9e83",
+    "verification_scope": "release",
+    "target_id": "r-61c7bb9c296df102",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/mimic-cxr-jpg/2.0.0/",
+    "source_title": "MIMIC-CXR-JPG v2.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2019
+    },
+    "evidence_description": "Documented release year = 2019"
+  },
+  {
+    "evidence_id": "ev-834e975f67caaa19",
+    "verification_scope": "release",
+    "target_id": "r-54a291876ddcaac6",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/chest-imagenome/1.0.0/",
+    "source_title": "Chest ImaGenome v1.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2021
+    },
+    "evidence_description": "Documented release year = 2021"
+  },
+  {
+    "evidence_id": "ev-1e78f8429f715439",
+    "verification_scope": "release",
+    "target_id": "r-b871a602d150fc0d",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/egd-cxr/1.0.0/",
+    "source_title": "Eye Gaze Data for Chest X-rays — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2020
+    },
+    "evidence_description": "Documented release year = 2020"
+  },
+  {
+    "evidence_id": "ev-d22b4b9c0c7102db",
+    "verification_scope": "release",
+    "target_id": "r-4192e9a062efd2f9",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/reflacx-xray-localization/1.0.0/",
+    "source_title": "REFLACX v1.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2021
+    },
+    "evidence_description": "Documented release year = 2021"
+  },
+  {
+    "evidence_id": "ev-d0054a750ab75b50",
+    "verification_scope": "release",
+    "target_id": "r-35be90875c607d30",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/",
+    "source_title": "MIMIC-Ext-MIMIC-CXR-VQA — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2024
+    },
+    "evidence_description": "Documented release year = 2024"
+  },
+  {
+    "evidence_id": "ev-9df4868f2f314e93",
+    "verification_scope": "release",
+    "target_id": "r-e7e31222acb46487",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/cad-chest/1.0/",
+    "source_title": "CAD-Chest v1.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2023
+    },
+    "evidence_description": "Documented release year = 2023"
+  },
+  {
+    "evidence_id": "ev-226b35481732021f",
+    "verification_scope": "release",
+    "target_id": "r-967b0c42455a0cc6",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/",
+    "source_title": "CheXmask v1.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2025
+    },
+    "evidence_description": "Documented release year = 2025"
+  },
+  {
+    "evidence_id": "ev-0db3395b8f61a426",
+    "verification_scope": "release",
+    "target_id": "r-c85457b5a9611bca",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/",
+    "source_title": "CheXmask — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2023
+    },
+    "evidence_description": "Documented release year = 2023"
+  },
+  {
+    "evidence_id": "ev-66dd6da958b98867",
+    "verification_scope": "release",
+    "target_id": "r-d4e257d968768d11",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/",
+    "source_title": "CXR-LT — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2025
+    },
+    "evidence_description": "Documented release year = 2025"
+  },
+  {
+    "evidence_id": "ev-2e22a578962271ca",
+    "verification_scope": "release",
+    "target_id": "r-f04d4215a0a0db6a",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/vindr-pcxr/1.0.0/",
+    "source_title": "VinDr-PCXR — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2022
+    },
+    "evidence_description": "Documented release year = 2022"
+  },
+  {
+    "evidence_id": "ev-b5a70ccb7a5798f1",
+    "verification_scope": "release",
+    "target_id": "r-5acc218b1843cb36",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/vindr-cxr/1.0.0/",
+    "source_title": "VinDr-CXR — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2021
+    },
+    "evidence_description": "Documented release year = 2021"
+  },
+  {
+    "evidence_id": "ev-d77b1447187ae8f3",
+    "verification_scope": "release",
+    "target_id": "r-2ab7f7bba0b9658c",
+    "verified_at": "2026-12-23",
+    "source_url": "https://data.mendeley.com/datasets/jctsfj2sfn/1",
+    "source_title": "Chest X-ray PA Dataset — data.mendeley.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2021
+    },
+    "evidence_description": "Documented release year = 2021"
+  },
+  {
+    "evidence_id": "ev-70f8130b9305288a",
+    "verification_scope": "release",
+    "target_id": "r-e0b0ac20e2d0fa0c",
+    "verified_at": "2026-12-23",
+    "source_url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230281",
+    "source_title": "MIDRC-RICORD-1c — wiki.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2021
+    },
+    "evidence_description": "Documented release year = 2021"
+  },
+  {
+    "evidence_id": "ev-7ee7f4b707c8bab4",
+    "verification_scope": "release",
+    "target_id": "r-7c17108a9049e653",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/mimic-cxr/2.0.0/",
+    "source_title": "MIMIC-CXR v2.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "PhysioNet Credentialed Health Data License 1.5.0",
+      "access_type": "Credentialed users with signed DUA"
+    },
+    "evidence_description": "Documented licence = PhysioNet Credentialed Health Data License 1.5.0, access type = Credentialed users with signed DUA"
+  },
+  {
+    "evidence_id": "ev-05fad1744bb7ed28",
+    "verification_scope": "release",
+    "target_id": "r-e7e31222acb46487",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/cad-chest/1.0/",
+    "source_title": "CAD-Chest v1.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "PhysioNet Credentialed Health Data License 1.5.0",
+      "access_type": "Credentialed users with signed DUA"
+    },
+    "evidence_description": "Documented licence = PhysioNet Credentialed Health Data License 1.5.0, access type = Credentialed users with signed DUA"
+  },
+  {
+    "evidence_id": "ev-b66e17a493682341",
+    "verification_scope": "release",
+    "target_id": "r-d4e257d968768d11",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/",
+    "source_title": "CXR-LT — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "PhysioNet Credentialed Health Data License 1.5.0",
+      "access_type": "Credentialed users with signed DUA"
+    },
+    "evidence_description": "Documented licence = PhysioNet Credentialed Health Data License 1.5.0, access type = Credentialed users with signed DUA"
+  },
+  {
+    "evidence_id": "ev-67008a0cf6fe9f46",
+    "verification_scope": "release",
+    "target_id": "r-2ab7f7bba0b9658c",
+    "verified_at": "2026-12-23",
+    "source_url": "https://data.mendeley.com/datasets/jctsfj2sfn/1",
+    "source_title": "Chest X-ray PA Dataset — data.mendeley.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY 4.0",
+      "access_type": "Public subject to licence"
+    },
+    "evidence_description": "Documented licence = CC BY 4.0, access type = Public subject to licence"
+  },
+  {
+    "evidence_id": "ev-aa3c555d900c5f66",
+    "verification_scope": "release",
+    "target_id": "r-e0b0ac20e2d0fa0c",
+    "verified_at": "2026-12-23",
+    "source_url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230281",
+    "source_title": "MIDRC-RICORD-1c — wiki.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY-NC 4.0",
+      "access_type": "Public subject to licence"
+    },
+    "evidence_description": "Documented licence = CC BY-NC 4.0, access type = Public subject to licence"
+  },
+  {
+    "evidence_id": "ev-13d6990ee369838b",
+    "verification_scope": "release",
+    "target_id": "r-c85457b5a9611bca",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/",
+    "source_title": "CheXmask — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY-NC-SA 4.0",
+      "access_type": "Public subject to licence"
+    },
+    "evidence_description": "Documented licence = CC BY-NC-SA 4.0, access type = Public subject to licence"
+  },
+  {
+    "evidence_id": "ev-69ea52afbd96079a",
+    "verification_scope": "release",
+    "target_id": "r-967b0c42455a0cc6",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/",
+    "source_title": "CheXmask v1.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY 4.0",
+      "access_type": "Public subject to licence"
+    },
+    "evidence_description": "Documented licence = CC BY 4.0, access type = Public subject to licence"
+  },
+  {
+    "evidence_id": "ev-9d47ad188d97d2b0",
+    "verification_scope": "release",
+    "target_id": "r-f04d4215a0a0db6a",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/vindr-pcxr/1.0.0/",
+    "source_title": "VinDr-PCXR — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "access_type": "Registration and signed DUA",
+      "licence": "PhysioNet Restricted Health Data License 1.5.0"
+    },
+    "evidence_description": "Documented access type = Registration and signed DUA, licence = PhysioNet Restricted Health Data License 1.5.0"
+  },
+  {
+    "evidence_id": "ev-08ec837292eacdcb",
+    "verification_scope": "release",
+    "target_id": "r-3e83a57966a8368d",
+    "verified_at": "2026-12-23",
+    "source_url": "https://bimcv.cipf.es/bimcv-projects/padchest/padchest-dataset-research-use-agreement/",
+    "source_title": "PadChest — bimcv.cipf.es",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "access_type": "Research agreement. Other uses require BIMCV approval."
+    },
+    "evidence_description": "Documented access type = Research agreement. Other uses require BIMCV approval."
+  },
+  {
+    "evidence_id": "ev-83a4c8c4ddc1733d",
+    "verification_scope": "release",
+    "target_id": "r-46c89bc7da716bf1",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/abs/2411.05085",
+    "source_title": "PadChest-GR — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "access_type": "Request required"
+    },
+    "evidence_description": "Documented access type = Request required"
+  },
+  {
+    "evidence_id": "ev-ff2871c51ecb885a",
+    "verification_scope": "release",
+    "target_id": "r-7c17108a9049e653",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/mimic-cxr/2.0.0/",
+    "source_title": "MIMIC-CXR v2.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_data_source": "Beth Israel Deaconess Medical Center",
+      "data_format": "DICOM"
+    },
+    "evidence_description": "Documented original data source = Beth Israel Deaconess Medical Center, data format = DICOM"
+  },
+  {
+    "evidence_id": "ev-81efe7cc3af1f832",
+    "verification_scope": "release",
+    "target_id": "r-21d28687d0910ad2",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/1901.07031",
+    "source_title": "CheXpert — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_data_source": "Stanford Hospital"
+    },
+    "evidence_description": "Documented original data source = Stanford Hospital"
+  },
+  {
+    "evidence_id": "ev-b8c2e4d687ca8eea",
+    "verification_scope": "release",
+    "target_id": "r-3e83a57966a8368d",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/abs/1901.07441",
+    "source_title": "PadChest — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_data_source": "San Juan Hospital, Spain"
+    },
+    "evidence_description": "Documented original data source = San Juan Hospital, Spain"
+  },
+  {
+    "evidence_id": "ev-5da6e185bea40011",
+    "verification_scope": "release",
+    "target_id": "r-1709263e9943fa5f",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2405.19538",
+    "source_title": "CheXpert Plus — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "data_format": "DICOM and PNG"
+    },
+    "evidence_description": "Documented data format = DICOM and PNG"
+  },
+  {
+    "evidence_id": "ev-e15bdcef3aabcedb",
+    "verification_scope": "release",
+    "target_id": "r-259bd33b08cabbe0",
+    "verified_at": "2026-12-23",
+    "source_url": "https://github.com/Deepwise-AILab/ChestX-Det-Dataset",
+    "source_title": "ChestX-Det — github.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "number_of_annotators": 3,
+      "original_data_source": "NIH ChestX-ray14"
+    },
+    "evidence_description": "Documented number of annotators = 3, original data source = NIH ChestX-ray14"
+  },
+  {
+    "evidence_id": "ev-e47e01de71cdbbcd",
+    "verification_scope": "release",
+    "target_id": "r-5acc218b1843cb36",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/vindr-cxr/1.0.0/",
+    "source_title": "VinDr-CXR — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "number_of_annotators": 17,
+      "official_split": true
+    },
+    "evidence_description": "Documented number of annotators = 17, official split = True"
+  },
+  {
+    "evidence_id": "ev-c8821c19ad66ca5f",
+    "verification_scope": "release",
+    "target_id": "r-f04d4215a0a0db6a",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/vindr-pcxr/1.0.0/",
+    "source_title": "VinDr-PCXR — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "number_of_annotators": 6,
+      "official_split": true
+    },
+    "evidence_description": "Documented number of annotators = 6, official split = True"
+  },
+  {
+    "evidence_id": "ev-344465df881959d5",
+    "verification_scope": "release",
+    "target_id": "r-4192e9a062efd2f9",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/reflacx-xray-localization/1.0.0/",
+    "source_title": "REFLACX v1.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "number_of_annotators": 5
+    },
+    "evidence_description": "Documented number of annotators = 5"
+  },
+  {
+    "evidence_id": "ev-063f902eeb2d5647",
+    "verification_scope": "release",
+    "target_id": "r-e7e31222acb46487",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/cad-chest/1.0/",
+    "source_title": "CAD-Chest v1.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_data_source": "MIMIC-CXR"
+    },
+    "evidence_description": "Documented original data source = MIMIC-CXR"
+  },
+  {
+    "evidence_id": "ev-800b22ed72c2af4f",
+    "verification_scope": "release",
+    "target_id": "r-54a291876ddcaac6",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/chest-imagenome/1.0.0/",
+    "source_title": "Chest ImaGenome v1.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_data_source": "MIMIC-CXR"
+    },
+    "evidence_description": "Documented original data source = MIMIC-CXR"
+  },
+  {
+    "evidence_id": "ev-0f6d1c5e9068f8a6",
+    "verification_scope": "release",
+    "target_id": "r-61c7bb9c296df102",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/mimic-cxr-jpg/2.0.0/",
+    "source_title": "MIMIC-CXR-JPG v2.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_data_source": "MIMIC-CXR"
+    },
+    "evidence_description": "Documented original data source = MIMIC-CXR"
+  },
+  {
+    "evidence_id": "ev-0720d3cea8799eb7",
+    "verification_scope": "release",
+    "target_id": "r-46c89bc7da716bf1",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/abs/2411.05085",
+    "source_title": "PadChest-GR — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_data_source": "PadChest"
+    },
+    "evidence_description": "Documented original data source = PadChest"
+  },
+  {
+    "evidence_id": "ev-d1a6fff12a76936e",
+    "verification_scope": "release",
+    "target_id": "r-14331ba64490f49a",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2010.14925",
+    "source_title": "ChestMNIST v1 — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_data_source": "NIH ChestX-ray14"
+    },
+    "evidence_description": "Documented original data source = NIH ChestX-ray14"
+  },
+  {
+    "evidence_id": "ev-f2d658c15f86bba6",
+    "verification_scope": "release",
+    "target_id": "r-6dcabae90405662e",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2503.23149",
+    "source_title": "ICG-CXR — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_data_source": "MIMIC-CXR and CheXpert Plus"
+    },
+    "evidence_description": "Documented original data source = MIMIC-CXR and CheXpert Plus"
+  },
+  {
+    "evidence_id": "ev-c3e0fac8b2255771",
+    "verification_scope": "release",
+    "target_id": "r-d4e257d968768d11",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/",
+    "source_title": "CXR-LT — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_data_source": "MIMIC-CXR-JPG 2.0.0 and MIMIC-CXR reports"
+    },
+    "evidence_description": "Documented original data source = MIMIC-CXR-JPG 2.0.0 and MIMIC-CXR reports"
+  },
+  {
+    "evidence_id": "ev-4483d9eae2e2c3ca",
+    "verification_scope": "release",
+    "target_id": "r-6f7cb3a02d8ac530",
+    "verified_at": "2026-12-23",
+    "source_url": "https://node21.grand-challenge.org/Data/",
+    "source_title": "NODE21 — node21.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_data_source": "JSRT, PadChest, ChestX-ray14 and Open-I"
+    },
+    "evidence_description": "Documented original data source = JSRT, PadChest, ChestX-ray14 and Open-I"
+  },
+  {
+    "evidence_id": "ev-3a76bbbdff7b76f7",
+    "verification_scope": "release",
+    "target_id": "r-61c7bb9c296df102",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/mimic-cxr-jpg/2.0.0/",
+    "source_title": "MIMIC-CXR-JPG v2.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "DICOM conversion and automated report labels.",
+    "relationship": {
+      "target_release_id": "r-7c17108a9049e653",
+      "relationship_type": "derived_from",
+      "newly_added_information": "DICOM conversion and automated report labels."
+    }
+  },
+  {
+    "evidence_id": "ev-e3281e29d1374c16",
+    "verification_scope": "release",
+    "target_id": "r-e7e31222acb46487",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/cad-chest/1.0/",
+    "source_title": "CAD-Chest v1.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Report-derived disease uncertainty.",
+    "relationship": {
+      "target_release_id": "r-7c17108a9049e653",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Report-derived disease uncertainty."
+    }
+  },
+  {
+    "evidence_id": "ev-dcae01696698d0bb",
+    "verification_scope": "release",
+    "target_id": "r-54a291876ddcaac6",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/chest-imagenome/1.0.0/",
+    "source_title": "Chest ImaGenome v1.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Image and report scene graphs.",
+    "relationship": {
+      "target_release_id": "r-7c17108a9049e653",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Image and report scene graphs."
+    }
+  },
+  {
+    "evidence_id": "ev-a1294f91e6610a24",
+    "verification_scope": "release",
+    "target_id": "r-4192e9a062efd2f9",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/reflacx-xray-localization/1.0.0/",
+    "source_title": "REFLACX v1.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "New gaze and reader annotations.",
+    "relationship": {
+      "target_release_id": "r-7c17108a9049e653",
+      "relationship_type": "reannotated_from",
+      "newly_added_information": "New gaze and reader annotations."
+    }
+  },
+  {
+    "evidence_id": "ev-97f6b80d126fd61f",
+    "verification_scope": "release",
+    "target_id": "r-b871a602d150fc0d",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/egd-cxr/1.0.0/",
+    "source_title": "Eye Gaze Data for Chest X-rays — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "New gaze and dictation on selected images.",
+    "relationship": {
+      "target_release_id": "r-7c17108a9049e653",
+      "relationship_type": "reannotated_from",
+      "newly_added_information": "New gaze and dictation on selected images."
+    }
+  },
+  {
+    "evidence_id": "ev-ff059ca594bf7ff1",
+    "verification_scope": "release",
+    "target_id": "r-35be90875c607d30",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/",
+    "source_title": "MIMIC-Ext-MIMIC-CXR-VQA — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Structured relations supply answer supervision.",
+    "relationship": {
+      "target_release_id": "r-54a291876ddcaac6",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Structured relations supply answer supervision."
+    }
+  },
+  {
+    "evidence_id": "ev-6210a85df43d9ef8",
+    "verification_scope": "release",
+    "target_id": "r-35be90875c607d30",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/",
+    "source_title": "MIMIC-Ext-MIMIC-CXR-VQA — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Representative frontal views for questions.",
+    "relationship": {
+      "target_release_id": "r-61c7bb9c296df102",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Representative frontal views for questions."
+    }
+  },
+  {
+    "evidence_id": "ev-4a24d9e1e3c5bad1",
+    "verification_scope": "release",
+    "target_id": "r-d4e257d968768d11",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/",
+    "source_title": "CXR-LT — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Reused JPG images for rare findings.",
+    "relationship": {
+      "target_release_id": "r-61c7bb9c296df102",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Reused JPG images for rare findings."
+    }
+  },
+  {
+    "evidence_id": "ev-89830ccca099d24b",
+    "verification_scope": "release",
+    "target_id": "r-d4e257d968768d11",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/",
+    "source_title": "CXR-LT — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Free-text reports supply labels.",
+    "relationship": {
+      "target_release_id": "r-7c17108a9049e653",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Free-text reports supply labels."
+    }
+  },
+  {
+    "evidence_id": "ev-83894e67e2777f63",
+    "verification_scope": "release",
+    "target_id": "r-6dcabae90405662e",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2503.23149",
+    "source_title": "ICG-CXR — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "7784 longitudinal examples.",
+    "relationship": {
+      "target_release_id": "r-7c17108a9049e653",
+      "relationship_type": "derived_from",
+      "newly_added_information": "7784 longitudinal examples."
+    }
+  },
+  {
+    "evidence_id": "ev-e8ec503cdb4d4751",
+    "verification_scope": "release",
+    "target_id": "r-6dcabae90405662e",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2503.23149",
+    "source_title": "ICG-CXR — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "3655 longitudinal examples.",
+    "relationship": {
+      "target_release_id": "r-1709263e9943fa5f",
+      "relationship_type": "derived_from",
+      "newly_added_information": "3655 longitudinal examples."
+    }
+  },
+  {
+    "evidence_id": "ev-789aab709160a04f",
+    "verification_scope": "release",
+    "target_id": "r-1709263e9943fa5f",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2405.19538",
+    "source_title": "CheXpert Plus — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Report and demographic augmentation. Exact image intersection unresolved.",
+    "relationship": {
+      "target_release_id": "r-21d28687d0910ad2",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Report and demographic augmentation. Exact image intersection unresolved."
+    }
+  },
+  {
+    "evidence_id": "ev-a2d5cd9c73c91915",
+    "verification_scope": "release",
+    "target_id": "r-46c89bc7da716bf1",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/abs/2411.05085",
+    "source_title": "PadChest-GR — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Bilingual sentences with positive-finding boxes.",
+    "relationship": {
+      "target_release_id": "r-3e83a57966a8368d",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Bilingual sentences with positive-finding boxes."
+    }
+  },
+  {
+    "evidence_id": "ev-9c75919d13ae62ba",
+    "verification_scope": "release",
+    "target_id": "r-259bd33b08cabbe0",
+    "verified_at": "2026-12-23",
+    "source_url": "https://github.com/Deepwise-AILab/ChestX-Det-Dataset",
+    "source_title": "ChestX-Det — github.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "3578 images with expert boxes and polygons.",
+    "relationship": {
+      "target_release_id": "r-1bee3311faaca48b",
+      "relationship_type": "reannotated_from",
+      "newly_added_information": "3578 images with expert boxes and polygons."
+    }
+  },
+  {
+    "evidence_id": "ev-b0aca98e647953d7",
+    "verification_scope": "release",
+    "target_id": "r-14331ba64490f49a",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2010.14925",
+    "source_title": "ChestMNIST v1 — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "28 by 28 images and inherited labels.",
+    "relationship": {
+      "target_release_id": "r-1bee3311faaca48b",
+      "relationship_type": "derived_from",
+      "newly_added_information": "28 by 28 images and inherited labels."
+    }
+  },
+  {
+    "evidence_id": "ev-2550eb90d2cfe5cf",
+    "verification_scope": "release",
+    "target_id": "r-d0490ad6d3932e6f",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/vindr-cxr/1.0.0/",
+    "source_title": "VinBigData Chest X-ray — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Competition and full release share source data.",
+    "relationship": {
+      "target_release_id": "r-5acc218b1843cb36",
+      "relationship_type": "overlaps_with",
+      "newly_added_information": "Competition and full release share source data."
+    }
+  },
+  {
+    "evidence_id": "ev-3b33498f0ca21aa2",
+    "verification_scope": "release",
+    "target_id": "r-0011e4c825fa8db3",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.kaggle.com/vbookshelf/pneumothorax-chest-xray-images-and-masks",
+    "source_title": "Pneumothorax Masks X-Ray — www.kaggle.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Stage 1 repackaging.",
+    "relationship": {
+      "target_release_id": "r-f25f0e130c945a51",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Stage 1 repackaging."
+    }
+  },
+  {
+    "evidence_id": "ev-9dccd9b6de293db0",
+    "verification_scope": "release",
+    "target_id": "r-2ab7f7bba0b9658c",
+    "verified_at": "2026-12-23",
+    "source_url": "https://data.mendeley.com/datasets/jctsfj2sfn/1",
+    "source_title": "Chest X-ray PA Dataset — data.mendeley.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Kaggle collection named in the source list.",
+    "relationship": {
+      "target_release_id": "r-df729c8b50341745",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Kaggle collection named in the source list."
+    }
+  },
+  {
+    "evidence_id": "ev-c575242f6f47702a",
+    "verification_scope": "release",
+    "target_id": "r-2ab7f7bba0b9658c",
+    "verified_at": "2026-12-23",
+    "source_url": "https://data.mendeley.com/datasets/jctsfj2sfn/1",
+    "source_title": "Chest X-ray PA Dataset — data.mendeley.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "NIH collection named in the source list.",
+    "relationship": {
+      "target_release_id": "r-1bee3311faaca48b",
+      "relationship_type": "derived_from",
+      "newly_added_information": "NIH collection named in the source list."
+    }
+  },
+  {
+    "evidence_id": "ev-8c05f88c11b64465",
+    "verification_scope": "release",
+    "target_id": "r-6f7cb3a02d8ac530",
+    "verified_at": "2026-12-23",
+    "source_url": "https://node21.grand-challenge.org/Data/",
+    "source_title": "NODE21 — node21.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Contributes to the pooled NODE21 training data.",
+    "relationship": {
+      "target_release_id": "r-7a91f4fcf86c0671",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Contributes to the pooled NODE21 training data."
+    }
+  },
+  {
+    "evidence_id": "ev-06a91990a3532f44",
+    "verification_scope": "release",
+    "target_id": "r-6f7cb3a02d8ac530",
+    "verified_at": "2026-12-23",
+    "source_url": "https://node21.grand-challenge.org/Data/",
+    "source_title": "NODE21 — node21.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Contributes to the pooled NODE21 training data.",
+    "relationship": {
+      "target_release_id": "r-3e83a57966a8368d",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Contributes to the pooled NODE21 training data."
+    }
+  },
+  {
+    "evidence_id": "ev-9e97f5e09197fe28",
+    "verification_scope": "release",
+    "target_id": "r-6f7cb3a02d8ac530",
+    "verified_at": "2026-12-23",
+    "source_url": "https://node21.grand-challenge.org/Data/",
+    "source_title": "NODE21 — node21.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Contributes to the pooled NODE21 training data.",
+    "relationship": {
+      "target_release_id": "r-1bee3311faaca48b",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Contributes to the pooled NODE21 training data."
+    }
+  },
+  {
+    "evidence_id": "ev-cfb1b78d70c8e815",
+    "verification_scope": "release",
+    "target_id": "r-c85457b5a9611bca",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/",
+    "source_title": "CheXmask — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Source named by the mask authors. Edition and exact image inclusion require identifier matching.",
+    "relationship": {
+      "target_release_id": "r-61c7bb9c296df102",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Source named by the mask authors. Edition and exact image inclusion require identifier matching."
+    }
+  },
+  {
+    "evidence_id": "ev-b27deaf6c20dfbbe",
+    "verification_scope": "release",
+    "target_id": "r-c85457b5a9611bca",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/",
+    "source_title": "CheXmask — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Source named by the mask authors. Edition and exact image inclusion require identifier matching.",
+    "relationship": {
+      "target_release_id": "r-21d28687d0910ad2",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Source named by the mask authors. Edition and exact image inclusion require identifier matching."
+    }
+  },
+  {
+    "evidence_id": "ev-4d38d6d6e704f4f4",
+    "verification_scope": "release",
+    "target_id": "r-c85457b5a9611bca",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/",
+    "source_title": "CheXmask — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Source named by the mask authors. Edition and exact image inclusion require identifier matching.",
+    "relationship": {
+      "target_release_id": "r-3e83a57966a8368d",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Source named by the mask authors. Edition and exact image inclusion require identifier matching."
+    }
+  },
+  {
+    "evidence_id": "ev-3dae64f9c130cde5",
+    "verification_scope": "release",
+    "target_id": "r-c85457b5a9611bca",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/",
+    "source_title": "CheXmask — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Source named by the mask authors. Edition and exact image inclusion require identifier matching.",
+    "relationship": {
+      "target_release_id": "r-5acc218b1843cb36",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Source named by the mask authors. Edition and exact image inclusion require identifier matching."
+    }
+  },
+  {
+    "evidence_id": "ev-edae61424a62eb9f",
+    "verification_scope": "release",
+    "target_id": "r-c85457b5a9611bca",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/",
+    "source_title": "CheXmask — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Source named by the mask authors. Edition and exact image inclusion require identifier matching.",
+    "relationship": {
+      "target_release_id": "r-d9c2f9cd69d954d7",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Source named by the mask authors. Edition and exact image inclusion require identifier matching."
+    }
+  },
+  {
+    "evidence_id": "ev-c2ab15e5831164a8",
+    "verification_scope": "release",
+    "target_id": "r-967b0c42455a0cc6",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/",
+    "source_title": "CheXmask v1.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Source named by the mask authors. Edition and exact image inclusion require identifier matching.",
+    "relationship": {
+      "target_release_id": "r-61c7bb9c296df102",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Source named by the mask authors. Edition and exact image inclusion require identifier matching."
+    }
+  },
+  {
+    "evidence_id": "ev-56a2c3ed38f2e70d",
+    "verification_scope": "release",
+    "target_id": "r-967b0c42455a0cc6",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/",
+    "source_title": "CheXmask v1.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Source named by the mask authors. Edition and exact image inclusion require identifier matching.",
+    "relationship": {
+      "target_release_id": "r-21d28687d0910ad2",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Source named by the mask authors. Edition and exact image inclusion require identifier matching."
+    }
+  },
+  {
+    "evidence_id": "ev-1a09560f59e7e9d6",
+    "verification_scope": "release",
+    "target_id": "r-967b0c42455a0cc6",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/",
+    "source_title": "CheXmask v1.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Source named by the mask authors. Edition and exact image inclusion require identifier matching.",
+    "relationship": {
+      "target_release_id": "r-3e83a57966a8368d",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Source named by the mask authors. Edition and exact image inclusion require identifier matching."
+    }
+  },
+  {
+    "evidence_id": "ev-8eba1864f69085f3",
+    "verification_scope": "release",
+    "target_id": "r-967b0c42455a0cc6",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/",
+    "source_title": "CheXmask v1.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Source named by the mask authors. Edition and exact image inclusion require identifier matching.",
+    "relationship": {
+      "target_release_id": "r-5acc218b1843cb36",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Source named by the mask authors. Edition and exact image inclusion require identifier matching."
+    }
+  },
+  {
+    "evidence_id": "ev-35b35332c98b023b",
+    "verification_scope": "release",
+    "target_id": "r-967b0c42455a0cc6",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/",
+    "source_title": "CheXmask v1.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Source named by the mask authors. Edition and exact image inclusion require identifier matching.",
+    "relationship": {
+      "target_release_id": "r-d9c2f9cd69d954d7",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Source named by the mask authors. Edition and exact image inclusion require identifier matching."
+    }
+  },
+  {
+    "evidence_id": "ev-f07ac8c63650623b",
+    "verification_scope": "release",
+    "target_id": "r-54a291876ddcaac6",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/",
+    "source_title": "Chest ImaGenome v1.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Visual question answering"
+      ]
+    },
+    "evidence_description": "Documented subsequent tasks = ['Visual question answering']"
+  },
+  {
+    "evidence_id": "ev-2026f172963e6dca",
+    "verification_scope": "release",
+    "target_id": "r-1709263e9943fa5f",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2503.23149",
+    "source_title": "CheXpert Plus — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Counterfactual generation"
+      ]
+    },
+    "evidence_description": "Documented subsequent tasks = ['Counterfactual generation']"
+  },
+  {
+    "evidence_id": "ev-595b44de53dc1d59",
+    "verification_scope": "release",
+    "target_id": "r-df729c8b50341745",
+    "verified_at": "2026-12-23",
+    "source_url": "https://data.mendeley.com/datasets/jctsfj2sfn/1",
+    "source_title": "Chest X-ray — data.mendeley.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Three-class classification"
+      ]
+    },
+    "evidence_description": "Documented subsequent tasks = ['Three-class classification']"
+  },
+  {
+    "evidence_id": "ev-e0c69a50d568bd48",
+    "verification_scope": "release",
+    "target_id": "r-7a91f4fcf86c0671",
+    "verified_at": "2026-12-23",
+    "source_url": "https://node21.grand-challenge.org/Data/",
+    "source_title": "JSRT — node21.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Nodule detection and generation"
+      ]
+    },
+    "evidence_description": "Documented subsequent tasks = ['Nodule detection and generation']"
+  },
+  {
+    "evidence_id": "ev-fcb859b4f590536b",
+    "verification_scope": "release",
+    "target_id": "r-7c17108a9049e653",
+    "verified_at": "2026-12-23",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6908718/",
+    "source_title": "MIMIC-CXR v2.0.0 — pmc.ncbi.nlm.nih.gov",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "number_of_patients": 65379,
+      "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6908718/"
+    },
+    "evidence_description": "Documented number of patients = 65379, paper url = https://pmc.ncbi.nlm.nih.gov/articles/PMC6908718/"
+  },
+  {
+    "evidence_id": "ev-51d2197483e2b4b6",
+    "verification_scope": "release",
+    "target_id": "r-3e83a57966a8368d",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/1901.07441",
+    "source_title": "PadChest — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "number_of_patients": 67625,
+      "number_of_images": 160868
+    },
+    "evidence_description": "Documented number of patients = 67625, number of images = 160868"
+  },
+  {
+    "evidence_id": "ev-34dc210ccae61d2d",
+    "verification_scope": "release",
+    "target_id": "r-5acc218b1843cb36",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/vindr-cxr/1.0.0/",
+    "source_title": "VinDr-CXR — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "PhysioNet Credentialed Health Data License 1.5.0"
+    },
+    "evidence_description": "Documented licence = PhysioNet Credentialed Health Data License 1.5.0"
+  },
+  {
+    "evidence_id": "ev-53467bdaed582d39",
+    "verification_scope": "release",
+    "target_id": "r-6f7cb3a02d8ac530",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/abs/2401.02192",
+    "source_title": "NODE21 — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "publication_year": 2024,
+      "paper_url": "https://arxiv.org/abs/2401.02192"
+    },
+    "evidence_description": "Documented publication year = 2024, paper url = https://arxiv.org/abs/2401.02192"
+  },
+  {
+    "evidence_id": "ev-51c37866410f5741",
+    "verification_scope": "release",
+    "target_id": "r-f25f0e130c945a51",
+    "verified_at": "2026-12-23",
+    "source_url": "https://siim.org/research-journal/siim-machine-learning-challenges/",
+    "source_title": "SIIM-ACR Pneumothorax Seg — siim.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_tasks": [
+        "Pneumothorax classification",
+        "Pneumothorax segmentation"
+      ],
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "disease": [
+        "Pneumothorax"
+      ],
+      "input_structure": "Chest radiograph",
+      "output_structure": "Pneumothorax class and segmentation",
+      "annotation_granularity": "Image and pixel",
+      "annotation_type": [
+        "Class label",
+        "Segmentation"
+      ]
+    },
+    "evidence_description": "Documented original tasks = ['Pneumothorax classification', 'Pneumothorax segmentation'], medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], disease = ['Pneumothorax'], input structure = Chest radiograph, output structure = Pneumothorax class and segmentation, annotation granularity = Image and pixel, annotation type = ['Class label', 'Segmentation']"
+  },
+  {
+    "evidence_id": "ev-2223792e404d899e",
+    "verification_scope": "release",
+    "target_id": "r-259bd33b08cabbe0",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/abs/2104.10326",
+    "source_title": "ChestX-Det — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "publication_year": 2021,
+      "paper_url": "https://arxiv.org/abs/2104.10326"
+    },
+    "evidence_description": "Documented publication year = 2021, paper url = https://arxiv.org/abs/2104.10326"
+  },
+  {
+    "evidence_id": "ev-1c37720c0f9c2962",
+    "verification_scope": "release",
+    "target_id": "r-54a291876ddcaac6",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/chest-imagenome/1.0.0/",
+    "source_title": "Chest ImaGenome v1.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "PhysioNet Credentialed Health Data License 1.5.0",
+      "access_type": "Credentialed users with signed DUA"
+    },
+    "evidence_description": "Documented licence = PhysioNet Credentialed Health Data License 1.5.0, access type = Credentialed users with signed DUA"
+  },
+  {
+    "evidence_id": "ev-f610ae39a70f1ea4",
+    "verification_scope": "release",
+    "target_id": "r-b871a602d150fc0d",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/egd-cxr/1.0.0/",
+    "source_title": "Eye Gaze Data for Chest X-rays — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "PhysioNet Credentialed Health Data License 1.5.0",
+      "access_type": "Credentialed users with signed DUA"
+    },
+    "evidence_description": "Documented licence = PhysioNet Credentialed Health Data License 1.5.0, access type = Credentialed users with signed DUA"
+  },
+  {
+    "evidence_id": "ev-da3de8d814c2da49",
+    "verification_scope": "release",
+    "target_id": "r-35be90875c607d30",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/",
+    "source_title": "MIMIC-Ext-MIMIC-CXR-VQA — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "PhysioNet Credentialed Health Data License 1.5.0",
+      "access_type": "Credentialed users with signed DUA"
+    },
+    "evidence_description": "Documented licence = PhysioNet Credentialed Health Data License 1.5.0, access type = Credentialed users with signed DUA"
+  },
+  {
+    "evidence_id": "ev-dd7f4c63c413af34",
+    "verification_scope": "release",
+    "target_id": "r-4192e9a062efd2f9",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/reflacx-xray-localization/1.0.0/",
+    "source_title": "REFLACX v1.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "PhysioNet Restricted Health Data License 1.5.0",
+      "access_type": "Registration and signed DUA"
+    },
+    "evidence_description": "Documented licence = PhysioNet Restricted Health Data License 1.5.0, access type = Registration and signed DUA"
+  },
+  {
+    "evidence_id": "ev-fe3d9b37b05b7fec",
+    "verification_scope": "release",
+    "target_id": "r-4495369308418dbc",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.nature.com/articles/s41597-021-01066-8",
+    "source_title": "RANZCR CLiP — www.nature.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_tasks": [
+        "Device position classification",
+        "Line segmentation"
+      ],
+      "input_structure": "NIH chest radiograph",
+      "output_structure": "Device position/Line delineation",
+      "annotation_type": [
+        "Device position",
+        "Line delineation"
+      ],
+      "annotation_granularity": "Image and line",
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "number_of_images": 30083,
+      "number_of_patients": 3791,
+      "number_of_annotators": 43,
+      "publication_year": 2021,
+      "paper_url": "https://www.nature.com/articles/s41597-021-01066-8",
+      "original_data_source": "NIH ChestX-ray14"
+    },
+    "evidence_description": "Documented original tasks = ['Device position classification', 'Line segmentation'], input structure = NIH chest radiograph, output structure = Device position/Line delineation, annotation type = ['Device position', 'Line delineation'], annotation granularity = Image and line, medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], number of images = 30083, number of patients = 3791, number of annotators = 43, publication year = 2021, paper url = https://www.nature.com/articles/s41597-021-01066-8, original data source = NIH ChestX-ray14"
+  },
+  {
+    "evidence_id": "ev-e7958eb516c67a43",
+    "verification_scope": "release",
+    "target_id": "r-1bee3311faaca48b",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.nature.com/articles/s41597-021-01066-8",
+    "source_title": "NIH Chest X-ray 14 — www.nature.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2017
+    },
+    "evidence_description": "Documented release year = 2017"
+  },
+  {
+    "evidence_id": "ev-56bb8745db1f302d",
+    "verification_scope": "release",
+    "target_id": "r-2794ded36d36ff0e",
+    "verified_at": "2026-12-23",
+    "source_url": "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest",
+    "source_title": "NIH four-finding adjudication — docs.cloud.google.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_tasks": [
+        "Finding classification"
+      ],
+      "input_structure": "NIH radiograph with view and age",
+      "output_structure": "Adjudicated labels",
+      "annotation_type": [
+        "Adjudicated labels"
+      ],
+      "annotation_granularity": "Image",
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "number_of_images": 4374,
+      "publication_year": 2019,
+      "disease": [
+        "Airspace opacity",
+        "Pneumothorax",
+        "Nodule or mass",
+        "Fracture"
+      ],
+      "homepage_url": "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest"
+    },
+    "evidence_description": "Documented original tasks = ['Finding classification'], input structure = NIH radiograph with view and age, output structure = Adjudicated labels, annotation type = ['Adjudicated labels'], annotation granularity = Image, medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], number of images = 4374, publication year = 2019, disease = ['Airspace opacity', 'Pneumothorax', 'Nodule or mass', 'Fracture'], homepage url = https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest"
+  },
+  {
+    "evidence_id": "ev-1564cf83f8dd1942",
+    "verification_scope": "release",
+    "target_id": "r-a1fb7b3f6f8e435d",
+    "verified_at": "2026-12-23",
+    "source_url": "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest",
+    "source_title": "NIH PA expert test labels — docs.cloud.google.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_tasks": [
+        "Finding classification",
+        "Normality assessment"
+      ],
+      "input_structure": "PA view from the four-finding test partition",
+      "output_structure": "Fourteen findings/Normality",
+      "annotation_type": [
+        "Fourteen findings",
+        "Normality"
+      ],
+      "annotation_granularity": "Image",
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "number_of_images": 810,
+      "number_of_annotators": 5,
+      "publication_year": 2021,
+      "homepage_url": "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest"
+    },
+    "evidence_description": "Documented original tasks = ['Finding classification', 'Normality assessment'], input structure = PA view from the four-finding test partition, output structure = Fourteen findings/Normality, annotation type = ['Fourteen findings', 'Normality'], annotation granularity = Image, medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], number of images = 810, number of annotators = 5, publication year = 2021, homepage url = https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest"
+  },
+  {
+    "evidence_id": "ev-263924dbb7aae305",
+    "verification_scope": "release",
+    "target_id": "r-19de5cc05fe484a2",
+    "verified_at": "2026-12-23",
+    "source_url": "https://aimi.stanford.edu/datasets/chexlocalize",
+    "source_title": "CheXlocalize — aimi.stanford.edu",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_tasks": [
+        "Pathology localization",
+        "Saliency evaluation"
+      ],
+      "input_structure": "CheXpert validation and test images",
+      "output_structure": "Reference segmentations/Representative points",
+      "annotation_type": [
+        "Reference segmentations",
+        "Representative points"
+      ],
+      "annotation_granularity": "Pixel and point",
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "publication_year": 2022,
+      "homepage_url": "https://aimi.stanford.edu/datasets/chexlocalize"
+    },
+    "evidence_description": "Documented original tasks = ['Pathology localization', 'Saliency evaluation'], input structure = CheXpert validation and test images, output structure = Reference segmentations/Representative points, annotation type = ['Reference segmentations', 'Representative points'], annotation granularity = Pixel and point, medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], publication year = 2022, homepage url = https://aimi.stanford.edu/datasets/chexlocalize"
+  },
+  {
+    "evidence_id": "ev-33394692fc1799a5",
+    "verification_scope": "release",
+    "target_id": "r-46658e99671c7865",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/ms-cxr/0.1/",
+    "source_title": "MS-CXR v0.1 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_tasks": [
+        "Phrase grounding"
+      ],
+      "input_structure": "Chest radiograph and finding phrase",
+      "output_structure": "Phrase-linked bounding boxes",
+      "annotation_type": [
+        "Phrase-linked bounding boxes"
+      ],
+      "annotation_granularity": "Region and sentence",
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "release_year": 2022,
+      "homepage_url": "https://physionet.org/content/ms-cxr/0.1/"
+    },
+    "evidence_description": "Documented original tasks = ['Phrase grounding'], input structure = Chest radiograph and finding phrase, output structure = Phrase-linked bounding boxes, annotation type = ['Phrase-linked bounding boxes'], annotation granularity = Region and sentence, medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], release year = 2022, homepage url = https://physionet.org/content/ms-cxr/0.1/"
+  },
+  {
+    "evidence_id": "ev-bae420a310e3b90c",
+    "verification_scope": "release",
+    "target_id": "r-c3fa70e0084f34ae",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/ms-cxr-t/1.0.0/",
+    "source_title": "MS-CXR-T v1.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_tasks": [
+        "Progression classification",
+        "Temporal sentence similarity"
+      ],
+      "input_structure": "Frontal image pairs or sentence pairs",
+      "output_structure": "Change labels/Paraphrase or contradiction",
+      "annotation_type": [
+        "Change labels",
+        "Paraphrase or contradiction"
+      ],
+      "annotation_granularity": "Temporal pair",
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "release_year": 2023,
+      "homepage_url": "https://physionet.org/content/ms-cxr-t/1.0.0/"
+    },
+    "evidence_description": "Documented original tasks = ['Progression classification', 'Temporal sentence similarity'], input structure = Frontal image pairs or sentence pairs, output structure = Change labels/Paraphrase or contradiction, annotation type = ['Change labels', 'Paraphrase or contradiction'], annotation granularity = Temporal pair, medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], release year = 2023, homepage url = https://physionet.org/content/ms-cxr-t/1.0.0/"
+  },
+  {
+    "evidence_id": "ev-cf482fe399abfeb7",
+    "verification_scope": "release",
+    "target_id": "r-46658e99671c7865",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/ms-cxr/0.1/",
+    "source_title": "MS-CXR v0.1 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "PhysioNet Credentialed Health Data License 1.5.0",
+      "access_type": "Credentialed users with signed DUA"
+    },
+    "evidence_description": "Documented licence = PhysioNet Credentialed Health Data License 1.5.0, access type = Credentialed users with signed DUA"
+  },
+  {
+    "evidence_id": "ev-3cafcddb57c83b55",
+    "verification_scope": "release",
+    "target_id": "r-c3fa70e0084f34ae",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/ms-cxr-t/1.0.0/",
+    "source_title": "MS-CXR-T v1.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "PhysioNet Credentialed Health Data License 1.5.0",
+      "access_type": "Credentialed users with signed DUA"
+    },
+    "evidence_description": "Documented licence = PhysioNet Credentialed Health Data License 1.5.0, access type = Credentialed users with signed DUA"
+  },
+  {
+    "evidence_id": "ev-eb6be2cec8bcb49a",
+    "verification_scope": "release",
+    "target_id": "r-5acc218b1843cb36",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/vindr-cxr/1.0.0/",
+    "source_title": "VinDr-CXR — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "access_type": "Credentialed users with signed DUA"
+    },
+    "evidence_description": "Documented access type = Credentialed users with signed DUA"
+  },
+  {
+    "evidence_id": "ev-d98ed2d86cf36f2b",
+    "verification_scope": "release",
+    "target_id": "r-4495369308418dbc",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.nature.com/articles/s41597-021-01066-8",
+    "source_title": "RANZCR CLiP — www.nature.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Catheter annotations on NIH radiographs.",
+    "relationship": {
+      "target_release_id": "r-1bee3311faaca48b",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Catheter annotations on NIH radiographs."
+    }
+  },
+  {
+    "evidence_id": "ev-e13d6356dcfd4276",
+    "verification_scope": "release",
+    "target_id": "r-2794ded36d36ff0e",
+    "verified_at": "2026-12-23",
+    "source_url": "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest",
+    "source_title": "NIH four-finding adjudication — docs.cloud.google.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Four-finding reference adjudication.",
+    "relationship": {
+      "target_release_id": "r-1bee3311faaca48b",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Four-finding reference adjudication."
+    }
+  },
+  {
+    "evidence_id": "ev-c05f43a13bc4c1f6",
+    "verification_scope": "release",
+    "target_id": "r-a1fb7b3f6f8e435d",
+    "verified_at": "2026-12-23",
+    "source_url": "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest",
+    "source_title": "NIH PA expert test labels — docs.cloud.google.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "PA test subset with new expert labels.",
+    "relationship": {
+      "target_release_id": "r-2794ded36d36ff0e",
+      "relationship_type": "derived_from",
+      "newly_added_information": "PA test subset with new expert labels."
+    }
+  },
+  {
+    "evidence_id": "ev-8080a214f1b3d1cf",
+    "verification_scope": "release",
+    "target_id": "r-19de5cc05fe484a2",
+    "verified_at": "2026-12-23",
+    "source_url": "https://github.com/rajpurkarlab/cheXlocalize",
+    "source_title": "CheXlocalize — github.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Uses the CheXpert validation and test partitions.",
+    "relationship": {
+      "target_release_id": "r-21d28687d0910ad2",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Uses the CheXpert validation and test partitions."
+    }
+  },
+  {
+    "evidence_id": "ev-37baf8af5ed1515b",
+    "verification_scope": "release",
+    "target_id": "r-46658e99671c7865",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/ms-cxr/0.1/",
+    "source_title": "MS-CXR v0.1 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "ImaGenome candidate phrases inform annotation.",
+    "relationship": {
+      "target_release_id": "r-54a291876ddcaac6",
+      "relationship_type": "derived_from",
+      "newly_added_information": "ImaGenome candidate phrases inform annotation."
+    }
+  },
+  {
+    "evidence_id": "ev-273a0067e4121487",
+    "verification_scope": "release",
+    "target_id": "r-c3fa70e0084f34ae",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/ms-cxr-t/1.0.0/",
+    "source_title": "MS-CXR-T v1.0.0 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Temporal image supervision builds on progression annotations.",
+    "relationship": {
+      "target_release_id": "r-54a291876ddcaac6",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Temporal image supervision builds on progression annotations."
+    }
+  },
+  {
+    "evidence_id": "ev-348a50ccad55469d",
+    "verification_scope": "release",
+    "target_id": "r-46658e99671c7865",
+    "verified_at": "2026-12-23",
+    "source_url": "https://physionet.org/content/ms-cxr/0.1/",
+    "source_title": "MS-CXR v0.1 — physionet.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Phrase grounding references MIMIC-CXR v2.",
+    "relationship": {
+      "target_release_id": "r-7c17108a9049e653",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Phrase grounding references MIMIC-CXR v2."
+    }
+  },
+  {
+    "evidence_id": "ev-fa4b05cdde76bca7",
+    "verification_scope": "release",
+    "target_id": "r-c5dc89cd4cb470b6",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/1803.01199",
+    "source_title": "SZ-CXR — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "original_tasks": [
+        "Tuberculosis classification"
+      ],
+      "input_structure": "Shenzhen Hospital chest radiograph",
+      "output_structure": "TB status",
+      "annotation_type": [
+        "TB status"
+      ],
+      "annotation_granularity": "Image",
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Chest radiography"
+      ],
+      "anatomical_region": [
+        "Chest"
+      ],
+      "number_of_images": 662,
+      "disease": [
+        "Tuberculosis"
+      ],
+      "original_data_source": "Shenzhen No. 3 People's Hospital"
+    },
+    "evidence_description": "Documented original tasks = ['Tuberculosis classification'], input structure = Shenzhen Hospital chest radiograph, output structure = TB status, annotation type = ['TB status'], annotation granularity = Image, medical specialty = ['Radiology'], imaging modality = ['Chest radiography'], anatomical region = ['Chest'], number of images = 662, disease = ['Tuberculosis'], original data source = Shenzhen No. 3 People's Hospital"
   }
 ]

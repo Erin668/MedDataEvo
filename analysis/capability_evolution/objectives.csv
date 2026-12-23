@@ -58,7 +58,7 @@ release_year,target_capabilities,release_count
 2022,C2,6
 2022,C3,76
 2022,C5,1
-2023,C1,32
+2023,C1,31
 2023,C10,2
 2023,C2,13
 2023,C3,56
@@ -69,6 +69,6 @@ release_year,target_capabilities,release_count
 2024,C2,8
 2024,C3,22
 2024,C5,1
-2025,C1,2
+2025,C1,3
 2025,C10,1
 2025,C3,3

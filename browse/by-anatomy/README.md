@@ -527,7 +527,7 @@
 
 | Dataset | Year | Task |
 |---|---|---|
-| [CXR-LT](../../dataset-cards/r-d4e257d968768d11.md) [↗](https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/) | 2023 | Cls |
+| [CXR-LT](../../dataset-cards/r-d4e257d968768d11.md) [↗](https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/) | 2025 | Cls |
 
 ## Carotid Arteries (1)
 
@@ -581,8 +581,8 @@
 
 | Dataset | Year | Task |
 |---|---|---|
-| [VinDr-PCXR](../../dataset-cards/r-f04d4215a0a0db6a.md) [↗](https://physionet.org/content/vindr-pcxr/1.0.0/) | Unknown | NA |
-| [VinDr-CXR](../../dataset-cards/r-5acc218b1843cb36.md) [↗](https://physionet.org/content/vindr-cxr/1.0.0/) | Unknown | NA |
+| [VinDr-PCXR](../../dataset-cards/r-f04d4215a0a0db6a.md) [↗](https://physionet.org/content/vindr-pcxr/1.0.0/) | 2022 | NA |
+| [VinDr-CXR](../../dataset-cards/r-5acc218b1843cb36.md) [↗](https://physionet.org/content/vindr-cxr/1.0.0/) | 2021 | NA |
 | [CT-RATE](../../dataset-cards/r-b98240912f889a48.md) [↗](https://huggingface.co/datasets/ibrahimhamamci/CT-RATE) | 2024 | Cls |
 | [LOLA11](../../dataset-cards/r-b8a76611beda89e3.md) [↗](https://lola11.grand-challenge.org) | 2011 | Seg |
 | [COVID-19-AR](../../dataset-cards/r-f4cc892abbdae0c5.md) [↗](https://www.cancerimagingarchive.net/collection/covid-19-ar/) | 2020 | Cls |
@@ -1836,7 +1836,7 @@
 |---|---|---|
 | [TN-SCUI2020](../../dataset-cards/r-3d2cc121f072a6c4.md) [↗](https://tn-scui2020.grand-challenge.org/) | 2020 | Cls |
 
-## Unknown (84)
+## Unknown (103)
 
 | Dataset | Year | Task |
 |---|---|---|
@@ -1924,6 +1924,25 @@
 | [STIR](../../dataset-cards/r-f910fae330546b17.md) [↗](https://www.selectdataset.com/dataset/26e0a0e638714c2537a15140182e6f1c) | 2023 | Track |
 | [Egosurgery](../../dataset-cards/r-bdf88b11747b28b7.md) [↗](https://github.com/Fujiry0/EgoSurgery) | 2024 | Cls, Det |
 | [MedVidQA](../../dataset-cards/r-17c5597bda0055a3.md) [↗](https://opendatalab.org.cn/MedVidQA/download) | 2022 | VQA |
+| [MIMIC-CXR v2.0.0](../../dataset-cards/r-7c17108a9049e653.md) [↗](https://physionet.org/content/mimic-cxr/2.0.0/) | 2019 | Unknown |
+| [MIMIC-CXR-JPG v2.0.0](../../dataset-cards/r-61c7bb9c296df102.md) [↗](https://physionet.org/content/mimic-cxr-jpg/2.0.0/) | 2019 | Unknown |
+| [Chest ImaGenome v1.0.0](../../dataset-cards/r-54a291876ddcaac6.md) [↗](https://physionet.org/content/chest-imagenome/1.0.0/) | 2021 | Unknown |
+| [REFLACX v1.0.0](../../dataset-cards/r-4192e9a062efd2f9.md) [↗](https://physionet.org/content/reflacx-xray-localization/1.0.0/) | 2021 | Unknown |
+| [Eye Gaze Data for Chest X-rays](../../dataset-cards/r-b871a602d150fc0d.md) [↗](https://physionet.org/content/egd-cxr/1.0.0/) | 2020 | Unknown |
+| [MIMIC-Ext-MIMIC-CXR-VQA](../../dataset-cards/r-35be90875c607d30.md) [↗](https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/) | 2024 | Unknown |
+| [CAD-Chest v1.0](../../dataset-cards/r-e7e31222acb46487.md) [↗](https://physionet.org/content/cad-chest/1.0/) | 2023 | Unknown |
+| [ChestX-ray8 (CVPR paper)](../../dataset-cards/r-d9c2f9cd69d954d7.md) [↗](https://openaccess.thecvf.com/content_cvpr_2017/papers/Wang_ChestX-ray8_Hospital-Scale_Chest_CVPR_2017_paper.pdf) | Unknown | Unknown |
+| [CheXpert Plus](../../dataset-cards/r-1709263e9943fa5f.md) [↗](https://arxiv.org/pdf/2405.19538) | Unknown | Unknown |
+| [PadChest](../../dataset-cards/r-3e83a57966a8368d.md) [↗](https://bimcv.cipf.es/bimcv-projects/padchest/) | Unknown | Unknown |
+| [PadChest-GR](../../dataset-cards/r-46c89bc7da716bf1.md) [↗](https://bimcv.cipf.es/bimcv-projects/padchest-gr/) | Unknown | Unknown |
+| [CheXmask v1.0.0](../../dataset-cards/r-967b0c42455a0cc6.md) [↗](https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/) | 2025 | Unknown |
+| [ChestMNIST v1](../../dataset-cards/r-14331ba64490f49a.md) [↗](https://medmnist.com/v1) | Unknown | Unknown |
+| [PneumoniaMNIST v1](../../dataset-cards/r-e9bf4227ff44329e.md) [↗](https://medmnist.com/v1) | Unknown | Unknown |
+| [NIH four-finding adjudication](../../dataset-cards/r-2794ded36d36ff0e.md) [↗](https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest) | Unknown | Unknown |
+| [NIH PA expert test labels](../../dataset-cards/r-a1fb7b3f6f8e435d.md) [↗](https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest) | Unknown | Unknown |
+| [CheXlocalize](../../dataset-cards/r-19de5cc05fe484a2.md) [↗](https://aimi.stanford.edu/datasets/chexlocalize) | Unknown | Unknown |
+| [MS-CXR v0.1](../../dataset-cards/r-46658e99671c7865.md) [↗](https://physionet.org/content/ms-cxr/0.1/) | 2022 | Unknown |
+| [MS-CXR-T v1.0.0](../../dataset-cards/r-c3fa70e0084f34ae.md) [↗](https://physionet.org/content/ms-cxr-t/1.0.0/) | 2023 | Unknown |
 
 ## Uterus (8)
 

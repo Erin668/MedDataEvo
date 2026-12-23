@@ -33406,5 +33406,233 @@
     "original_metadata": "| 75 | [Ophora-160K](https://github.com/uni-medical/Ophora) | 2025 | Video | Microscopy | Retina | 9819 | Yes | Captioning | Video caption |",
     "location": "#L1546",
     "release_id": "r-22ebe07fc5881a19"
+  },
+  {
+    "upstream_record_id": "src-7c17108a9049e653",
+    "upstream_url": "https://physionet.org/content/mimic-cxr/2.0.0/",
+    "location": "chest-cx/cx",
+    "original_metadata": {
+      "section": "Independent chest radiography sources",
+      "key": "cx",
+      "name": "MIMIC-CXR v2.0.0",
+      "url": "https://physionet.org/content/mimic-cxr/2.0.0/"
+    },
+    "release_id": "r-7c17108a9049e653"
+  },
+  {
+    "upstream_record_id": "src-61c7bb9c296df102",
+    "upstream_url": "https://physionet.org/content/mimic-cxr-jpg/2.0.0/",
+    "location": "chest-jpg/jpg",
+    "original_metadata": {
+      "section": "Independent chest radiography sources",
+      "key": "jpg",
+      "name": "MIMIC-CXR-JPG v2.0.0",
+      "url": "https://physionet.org/content/mimic-cxr-jpg/2.0.0/"
+    },
+    "release_id": "r-61c7bb9c296df102"
+  },
+  {
+    "upstream_record_id": "src-54a291876ddcaac6",
+    "upstream_url": "https://physionet.org/content/chest-imagenome/1.0.0/",
+    "location": "chest-ima/ima",
+    "original_metadata": {
+      "section": "Independent chest radiography sources",
+      "key": "ima",
+      "name": "Chest ImaGenome v1.0.0",
+      "url": "https://physionet.org/content/chest-imagenome/1.0.0/"
+    },
+    "release_id": "r-54a291876ddcaac6"
+  },
+  {
+    "upstream_record_id": "src-4192e9a062efd2f9",
+    "upstream_url": "https://physionet.org/content/reflacx-xray-localization/1.0.0/",
+    "location": "chest-ref/ref",
+    "original_metadata": {
+      "section": "Independent chest radiography sources",
+      "key": "ref",
+      "name": "REFLACX v1.0.0",
+      "url": "https://physionet.org/content/reflacx-xray-localization/1.0.0/"
+    },
+    "release_id": "r-4192e9a062efd2f9"
+  },
+  {
+    "upstream_record_id": "src-b871a602d150fc0d",
+    "upstream_url": "https://physionet.org/content/egd-cxr/1.0.0/",
+    "location": "chest-egd/egd",
+    "original_metadata": {
+      "section": "Independent chest radiography sources",
+      "key": "egd",
+      "name": "Eye Gaze Data for Chest X-rays",
+      "url": "https://physionet.org/content/egd-cxr/1.0.0/"
+    },
+    "release_id": "r-b871a602d150fc0d"
+  },
+  {
+    "upstream_record_id": "src-35be90875c607d30",
+    "upstream_url": "https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/",
+    "location": "chest-vqa/vqa",
+    "original_metadata": {
+      "section": "Independent chest radiography sources",
+      "key": "vqa",
+      "name": "MIMIC-Ext-MIMIC-CXR-VQA",
+      "url": "https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/"
+    },
+    "release_id": "r-35be90875c607d30"
+  },
+  {
+    "upstream_record_id": "src-e7e31222acb46487",
+    "upstream_url": "https://physionet.org/content/cad-chest/1.0/",
+    "location": "chest-cad/cad",
+    "original_metadata": {
+      "section": "Independent chest radiography sources",
+      "key": "cad",
+      "name": "CAD-Chest v1.0",
+      "url": "https://physionet.org/content/cad-chest/1.0/"
+    },
+    "release_id": "r-e7e31222acb46487"
+  },
+  {
+    "upstream_record_id": "src-d9c2f9cd69d954d7",
+    "upstream_url": "https://openaccess.thecvf.com/content_cvpr_2017/papers/Wang_ChestX-ray8_Hospital-Scale_Chest_CVPR_2017_paper.pdf",
+    "location": "chest-nih8/nih8",
+    "original_metadata": {
+      "section": "Independent chest radiography sources",
+      "key": "nih8",
+      "name": "ChestX-ray8 (CVPR paper)",
+      "url": "https://openaccess.thecvf.com/content_cvpr_2017/papers/Wang_ChestX-ray8_Hospital-Scale_Chest_CVPR_2017_paper.pdf"
+    },
+    "release_id": "r-d9c2f9cd69d954d7"
+  },
+  {
+    "upstream_record_id": "src-1709263e9943fa5f",
+    "upstream_url": "https://arxiv.org/pdf/2405.19538",
+    "location": "chest-plus/plus",
+    "original_metadata": {
+      "section": "Independent chest radiography sources",
+      "key": "plus",
+      "name": "CheXpert Plus",
+      "url": "https://arxiv.org/pdf/2405.19538"
+    },
+    "release_id": "r-1709263e9943fa5f"
+  },
+  {
+    "upstream_record_id": "src-3e83a57966a8368d",
+    "upstream_url": "https://bimcv.cipf.es/bimcv-projects/padchest/",
+    "location": "chest-pad/pad",
+    "original_metadata": {
+      "section": "Independent chest radiography sources",
+      "key": "pad",
+      "name": "PadChest",
+      "url": "https://bimcv.cipf.es/bimcv-projects/padchest/"
+    },
+    "release_id": "r-3e83a57966a8368d"
+  },
+  {
+    "upstream_record_id": "src-46c89bc7da716bf1",
+    "upstream_url": "https://bimcv.cipf.es/bimcv-projects/padchest-gr/",
+    "location": "chest-gr/gr",
+    "original_metadata": {
+      "section": "Independent chest radiography sources",
+      "key": "gr",
+      "name": "PadChest-GR",
+      "url": "https://bimcv.cipf.es/bimcv-projects/padchest-gr/"
+    },
+    "release_id": "r-46c89bc7da716bf1"
+  },
+  {
+    "upstream_record_id": "src-967b0c42455a0cc6",
+    "upstream_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/",
+    "location": "chest-mask/mask",
+    "original_metadata": {
+      "section": "Independent chest radiography sources",
+      "key": "mask",
+      "name": "CheXmask v1.0.0",
+      "url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/"
+    },
+    "release_id": "r-967b0c42455a0cc6"
+  },
+  {
+    "upstream_record_id": "src-14331ba64490f49a",
+    "upstream_url": "https://medmnist.com/v1",
+    "location": "chest-mn/mn",
+    "original_metadata": {
+      "section": "Independent chest radiography sources",
+      "key": "mn",
+      "name": "ChestMNIST v1",
+      "url": "https://medmnist.com/v1"
+    },
+    "release_id": "r-14331ba64490f49a"
+  },
+  {
+    "upstream_record_id": "src-e9bf4227ff44329e",
+    "upstream_url": "https://medmnist.com/v1",
+    "location": "chest-pmn/pmn",
+    "original_metadata": {
+      "section": "Independent chest radiography sources",
+      "key": "pmn",
+      "name": "PneumoniaMNIST v1",
+      "url": "https://medmnist.com/v1"
+    },
+    "release_id": "r-e9bf4227ff44329e"
+  },
+  {
+    "upstream_record_id": "src-2794ded36d36ff0e",
+    "upstream_url": "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest",
+    "location": "chest-ng4/ng4",
+    "original_metadata": {
+      "section": "Independent chest radiography sources",
+      "key": "ng4",
+      "name": "NIH four-finding adjudication",
+      "url": "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest"
+    },
+    "release_id": "r-2794ded36d36ff0e"
+  },
+  {
+    "upstream_record_id": "src-a1fb7b3f6f8e435d",
+    "upstream_url": "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest",
+    "location": "chest-ng14/ng14",
+    "original_metadata": {
+      "section": "Independent chest radiography sources",
+      "key": "ng14",
+      "name": "NIH PA expert test labels",
+      "url": "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest"
+    },
+    "release_id": "r-a1fb7b3f6f8e435d"
+  },
+  {
+    "upstream_record_id": "src-19de5cc05fe484a2",
+    "upstream_url": "https://aimi.stanford.edu/datasets/chexlocalize",
+    "location": "chest-loc/loc",
+    "original_metadata": {
+      "section": "Independent chest radiography sources",
+      "key": "loc",
+      "name": "CheXlocalize",
+      "url": "https://aimi.stanford.edu/datasets/chexlocalize"
+    },
+    "release_id": "r-19de5cc05fe484a2"
+  },
+  {
+    "upstream_record_id": "src-46658e99671c7865",
+    "upstream_url": "https://physionet.org/content/ms-cxr/0.1/",
+    "location": "chest-ms/ms",
+    "original_metadata": {
+      "section": "Independent chest radiography sources",
+      "key": "ms",
+      "name": "MS-CXR v0.1",
+      "url": "https://physionet.org/content/ms-cxr/0.1/"
+    },
+    "release_id": "r-46658e99671c7865"
+  },
+  {
+    "upstream_record_id": "src-c3fa70e0084f34ae",
+    "upstream_url": "https://physionet.org/content/ms-cxr-t/1.0.0/",
+    "location": "chest-mst/mst",
+    "original_metadata": {
+      "section": "Independent chest radiography sources",
+      "key": "mst",
+      "name": "MS-CXR-T v1.0.0",
+      "url": "https://physionet.org/content/ms-cxr-t/1.0.0/"
+    },
+    "release_id": "r-c3fa70e0084f34ae"
   }
 ]

@@ -14,13 +14,13 @@ Dates denote the stated event. Edition names and paper dates do not establish re
 
 | Year | Event | Resource | Clinical or upstream source | Evidence |
 |---|---|---|---|---|
-| 2019 | Release 2.0.0 | MIMIC-CXR | BIDMC, Boston. Patients with emergency chest imaging in 2011–2016, followed across the hospital archive in that interval. | [C](https://physionet.org/content/mimic-cxr/2.0.0/) |
-| 2019 | Release 2.0.0 | MIMIC-CXR-JPG | MIMIC-CXR DICOM files and reports | [J](https://physionet.org/content/mimic-cxr-jpg/2.0.0/) |
-| 2020 | Release 1.0 | Eye Gaze Data | MIMIC images selected using emergency notes from MIMIC-IV | [E](https://physionet.org/content/egd-cxr/1.0.0/) |
+| 2019 | Release 2.0.0 | [MIMIC-CXR](../../dataset-cards/r-7c17108a9049e653.md) | BIDMC, Boston. Patients with emergency chest imaging in 2011–2016, followed across the hospital archive in that interval. | [C](https://physionet.org/content/mimic-cxr/2.0.0/) |
+| 2019 | Release 2.0.0 | [MIMIC-CXR-JPG](../../dataset-cards/r-61c7bb9c296df102.md) | MIMIC-CXR DICOM files and reports | [J](https://physionet.org/content/mimic-cxr-jpg/2.0.0/) |
+| 2020 | Release 1.0 | [Eye Gaze Data](../../dataset-cards/r-b871a602d150fc0d.md) | MIMIC images selected using emergency notes from MIMIC-IV | [E](https://physionet.org/content/egd-cxr/1.0.0/) |
 | 2020 | Use documented by Eye Gaze Data | MIMIC-IV | BIDMC clinical systems. Version used by each derivative unspecified. | [E](https://physionet.org/content/egd-cxr/1.0.0/) [M](https://physionet.org/content/mimiciv/2.2/) |
-| 2021 | Release 1.0 | REFLACX | MIMIC frontal radiographs with eligible JPG label records | [R](https://physionet.org/content/reflacx-xray-localization/1.0.0/) |
-| 2021 | Release 1.0 | Chest ImaGenome | MIMIC-CXR images and reports | [I](https://physionet.org/content/chest-imagenome/1.0.0/) |
-| 2024 | Release 1.0 | MIMIC-CXR-VQA | MIMIC-CXR-JPG, Chest ImaGenome and MIMIC-IV | [V](https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/) |
+| 2021 | Release 1.0 | [REFLACX](../../dataset-cards/r-4192e9a062efd2f9.md) | MIMIC frontal radiographs with eligible JPG label records | [R](https://physionet.org/content/reflacx-xray-localization/1.0.0/) |
+| 2021 | Release 1.0 | [Chest ImaGenome](../../dataset-cards/r-54a291876ddcaac6.md) | MIMIC-CXR images and reports | [I](https://physionet.org/content/chest-imagenome/1.0.0/) |
+| 2024 | Release 1.0 | [MIMIC-CXR-VQA](../../dataset-cards/r-35be90875c607d30.md) | MIMIC-CXR-JPG, Chest ImaGenome and MIMIC-IV | [V](https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/) |
 
 ## Documented relationships
 

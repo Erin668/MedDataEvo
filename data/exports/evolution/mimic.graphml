@@ -1,17 +1,18 @@
 <graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
-  <key id="d29" for="edge" attr.name="evidence_urls" attr.type="string" />
-  <key id="d28" for="edge" attr.name="references" attr.type="string" />
-  <key id="d27" for="edge" attr.name="evidence" attr.type="string" />
-  <key id="d26" for="edge" attr.name="types" attr.type="string" />
-  <key id="d25" for="edge" attr.name="status" attr.type="string" />
-  <key id="d24" for="edge" attr.name="relation" attr.type="string" />
-  <key id="d23" for="edge" attr.name="target" attr.type="string" />
-  <key id="d22" for="edge" attr.name="source" attr.type="string" />
-  <key id="d21" for="edge" attr.name="id" attr.type="string" />
-  <key id="d20" for="edge" attr.name="case" attr.type="string" />
-  <key id="d19" for="edge" attr.name="directional" attr.type="boolean" />
-  <key id="d18" for="node" attr.name="evidence_urls" attr.type="string" />
-  <key id="d17" for="node" attr.name="position" attr.type="string" />
+  <key id="d30" for="edge" attr.name="evidence_urls" attr.type="string" />
+  <key id="d29" for="edge" attr.name="references" attr.type="string" />
+  <key id="d28" for="edge" attr.name="evidence" attr.type="string" />
+  <key id="d27" for="edge" attr.name="types" attr.type="string" />
+  <key id="d26" for="edge" attr.name="status" attr.type="string" />
+  <key id="d25" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d24" for="edge" attr.name="target" attr.type="string" />
+  <key id="d23" for="edge" attr.name="source" attr.type="string" />
+  <key id="d22" for="edge" attr.name="id" attr.type="string" />
+  <key id="d21" for="edge" attr.name="case" attr.type="string" />
+  <key id="d20" for="edge" attr.name="directional" attr.type="boolean" />
+  <key id="d19" for="node" attr.name="evidence_urls" attr.type="string" />
+  <key id="d18" for="node" attr.name="position" attr.type="string" />
+  <key id="d17" for="node" attr.name="inventory_release" attr.type="string" />
   <key id="d16" for="node" attr.name="references" attr.type="string" />
   <key id="d15" for="node" attr.name="observations" attr.type="string" />
   <key id="d14" for="node" attr.name="capability" attr.type="string" />
@@ -43,8 +44,9 @@
       <data key="d14">Joint image and text modelling</data>
       <data key="d15">Retrospective source studies</data>
       <data key="d16">["C"]</data>
-      <data key="d17">[0, 0]</data>
-      <data key="d18">["https://physionet.org/content/mimic-cxr/2.0.0/"]</data>
+      <data key="d17">r-7c17108a9049e653</data>
+      <data key="d18">[0, 0]</data>
+      <data key="d19">["https://physionet.org/content/mimic-cxr/2.0.0/"]</data>
     </node>
     <node id="jpg">
       <data key="d5">mimic</data>
@@ -59,8 +61,9 @@
       <data key="d14">Weakly supervised finding classification</data>
       <data key="d15">Same radiographs, new encoding and labels</data>
       <data key="d16">["J"]</data>
-      <data key="d17">[1, 0]</data>
-      <data key="d18">["https://physionet.org/content/mimic-cxr-jpg/2.0.0/"]</data>
+      <data key="d17">r-61c7bb9c296df102</data>
+      <data key="d18">[1, 0]</data>
+      <data key="d19">["https://physionet.org/content/mimic-cxr-jpg/2.0.0/"]</data>
     </node>
     <node id="ref">
       <data key="d5">mimic</data>
@@ -75,8 +78,9 @@
       <data key="d14">Spatial grounding from reader behaviour</data>
       <data key="d15">Reused imaging with new reader measurements</data>
       <data key="d16">["R"]</data>
-      <data key="d17">[2, 0]</data>
-      <data key="d18">["https://physionet.org/content/reflacx-xray-localization/1.0.0/"]</data>
+      <data key="d17">r-4192e9a062efd2f9</data>
+      <data key="d18">[2, 0]</data>
+      <data key="d19">["https://physionet.org/content/reflacx-xray-localization/1.0.0/"]</data>
     </node>
     <node id="egd">
       <data key="d5">mimic</data>
@@ -91,8 +95,9 @@
       <data key="d14">Multimodal fusion and explanation</data>
       <data key="d15">Reused imaging with new reader measurements</data>
       <data key="d16">["E"]</data>
-      <data key="d17">[1, 2]</data>
-      <data key="d18">["https://physionet.org/content/egd-cxr/1.0.0/"]</data>
+      <data key="d17">r-b871a602d150fc0d</data>
+      <data key="d18">[1, 2]</data>
+      <data key="d19">["https://physionet.org/content/egd-cxr/1.0.0/"]</data>
     </node>
     <node id="iv">
       <data key="d5">mimic</data>
@@ -107,8 +112,8 @@
       <data key="d14">Clinical record linkage</data>
       <data key="d15">Existing clinical records, separate source</data>
       <data key="d16">["E", "M"]</data>
-      <data key="d17">[2, 2]</data>
-      <data key="d18">["https://physionet.org/content/egd-cxr/1.0.0/", "https://physionet.org/content/mimiciv/2.2/"]</data>
+      <data key="d18">[2, 2]</data>
+      <data key="d19">["https://physionet.org/content/egd-cxr/1.0.0/", "https://physionet.org/content/mimiciv/2.2/"]</data>
     </node>
     <node id="ima">
       <data key="d5">mimic</data>
@@ -123,8 +128,9 @@
       <data key="d14">Anatomical grounding and longitudinal reasoning</data>
       <data key="d15">Reused imaging with generated and curated supervision</data>
       <data key="d16">["I"]</data>
-      <data key="d17">[0, 1]</data>
-      <data key="d18">["https://physionet.org/content/chest-imagenome/1.0.0/"]</data>
+      <data key="d17">r-54a291876ddcaac6</data>
+      <data key="d18">[0, 1]</data>
+      <data key="d19">["https://physionet.org/content/chest-imagenome/1.0.0/"]</data>
     </node>
     <node id="vqa">
       <data key="d5">mimic</data>
@@ -139,138 +145,139 @@
       <data key="d14">Image-conditioned queries and verification</data>
       <data key="d15">Reused imaging and records with generated questions</data>
       <data key="d16">["V"]</data>
-      <data key="d17">[1, 1]</data>
-      <data key="d18">["https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/"]</data>
+      <data key="d17">r-35be90875c607d30</data>
+      <data key="d18">[1, 1]</data>
+      <data key="d19">["https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/"]</data>
     </node>
     <edge source="cx" target="jpg">
-      <data key="d19">True</data>
-      <data key="d20">mimic</data>
-      <data key="d21">E01</data>
-      <data key="d22">cx</data>
-      <data key="d23">jpg</data>
-      <data key="d24">derivation</data>
-      <data key="d25">confirmed</data>
-      <data key="d26">["Annotation enrichment", "Synthetic annotation generation", "Format conversion"]</data>
-      <data key="d27">Original DICOMs undergo normalization and conversion. Two rule-based systems extract study labels from the reports.</data>
-      <data key="d28">["C", "J"]</data>
-      <data key="d29">["https://physionet.org/content/mimic-cxr/2.0.0/", "https://physionet.org/content/mimic-cxr-jpg/2.0.0/"]</data>
+      <data key="d20">True</data>
+      <data key="d21">mimic</data>
+      <data key="d22">E01</data>
+      <data key="d23">cx</data>
+      <data key="d24">jpg</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Synthetic annotation generation", "Format conversion"]</data>
+      <data key="d28">Original DICOMs undergo normalization and conversion. Two rule-based systems extract study labels from the reports.</data>
+      <data key="d29">["C", "J"]</data>
+      <data key="d30">["https://physionet.org/content/mimic-cxr/2.0.0/", "https://physionet.org/content/mimic-cxr-jpg/2.0.0/"]</data>
     </edge>
     <edge source="cx" target="ima">
-      <data key="d19">True</data>
-      <data key="d20">mimic</data>
-      <data key="d21">E02</data>
-      <data key="d22">cx</data>
-      <data key="d23">ima</data>
-      <data key="d24">derivation</data>
-      <data key="d25">confirmed</data>
-      <data key="d26">["Annotation enrichment", "Task reformulation", "Synthetic annotation generation"]</data>
-      <data key="d27">The authors generated 242,072 frontal scene graphs from imaging and 217,013 reports using atlas localization and text rules.</data>
-      <data key="d28">["C", "I"]</data>
-      <data key="d29">["https://physionet.org/content/mimic-cxr/2.0.0/", "https://physionet.org/content/chest-imagenome/1.0.0/"]</data>
+      <data key="d20">True</data>
+      <data key="d21">mimic</data>
+      <data key="d22">E02</data>
+      <data key="d23">cx</data>
+      <data key="d24">ima</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Task reformulation", "Synthetic annotation generation"]</data>
+      <data key="d28">The authors generated 242,072 frontal scene graphs from imaging and 217,013 reports using atlas localization and text rules.</data>
+      <data key="d29">["C", "I"]</data>
+      <data key="d30">["https://physionet.org/content/mimic-cxr/2.0.0/", "https://physionet.org/content/chest-imagenome/1.0.0/"]</data>
     </edge>
     <edge source="cx" target="egd">
-      <data key="d19">True</data>
-      <data key="d20">mimic</data>
-      <data key="d21">E03</data>
-      <data key="d22">cx</data>
-      <data key="d23">egd</data>
-      <data key="d24">derivation</data>
-      <data key="d25">confirmed</data>
-      <data key="d26">["Re-annotation", "Annotation enrichment", "Task reformulation", "Multimodal integration"]</data>
-      <data key="d27">The investigators retrieved matching MIMIC radiographs for the selected cases and recorded fresh interpretations with gaze.</data>
-      <data key="d28">["C", "E"]</data>
-      <data key="d29">["https://physionet.org/content/mimic-cxr/2.0.0/", "https://physionet.org/content/egd-cxr/1.0.0/"]</data>
+      <data key="d20">True</data>
+      <data key="d21">mimic</data>
+      <data key="d22">E03</data>
+      <data key="d23">cx</data>
+      <data key="d24">egd</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Re-annotation", "Annotation enrichment", "Task reformulation", "Multimodal integration"]</data>
+      <data key="d28">The investigators retrieved matching MIMIC radiographs for the selected cases and recorded fresh interpretations with gaze.</data>
+      <data key="d29">["C", "E"]</data>
+      <data key="d30">["https://physionet.org/content/mimic-cxr/2.0.0/", "https://physionet.org/content/egd-cxr/1.0.0/"]</data>
     </edge>
     <edge source="cx" target="ref">
-      <data key="d19">True</data>
-      <data key="d20">mimic</data>
-      <data key="d21">E05</data>
-      <data key="d22">cx</data>
-      <data key="d23">ref</data>
-      <data key="d24">derivation</data>
-      <data key="d25">confirmed</data>
-      <data key="d26">["Re-annotation", "Annotation enrichment", "Task reformulation", "Multimodal integration"]</data>
-      <data key="d27">Five radiologists re-read selected frontal images, recorded dictations and provided localized findings.</data>
-      <data key="d28">["R"]</data>
-      <data key="d29">["https://physionet.org/content/reflacx-xray-localization/1.0.0/"]</data>
+      <data key="d20">True</data>
+      <data key="d21">mimic</data>
+      <data key="d22">E05</data>
+      <data key="d23">cx</data>
+      <data key="d24">ref</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Re-annotation", "Annotation enrichment", "Task reformulation", "Multimodal integration"]</data>
+      <data key="d28">Five radiologists re-read selected frontal images, recorded dictations and provided localized findings.</data>
+      <data key="d29">["R"]</data>
+      <data key="d30">["https://physionet.org/content/reflacx-xray-localization/1.0.0/"]</data>
     </edge>
     <edge source="jpg" target="ref">
-      <data key="d19">True</data>
-      <data key="d20">mimic</data>
-      <data key="d21">E06</data>
-      <data key="d22">jpg</data>
-      <data key="d23">ref</data>
-      <data key="d24">selection</data>
-      <data key="d25">confirmed</data>
-      <data key="d26">[]</data>
-      <data key="d27">Eligibility required presence in the JPG label table. This establishes a filter only.</data>
-      <data key="d28">["R"]</data>
-      <data key="d29">["https://physionet.org/content/reflacx-xray-localization/1.0.0/"]</data>
+      <data key="d20">True</data>
+      <data key="d21">mimic</data>
+      <data key="d22">E06</data>
+      <data key="d23">jpg</data>
+      <data key="d24">ref</data>
+      <data key="d25">selection</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">[]</data>
+      <data key="d28">Eligibility required presence in the JPG label table. This establishes a filter only.</data>
+      <data key="d29">["R"]</data>
+      <data key="d30">["https://physionet.org/content/reflacx-xray-localization/1.0.0/"]</data>
     </edge>
     <edge source="jpg" target="vqa">
-      <data key="d19">True</data>
-      <data key="d20">mimic</data>
-      <data key="d21">E07</data>
-      <data key="d22">jpg</data>
-      <data key="d23">vqa</data>
-      <data key="d24">integration</data>
-      <data key="d25">confirmed</data>
-      <data key="d26">["Task reformulation", "Dataset combination", "Benchmark construction"]</data>
-      <data key="d27">The data description names JPG among the inputs. One frontal view represents a study in the question benchmark.</data>
-      <data key="d28">["V"]</data>
-      <data key="d29">["https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/"]</data>
+      <data key="d20">True</data>
+      <data key="d21">mimic</data>
+      <data key="d22">E07</data>
+      <data key="d23">jpg</data>
+      <data key="d24">vqa</data>
+      <data key="d25">integration</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Task reformulation", "Dataset combination", "Benchmark construction"]</data>
+      <data key="d28">The data description names JPG among the inputs. One frontal view represents a study in the question benchmark.</data>
+      <data key="d29">["V"]</data>
+      <data key="d30">["https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/"]</data>
     </edge>
     <edge source="egd" target="ref">
-      <data key="d19">False</data>
-      <data key="d20">mimic</data>
-      <data key="d21">E10</data>
-      <data key="d22">egd</data>
-      <data key="d23">ref</data>
-      <data key="d24">candidate</data>
-      <data key="d25">suspected</data>
-      <data key="d26">[]</data>
-      <data key="d27">Both reading studies sampled MIMIC images. A shared radiograph remains possible until DICOM identifiers are intersected.</data>
-      <data key="d28">["E", "R"]</data>
-      <data key="d29">["https://physionet.org/content/egd-cxr/1.0.0/", "https://physionet.org/content/reflacx-xray-localization/1.0.0/"]</data>
+      <data key="d20">False</data>
+      <data key="d21">mimic</data>
+      <data key="d22">E10</data>
+      <data key="d23">egd</data>
+      <data key="d24">ref</data>
+      <data key="d25">candidate</data>
+      <data key="d26">suspected</data>
+      <data key="d27">[]</data>
+      <data key="d28">Both reading studies sampled MIMIC images. A shared radiograph remains possible until DICOM identifiers are intersected.</data>
+      <data key="d29">["E", "R"]</data>
+      <data key="d30">["https://physionet.org/content/egd-cxr/1.0.0/", "https://physionet.org/content/reflacx-xray-localization/1.0.0/"]</data>
     </edge>
     <edge source="iv" target="egd">
-      <data key="d19">True</data>
-      <data key="d20">mimic</data>
-      <data key="d21">E04</data>
-      <data key="d22">iv</data>
-      <data key="d23">egd</data>
-      <data key="d24">selection</data>
-      <data key="d25">confirmed</data>
-      <data key="d26">[]</data>
-      <data key="d27">Emergency notes supplied inclusion and exclusion criteria. No specific database version is inferred.</data>
-      <data key="d28">["E"]</data>
-      <data key="d29">["https://physionet.org/content/egd-cxr/1.0.0/"]</data>
+      <data key="d20">True</data>
+      <data key="d21">mimic</data>
+      <data key="d22">E04</data>
+      <data key="d23">iv</data>
+      <data key="d24">egd</data>
+      <data key="d25">selection</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">[]</data>
+      <data key="d28">Emergency notes supplied inclusion and exclusion criteria. No specific database version is inferred.</data>
+      <data key="d29">["E"]</data>
+      <data key="d30">["https://physionet.org/content/egd-cxr/1.0.0/"]</data>
     </edge>
     <edge source="iv" target="vqa">
-      <data key="d19">True</data>
-      <data key="d20">mimic</data>
-      <data key="d21">E09</data>
-      <data key="d22">iv</data>
-      <data key="d23">vqa</data>
-      <data key="d24">integration</data>
-      <data key="d25">confirmed</data>
-      <data key="d26">["Multimodal integration", "Dataset combination"]</data>
-      <data key="d27">The authors identify linked structured records as a source. The extent of record use per question is unspecified.</data>
-      <data key="d28">["V"]</data>
-      <data key="d29">["https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/"]</data>
+      <data key="d20">True</data>
+      <data key="d21">mimic</data>
+      <data key="d22">E09</data>
+      <data key="d23">iv</data>
+      <data key="d24">vqa</data>
+      <data key="d25">integration</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Multimodal integration", "Dataset combination"]</data>
+      <data key="d28">The authors identify linked structured records as a source. The extent of record use per question is unspecified.</data>
+      <data key="d29">["V"]</data>
+      <data key="d30">["https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/"]</data>
     </edge>
     <edge source="ima" target="vqa">
-      <data key="d19">True</data>
-      <data key="d20">mimic</data>
-      <data key="d21">E08</data>
-      <data key="d22">ima</data>
-      <data key="d23">vqa</data>
-      <data key="d24">integration</data>
-      <data key="d25">confirmed</data>
-      <data key="d26">["Task reformulation", "Synthetic annotation generation", "Dataset combination", "Benchmark construction"]</data>
-      <data key="d27">ImaGenome relations provide answer supervision. Silver labels support development and gold labels support testing.</data>
-      <data key="d28">["V"]</data>
-      <data key="d29">["https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/"]</data>
+      <data key="d20">True</data>
+      <data key="d21">mimic</data>
+      <data key="d22">E08</data>
+      <data key="d23">ima</data>
+      <data key="d24">vqa</data>
+      <data key="d25">integration</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Task reformulation", "Synthetic annotation generation", "Dataset combination", "Benchmark construction"]</data>
+      <data key="d28">ImaGenome relations provide answer supervision. Silver labels support development and gold labels support testing.</data>
+      <data key="d29">["V"]</data>
+      <data key="d30">["https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/"]</data>
     </edge>
     <data key="d0">True</data>
     <data key="d1">mimic</data>

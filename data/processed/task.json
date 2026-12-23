@@ -12224,6 +12224,87 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-3e7991dbcfca07a1",
+    "release_id": "r-df729c8b50341745",
+    "subset_id": null,
+    "objective": "Pneumonia classification",
+    "status": "original",
+    "source": "https://www.kaggle.com/paultimothymooney/chest-xray-pneumonia",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c0b587616f052a3f",
+    "release_id": "r-df729c8b50341745",
+    "subset_id": null,
+    "objective": "Three-class classification",
+    "status": "subsequent",
+    "source": "https://data.mendeley.com/datasets/jctsfj2sfn/1",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b7cfe768b5c6e761",
+    "release_id": "r-1bee3311faaca48b",
+    "subset_id": null,
+    "objective": "Multi-label classification",
+    "status": "original",
+    "source": "https://www.kaggle.com/nih-chest-xrays/data",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-aca664dd7e5c8417",
+    "release_id": "r-2e9aa495475ee6a5",
+    "subset_id": null,
+    "objective": "COVID-19 detection",
+    "status": "original",
+    "source": "https://www.kaggle.com/andyczhao/COVIDx-cxr2",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-46f2b0febd0e1b6e",
+    "release_id": "r-0011e4c825fa8db3",
+    "subset_id": null,
+    "objective": "Pneumothorax segmentation",
+    "status": "original",
+    "source": "https://www.kaggle.com/vbookshelf/pneumothorax-chest-xray-images-and-masks",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3a0bd719dbe13106",
+    "release_id": "r-fefbdd1d913f8206",
+    "subset_id": null,
+    "objective": "Three-class classification",
+    "status": "original",
+    "source": "https://cxr-covid19.grand-challenge.org/CXR-COVID19/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-4ba725206b8bd312",
+    "release_id": "r-2ab7f7bba0b9658c",
+    "subset_id": null,
+    "objective": "Three-class classification",
+    "status": "original",
+    "source": "https://data.mendeley.com/datasets/jctsfj2sfn/1",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-be58890d5ed7188f",
+    "release_id": "r-f25f0e130c945a51",
+    "subset_id": null,
+    "objective": "Pneumothorax classification",
+    "status": "original",
+    "source": "https://siim.org/research-journal/siim-machine-learning-challenges/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ad9addc98754a706",
+    "release_id": "r-f25f0e130c945a51",
+    "subset_id": null,
+    "objective": "Pneumothorax segmentation",
+    "status": "original",
+    "source": "https://siim.org/research-journal/siim-machine-learning-challenges/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-80b4915c6319659d",
     "release_id": "r-2dcad31f54d1e268",
     "subset_id": null,
@@ -12239,6 +12320,69 @@
     "objective": "DermaMNIST split leakage and duplicate analysis",
     "status": "subsequent",
     "source": "https://www.nature.com/articles/s41597-025-04382-5",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-46dc8bac5dba4b1b",
+    "release_id": "r-5d962faa93ba864f",
+    "subset_id": null,
+    "objective": "Opacity localization",
+    "status": "original",
+    "source": "https://www.rsna.org/education/ai-resources-and-training/-/media/Files/RSNA/Education/AI%20resources%20and%20training/AI%20image%20challenge/RSNA-2018-Pneumonia-Detection-Challenge-Dataset-Description.ashx?hash=8331DDFA52AA5EE9C3C99B5983BB680D7BD2ABBF&la=en",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3a17ba9c95bbdc5a",
+    "release_id": "r-5d962faa93ba864f",
+    "subset_id": null,
+    "objective": "Pneumonia detection",
+    "status": "original",
+    "source": "https://www.rsna.org/education/ai-resources-and-training/-/media/Files/RSNA/Education/AI%20resources%20and%20training/AI%20image%20challenge/RSNA-2018-Pneumonia-Detection-Challenge-Dataset-Description.ashx?hash=8331DDFA52AA5EE9C3C99B5983BB680D7BD2ABBF&la=en",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-48ef07f1bac9bfd3",
+    "release_id": "r-d0490ad6d3932e6f",
+    "subset_id": null,
+    "objective": "Abnormality detection",
+    "status": "original",
+    "source": "https://physionet.org/content/vindr-cxr/1.0.0/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-29c42a42231bfa48",
+    "release_id": "r-21d28687d0910ad2",
+    "subset_id": null,
+    "objective": "Uncertainty-aware classification",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/1901.07031",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-96ca071b3c5ba1c4",
+    "release_id": "r-a545624ed40a05b4",
+    "subset_id": null,
+    "objective": "COVID-19 detection",
+    "status": "original",
+    "source": "https://www.rsna.org/artificial-intelligence/ai-image-challenge/covid-19-al-detection-challenge-2021",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e7909522fe87e59b",
+    "release_id": "r-6f7cb3a02d8ac530",
+    "subset_id": null,
+    "objective": "Nodule detection",
+    "status": "original",
+    "source": "https://node21.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-37c34a105298606b",
+    "release_id": "r-6f7cb3a02d8ac530",
+    "subset_id": null,
+    "objective": "Nodule generation",
+    "status": "original",
+    "source": "https://node21.grand-challenge.org/Data/",
     "subset_ids": []
   },
   {
@@ -12293,6 +12437,150 @@
     "objective": "Participant evaluation of modality classification using engineered features and convolutional networks",
     "status": "subsequent",
     "source": "https://ceur-ws.org/Vol-1609/16090304.pdf",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1bffe3852625347e",
+    "release_id": "r-d056a3f530f42d64",
+    "subset_id": null,
+    "objective": "Clavicle segmentation",
+    "status": "original",
+    "source": "https://crass.grand-challenge.org/Details/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-7b0c6f7752562855",
+    "release_id": "r-d67aa9898a9fd357",
+    "subset_id": null,
+    "objective": "COVID-19 detection",
+    "status": "original",
+    "source": "https://github.com/ari-dasci/OD-covidgr",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3071bf1b202e85b0",
+    "release_id": "r-259bd33b08cabbe0",
+    "subset_id": null,
+    "objective": "Abnormality detection",
+    "status": "original",
+    "source": "https://github.com/Deepwise-AILab/ChestX-Det-Dataset",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-27cdecb5287488a7",
+    "release_id": "r-259bd33b08cabbe0",
+    "subset_id": null,
+    "objective": "Region delineation",
+    "status": "original",
+    "source": "https://github.com/Deepwise-AILab/ChestX-Det-Dataset",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3980f168e7b51e53",
+    "release_id": "r-4495369308418dbc",
+    "subset_id": null,
+    "objective": "Device position classification",
+    "status": "original",
+    "source": "https://www.nature.com/articles/s41597-021-01066-8",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-86134bc42c752de1",
+    "release_id": "r-4495369308418dbc",
+    "subset_id": null,
+    "objective": "Line segmentation",
+    "status": "original",
+    "source": "https://www.nature.com/articles/s41597-021-01066-8",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-cb6fdfefba6a9836",
+    "release_id": "r-7a91f4fcf86c0671",
+    "subset_id": null,
+    "objective": "Lung nodule detection",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/10628457/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-44d218d9c2a01796",
+    "release_id": "r-7a91f4fcf86c0671",
+    "subset_id": null,
+    "objective": "Nodule detection and generation",
+    "status": "subsequent",
+    "source": "https://node21.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1f4757b277f28cd1",
+    "release_id": "r-a4bb476fc9246db7",
+    "subset_id": null,
+    "objective": "Computer-aided diagnosis",
+    "status": "original",
+    "source": "https://github.com/hasibzunair/synthetic-covid-cxr-dataset",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e5e2bbeae0910c9e",
+    "release_id": "r-e0b0ac20e2d0fa0c",
+    "subset_id": null,
+    "objective": "COVID-19 assessment",
+    "status": "original",
+    "source": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230281",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-50a6bc1a924b55f0",
+    "release_id": "r-c5dc89cd4cb470b6",
+    "subset_id": null,
+    "objective": "Tuberculosis classification",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/1803.01199",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-a2a3db93684a0638",
+    "release_id": "r-c85457b5a9611bca",
+    "subset_id": null,
+    "objective": "Anatomical segmentation",
+    "status": "original",
+    "source": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-fd6b1c183416f14d",
+    "release_id": "r-d4e257d968768d11",
+    "subset_id": null,
+    "objective": "Expert-set classification",
+    "status": "original",
+    "source": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-cef31e077105bf02",
+    "release_id": "r-d4e257d968768d11",
+    "subset_id": null,
+    "objective": "Long-tailed classification",
+    "status": "original",
+    "source": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-99c46c190d4a7bec",
+    "release_id": "r-d4e257d968768d11",
+    "subset_id": null,
+    "objective": "Zero-shot generalization",
+    "status": "original",
+    "source": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-05c28837cb0cc616",
+    "release_id": "r-6dcabae90405662e",
+    "subset_id": null,
+    "objective": "Counterfactual generation",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/2503.23149",
     "subset_ids": []
   },
   {
@@ -14600,6 +14888,42 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-e1800287e0b6ce90",
+    "release_id": "r-f04d4215a0a0db6a",
+    "subset_id": null,
+    "objective": "Disease classification",
+    "status": "original",
+    "source": "https://physionet.org/content/vindr-pcxr/1.0.0/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f75d86e3f57248f2",
+    "release_id": "r-f04d4215a0a0db6a",
+    "subset_id": null,
+    "objective": "Finding localization",
+    "status": "original",
+    "source": "https://physionet.org/content/vindr-pcxr/1.0.0/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-051cec208a13d98f",
+    "release_id": "r-5acc218b1843cb36",
+    "subset_id": null,
+    "objective": "Abnormality localization",
+    "status": "original",
+    "source": "https://physionet.org/content/vindr-cxr/1.0.0/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-8e103ad73f92e217",
+    "release_id": "r-5acc218b1843cb36",
+    "subset_id": null,
+    "objective": "Disease classification",
+    "status": "original",
+    "source": "https://physionet.org/content/vindr-cxr/1.0.0/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-3110c0206cd5cdaf",
     "release_id": "r-e7871498b90e77aa",
     "subset_id": null,
@@ -15778,6 +16102,294 @@
     "objective": "Text-guided video generation",
     "status": "original",
     "source": "https://arxiv.org/abs/2505.07449",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3955228b9abfe43f",
+    "release_id": "r-7c17108a9049e653",
+    "subset_id": null,
+    "objective": "Clinical language processing",
+    "status": "original",
+    "source": "https://physionet.org/content/mimic-cxr/2.0.0/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ff56551011f43742",
+    "release_id": "r-7c17108a9049e653",
+    "subset_id": null,
+    "objective": "Image interpretation",
+    "status": "original",
+    "source": "https://physionet.org/content/mimic-cxr/2.0.0/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-5f3c7692b996a001",
+    "release_id": "r-61c7bb9c296df102",
+    "subset_id": null,
+    "objective": "Finding classification",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/1901.07042",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ad1f9d37ce78700f",
+    "release_id": "r-54a291876ddcaac6",
+    "subset_id": null,
+    "objective": "Anatomy localization",
+    "status": "original",
+    "source": "https://physionet.org/content/chest-imagenome/1.0.0/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-6003889b4068e979",
+    "release_id": "r-54a291876ddcaac6",
+    "subset_id": null,
+    "objective": "Attribute prediction",
+    "status": "original",
+    "source": "https://physionet.org/content/chest-imagenome/1.0.0/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b60a82be30d5bdc8",
+    "release_id": "r-54a291876ddcaac6",
+    "subset_id": null,
+    "objective": "Temporal comparison",
+    "status": "original",
+    "source": "https://physionet.org/content/chest-imagenome/1.0.0/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e010312a24a3a70c",
+    "release_id": "r-54a291876ddcaac6",
+    "subset_id": null,
+    "objective": "Visual question answering",
+    "status": "subsequent",
+    "source": "https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-645c35a077425b2e",
+    "release_id": "r-4192e9a062efd2f9",
+    "subset_id": null,
+    "objective": "Abnormality localization",
+    "status": "original",
+    "source": "https://physionet.org/content/reflacx-xray-localization/1.0.0/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-feebf8220c992702",
+    "release_id": "r-4192e9a062efd2f9",
+    "subset_id": null,
+    "objective": "Attention analysis",
+    "status": "original",
+    "source": "https://physionet.org/content/reflacx-xray-localization/1.0.0/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-10957635dd6c20d3",
+    "release_id": "r-b871a602d150fc0d",
+    "subset_id": null,
+    "objective": "Disease classification",
+    "status": "original",
+    "source": "https://physionet.org/content/egd-cxr/1.0.0/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-01c05195a14caabd",
+    "release_id": "r-b871a602d150fc0d",
+    "subset_id": null,
+    "objective": "Multimodal explanation",
+    "status": "original",
+    "source": "https://physionet.org/content/egd-cxr/1.0.0/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-72d5ed25fe6084d2",
+    "release_id": "r-35be90875c607d30",
+    "subset_id": null,
+    "objective": "Visual question answering",
+    "status": "original",
+    "source": "https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-6df37ea29fe3ef60",
+    "release_id": "r-e7e31222acb46487",
+    "subset_id": null,
+    "objective": "Disease annotation",
+    "status": "original",
+    "source": "https://physionet.org/content/cad-chest/1.0/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b769cfd502b15e25",
+    "release_id": "r-d9c2f9cd69d954d7",
+    "subset_id": null,
+    "objective": "Disease localization",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/1705.02315",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3a50e83e54b17f5e",
+    "release_id": "r-d9c2f9cd69d954d7",
+    "subset_id": null,
+    "objective": "Weakly supervised classification",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/1705.02315",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-7a1a902901e0f57e",
+    "release_id": "r-1709263e9943fa5f",
+    "subset_id": null,
+    "objective": "Finding classification",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/2405.19538",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-95436c28c388adfd",
+    "release_id": "r-1709263e9943fa5f",
+    "subset_id": null,
+    "objective": "Structured report analysis",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/2405.19538",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-8fc48e5814deb9f2",
+    "release_id": "r-1709263e9943fa5f",
+    "subset_id": null,
+    "objective": "Counterfactual generation",
+    "status": "subsequent",
+    "source": "https://arxiv.org/pdf/2503.23149",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2b9eeea688efc0e3",
+    "release_id": "r-3e83a57966a8368d",
+    "subset_id": null,
+    "objective": "Multi-label report classification",
+    "status": "original",
+    "source": "https://arxiv.org/abs/1901.07441",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-25851fab4355efb9",
+    "release_id": "r-46c89bc7da716bf1",
+    "subset_id": null,
+    "objective": "Finding localization",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2411.05085",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2d966d7facdb4951",
+    "release_id": "r-46c89bc7da716bf1",
+    "subset_id": null,
+    "objective": "Grounded report generation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2411.05085",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f78f686b63d72006",
+    "release_id": "r-967b0c42455a0cc6",
+    "subset_id": null,
+    "objective": "Anatomical segmentation",
+    "status": "original",
+    "source": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-6bec834fa1fb8dff",
+    "release_id": "r-14331ba64490f49a",
+    "subset_id": null,
+    "objective": "Multi-label classification",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/2010.14925",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1a9011ba6c50c111",
+    "release_id": "r-e9bf4227ff44329e",
+    "subset_id": null,
+    "objective": "Binary classification",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/2010.14925",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e7b34a9e3706763e",
+    "release_id": "r-2794ded36d36ff0e",
+    "subset_id": null,
+    "objective": "Finding classification",
+    "status": "original",
+    "source": "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-0fe4da17be25e2ac",
+    "release_id": "r-a1fb7b3f6f8e435d",
+    "subset_id": null,
+    "objective": "Finding classification",
+    "status": "original",
+    "source": "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2b1b9767d9800f4c",
+    "release_id": "r-a1fb7b3f6f8e435d",
+    "subset_id": null,
+    "objective": "Normality assessment",
+    "status": "original",
+    "source": "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1b043f1659aabae4",
+    "release_id": "r-19de5cc05fe484a2",
+    "subset_id": null,
+    "objective": "Pathology localization",
+    "status": "original",
+    "source": "https://aimi.stanford.edu/datasets/chexlocalize",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-23742fdc9eb1891d",
+    "release_id": "r-19de5cc05fe484a2",
+    "subset_id": null,
+    "objective": "Saliency evaluation",
+    "status": "original",
+    "source": "https://aimi.stanford.edu/datasets/chexlocalize",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-4de347419a8fac73",
+    "release_id": "r-46658e99671c7865",
+    "subset_id": null,
+    "objective": "Phrase grounding",
+    "status": "original",
+    "source": "https://physionet.org/content/ms-cxr/0.1/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e2da1313a8c121da",
+    "release_id": "r-c3fa70e0084f34ae",
+    "subset_id": null,
+    "objective": "Progression classification",
+    "status": "original",
+    "source": "https://physionet.org/content/ms-cxr-t/1.0.0/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-8ae9f8caf35696cf",
+    "release_id": "r-c3fa70e0084f34ae",
+    "subset_id": null,
+    "objective": "Temporal sentence similarity",
+    "status": "original",
+    "source": "https://physionet.org/content/ms-cxr-t/1.0.0/",
     "subset_ids": []
   }
 ]

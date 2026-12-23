@@ -103,6 +103,106 @@
     "L": {
       "title": "Yang et al., MedMNIST Classification Decathlon, DermaMNIST and Table 1",
       "url": "https://arxiv.org/pdf/2010.14925"
+    },
+    "NA": {
+      "title": "Wang et al., original eight-label cohort",
+      "url": "https://arxiv.org/pdf/1705.02315"
+    },
+    "NB": {
+      "title": "NIH distribution, data card",
+      "url": "https://www.kaggle.com/nih-chest-xrays/data"
+    },
+    "NC": {
+      "title": "Rajpurkar et al., CheXNet training set",
+      "url": "https://arxiv.org/abs/1711.05225"
+    },
+    "ND": {
+      "title": "Secondary account of the NIH update",
+      "url": "https://arxiv.org/pdf/2010.03975"
+    },
+    "NE": {
+      "title": "ChestX-Det authors, annotations",
+      "url": "https://github.com/Deepwise-AILab/ChestX-Det-Dataset"
+    },
+    "NF": {
+      "title": "Lian et al., ChestX-Det preprint",
+      "url": "https://arxiv.org/abs/2104.10326"
+    },
+    "NG": {
+      "title": "RSNA, challenge dataset description",
+      "url": "https://www.rsna.org/education/ai-resources-and-training/-/media/Files/RSNA/Education/AI%20resources%20and%20training/AI%20image%20challenge/RSNA-2018-Pneumonia-Detection-Challenge-Dataset-Description.ashx?hash=8331DDFA52AA5EE9C3C99B5983BB680D7BD2ABBF&la=en"
+    },
+    "NH": {
+      "title": "NODE21 organizers, public training sources",
+      "url": "https://node21.grand-challenge.org/Data/"
+    },
+    "NI": {
+      "title": "NODE21 challenge analysis",
+      "url": "https://arxiv.org/abs/2401.02192"
+    },
+    "NJ": {
+      "title": "Bustos et al., PadChest preprint",
+      "url": "https://arxiv.org/abs/1901.07441"
+    },
+    "NK": {
+      "title": "PadChest construction and final labeled set",
+      "url": "https://arxiv.org/pdf/1901.07441"
+    },
+    "NL": {
+      "title": "PadChest-GR authors, abstract",
+      "url": "https://arxiv.org/abs/2411.05085"
+    },
+    "NM": {
+      "title": "Irvin et al., CheXpert",
+      "url": "https://arxiv.org/pdf/1901.07031"
+    },
+    "NN": {
+      "title": "CheXpert Plus, sections 3.1–3.6",
+      "url": "https://arxiv.org/pdf/2405.19538"
+    },
+    "NO": {
+      "title": "CheXmask 1.0.0, source list and methods",
+      "url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/"
+    },
+    "NP": {
+      "title": "VinDr-CXR, dataset description",
+      "url": "https://physionet.org/content/vindr-cxr/1.0.0/"
+    },
+    "NQ": {
+      "title": "CXR-LT version history and tasks",
+      "url": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/"
+    },
+    "NR": {
+      "title": "ProgEmu, ICG-CXR assembly",
+      "url": "https://arxiv.org/pdf/2503.23149"
+    },
+    "NS": {
+      "title": "CheXmask 0.1, source list and licence",
+      "url": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/"
+    },
+    "CA": {
+      "title": "CLiP data descriptor, methods and source",
+      "url": "https://www.nature.com/articles/s41597-021-01066-8"
+    },
+    "CB": {
+      "title": "NIH expert labels, adjudication and PA subset",
+      "url": "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest"
+    },
+    "CC": {
+      "title": "Stanford AIMI, CheXlocalize annotation sets",
+      "url": "https://aimi.stanford.edu/datasets/chexlocalize"
+    },
+    "CD": {
+      "title": "CheXlocalize authors, validation and test provenance",
+      "url": "https://github.com/rajpurkarlab/cheXlocalize"
+    },
+    "CE": {
+      "title": "MS-CXR 0.1, annotation workflow",
+      "url": "https://physionet.org/content/ms-cxr/0.1/"
+    },
+    "CF": {
+      "title": "MS-CXR-T 1.0.0, temporal benchmarks",
+      "url": "https://physionet.org/content/ms-cxr-t/1.0.0/"
     }
   },
   "cases": [
@@ -163,6 +263,52 @@
         "box",
         "mask"
       ]
+    },
+    {
+      "id": "chest",
+      "title": "Chest radiography across institutions",
+      "members": [
+        "mn",
+        "79",
+        "104",
+        "nih8",
+        "95",
+        "99",
+        "pad",
+        "gr",
+        "463",
+        "chexmask",
+        "97",
+        "plus",
+        "130",
+        "132",
+        "105",
+        "ng4",
+        "ng14",
+        "ms",
+        "mst",
+        "loc"
+      ],
+      "inputs": {
+        "cx": [
+          2,
+          4
+        ],
+        "jpg": [
+          1,
+          4
+        ],
+        "ima": [
+          1,
+          3
+        ]
+      },
+      "questions": [
+        "Which examinations survived the NIH update? The two published patient totals preclude a simple cumulative interpretation. [NA] [NB]",
+        "Which image identifiers persist across CheXpert and Plus? Sections 3.1 and 3.2 disagree with the comparison table on the image denominator. [NN]",
+        "Which examinations contributed to both NODE21 and CheXmask? Shared parent collections alone cannot identify them. [NH] [NO]"
+      ],
+      "history": "The NIH eight-label study reported 108,948 images from 32,717 patients [NA]. The fourteen-label distribution contains 112,120 images from 30,805 patients [NB]. CheXNet documents use by 2017 [NC]. A subsequent study describes an update [ND]. The change in patient counts leaves membership unresolved. ChestMNIST reduces spatial resolution while retaining the multilabel problem [L]. ChestX-Det instead provides expert annotations at lesion level [NE] [NF].\n\nAt Stanford, CheXpert represents uncertainty explicitly in labels extracted from reports [NM]. CheXpert Plus links images to narrative text and clinical metadata [NN]. In Spain, PadChest used both medical annotation and a learned text classifier [NJ] [NK]. PadChest-GR adds bilingual statements and positive-finding boxes [NL]. These targets distinguish whether a model can name a finding from whether it can locate the evidence for its statement.\n\nClinical data also move across institutional boundaries. NODE21 pools images for detection and generation [NH] [NI]. CheXmask applies one segmentation method across source collections [NO]. Its source list and reuse conditions changed between releases [NS] [NO]. A shared model can propagate similar errors across institutions. ICG-CXR pairs examinations from within each contributing resource to study change [NR]. A generated change remains a model prediction.\n\nThe MIMIC-CXR and JPG nodes here refer to the same inventory IDs as in the MIMIC case. Only new edges appear in this panel. Codes refer to the source register below.\n\nThe four-finding and PA studies distinguish reference adjudication from task expansion [CB]. CLiP adds device-specific annotations [CA]. CheXlocalize reserves the representative-point benchmark for the test set [CC] [CD]. MS-CXR pairs regions with phrases [CE], whereas MS-CXR-T uses progression states for image pairs and semantic relationships for sentence pairs [CF]. The Chest ImaGenome input is shared with the MIMIC case."
     }
   ],
   "nodes": [
@@ -180,7 +326,7 @@
       "references": [
         "C"
       ],
-      "inventory_release": "",
+      "inventory_release": "r-7c17108a9049e653",
       "position": [
         0,
         0
@@ -200,7 +346,7 @@
       "references": [
         "J"
       ],
-      "inventory_release": "",
+      "inventory_release": "r-61c7bb9c296df102",
       "position": [
         1,
         0
@@ -220,7 +366,7 @@
       "references": [
         "R"
       ],
-      "inventory_release": "",
+      "inventory_release": "r-4192e9a062efd2f9",
       "position": [
         2,
         0
@@ -240,7 +386,7 @@
       "references": [
         "E"
       ],
-      "inventory_release": "",
+      "inventory_release": "r-b871a602d150fc0d",
       "position": [
         1,
         2
@@ -281,7 +427,7 @@
       "references": [
         "I"
       ],
-      "inventory_release": "",
+      "inventory_release": "r-54a291876ddcaac6",
       "position": [
         0,
         1
@@ -301,7 +447,7 @@
       "references": [
         "V"
       ],
-      "inventory_release": "",
+      "inventory_release": "r-35be90875c607d30",
       "position": [
         1,
         1
@@ -653,7 +799,7 @@
       "references": [
         "U"
       ],
-      "inventory_release": "r-736bae8333ef7e3a",
+      "inventory_release": "r-967b0c42455a0cc6",
       "position": [
         2,
         2
@@ -677,6 +823,412 @@
       "position": [
         0,
         2
+      ]
+    },
+    {
+      "id": "mn",
+      "name": "ChestMNIST",
+      "year": 2020,
+      "event": "MedMNIST preprint",
+      "origin": "NIH ChestX-ray14",
+      "sample": "28 by 28 grayscale image",
+      "supervision": "Fourteen disease indicators",
+      "objective": "Multi-label classification",
+      "capability": "Compact multi-label recognition",
+      "observations": "Resized source images",
+      "references": [
+        "L"
+      ],
+      "inventory_release": "r-14331ba64490f49a",
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "79",
+      "name": "ChestX-ray14",
+      "year": 2017,
+      "event": "Documented use",
+      "origin": "NIH Clinical Center",
+      "sample": "Frontal radiograph",
+      "supervision": "Report-mined disease indicators",
+      "objective": "Multi-label classification",
+      "capability": "Multi-label finding recognition",
+      "observations": "Patient intersection with original paper unresolved",
+      "references": [
+        "NB",
+        "NC"
+      ],
+      "inventory_release": "r-1bee3311faaca48b",
+      "position": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "104",
+      "name": "ChestX-Det",
+      "year": 2021,
+      "event": "Preprint",
+      "origin": "NIH ChestX-ray14",
+      "sample": "NIH chest radiograph",
+      "supervision": "Bounding boxes/Polygons",
+      "objective": "Abnormality detection, Region delineation",
+      "capability": "Instance segmentation",
+      "observations": "3578 selected images with new labels",
+      "references": [
+        "NE",
+        "NF"
+      ],
+      "inventory_release": "r-259bd33b08cabbe0",
+      "position": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "nih8",
+      "name": "ChestX-ray8",
+      "year": 2017,
+      "event": "Paper",
+      "origin": "NIH Clinical Center",
+      "sample": "Frontal radiograph",
+      "supervision": "Eight text-mined disease labels/Manual reference boxes",
+      "objective": "Weakly supervised classification, Disease localization",
+      "capability": "Weakly supervised localization",
+      "observations": "Original paper cohort",
+      "references": [
+        "NA"
+      ],
+      "inventory_release": "r-d9c2f9cd69d954d7",
+      "position": [
+        3,
+        0
+      ]
+    },
+    {
+      "id": "95",
+      "name": "RSNA Pneumonia",
+      "year": 2018,
+      "event": "Challenge",
+      "origin": "NIH archive",
+      "sample": "Frontal DICOM converted from PNG",
+      "supervision": "Study and image labels/Opacity regions",
+      "objective": "Pneumonia detection, Opacity localization",
+      "capability": "Opacity localization",
+      "observations": "New expert regions on selected images",
+      "references": [
+        "NG"
+      ],
+      "inventory_release": "r-5d962faa93ba864f",
+      "position": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "99",
+      "name": "NODE21",
+      "year": 2024,
+      "event": "Challenge report",
+      "origin": "JSRT, PadChest, ChestX-ray14 and Open-I",
+      "sample": "Frontal radiograph",
+      "supervision": "Nodule bounding boxes",
+      "objective": "Nodule detection, Nodule generation",
+      "capability": "Nodule detection and generation",
+      "observations": "Public training pool of 4882 images",
+      "references": [
+        "NH",
+        "NI"
+      ],
+      "inventory_release": "r-6f7cb3a02d8ac530",
+      "position": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pad",
+      "name": "PadChest",
+      "year": 2019,
+      "event": "Preprint",
+      "origin": "San Juan, Spain",
+      "sample": "Multiple projection views with Spanish reports and demographics",
+      "supervision": "UMLS findings/Differential diagnoses/Anatomical locations",
+      "objective": "Multi-label report classification",
+      "capability": "Structured reporting",
+      "observations": "160868 images in the paper cohort",
+      "references": [
+        "NJ",
+        "NK"
+      ],
+      "inventory_release": "r-3e83a57966a8368d",
+      "position": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "gr",
+      "name": "PadChest-GR",
+      "year": 2024,
+      "event": "Preprint",
+      "origin": "PadChest",
+      "sample": "Radiograph paired with bilingual finding sentences",
+      "supervision": "Positive and negative statements/Reader bounding boxes",
+      "objective": "Grounded report generation, Finding localization",
+      "capability": "Grounded report generation",
+      "observations": "4555 retained studies with bilingual supervision",
+      "references": [
+        "NL"
+      ],
+      "inventory_release": "r-46c89bc7da716bf1",
+      "position": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "463",
+      "name": "VinDr-CXR",
+      "year": 2021,
+      "event": "Deposit",
+      "origin": "Two Vietnamese hospitals",
+      "sample": "Adult chest radiograph",
+      "supervision": "Local finding boxes/Global labels",
+      "objective": "Abnormality localization, Disease classification",
+      "capability": "Lesion localization",
+      "observations": "18000 selected adult images",
+      "references": [
+        "NP"
+      ],
+      "inventory_release": "r-5acc218b1843cb36",
+      "position": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "chexmask",
+      "name": "CheXmask 1.0",
+      "year": 2025,
+      "event": "Deposit",
+      "origin": "Five radiographic source collections",
+      "sample": "Source image identifier and anatomy contours",
+      "supervision": "Run-length masks and quality scores",
+      "objective": "Anatomical segmentation",
+      "capability": "Anatomy segmentation",
+      "observations": "657566 automated masks, no new exposure inferred",
+      "references": [
+        "NO",
+        "NS"
+      ],
+      "inventory_release": "r-967b0c42455a0cc6",
+      "position": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "97",
+      "name": "CheXpert",
+      "year": 2019,
+      "event": "Paper",
+      "origin": "Stanford Hospital",
+      "sample": "Frontal and lateral radiographs grouped by examination",
+      "supervision": "Fourteen observations with uncertainty",
+      "objective": "Uncertainty-aware classification",
+      "capability": "Uncertainty-aware prediction",
+      "observations": "224316 radiographs",
+      "references": [
+        "NM"
+      ],
+      "inventory_release": "r-21d28687d0910ad2",
+      "position": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "plus",
+      "name": "CheXpert Plus",
+      "year": 2024,
+      "event": "Preprint",
+      "origin": "Stanford CheXpert extension",
+      "sample": "DICOM or PNG radiograph with report and demographic metadata",
+      "supervision": "CheXbert labels/RadGraph annotations",
+      "objective": "Finding classification, Structured report analysis",
+      "capability": "Image and text modelling",
+      "observations": "Existing studies linked to reports and demographics",
+      "references": [
+        "NN"
+      ],
+      "inventory_release": "r-1709263e9943fa5f",
+      "position": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "130",
+      "name": "CXR-LT 2.0",
+      "year": 2025,
+      "event": "Deposit",
+      "origin": "MIMIC images and reports",
+      "sample": "MIMIC-CXR-JPG images with report-derived findings",
+      "supervision": "Noisy labels/Manual reference labels/Held-out disease labels",
+      "objective": "Long-tailed classification, Expert-set classification, Zero-shot generalization",
+      "capability": "Rare and unseen finding recognition",
+      "observations": "Existing images, new labels and partitions",
+      "references": [
+        "NQ"
+      ],
+      "inventory_release": "r-d4e257d968768d11",
+      "position": [
+        0,
+        4
+      ]
+    },
+    {
+      "id": "132",
+      "name": "ICG-CXR",
+      "year": 2025,
+      "event": "Preprint",
+      "origin": "MIMIC-CXR and CheXpert Plus",
+      "sample": "Prior image with a progression prompt",
+      "supervision": "Subsequent image and explanation",
+      "objective": "Counterfactual generation",
+      "capability": "Interpretable change generation",
+      "observations": "11439 quadruples across 7388 patients",
+      "references": [
+        "NR"
+      ],
+      "inventory_release": "r-6dcabae90405662e",
+      "position": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "105",
+      "name": "CLiP",
+      "year": 2021,
+      "event": "Paper",
+      "origin": "NIH ChestX-ray14",
+      "sample": "NIH chest radiograph",
+      "supervision": "Device position/Line delineation",
+      "objective": "Device position classification, Line segmentation",
+      "capability": "Device localization",
+      "observations": "30083 radiographs from 3791 patients",
+      "references": [
+        "CA"
+      ],
+      "inventory_release": "r-4495369308418dbc",
+      "position": [
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "ng4",
+      "name": "NIH adjudication",
+      "year": 2019,
+      "event": "Reference study",
+      "origin": "NIH archive",
+      "sample": "NIH radiograph with view and age",
+      "supervision": "Adjudicated labels",
+      "objective": "Finding classification",
+      "capability": "Reader-based evaluation",
+      "observations": "4374 images",
+      "references": [
+        "CB"
+      ],
+      "inventory_release": "r-2794ded36d36ff0e",
+      "position": [
+        1,
+        -1
+      ]
+    },
+    {
+      "id": "ng14",
+      "name": "NIH PA test",
+      "year": 2021,
+      "event": "Reference study",
+      "origin": "Adjudication test set",
+      "sample": "PA view from the four-finding test partition",
+      "supervision": "Fourteen findings/Normality",
+      "objective": "Finding classification, Normality assessment",
+      "capability": "Normality assessment",
+      "observations": "810 PA images",
+      "references": [
+        "CB"
+      ],
+      "inventory_release": "r-a1fb7b3f6f8e435d",
+      "position": [
+        2,
+        -1
+      ]
+    },
+    {
+      "id": "ms",
+      "name": "MS-CXR",
+      "year": 2022,
+      "event": "Deposit",
+      "origin": "MIMIC-CXR and Chest ImaGenome",
+      "sample": "Chest radiograph and finding phrase",
+      "supervision": "Phrase-linked bounding boxes",
+      "objective": "Phrase grounding",
+      "capability": "Phrase grounding",
+      "observations": "1162 pairs",
+      "references": [
+        "CE"
+      ],
+      "inventory_release": "r-46658e99671c7865",
+      "position": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "mst",
+      "name": "MS-CXR-T",
+      "year": 2023,
+      "event": "Deposit",
+      "origin": "Chest ImaGenome progression data and sentence sources",
+      "sample": "Frontal image pairs or sentence pairs",
+      "supervision": "Change labels/Paraphrase or contradiction",
+      "objective": "Progression classification, Temporal sentence similarity",
+      "capability": "Temporal reasoning",
+      "observations": "Separate image and sentence tasks",
+      "references": [
+        "CF"
+      ],
+      "inventory_release": "r-c3fa70e0084f34ae",
+      "position": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "loc",
+      "name": "CheXlocalize",
+      "year": 2022,
+      "event": "Paper",
+      "origin": "CheXpert validation and test sets",
+      "sample": "CheXpert validation and test images",
+      "supervision": "Reference segmentations/Representative points",
+      "objective": "Pathology localization, Saliency evaluation",
+      "capability": "Saliency evaluation",
+      "observations": "Reference and benchmark readers differ",
+      "references": [
+        "CC",
+        "CD"
+      ],
+      "inventory_release": "r-19de5cc05fe484a2",
+      "position": [
+        3,
+        3
       ]
     }
   ],
@@ -1168,6 +1720,389 @@
       "references": [
         "L"
       ]
+    },
+    {
+      "id": "E33",
+      "source": "79",
+      "target": "mn",
+      "relation": "benchmark",
+      "status": "confirmed",
+      "types": [
+        "Benchmark construction",
+        "Format conversion"
+      ],
+      "references": [
+        "L"
+      ],
+      "evidence": "Authors resize NIH images to grayscale 28 by 28 inputs and retain the fourteen targets."
+    },
+    {
+      "id": "E34",
+      "source": "79",
+      "target": "104",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Task reformulation"
+      ],
+      "references": [
+        "NE",
+        "NF"
+      ],
+      "evidence": "Three radiologists annotate boxes and contours on a subset."
+    },
+    {
+      "id": "E35",
+      "source": "nih8",
+      "target": "79",
+      "relation": "candidate",
+      "status": "suspected",
+      "types": [],
+      "references": [
+        "NA",
+        "NB",
+        "ND"
+      ],
+      "evidence": "An update is described, but the cited aggregate counts cannot establish a nested cohort."
+    },
+    {
+      "id": "E36",
+      "source": "79",
+      "target": "95",
+      "relation": "candidate",
+      "status": "suspected",
+      "types": [],
+      "references": [
+        "NB",
+        "NG"
+      ],
+      "evidence": "The organizer calls the 112000-image NIH source CXR8. Exact release correspondence remains open."
+    },
+    {
+      "id": "E37",
+      "source": "79",
+      "target": "99",
+      "relation": "integration",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Task reformulation",
+        "Dataset combination",
+        "Benchmark construction"
+      ],
+      "references": [
+        "NH"
+      ],
+      "evidence": "The public pool includes NIH images with nodule box supervision."
+    },
+    {
+      "id": "E38",
+      "source": "pad",
+      "target": "99",
+      "relation": "integration",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Task reformulation",
+        "Dataset combination",
+        "Benchmark construction"
+      ],
+      "references": [
+        "NH"
+      ],
+      "evidence": "The organizer names PadChest as another component of the training pool."
+    },
+    {
+      "id": "E39",
+      "source": "pad",
+      "target": "gr",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Task reformulation",
+        "Multimodal integration"
+      ],
+      "references": [
+        "NL"
+      ],
+      "evidence": "New bilingual statements connect present findings to reader boxes."
+    },
+    {
+      "id": "E40",
+      "source": "97",
+      "target": "plus",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Multimodal integration",
+        "Synthetic annotation generation"
+      ],
+      "references": [
+        "NN"
+      ],
+      "evidence": "The authors augment CheXpert with reports, metadata and automated text annotations. Exact membership remains unresolved."
+    },
+    {
+      "id": "E41",
+      "source": "jpg",
+      "target": "130",
+      "relation": "benchmark",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Task reformulation",
+        "Synthetic annotation generation",
+        "Benchmark construction"
+      ],
+      "references": [
+        "NQ"
+      ],
+      "evidence": "The challenge maps JPG images to an expanded finding vocabulary and new evaluation tasks."
+    },
+    {
+      "id": "E42",
+      "source": "cx",
+      "target": "130",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Synthetic annotation generation"
+      ],
+      "references": [
+        "NQ"
+      ],
+      "evidence": "The original clinical narratives supply text for label extraction."
+    },
+    {
+      "id": "E43",
+      "source": "cx",
+      "target": "132",
+      "relation": "integration",
+      "status": "confirmed",
+      "types": [
+        "Task reformulation",
+        "Multimodal integration",
+        "Dataset combination"
+      ],
+      "references": [
+        "NR"
+      ],
+      "evidence": "The investigators attribute 7784 longitudinal quadruples to MIMIC-CXR."
+    },
+    {
+      "id": "E44",
+      "source": "plus",
+      "target": "132",
+      "relation": "integration",
+      "status": "confirmed",
+      "types": [
+        "Task reformulation",
+        "Multimodal integration",
+        "Dataset combination"
+      ],
+      "references": [
+        "NR"
+      ],
+      "evidence": "The investigators attribute 3655 longitudinal quadruples to CheXpert Plus."
+    },
+    {
+      "id": "E45",
+      "source": "nih8",
+      "target": "chexmask",
+      "relation": "integration",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Task reformulation",
+        "Synthetic annotation generation",
+        "Dataset combination"
+      ],
+      "references": [
+        "NO"
+      ],
+      "evidence": "The authors name this source for HybridGNet masks. Exact parent edition and image coverage require matching."
+    },
+    {
+      "id": "E46",
+      "source": "97",
+      "target": "chexmask",
+      "relation": "integration",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Task reformulation",
+        "Synthetic annotation generation",
+        "Dataset combination"
+      ],
+      "references": [
+        "NO"
+      ],
+      "evidence": "The authors name this source for HybridGNet masks. Exact parent edition and image coverage require matching."
+    },
+    {
+      "id": "E47",
+      "source": "pad",
+      "target": "chexmask",
+      "relation": "integration",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Task reformulation",
+        "Synthetic annotation generation",
+        "Dataset combination"
+      ],
+      "references": [
+        "NO"
+      ],
+      "evidence": "The authors name this source for HybridGNet masks. Exact parent edition and image coverage require matching."
+    },
+    {
+      "id": "E48",
+      "source": "463",
+      "target": "chexmask",
+      "relation": "integration",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Task reformulation",
+        "Synthetic annotation generation",
+        "Dataset combination"
+      ],
+      "references": [
+        "NO"
+      ],
+      "evidence": "The authors name this source for HybridGNet masks. Exact parent edition and image coverage require matching."
+    },
+    {
+      "id": "E49",
+      "source": "jpg",
+      "target": "chexmask",
+      "relation": "integration",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Task reformulation",
+        "Synthetic annotation generation",
+        "Dataset combination"
+      ],
+      "references": [
+        "NO"
+      ],
+      "evidence": "The authors name this source for HybridGNet masks. Exact parent edition and image coverage require matching."
+    },
+    {
+      "id": "E50",
+      "source": "79",
+      "target": "105",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Task reformulation"
+      ],
+      "references": [
+        "CA"
+      ],
+      "evidence": "Readers classified device positions and traced lines on existing radiographs."
+    },
+    {
+      "id": "E51",
+      "source": "79",
+      "target": "ng4",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Re-annotation",
+        "Benchmark construction"
+      ],
+      "references": [
+        "CB"
+      ],
+      "evidence": "Three-reader adjudication provides a four-finding reference."
+    },
+    {
+      "id": "E52",
+      "source": "ng4",
+      "target": "ng14",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Re-annotation",
+        "Annotation enrichment",
+        "Task reformulation"
+      ],
+      "references": [
+        "CB"
+      ],
+      "evidence": "The same PA test images received a wider set of labels and normality assessments."
+    },
+    {
+      "id": "E53",
+      "source": "97",
+      "target": "loc",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Task reformulation",
+        "Benchmark construction"
+      ],
+      "references": [
+        "CC",
+        "CD"
+      ],
+      "evidence": "Radiologists marked pathology masks and representative points for evaluation."
+    },
+    {
+      "id": "E54",
+      "source": "ima",
+      "target": "ms",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Re-annotation",
+        "Annotation enrichment",
+        "Task reformulation"
+      ],
+      "references": [
+        "CE"
+      ],
+      "evidence": "Candidate sentences and regions inform reviewed phrase supervision."
+    },
+    {
+      "id": "E55",
+      "source": "cx",
+      "target": "ms",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Task reformulation"
+      ],
+      "references": [
+        "CE"
+      ],
+      "evidence": "MIMIC-CXR images provide the visual input to phrase grounding."
+    },
+    {
+      "id": "E56",
+      "source": "ima",
+      "target": "mst",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Re-annotation",
+        "Annotation enrichment",
+        "Benchmark construction"
+      ],
+      "references": [
+        "CF"
+      ],
+      "evidence": "The temporal classification task uses reviewed progression labels. The sentence task has additional sources."
     }
   ]
 }

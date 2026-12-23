@@ -56,3 +56,14 @@ No verified edge recorded.
 
 - [src-9eed514349e8d64b](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L10562)
 - [src-639d6adf40abd105](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L986)
+
+## Chest X-ray screening
+
+Phantom · component_only · [1](https://aapm.org/GrandChallenge/MATCH/)
+
+Phantom projection data are outside the diagnostic film denominator.
+
+[Markerless tracking](https://aapm.org/GrandChallenge/MATCH/) — modality kV X-ray and CT
+
+
+[Methods and open questions](../docs/chest_xray_verification_report.md)

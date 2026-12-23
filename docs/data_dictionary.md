@@ -2,38 +2,38 @@
 
 | Field | JSON type | Populated |
 |---|---|---|
-| dataset_id | string | 1124 |
-| dataset_name | string | 1124 |
+| dataset_id | string | 1143 |
+| dataset_name | string | 1143 |
 | aliases | array, null | 1 |
-| dataset_family_id | string | 1124 |
-| release_id | string | 1124 |
+| dataset_family_id | string | 1143 |
+| release_id | string | 1143 |
 | version | string, null | 3 |
-| release_year | integer, null | 1101 |
+| release_year | integer, null | 1113 |
 | data_collection_period | string, null | 0 |
 | institution | string, null | 3 |
 | country | string, null | 1 |
-| homepage_url | string, null | 98 |
-| paper_url | string, null | 112 |
+| homepage_url | string, null | 117 |
+| paper_url | string, null | 128 |
 | doi | string, null | 2 |
 | download_url | string, null | 0 |
-| medical_specialty | array, null | 337 |
-| anatomical_region | array, null | 262 |
+| medical_specialty | array, null | 381 |
+| anatomical_region | array, null | 306 |
 | organ | array, null | 515 |
-| disease | array, null | 189 |
+| disease | array, null | 205 |
 | clinical_procedure | array, null | 1 |
-| imaging_modality | array, null | 872 |
+| imaging_modality | array, null | 914 |
 | acquisition_method | string, null | 4 |
-| input_structure | string, null | 316 |
-| output_structure | string, null | 282 |
+| input_structure | string, null | 360 |
+| output_structure | string, null | 326 |
 | sample_representation | string, null | 21 |
 | dimensionality | string, null | 1124 |
-| data_format | string, null | 13 |
+| data_format | string, null | 15 |
 | paired_modalities | array, null | 1 |
 | temporal_information | string, null | 0 |
 | longitudinal_information | string, null | 3 |
-| number_of_patients | integer, null | 27 |
+| number_of_patients | integer, null | 38 |
 | number_of_studies | integer, null | 2 |
-| number_of_images | integer, null | 83 |
+| number_of_images | integer, null | 105 |
 | number_of_volumes | integer, null | 3 |
 | number_of_videos | integer, null | 20 |
 | number_of_frames | integer, null | 10 |
@@ -41,54 +41,54 @@
 | duration_hours | number, null | 0 |
 | image_resolution | string, null | 5 |
 | video_fps | number, null | 0 |
-| annotation_type | array, null | 279 |
-| annotation_granularity | string, null | 248 |
+| annotation_type | array, null | 323 |
+| annotation_granularity | string, null | 292 |
 | annotation_source | string, null | 3 |
 | annotation_method | string, null | 3 |
 | expert_verified | boolean, null | 0 |
-| number_of_annotators | integer, null | 15 |
+| number_of_annotators | integer, null | 21 |
 | inter_annotator_agreement | string, null | 0 |
 | reasoning_available | boolean, null | 0 |
 | evidence_available | boolean, null | 0 |
-| original_tasks | array, null | 284 |
-| subsequent_tasks | array, null | 44 |
+| original_tasks | array, null | 328 |
+| subsequent_tasks | array, null | 48 |
 | potential_applications | array, null | 0 |
-| target_capabilities | array | 1124 |
+| target_capabilities | array | 1143 |
 | learning_paradigms | array, null | 0 |
 | representative_models | array, null | 0 |
-| parent_datasets | array, null | 16 |
-| derived_datasets | array, null | 17 |
-| newly_added_information | string, null | 16 |
-| dataset_evolution_type | string, null | 16 |
-| original_data_source | string, null | 37 |
+| parent_datasets | array, null | 39 |
+| derived_datasets | array, null | 30 |
+| newly_added_information | string, null | 39 |
+| dataset_evolution_type | string, null | 39 |
+| original_data_source | string, null | 51 |
 | historical_significance | string, null | 0 |
 | first_documented_model_usage | string, null | 0 |
-| official_split | boolean, null | 32 |
+| official_split | boolean, null | 34 |
 | patient_level_split | boolean, null | 0 |
 | multi_center | boolean, null | 0 |
 | external_test_set | boolean, null | 0 |
-| overlap_status | string, null | 8 |
-| access_type | string, null | 870 |
-| licence | string, null | 91 |
+| overlap_status | string, null | 9 |
+| access_type | string, null | 881 |
+| licence | string, null | 106 |
 | licence_url | string, null | 3 |
-| last_verified | string, null | 324 |
-| verification_status | string, null | 1124 |
-| upstream_record_id | array, null | 1124 |
-| upstream_url | string, null | 1124 |
-| original_metadata | string, null | 1124 |
-| evidence_sources | array, null | 1124 |
-| field_level_provenance | object | 1124 |
-| extraction_method | string, null | 1124 |
-| confidence | string, null | 1124 |
-| review_notes | string, null | 1124 |
-| representation | array | 1124 |
-| supervision | array | 1124 |
+| last_verified | string, null | 368 |
+| verification_status | string, null | 1143 |
+| upstream_record_id | array, null | 1143 |
+| upstream_url | string, null | 1143 |
+| original_metadata | string, null | 1143 |
+| evidence_sources | array, null | 1143 |
+| field_level_provenance | object | 1143 |
+| extraction_method | string, null | 1143 |
+| confidence | string, null | 1143 |
+| review_notes | string, null | 1143 |
+| representation | array | 1143 |
+| supervision | array | 1143 |
 | reported_scale | string, null | 1124 |
 | reported_task | string, null | 1124 |
 | reported_anatomy | string, null | 1124 |
 | reported_condition | string, null | 1124 |
 | reported_label | boolean, null | 1123 |
 | reported_modality | string, null | 1124 |
-| publication_year | integer, null | 124 |
+| publication_year | integer, null | 143 |
 
 See [coverage](coverage.md), [verification rules](verification_workflow.md) and [identifier policy](identifier_policy.md). Join release.dataset_id to dataset and dataset.dataset_family_id to family.family_id. Join task.release_id and subsets.task_id for finer scopes. verified/claims.json contains dated source assertions. processed/assertions.json preserves active values and history at each scope. The release provenance baseline retains pre-correction values. A conflicting scalar is withheld, with an unknown code for an axis or the inventory title for display.

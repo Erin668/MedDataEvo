@@ -56,3 +56,12 @@ No verified edge recorded.
 
 - [src-5da5b03556b43197](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L2098)
 - [src-6b5b5ba9bd32e2f1](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L334)
+
+## Chest X-ray screening
+
+Excluded · Source not established
+
+Imported scope identifies a different anatomical target, procedure or imaging modality.
+
+
+[Methods and open questions](../docs/chest_xray_verification_report.md)

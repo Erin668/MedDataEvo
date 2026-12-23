@@ -85,6 +85,17 @@ DermaMNIST component of MedMNIST v1 only. Other components are outside the scope
 
 - [Source](https://arxiv.org/pdf/2010.14925) The paper identifies HAM10000 and the seven-class resizing protocol. {"source": "HAM10000", "images": 10015, "imaging_modality": "Dermoscopy", "annotation_granularity": "Image", "annotation_type": "Diagnostic category", "sample_representation": "28 by 28 RGB dermoscopic image + One of seven labels", "preprint_year": 2020}
 
+## Chest X-ray screening
+
+Mixed Collection · component_only · [1](https://medmnist.com/v1)
+
+ChestMNIST and PneumoniaMNIST are distinct components. No parent totals transferred.
+
+[MedMNIST v1](https://medmnist.com/v1) — chestmnist_images 112120, pneumoniamnist_images 5856
+
+
+[Methods and open questions](../docs/chest_xray_verification_report.md)
+
 ## Pathology screening
 
 Mixed · unresolved · [1](https://medmnist.com/v1)

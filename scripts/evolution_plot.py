@@ -6,6 +6,11 @@ from pipeline import write
 
 # Bend coordinates are in grid units, independent of event dates.
 BENDS = {
+    ("nih8", "79"): [(3, -0.43), (1.4, -0.43)],
+    ("nih8", "chexmask"): [(2.5, 0.5), (1.41, 0.5), (1.41, 1.39), (1, 1.39)],
+    ("cx", "130"): [(2, 4.31), (0, 4.31)],
+    ("plus", "132"): [(3.405, 2), (3.405, 4)],
+    ("jpg", "chexmask"): [(0.6, 3.5), (0.6, 2.5), (1, 2.5)],
     ("cx", "egd"): [(-0.46, 0), (-0.46, 2)],
     ("cx", "ref"): [(0, -0.43), (2, -0.43)],
     ("egd", "ref"): [(1, 2.32), (2.45, 2.32), (2.45, 0)],
@@ -29,8 +34,13 @@ def draw(doc, cases):
             "pdf.fonttype": 42,
         }
     ):
+        heights = [12.9 if c["id"] == "chest" else 7.25 for c in cases]
         fig, axes = plt.subplots(
-            len(cases), 1, figsize=(12, 7.25 * len(cases)), squeeze=False
+            len(cases),
+            1,
+            figsize=(12, sum(heights)),
+            squeeze=False,
+            gridspec_kw={"height_ratios": heights},
         )
         fig.subplots_adjust(left=0, right=1, top=1, bottom=0, hspace=0)
         for ax, c in zip(axes[:, 0], cases):
@@ -55,20 +65,26 @@ def draw(doc, cases):
 def panel(ax, d, c):
     from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
 
-    ax.set_xlim(-0.63, 3.47 if c["id"] == "isic" else 2.55)
-    ax.set_ylim(2.61, -1.03)
+    ax.set_xlim(-0.63, 3.55 if c["id"] in ("isic", "chest") else 2.55)
+    top = -1 if c["id"] == "chest" else 0
+    bottom = 4 if c["id"] == "chest" else 2
+    ax.set_ylim(bottom + 0.61, top - 1.03)
     ax.axis("off")
     ink = "#172e45"
 
     def label(x, y, s, size=9, color=ink, **kw):
         return ax.text(x, y, s, fontsize=size, color=color, va="center", **kw)
 
-    label(-0.48, -0.83, c["title"], 17, weight="bold")
-    label(-0.48, -0.62, "→   Documented input", 10, COLORS["input"])
-    label(0.41, -0.62, "—   Shared material", 10, COLORS["shared"])
-    label(1.25, -0.62, "- -   Suspected overlap", 10, COLORS["candidate"])
+    label(-0.48, top - 0.83, c["title"], 17, weight="bold")
+    label(-0.48, top - 0.62, "→   Documented input", 10, COLORS["input"])
+    label(0.41, top - 0.62, "—   Shared material", 10, COLORS["shared"])
+    label(1.25, top - 0.62, "- -   Suspected overlap", 10, COLORS["candidate"])
     nodes = {n["id"]: n for n in d["nodes"] if n["case"] == c["id"]}
+    for n in d["nodes"]:
+        if n["id"] in c.get("inputs", {}):
+            nodes[n["id"]] = dict(n, position=c["inputs"][n["id"]])
     for i, n in nodes.items():
+        tag = ("copy-" if d["scope"] == "all" and i in c.get("inputs", {}) else "") + i
         x, y = n["position"]
         p = FancyBboxPatch(
             (x - 0.335, y - 0.196),
@@ -78,11 +94,17 @@ def panel(ax, d, c):
             facecolor="#edf5f6",
             edgecolor="#9dbdc2",
             lw=1,
-            gid="node-" + i,
+            gid="node-" + tag,
         )
         ax.add_patch(p)
         label(
-            x, y - 0.046, n["name"], 10.4, ha="center", weight="bold", gid="title-" + i
+            x,
+            y - 0.046,
+            n["name"],
+            10.4,
+            ha="center",
+            weight="bold",
+            gid="title-" + tag,
         )
         label(
             x,
@@ -91,7 +113,7 @@ def panel(ax, d, c):
             8.6,
             "#386069",
             ha="center",
-            gid="date-" + i,
+            gid="date-" + tag,
         )
     from matplotlib.path import Path as MPath
 
@@ -127,6 +149,8 @@ def panel(ax, d, c):
             zip(pts, pts[1:]), key=lambda t: sum((x - y) ** 2 for x, y in zip(*t))
         )
         x, y = [(i + j) / 2 for i, j in zip(p, q)]
+        if (a, b) == ("jpg", "chexmask"):
+            x, y = 0.6, 2.72
         if (a, b) == ("c80", "t50"):
             x, y = 0.39, 0.33
         if (a, b) == ("seg", "t45"):
@@ -146,7 +170,7 @@ def panel(ax, d, c):
         )
     label(
         -0.48,
-        2.43,
+        bottom + 0.43,
         "MedDataEvo    /    Letters identify sources. Edge IDs refer to the case report. Positions do not encode time.",
         9,
         "#53617c",

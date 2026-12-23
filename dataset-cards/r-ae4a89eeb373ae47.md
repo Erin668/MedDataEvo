@@ -57,6 +57,15 @@ No verified edge recorded.
 - [src-81c29da1e9e18087](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L9490)
 - [src-0fab39f1a3095d7b](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L919)
 
+## Chest X-ray screening
+
+Uncertain · unresolved · Source not established
+
+Mixed catalogue or projection candidate. No confirmed standalone chest radiograph denominator.
+
+
+[Methods and open questions](../docs/chest_xray_verification_report.md)
+
 ## Pathology screening
 
 Mixed · component_only · [1](https://www.cancerimagingarchive.net/collection/cptac-lscc/)

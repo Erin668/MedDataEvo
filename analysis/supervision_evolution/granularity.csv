@@ -1,8 +1,10 @@
 release_year,annotation_granularity,release_count
+2000,Image,1
 2003,pixel,1
 2004,"vessel, image",1
 2009,vessel,1
 2011,image,2
+2012,Pixel,1
 2012,boundary,1
 2012,cell,1
 2012,image,1
@@ -35,7 +37,7 @@ release_year,annotation_granularity,release_count
 2016,vessel,1
 2017,Clip,1
 2017,Contour,1
-2017,Image,3
+2017,Image,4
 2017,"Object, pixel and lesion",1
 2017,Pixel,1
 2017,"Pixel, Superpixel, Image",1
@@ -46,7 +48,7 @@ release_year,annotation_granularity,release_count
 2017,voxel,1
 2018,Contour,2
 2018,Frame and point,1
-2018,Image,2
+2018,Image,4
 2018,Landmark,1
 2018,Lesion case,1
 2018,Nucleus,1
@@ -56,6 +58,7 @@ release_year,annotation_granularity,release_count
 2018,Phase onset,1
 2018,Pixel,3
 2018,"Pixel, Image",1
+2018,"Study, image and region",1
 2018,Voxel,1
 2018,eye,1
 2018,"pixel, image, landmark",1
@@ -69,6 +72,7 @@ release_year,annotation_granularity,release_count
 2019,Pixel and instance,1
 2019,"Pixel, Cell",1
 2019,Slide,2
+2019,Study,2
 2019,Tile,1
 2019,Tumor bed and individual cell,1
 2019,"angle, landmark",1
@@ -77,15 +81,18 @@ release_year,annotation_granularity,release_count
 2019,"image, pixel, landmark, lesion",1
 2019,pixel,1
 2020,Activity,1
+2020,Case and fixation,1
 2020,Cell,1
 2020,Cell and paired section,1
 2020,Frame,1
-2020,Image,1
-2020,Image and pixel,1
+2020,Image,4
+2020,Image and line,1
+2020,Image and pixel,2
 2020,Lesion linked to images,1
 2020,Nucleus,1
-2020,Pixel,5
+2020,Pixel,6
 2020,Question,1
+2020,Region,1
 2020,Slide,3
 2020,"Slide, Image",1
 2020,Ulcer instance,1
@@ -95,8 +102,9 @@ release_year,annotation_granularity,release_count
 2020,pixel,1
 2021,Cell,1
 2021,Frame,4
-2021,Image,4
+2021,Image,7
 2021,Image and pixel,1
+2021,Lesion,2
 2021,Nucleus,2
 2021,Object,1
 2021,Object and pixel,1
@@ -105,6 +113,10 @@ release_year,annotation_granularity,release_count
 2021,Pixel,6
 2021,Pixel and sequence,1
 2021,Point,2
+2021,Region and reading session,1
+2021,Region and relation,1
+2021,Region and study,1
+2021,Study,2
 2021,Vessel centerline and pixel,1
 2021,cell,1
 2021,"clip, pixel",1
@@ -123,6 +135,8 @@ release_year,annotation_granularity,release_count
 2022,Pixel and sequence,1
 2022,"Pixel, Cell, Image",1
 2022,"Pixel, Object",1
+2022,Region and sentence,1
+2022,Region and study,1
 2022,"Region, nucleus and case",1
 2022,"Region, slide and patient",1
 2022,Slide,3
@@ -141,8 +155,11 @@ release_year,annotation_granularity,release_count
 2023,Pair,1
 2023,Phase and pixel,1
 2023,Pixel,2
+2023,Pixel and image,1
 2023,Pixel and instance,1
 2023,Point,1
+2023,Study,1
+2023,Temporal pair,1
 2023,Visual field and test location,1
 2023,Voxel and patient,1
 2023,contour,1
@@ -151,9 +168,13 @@ release_year,annotation_granularity,release_count
 2024,Instance,1
 2024,"Phase, point and pixel",1
 2024,Pixel,2
+2024,Question,1
 2024,Step and frame,1
 2024,Temporal hierarchy,1
 2024,Temporal segment,1
+2025,Image,1
+2025,Longitudinal pair,1
+2025,Pixel and image,1
 2025,Question,1
 2025,Temporal interval and pixel,1
 2025,video,1

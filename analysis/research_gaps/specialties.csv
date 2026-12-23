@@ -26,8 +26,9 @@ Pathology,C10,2
 Pathology,C2,9
 Pathology,C3,46
 Preclinical oncology,C1,1
-Radiology,C1,9
-Radiology,C3,6
+Radiology,C1,21
+Radiology,C2,4
+Radiology,C3,12
 Surgery,C1,20
 Surgery,C2,17
 Surgery,C3,23

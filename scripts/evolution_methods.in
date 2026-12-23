@@ -2,6 +2,8 @@ Annotation enrichment and task reformulation occur most frequently in this sampl
 
 The selection deliberately favours well-documented derivatives. No reviewed transformation establishes fresh patient acquisition for the derivative itself. Expanding a collection from an existing archive and acquiring fresh gaze measurements are distinct events. Zero counts indicate an evidence boundary. They cannot estimate prevalence in the full inventory. Related targets are statistically dependent and the results are descriptive.
 
+The [chest radiography case](chest.md) reuses MIMIC-CXR identifiers from the first case. Case-specific exports include the shared inputs and only the edges assigned to the destination case. The combined graph counts each resource once. Unresolved edition mappings are excluded. For example, the NIH source of the RSNA challenge is documented, but the precise release label remains ambiguous. The graph therefore omits this mapping from transformation frequencies.
+
 ## Interpretation and reproducibility
 
 These case networks are analytical groupings. They do not modify canonical family membership or promote a whole release to verified status. The directed graph stores symmetric relationships once with `directional=false`. Their stored order is arbitrary. For an ancestry analysis restrict traversal to confirmed directional inputs and distinguish filters, task views and membership from observation transfer. Unconnected editions retain independent documentation. A candidate edge cites the evidence motivating the question, which does not establish identity. No edge follows from dates alone.

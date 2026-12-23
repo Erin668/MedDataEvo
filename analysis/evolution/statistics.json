@@ -130,22 +130,111 @@
       ]
     }
   },
+  "chest": {
+    "nodes": 23,
+    "confirmed": 22,
+    "suspected": 2,
+    "transformations": 14,
+    "counts": {
+      "New clinical data collection": 0,
+      "Dataset expansion": 0,
+      "Re-annotation": 4,
+      "Annotation enrichment": 11,
+      "Task reformulation": 10,
+      "Multimodal integration": 3,
+      "Synthetic annotation generation": 3,
+      "Dataset combination": 3,
+      "Benchmark construction": 6,
+      "Format conversion": 1
+    },
+    "events": {
+      "130": [
+        "Annotation enrichment",
+        "Benchmark construction",
+        "Synthetic annotation generation",
+        "Task reformulation"
+      ],
+      "132": [
+        "Dataset combination",
+        "Multimodal integration",
+        "Task reformulation"
+      ],
+      "ms": [
+        "Annotation enrichment",
+        "Re-annotation",
+        "Task reformulation"
+      ],
+      "chexmask": [
+        "Annotation enrichment",
+        "Dataset combination",
+        "Synthetic annotation generation",
+        "Task reformulation"
+      ],
+      "mst": [
+        "Annotation enrichment",
+        "Benchmark construction",
+        "Re-annotation"
+      ],
+      "mn": [
+        "Benchmark construction",
+        "Format conversion"
+      ],
+      "104": [
+        "Annotation enrichment",
+        "Task reformulation"
+      ],
+      "99": [
+        "Annotation enrichment",
+        "Benchmark construction",
+        "Dataset combination",
+        "Task reformulation"
+      ],
+      "105": [
+        "Annotation enrichment",
+        "Task reformulation"
+      ],
+      "ng4": [
+        "Benchmark construction",
+        "Re-annotation"
+      ],
+      "gr": [
+        "Annotation enrichment",
+        "Multimodal integration",
+        "Task reformulation"
+      ],
+      "plus": [
+        "Annotation enrichment",
+        "Multimodal integration",
+        "Synthetic annotation generation"
+      ],
+      "loc": [
+        "Annotation enrichment",
+        "Benchmark construction",
+        "Task reformulation"
+      ],
+      "ng14": [
+        "Annotation enrichment",
+        "Re-annotation",
+        "Task reformulation"
+      ]
+    }
+  },
   "all": {
-    "nodes": 25,
-    "confirmed": 29,
-    "suspected": 3,
-    "transformations": 15,
+    "nodes": 45,
+    "confirmed": 51,
+    "suspected": 5,
+    "transformations": 29,
     "counts": {
       "New clinical data collection": 0,
       "Dataset expansion": 2,
-      "Re-annotation": 2,
-      "Annotation enrichment": 10,
-      "Task reformulation": 10,
-      "Multimodal integration": 4,
-      "Synthetic annotation generation": 3,
-      "Dataset combination": 3,
-      "Benchmark construction": 5,
-      "Format conversion": 2
+      "Re-annotation": 6,
+      "Annotation enrichment": 21,
+      "Task reformulation": 20,
+      "Multimodal integration": 7,
+      "Synthetic annotation generation": 6,
+      "Dataset combination": 6,
+      "Benchmark construction": 11,
+      "Format conversion": 3
     },
     "events": {
       "jpg": [
@@ -170,12 +259,39 @@
         "Re-annotation",
         "Task reformulation"
       ],
+      "130": [
+        "Annotation enrichment",
+        "Benchmark construction",
+        "Synthetic annotation generation",
+        "Task reformulation"
+      ],
+      "132": [
+        "Dataset combination",
+        "Multimodal integration",
+        "Task reformulation"
+      ],
+      "ms": [
+        "Annotation enrichment",
+        "Re-annotation",
+        "Task reformulation"
+      ],
       "vqa": [
         "Benchmark construction",
         "Dataset combination",
         "Multimodal integration",
         "Synthetic annotation generation",
         "Task reformulation"
+      ],
+      "chexmask": [
+        "Annotation enrichment",
+        "Dataset combination",
+        "Synthetic annotation generation",
+        "Task reformulation"
+      ],
+      "mst": [
+        "Annotation enrichment",
+        "Benchmark construction",
+        "Re-annotation"
       ],
       "18c": [
         "Benchmark construction"
@@ -217,6 +333,48 @@
       ],
       "mask": [
         "Annotation enrichment",
+        "Task reformulation"
+      ],
+      "mn": [
+        "Benchmark construction",
+        "Format conversion"
+      ],
+      "104": [
+        "Annotation enrichment",
+        "Task reformulation"
+      ],
+      "99": [
+        "Annotation enrichment",
+        "Benchmark construction",
+        "Dataset combination",
+        "Task reformulation"
+      ],
+      "105": [
+        "Annotation enrichment",
+        "Task reformulation"
+      ],
+      "ng4": [
+        "Benchmark construction",
+        "Re-annotation"
+      ],
+      "gr": [
+        "Annotation enrichment",
+        "Multimodal integration",
+        "Task reformulation"
+      ],
+      "plus": [
+        "Annotation enrichment",
+        "Multimodal integration",
+        "Synthetic annotation generation"
+      ],
+      "loc": [
+        "Annotation enrichment",
+        "Benchmark construction",
+        "Task reformulation"
+      ],
+      "ng14": [
+        "Annotation enrichment",
+        "Re-annotation",
         "Task reformulation"
       ]
     }

@@ -6,6 +6,10 @@ The existing inventory now supports scoped evidence, independent family membersh
 
 The [Dataset Evolution Graph](docs/evolution/README.md) tracks documented reuse and uncertain overlaps independently of canonical release verification.
 
+## Chest radiography evidence review
+
+[Verification](docs/chest_xray_verification_report.md) · [Evolution](docs/chest_xray_evolution.md) · [Graph](docs/evolution/chest.md) · [Records](data/exports/chest_xray_verified.jsonl) · [Corrections](data/exports/chest_xray_corrections.csv) · [Lineage](data/exports/chest_xray_lineage.jsonl)
+
 ## Endoscopy evidence review
 
 [Scope and source tables](docs/endoscopy_verification_report.md) · [Evolution](docs/endoscopy_evolution.md) · [Records](data/exports/endoscopy_verified.jsonl) · [Corrections](data/exports/endoscopy_corrections.csv) · [Lineage](data/exports/endoscopy_lineage.jsonl)

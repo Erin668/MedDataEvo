@@ -8,38 +8,38 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-e0b0ac20e2d0fa0c | inferred |
 | Dataset family id | f-10f1bd3ea1fc554c | inferred |
-| Release year | 2021 | inferred |
+| Release year | 2021 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Radiology | verified_present |
 | Reported anatomy | Lung | reported |
 | Organ | Lung | inferred |
 | Reported condition | NA | reported |
 | Clinical procedure | Unknown | unknown |
 | Reported modality | X-Ray | reported |
 | Reported scale | 1.3k | reported |
-| Number of patients | Unknown | unknown |
+| Number of patients | 361 | verified_present |
 | Number of images | Unknown | unknown |
 | Number of volumes | Unknown | unknown |
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | Digital or computed radiograph | verified_present |
+| Output structure | Diagnostic annotations | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Annotation type | Diagnostic annotations | verified_present |
+| Annotation granularity | Study | verified_present |
 | Reported label | True | reported |
 | Reported task | Cls | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | COVID-19 assessment | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
-| Access type | open | inferred |
-| Licence | Unknown | unknown |
+| Access type | Public subject to licence | verified_present |
+| Licence | CC BY-NC 4.0 | verified_present |
 | Paper url | Unknown | unknown |
-| Verification status | unverified | inferred |
+| Verification status | partial | inferred |
 | Review notes | Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,5 +54,33 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-23
+
+[MIDRC-RICORD-1c — wiki.cancerimagingarchive.net](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230281) — Documented medical specialty = &#91;'Radiology'&#93;, imaging modality = &#91;'Chest radiography'&#93;, anatomical region = &#91;'Chest'&#93;, input structure = Digital or computed radiograph, output structure = Diagnostic annotations, annotation type = &#91;'Diagnostic annotations'&#93;, annotation granularity = Study, original tasks = &#91;'COVID-19 assessment'&#93;, number of patients = 361, disease = &#91;'COVID-19'&#93;
+
+[MIDRC-RICORD-1c — wiki.cancerimagingarchive.net](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230281) — Documented release year = 2021
+
+[MIDRC-RICORD-1c — wiki.cancerimagingarchive.net](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230281) — Documented licence = CC BY-NC 4.0, access type = Public subject to licence
+
 - [src-9fa8cbb3e6678bc1](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L1778)
 - [src-b52bbaa68e663407](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L314)
+
+## Chest X-ray screening
+
+Chest Radiography · partial · [1](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230281)
+
+TCIA release table distinguishes 998 studies and 1257 DICOM images. Challenge descriptions may round to 1000.
+
+| Reported subset | Unit | Count |
+|---|---|---|
+| TCIA release | studies | 998 |
+| DICOM table | images | 1257 |
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| COVID-19 assessment | Diagnostic annotations | Unknown |
+
+
+[Methods and open questions](../docs/chest_xray_verification_report.md)

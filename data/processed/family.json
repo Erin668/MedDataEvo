@@ -8912,5 +8912,176 @@
     ],
     "verification_status": "provisional",
     "evidence_id": null
+  },
+  {
+    "family_id": "f-9d2fb5f548404c0d",
+    "name": "MIMIC-CXR v2.0.0",
+    "members": [
+      "d-7c17108a9049e653"
+    ],
+    "verification_status": "provisional",
+    "evidence_id": null
+  },
+  {
+    "family_id": "f-9c23dd0d313c7b53",
+    "name": "MIMIC-CXR-JPG v2.0.0",
+    "members": [
+      "d-61c7bb9c296df102"
+    ],
+    "verification_status": "provisional",
+    "evidence_id": null
+  },
+  {
+    "family_id": "f-1225707db4a46c8b",
+    "name": "Chest ImaGenome v1.0.0",
+    "members": [
+      "d-54a291876ddcaac6"
+    ],
+    "verification_status": "provisional",
+    "evidence_id": null
+  },
+  {
+    "family_id": "f-ac9dc56154ede5cc",
+    "name": "REFLACX v1.0.0",
+    "members": [
+      "d-4192e9a062efd2f9"
+    ],
+    "verification_status": "provisional",
+    "evidence_id": null
+  },
+  {
+    "family_id": "f-81b1eb1e5c7cb642",
+    "name": "Eye Gaze Data for Chest X-rays",
+    "members": [
+      "d-b871a602d150fc0d"
+    ],
+    "verification_status": "provisional",
+    "evidence_id": null
+  },
+  {
+    "family_id": "f-1bea10faceb1a665",
+    "name": "MIMIC-Ext-MIMIC-CXR-VQA",
+    "members": [
+      "d-35be90875c607d30"
+    ],
+    "verification_status": "provisional",
+    "evidence_id": null
+  },
+  {
+    "family_id": "f-017a300f77b20d64",
+    "name": "CAD-Chest v1.0",
+    "members": [
+      "d-e7e31222acb46487"
+    ],
+    "verification_status": "provisional",
+    "evidence_id": null
+  },
+  {
+    "family_id": "f-72082f8d1cb71e80",
+    "name": "ChestX-ray8 (CVPR paper)",
+    "members": [
+      "d-d9c2f9cd69d954d7"
+    ],
+    "verification_status": "provisional",
+    "evidence_id": null
+  },
+  {
+    "family_id": "f-dc0cdc15c0df9eaa",
+    "name": "CheXpert Plus",
+    "members": [
+      "d-1709263e9943fa5f"
+    ],
+    "verification_status": "provisional",
+    "evidence_id": null
+  },
+  {
+    "family_id": "f-4b63801b4b3c4ba4",
+    "name": "PadChest",
+    "members": [
+      "d-3e83a57966a8368d"
+    ],
+    "verification_status": "provisional",
+    "evidence_id": null
+  },
+  {
+    "family_id": "f-977ea026aa089437",
+    "name": "PadChest-GR",
+    "members": [
+      "d-46c89bc7da716bf1"
+    ],
+    "verification_status": "provisional",
+    "evidence_id": null
+  },
+  {
+    "family_id": "f-ac0d5d86fd1b4f8a",
+    "name": "CheXmask v1.0.0",
+    "members": [
+      "d-967b0c42455a0cc6"
+    ],
+    "verification_status": "provisional",
+    "evidence_id": null
+  },
+  {
+    "family_id": "f-6972ab921865038a",
+    "name": "ChestMNIST v1",
+    "members": [
+      "d-14331ba64490f49a"
+    ],
+    "verification_status": "provisional",
+    "evidence_id": null
+  },
+  {
+    "family_id": "f-9616cb177239dc26",
+    "name": "PneumoniaMNIST v1",
+    "members": [
+      "d-e9bf4227ff44329e"
+    ],
+    "verification_status": "provisional",
+    "evidence_id": null
+  },
+  {
+    "family_id": "f-54629efe3619da34",
+    "name": "NIH four-finding adjudication",
+    "members": [
+      "d-2794ded36d36ff0e"
+    ],
+    "verification_status": "provisional",
+    "evidence_id": null
+  },
+  {
+    "family_id": "f-247f572b01566e77",
+    "name": "NIH PA expert test labels",
+    "members": [
+      "d-a1fb7b3f6f8e435d"
+    ],
+    "verification_status": "provisional",
+    "evidence_id": null
+  },
+  {
+    "family_id": "f-41b756f112b64b89",
+    "name": "CheXlocalize",
+    "members": [
+      "d-19de5cc05fe484a2"
+    ],
+    "verification_status": "provisional",
+    "evidence_id": null
+  },
+  {
+    "family_id": "f-e16dbe9cd18cf171",
+    "name": "MS-CXR v0.1",
+    "members": [
+      "d-46658e99671c7865"
+    ],
+    "verification_status": "provisional",
+    "evidence_id": null
+  },
+  {
+    "family_id": "f-2abda2f2187e1a79",
+    "name": "MS-CXR-T v1.0.0",
+    "members": [
+      "d-c3fa70e0084f34ae"
+    ],
+    "verification_status": "provisional",
+    "evidence_id": null
   }
 ]

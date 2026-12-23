@@ -39,9 +39,16 @@ def chart(counts, subject):
             height=0.64,
         )
         ax.bar_label(bars, padding=5)
-        ax.set_xlabel("Imported release records (including unresolved matches)")
+        ax.set_xlabel(
+            "Screened records, including external registrations"
+            if subject == "chest_xray"
+            else "Imported release records (including unresolved matches)"
+        )
         ax.set_title(
-            f"{subject.title()} screening by scope", loc="left", weight="bold", pad=14
+            f"{subject.replace('_',' ').title().replace('Xray','X-ray')} screening by scope",
+            loc="left",
+            weight="bold",
+            pad=14,
         )
         ax.spines[:].set_visible(False)
         ax.set_axisbelow(True)
@@ -66,7 +73,7 @@ def render(t, table, show, export, subject, scope_text, scope_rules):
     PREFIX = f"data/exports/{subject}_"
     keys = FIELDS + (
         ["number_of_qa_pairs", "number_of_annotators", "official_split"]
-        if subject in ("pathology", "endoscopy")
+        if subject in ("pathology", "endoscopy", "chest_xray")
         else []
     )
     if not Path(LEDGER).exists():
@@ -108,7 +115,11 @@ def render(t, table, show, export, subject, scope_text, scope_rules):
         fields = {k: r[k] for k in evidence}
         for a in raw:
             for src, k in MAP.items():
-                if k not in fields:
+                if (
+                    k not in fields
+                    or a["original_metadata"].get("section")
+                    == "Independent chest radiography sources"
+                ):
                     continue
                 old = a["original_metadata"].get(src)
                 if str(old) == show(fields[k]):
@@ -195,7 +206,7 @@ def render(t, table, show, export, subject, scope_text, scope_rules):
             ]
         )
         body = (
-            f"\n## {subject.title()} screening\n\n"
+            f"\n## {subject.replace('_',' ').title().replace('Xray','X-ray')} screening\n\n"
             + (
                 x["group"].title()
                 if x["group"] == status
@@ -245,7 +256,11 @@ def render(t, table, show, export, subject, scope_text, scope_rules):
                 )
                 + "\n"
             )
-        for use in x.get("uses", []) if subject in ("pathology", "endoscopy") else []:
+        for use in (
+            x.get("uses", [])
+            if subject in ("pathology", "endoscopy", "chest_xray")
+            else []
+        ):
             body += f"- [Documented use]({use['url']}) — {use['task']}\n"
         for e in links[rid]:
             if not e.get("to_release"):
@@ -292,6 +307,9 @@ def render(t, table, show, export, subject, scope_text, scope_rules):
         merged=0,
         coverage={k: sum(k in x["verified_fields"] for x in rows) for k in keys},
     )
+    if subject == "chest_xray":
+        stats["registered_rows"] = sections["Independent chest radiography sources"]
+        stats["imported_rows"] = stats["source_rows"] - stats["registered_rows"]
     write(f"analysis/{subject}/statistics.json", stats)
     chart(groups, subject)
     extra = (
@@ -300,7 +318,7 @@ def render(t, table, show, export, subject, scope_text, scope_rules):
         else ""
     )
     report = (
-        f"""# {subject.title()} verification audit
+        f"""# {subject.replace('_',' ').title().replace('Xray','X-ray')} verification audit
 
 [Evolution]({subject}_evolution.md) · [Field evidence](../{PREFIX}verified.jsonl) · [Changes](../{PREFIX}corrections.csv) · [Lineage](../{PREFIX}lineage.jsonl) · [Statistics](../analysis/{subject}/statistics.json)
 
@@ -326,7 +344,7 @@ The review used accessible author pages, repository metadata, article abstracts,
             summary,
         )
     )
-    if subject in ("pathology", "endoscopy"):
+    if subject in ("pathology", "endoscopy", "chest_xray"):
         report += (
             "\n## Reported partitions and annotation counts\n\nCounts may overlap or disagree with a published total. Each row retains its original scope.\n\n"
             + table(
@@ -354,6 +372,19 @@ The review used accessible author pages, repository metadata, article abstracts,
         report += "\n## Pathology download rows by distinct TCIA source\n\n" + table(
             ["Collection view", "Subjects", "Images", "Licence", "Access", "Caveat"],
             parts.values(),
+        )
+    if subject == "chest_xray":
+        report = report.replace(
+            f"{stats['source_rows']} imported JSON rows",
+            f"{stats['imported_rows']} imported rows and {stats['registered_rows']} independently registered resources",
+        ).replace("Imported rows", "Source rows")
+        report += "\n## Subsequent research uses\n\n" + table(
+            ["Source", "Documented use"],
+            [
+                [r["name"], f"[{v['task']}]({v['url']})"]
+                for r in rows
+                for v in r["documented_uses"]
+            ],
         )
     write(f"docs/{subject}_verification_report.md", report)
     write(
