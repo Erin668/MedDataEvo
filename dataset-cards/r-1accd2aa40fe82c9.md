@@ -56,3 +56,13 @@ No verified edge recorded.
 
 - [src-f9fc96877048db67](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L6290)
 - [src-a75b78f8b4a50763](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L661)
+
+## Endoscopy screening
+
+Uncertain · unresolved · [1](https://www.bioef.eus/es/actividad/necesitas-al-sistema-sanitario/) [2](https://pmc.ncbi.nlm.nih.gov/articles/PMC5549472/)
+
+Name suggests EndoSceneStill (912 images, 44 sequences, 36 patients). Link describes PICCOLO (3433 images, 40 patients). Neither count transferred.
+
+- [related view](r-38946b06c489d601.md) — EndoSceneStill includes ClinicDB if name is correct. [Source](https://pmc.ncbi.nlm.nih.gov/articles/PMC5549472/)
+
+[Methods and open questions](../docs/endoscopy_verification_report.md)

@@ -1,0 +1,678 @@
+{
+  "directed": true,
+  "scope": "isic",
+  "ledger": "data/verified/evolution.json",
+  "taxonomy": {
+    "New clinical data collection": "Newly acquired patient imaging or procedures documented for a derivative. Reader studies count separately from acquisition.",
+    "Dataset expansion": "Additional observations relative to a specified parent, including previously recorded material.",
+    "Re-annotation": "A fresh reading of an existing clinical observation, including independently dictated interpretations.",
+    "Annotation enrichment": "Additional target information or finer granularity on observations, including a new localization layer.",
+    "Task reformulation": "A different prediction target or prediction unit. A change in input alone is insufficient.",
+    "Multimodal integration": "A distinct linked signal such as gaze, audio or clinical covariates is introduced.",
+    "Synthetic annotation generation": "Software generates labels, relations or questions. Generated pixels are not implied.",
+    "Dataset combination": "Several documented source collections or partitions are assembled for the target.",
+    "Benchmark construction": "An explicit evaluation protocol or challenge track is constructed.",
+    "Format conversion": "Re-encoding or resizing existing observations into a standardized image representation."
+  },
+  "sources": {
+    "2016-test": {
+      "title": "ISIC classification manifest 2016-test",
+      "url": "https://isic-archive.s3.amazonaws.com/challenges/2016/ISBI2016_ISIC_Part3_Test_GroundTruth.csv",
+      "sha256": "8f7718bfe5ed110e0235b0d9afc40fe89e52610c5687cc9cd7dd0c23352b82ce"
+    },
+    "2016-train": {
+      "title": "ISIC classification manifest 2016-train",
+      "url": "https://isic-archive.s3.amazonaws.com/challenges/2016/ISBI2016_ISIC_Part3_Training_GroundTruth.csv",
+      "sha256": "0ffadd63b7cec650cddfbe5df54d1d3167453fe6004c2bbf05824184b0c4d405"
+    },
+    "2017-test": {
+      "title": "ISIC classification manifest 2017-test",
+      "url": "https://isic-archive.s3.amazonaws.com/challenges/2017/ISIC-2017_Test_v2_Part3_GroundTruth.csv",
+      "sha256": "06ec5a85a29fb6b99d691a7d8c3f53fb2fe69d39d4d0c25f54503c8c279066ec"
+    },
+    "2017-train": {
+      "title": "ISIC classification manifest 2017-train",
+      "url": "https://isic-archive.s3.amazonaws.com/challenges/2017/ISIC-2017_Training_Part3_GroundTruth.csv",
+      "sha256": "b3ae90972e0a072083d3aa4a972b19aedcfa2b0216875bfe5e5691fd15fe9db3"
+    },
+    "2017-validation": {
+      "title": "ISIC classification manifest 2017-validation",
+      "url": "https://isic-archive.s3.amazonaws.com/challenges/2017/ISIC-2017_Validation_Part3_GroundTruth.csv",
+      "sha256": "161117bf8d8ca600163df88e9b06981313ddc08273d5109486ac9fc81869f413"
+    },
+    "2018-test": {
+      "title": "ISIC classification manifest 2018-test",
+      "url": "https://isic-archive.s3.amazonaws.com/challenges/2018/ISIC2018_Task3_Test_Supplement.csv",
+      "sha256": "a64317b08f64f29daadde9431cb6cb64215ffa6ce31106243d076a8199b87428"
+    },
+    "2018-train": {
+      "title": "ISIC classification manifest 2018-train",
+      "url": "https://isic-archive.s3.amazonaws.com/challenges/2018/ISIC2018_Task3_Training_LesionGroupings.csv",
+      "sha256": "b0352393dc54843e39a7c108781c54cc8a0ef282240330ac239a88c46ea0cc0f"
+    },
+    "2019-test": {
+      "title": "ISIC classification manifest 2019-test",
+      "url": "https://isic-archive.s3.amazonaws.com/challenges/2019/ISIC_2019_Test_GroundTruth.csv",
+      "sha256": "2efa18419283a388080c97a02d2341de4fcb7fd696cf8d966f1534eed90155fe"
+    },
+    "2019-train": {
+      "title": "ISIC classification manifest 2019-train",
+      "url": "https://isic-archive.s3.amazonaws.com/challenges/2019/ISIC_2019_Training_GroundTruth.csv",
+      "sha256": "aa88e9638fe4df9ef330dc4ba22fa4bd475c44af692fffb870c73091ab25cdcd"
+    },
+    "A": {
+      "title": "Codella et al., ISIC 2018, sections 2.1–2.3 and reference 11",
+      "url": "https://arxiv.org/pdf/1902.03368"
+    },
+    "B": {
+      "title": "Combalia et al., BCN20000, original abstract",
+      "url": "https://arxiv.org/abs/1908.02288"
+    },
+    "D": {
+      "title": "ISIC challenge downloads, task counts and attribution",
+      "url": "https://challenge.isic-archive.com/data/"
+    },
+    "H": {
+      "title": "Tschandl et al., HAM10000, Methods and reference diagnoses",
+      "url": "https://arxiv.org/pdf/1803.10417"
+    },
+    "L": {
+      "title": "Yang et al., MedMNIST Classification Decathlon, DermaMNIST and Table 1",
+      "url": "https://arxiv.org/pdf/2010.14925"
+    },
+    "N": {
+      "title": "ISIC 2019, training classes and outlier evaluation",
+      "url": "https://challenge.isic-archive.com/landing/2019/"
+    },
+    "P": {
+      "title": "ISIC 2019 investigators, training population (indexed Methods excerpt)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9295694/"
+    },
+    "S": {
+      "title": "Codella et al., ISIC 2017, challenge design",
+      "url": "https://arxiv.org/pdf/1710.05006"
+    },
+    "Y": {
+      "title": "Rotemberg et al., SIIM-ISIC 2020, Abstract and Background",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7843971/"
+    }
+  },
+  "nodes": [
+    {
+      "case": "isic",
+      "id": "16",
+      "name": "ISIC 2016",
+      "year": 2016,
+      "event": "Challenge",
+      "origin": "ISIC challenge archive",
+      "sample": "900 classification training images. Task 3B also provides masks",
+      "supervision": "Malignancy status",
+      "objective": "Evaluate lesion recognition with supplied contours",
+      "capability": "Mask-conditioned malignancy classification",
+      "observations": "Archive benchmark, cross-edition identity unresolved",
+      "references": [
+        "D"
+      ],
+      "inventory_release": "r-be073cdac7b1d809",
+      "position": [
+        0,
+        0
+      ],
+      "evidence_urls": [
+        "https://challenge.isic-archive.com/data/"
+      ]
+    },
+    {
+      "case": "isic",
+      "id": "17",
+      "name": "ISIC 2017",
+      "year": 2017,
+      "event": "Challenge",
+      "origin": "ISIC challenge archive",
+      "sample": "2,000 training images shared across task views",
+      "supervision": "Contours, regional features and diagnoses",
+      "objective": "Evaluate localization and diagnostic prediction",
+      "capability": "Segmentation and multiclass diagnosis",
+      "observations": "Archive benchmark, cross-edition identity unresolved",
+      "references": [
+        "D",
+        "S"
+      ],
+      "inventory_release": "r-bd2df1377d736f92",
+      "position": [
+        1,
+        0
+      ],
+      "evidence_urls": [
+        "https://challenge.isic-archive.com/data/",
+        "https://arxiv.org/pdf/1710.05006"
+      ]
+    },
+    {
+      "case": "isic",
+      "id": "18m",
+      "name": "ISIC 2018 spatial",
+      "year": 2018,
+      "event": "Challenge tasks 1–2",
+      "origin": "ISIC challenge archive",
+      "sample": "2,594 training images for spatial tasks",
+      "supervision": "Lesion boundaries and 12,970 attribute masks across five attributes",
+      "objective": "Evaluate spatial delineation",
+      "capability": "Pixel-level attribute prediction",
+      "observations": "Archive benchmark, cross-edition identity unresolved",
+      "references": [
+        "D",
+        "A"
+      ],
+      "inventory_release": "r-7e148077144fc00c",
+      "position": [
+        2,
+        0
+      ],
+      "evidence_urls": [
+        "https://challenge.isic-archive.com/data/",
+        "https://arxiv.org/pdf/1902.03368"
+      ]
+    },
+    {
+      "case": "isic",
+      "id": "20",
+      "name": "SIIM-ISIC 2020",
+      "year": 2020,
+      "event": "Challenge",
+      "origin": "Multicentre series from three continents",
+      "sample": "33,126 dermoscopic images grouped by 2,056 patients",
+      "supervision": "Patient identifiers and metadata with melanoma outcomes",
+      "objective": "Assess lesions in the context of other lesions",
+      "capability": "Patient-conditioned melanoma discrimination",
+      "observations": "Patient-linked cohort, independence from earlier years unknown",
+      "references": [
+        "D",
+        "Y"
+      ],
+      "inventory_release": "r-e4864bdc0c75448f",
+      "position": [
+        3,
+        0
+      ],
+      "evidence_urls": [
+        "https://challenge.isic-archive.com/data/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7843971/"
+      ]
+    },
+    {
+      "case": "isic",
+      "id": "ham",
+      "name": "HAM10000",
+      "year": 2018,
+      "event": "Dataset paper",
+      "origin": "Vienna dermatology department and Queensland skin cancer practice",
+      "sample": "10,015 dermoscopic images with lesion identity and diagnosis",
+      "supervision": "Seven categories supported by pathology, follow-up, consensus or confocal examination",
+      "objective": "Diversify pigmented lesion training data",
+      "capability": "Multiclass classification and reader comparison",
+      "observations": "Two historical clinical collections",
+      "references": [
+        "H",
+        "D"
+      ],
+      "inventory_release": "r-e7871498b90e77aa",
+      "position": [
+        1,
+        2
+      ],
+      "evidence_urls": [
+        "https://arxiv.org/pdf/1803.10417",
+        "https://challenge.isic-archive.com/data/"
+      ]
+    },
+    {
+      "case": "isic",
+      "id": "18c",
+      "name": "ISIC 2018 diagnosis",
+      "year": 2018,
+      "event": "Challenge task 3",
+      "origin": "HAM10000 training images",
+      "sample": "10,015 training images with separate validation and test partitions",
+      "supervision": "Seven diagnosis targets and a held-out evaluation",
+      "objective": "Compare diagnostic classifiers",
+      "capability": "Standardized diagnostic evaluation",
+      "observations": "Reused training images, separate evaluation data",
+      "references": [
+        "A",
+        "D"
+      ],
+      "inventory_release": "r-7e148077144fc00c",
+      "position": [
+        2,
+        2
+      ],
+      "evidence_urls": [
+        "https://arxiv.org/pdf/1902.03368",
+        "https://challenge.isic-archive.com/data/"
+      ]
+    },
+    {
+      "case": "isic",
+      "id": "bcn",
+      "name": "BCN20000",
+      "year": 2019,
+      "event": "Original preprint",
+      "origin": "Hospital Clínic, Barcelona, 2010–2016",
+      "sample": "19,424 dermoscopic images in the original description",
+      "supervision": "Clinical lesion categories in challenging presentations",
+      "objective": "Study unconstrained classification",
+      "capability": "Recognition across varied acquisition conditions",
+      "observations": "Clinical archive, contribution subset unspecified",
+      "references": [
+        "B"
+      ],
+      "inventory_release": "",
+      "position": [
+        0,
+        1
+      ],
+      "evidence_urls": [
+        "https://arxiv.org/abs/1908.02288"
+      ]
+    },
+    {
+      "case": "isic",
+      "id": "19",
+      "name": "ISIC 2019 images",
+      "year": 2019,
+      "event": "Challenge task 1",
+      "origin": "HAM10000 and Barcelona sources documented for training",
+      "sample": "25,331 training images with eight represented categories",
+      "supervision": "Diagnosis labels and an additional test-only category",
+      "objective": "Evaluate recognition under class shift",
+      "capability": "Outlier-aware diagnosis",
+      "observations": "Wider training pool than HAM10000, no new acquisition inferred",
+      "references": [
+        "D",
+        "N",
+        "P"
+      ],
+      "inventory_release": "r-5d23b94c459411cd",
+      "position": [
+        1,
+        1
+      ],
+      "evidence_urls": [
+        "https://challenge.isic-archive.com/data/",
+        "https://challenge.isic-archive.com/landing/2019/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9295694/"
+      ]
+    },
+    {
+      "case": "isic",
+      "id": "19m",
+      "name": "ISIC 2019 context",
+      "year": 2019,
+      "event": "Challenge task 2",
+      "origin": "Same challenge image pool as task 1",
+      "sample": "Image with age, sex and anatomical site metadata",
+      "supervision": "Common lesion identifier in training metadata",
+      "objective": "Evaluate diagnosis with patient covariates",
+      "capability": "Image and tabular fusion",
+      "observations": "Same images with additional covariates",
+      "references": [
+        "D",
+        "N"
+      ],
+      "inventory_release": "r-5d23b94c459411cd",
+      "position": [
+        2,
+        1
+      ],
+      "evidence_urls": [
+        "https://challenge.isic-archive.com/data/",
+        "https://challenge.isic-archive.com/landing/2019/"
+      ]
+    },
+    {
+      "case": "isic",
+      "id": "derma",
+      "name": "DermaMNIST",
+      "year": 2020,
+      "event": "MedMNIST preprint",
+      "origin": "HAM10000 component only",
+      "sample": "RGB images resized to 28 × 28 pixels. Original benchmark split 7,007 / 1,003 / 2,005.",
+      "supervision": "Seven diagnostic categories retained",
+      "objective": "Compare automated learning methods on compact images",
+      "capability": "Low-resolution diagnostic classification",
+      "observations": "Resampled images with inherited labels",
+      "references": [
+        "L"
+      ],
+      "inventory_release": "",
+      "position": [
+        0,
+        2
+      ],
+      "evidence_urls": [
+        "https://arxiv.org/pdf/2010.14925"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "directional": false,
+      "case": "isic",
+      "id": "E29",
+      "source": "16",
+      "target": "17",
+      "relation": "overlap",
+      "status": "confirmed",
+      "types": [],
+      "evidence": "Classification manifests contain shared image identifiers. Exact matches by split — 2016-train / 2017-train (746), 2016-train / 2017-validation (3), 2016-test / 2017-train (305).",
+      "references": [
+        "D",
+        "2016-test",
+        "2016-train",
+        "2017-train",
+        "2017-validation"
+      ],
+      "manifest_years": [
+        "2016",
+        "2017"
+      ],
+      "identifier_matches": [
+        {
+          "left": "2016-train",
+          "right": "2017-train",
+          "common": 746,
+          "normalized": 746
+        },
+        {
+          "left": "2016-train",
+          "right": "2017-validation",
+          "common": 3,
+          "normalized": 3
+        },
+        {
+          "left": "2016-test",
+          "right": "2017-train",
+          "common": 305,
+          "normalized": 305
+        }
+      ],
+      "evidence_urls": [
+        "https://challenge.isic-archive.com/data/",
+        "https://isic-archive.s3.amazonaws.com/challenges/2016/ISBI2016_ISIC_Part3_Test_GroundTruth.csv",
+        "https://isic-archive.s3.amazonaws.com/challenges/2016/ISBI2016_ISIC_Part3_Training_GroundTruth.csv",
+        "https://isic-archive.s3.amazonaws.com/challenges/2017/ISIC-2017_Training_Part3_GroundTruth.csv",
+        "https://isic-archive.s3.amazonaws.com/challenges/2017/ISIC-2017_Validation_Part3_GroundTruth.csv"
+      ]
+    },
+    {
+      "directional": false,
+      "case": "isic",
+      "id": "E30",
+      "source": "16",
+      "target": "19",
+      "relation": "overlap",
+      "status": "confirmed",
+      "types": [],
+      "evidence": "Classification manifests contain shared image identifiers. Exact matches by split — 2016-train / 2019-train (568), 2016-test / 2019-train (258).",
+      "references": [
+        "D",
+        "2016-test",
+        "2016-train",
+        "2019-train"
+      ],
+      "manifest_years": [
+        "2016",
+        "2019"
+      ],
+      "identifier_matches": [
+        {
+          "left": "2016-train",
+          "right": "2019-train",
+          "common": 568,
+          "normalized": 859
+        },
+        {
+          "left": "2016-test",
+          "right": "2019-train",
+          "common": 258,
+          "normalized": 353
+        }
+      ],
+      "evidence_urls": [
+        "https://challenge.isic-archive.com/data/",
+        "https://isic-archive.s3.amazonaws.com/challenges/2016/ISBI2016_ISIC_Part3_Test_GroundTruth.csv",
+        "https://isic-archive.s3.amazonaws.com/challenges/2016/ISBI2016_ISIC_Part3_Training_GroundTruth.csv",
+        "https://isic-archive.s3.amazonaws.com/challenges/2019/ISIC_2019_Training_GroundTruth.csv"
+      ]
+    },
+    {
+      "directional": false,
+      "case": "isic",
+      "id": "E15",
+      "source": "17",
+      "target": "18m",
+      "relation": "candidate",
+      "status": "suspected",
+      "types": [],
+      "evidence": "Both competitions distributed lesion boundary data through ISIC. The cited descriptions do not establish a matched image list or inherited masks.",
+      "references": [
+        "D",
+        "S",
+        "A"
+      ],
+      "evidence_urls": [
+        "https://challenge.isic-archive.com/data/",
+        "https://arxiv.org/pdf/1710.05006",
+        "https://arxiv.org/pdf/1902.03368"
+      ]
+    },
+    {
+      "directional": false,
+      "case": "isic",
+      "id": "E31",
+      "source": "17",
+      "target": "19",
+      "relation": "overlap",
+      "status": "confirmed",
+      "types": [],
+      "evidence": "Classification manifests contain shared image identifiers. Exact matches by split — 2017-train / 2019-train (717), 2017-validation / 2019-train (2), 2017-test / 2019-train (1).",
+      "references": [
+        "D",
+        "2017-test",
+        "2017-train",
+        "2017-validation",
+        "2019-train"
+      ],
+      "manifest_years": [
+        "2017",
+        "2019"
+      ],
+      "identifier_matches": [
+        {
+          "left": "2017-train",
+          "right": "2019-train",
+          "common": 717,
+          "normalized": 2000
+        },
+        {
+          "left": "2017-validation",
+          "right": "2019-train",
+          "common": 2,
+          "normalized": 150
+        },
+        {
+          "left": "2017-test",
+          "right": "2019-train",
+          "common": 1,
+          "normalized": 595
+        }
+      ],
+      "evidence_urls": [
+        "https://challenge.isic-archive.com/data/",
+        "https://isic-archive.s3.amazonaws.com/challenges/2017/ISIC-2017_Test_v2_Part3_GroundTruth.csv",
+        "https://isic-archive.s3.amazonaws.com/challenges/2017/ISIC-2017_Training_Part3_GroundTruth.csv",
+        "https://isic-archive.s3.amazonaws.com/challenges/2017/ISIC-2017_Validation_Part3_GroundTruth.csv",
+        "https://isic-archive.s3.amazonaws.com/challenges/2019/ISIC_2019_Training_GroundTruth.csv"
+      ]
+    },
+    {
+      "directional": true,
+      "case": "isic",
+      "id": "E11",
+      "source": "ham",
+      "target": "18c",
+      "relation": "benchmark",
+      "status": "confirmed",
+      "types": [
+        "Benchmark construction"
+      ],
+      "evidence": "The task report attributes its seven-class training set to HAM10000. This attribution excludes the validation and test sets.",
+      "references": [
+        "H",
+        "A"
+      ],
+      "evidence_urls": [
+        "https://arxiv.org/pdf/1803.10417",
+        "https://arxiv.org/pdf/1902.03368"
+      ]
+    },
+    {
+      "directional": true,
+      "case": "isic",
+      "id": "E12",
+      "source": "ham",
+      "target": "19",
+      "relation": "integration",
+      "status": "confirmed",
+      "types": [
+        "Dataset expansion",
+        "Task reformulation",
+        "Dataset combination",
+        "Benchmark construction"
+      ],
+      "evidence": "The challenge study identifies HAM10000 in the pooled training collection. The evaluation also requires outlier recognition.",
+      "references": [
+        "D",
+        "P",
+        "N"
+      ],
+      "evidence_urls": [
+        "https://challenge.isic-archive.com/data/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9295694/",
+        "https://challenge.isic-archive.com/landing/2019/"
+      ]
+    },
+    {
+      "directional": true,
+      "case": "isic",
+      "id": "E32",
+      "source": "ham",
+      "target": "derma",
+      "relation": "benchmark",
+      "status": "confirmed",
+      "types": [
+        "Benchmark construction",
+        "Format conversion"
+      ],
+      "evidence": "The original MedMNIST study identifies HAM10000 as the source of DermaMNIST and documents resizing. This attribution does not extend to the rest of MedMNIST.",
+      "references": [
+        "L"
+      ],
+      "evidence_urls": [
+        "https://arxiv.org/pdf/2010.14925"
+      ]
+    },
+    {
+      "directional": false,
+      "case": "isic",
+      "id": "E16",
+      "source": "18c",
+      "target": "19",
+      "relation": "overlap",
+      "status": "confirmed",
+      "types": [],
+      "evidence": "The diagnosis editions share training and test image identifiers. Exact matches by split — 2018-train / 2019-train (10,015), 2018-test / 2019-test (1,512).",
+      "references": [
+        "D",
+        "A",
+        "P",
+        "2018-test",
+        "2018-train",
+        "2019-test",
+        "2019-train"
+      ],
+      "manifest_years": [
+        "2018",
+        "2019"
+      ],
+      "identifier_matches": [
+        {
+          "left": "2018-train",
+          "right": "2019-train",
+          "common": 10015,
+          "normalized": 10015
+        },
+        {
+          "left": "2018-test",
+          "right": "2019-test",
+          "common": 1512,
+          "normalized": 1512
+        }
+      ],
+      "evidence_urls": [
+        "https://challenge.isic-archive.com/data/",
+        "https://arxiv.org/pdf/1902.03368",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9295694/",
+        "https://isic-archive.s3.amazonaws.com/challenges/2018/ISIC2018_Task3_Test_Supplement.csv",
+        "https://isic-archive.s3.amazonaws.com/challenges/2018/ISIC2018_Task3_Training_LesionGroupings.csv",
+        "https://isic-archive.s3.amazonaws.com/challenges/2019/ISIC_2019_Test_GroundTruth.csv",
+        "https://isic-archive.s3.amazonaws.com/challenges/2019/ISIC_2019_Training_GroundTruth.csv"
+      ]
+    },
+    {
+      "directional": true,
+      "case": "isic",
+      "id": "E13",
+      "source": "bcn",
+      "target": "19",
+      "relation": "integration",
+      "status": "confirmed",
+      "types": [
+        "Dataset combination",
+        "Benchmark construction"
+      ],
+      "evidence": "The Barcelona group describes the planned contribution and the challenge study confirms inclusion. Its entire archive cannot be assigned to training.",
+      "references": [
+        "B",
+        "P"
+      ],
+      "evidence_urls": [
+        "https://arxiv.org/abs/1908.02288",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9295694/"
+      ]
+    },
+    {
+      "directional": true,
+      "case": "isic",
+      "id": "E14",
+      "source": "19",
+      "target": "19m",
+      "relation": "task_view",
+      "status": "confirmed",
+      "types": [
+        "Multimodal integration",
+        "Benchmark construction"
+      ],
+      "evidence": "The second track supplies metadata for the image task. It introduces an input modality while retaining diagnosis as the target.",
+      "references": [
+        "D",
+        "N"
+      ],
+      "evidence_urls": [
+        "https://challenge.isic-archive.com/data/",
+        "https://challenge.isic-archive.com/landing/2019/"
+      ]
+    }
+  ]
+}

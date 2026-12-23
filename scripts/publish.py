@@ -213,8 +213,10 @@ def publish(t, s):
     skin_cards = render(t, table, show, export)
     from ophthalmology import render as render_eye
 
+    from endoscopy import render as render_endoscopy
     from pathology import render as render_pathology
 
+    endoscopy_cards = render_endoscopy(t, table, show, export)
     pathology_cards = render_pathology(t, table, show, export)
     eye_cards = render_eye(t, table, show, export)
     pages = {}
@@ -309,6 +311,7 @@ def publish(t, s):
         pages["dataset-cards/" + r["release_id"] + ".md"] = (
             card
             + skin_cards.get(r["release_id"], "")
+            + endoscopy_cards.get(r["release_id"], "")
             + pathology_cards.get(r["release_id"], "")
             + eye_cards.get(r["release_id"], "")
         )
@@ -352,12 +355,17 @@ def publish(t, s):
     )
     analyse(rows, edges)
     figures(rows)
+    from evolution import build as build_evolution
+
+    if Path("data/verified/evolution.json").exists():
+        build_evolution(t, table)
     # Matplotlib writes spaces at line breaks inside SVG path data on Windows.
     for stem in (
         "inputs",
         "objectives",
         "timeline",
         "ophthalmology_scope",
+        "endoscopy_scope",
         "pathology_scope",
     ):
         svg = Path("assets/figures", stem + ".svg")

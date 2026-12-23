@@ -1,0 +1,224 @@
+{
+  "mimic": {
+    "nodes": 7,
+    "confirmed": 9,
+    "suspected": 1,
+    "transformations": 5,
+    "counts": {
+      "New clinical data collection": 0,
+      "Dataset expansion": 0,
+      "Re-annotation": 2,
+      "Annotation enrichment": 4,
+      "Task reformulation": 4,
+      "Multimodal integration": 3,
+      "Synthetic annotation generation": 3,
+      "Dataset combination": 1,
+      "Benchmark construction": 1,
+      "Format conversion": 1
+    },
+    "events": {
+      "jpg": [
+        "Annotation enrichment",
+        "Format conversion",
+        "Synthetic annotation generation"
+      ],
+      "ima": [
+        "Annotation enrichment",
+        "Synthetic annotation generation",
+        "Task reformulation"
+      ],
+      "egd": [
+        "Annotation enrichment",
+        "Multimodal integration",
+        "Re-annotation",
+        "Task reformulation"
+      ],
+      "ref": [
+        "Annotation enrichment",
+        "Multimodal integration",
+        "Re-annotation",
+        "Task reformulation"
+      ],
+      "vqa": [
+        "Benchmark construction",
+        "Dataset combination",
+        "Multimodal integration",
+        "Synthetic annotation generation",
+        "Task reformulation"
+      ]
+    }
+  },
+  "isic": {
+    "nodes": 10,
+    "confirmed": 9,
+    "suspected": 1,
+    "transformations": 4,
+    "counts": {
+      "New clinical data collection": 0,
+      "Dataset expansion": 1,
+      "Re-annotation": 0,
+      "Annotation enrichment": 0,
+      "Task reformulation": 1,
+      "Multimodal integration": 1,
+      "Synthetic annotation generation": 0,
+      "Dataset combination": 1,
+      "Benchmark construction": 4,
+      "Format conversion": 1
+    },
+    "events": {
+      "18c": [
+        "Benchmark construction"
+      ],
+      "19": [
+        "Benchmark construction",
+        "Dataset combination",
+        "Dataset expansion",
+        "Task reformulation"
+      ],
+      "derma": [
+        "Benchmark construction",
+        "Format conversion"
+      ],
+      "19m": [
+        "Benchmark construction",
+        "Multimodal integration"
+      ]
+    }
+  },
+  "cholec": {
+    "nodes": 8,
+    "confirmed": 11,
+    "suspected": 1,
+    "transformations": 6,
+    "counts": {
+      "New clinical data collection": 0,
+      "Dataset expansion": 1,
+      "Re-annotation": 0,
+      "Annotation enrichment": 6,
+      "Task reformulation": 5,
+      "Multimodal integration": 0,
+      "Synthetic annotation generation": 0,
+      "Dataset combination": 1,
+      "Benchmark construction": 0,
+      "Format conversion": 0
+    },
+    "events": {
+      "seg": [
+        "Annotation enrichment",
+        "Task reformulation"
+      ],
+      "t45": [
+        "Annotation enrichment",
+        "Task reformulation"
+      ],
+      "ins": [
+        "Annotation enrichment",
+        "Dataset combination",
+        "Task reformulation"
+      ],
+      "t50": [
+        "Annotation enrichment",
+        "Dataset expansion"
+      ],
+      "box": [
+        "Annotation enrichment",
+        "Task reformulation"
+      ],
+      "mask": [
+        "Annotation enrichment",
+        "Task reformulation"
+      ]
+    }
+  },
+  "all": {
+    "nodes": 25,
+    "confirmed": 29,
+    "suspected": 3,
+    "transformations": 15,
+    "counts": {
+      "New clinical data collection": 0,
+      "Dataset expansion": 2,
+      "Re-annotation": 2,
+      "Annotation enrichment": 10,
+      "Task reformulation": 10,
+      "Multimodal integration": 4,
+      "Synthetic annotation generation": 3,
+      "Dataset combination": 3,
+      "Benchmark construction": 5,
+      "Format conversion": 2
+    },
+    "events": {
+      "jpg": [
+        "Annotation enrichment",
+        "Format conversion",
+        "Synthetic annotation generation"
+      ],
+      "ima": [
+        "Annotation enrichment",
+        "Synthetic annotation generation",
+        "Task reformulation"
+      ],
+      "egd": [
+        "Annotation enrichment",
+        "Multimodal integration",
+        "Re-annotation",
+        "Task reformulation"
+      ],
+      "ref": [
+        "Annotation enrichment",
+        "Multimodal integration",
+        "Re-annotation",
+        "Task reformulation"
+      ],
+      "vqa": [
+        "Benchmark construction",
+        "Dataset combination",
+        "Multimodal integration",
+        "Synthetic annotation generation",
+        "Task reformulation"
+      ],
+      "18c": [
+        "Benchmark construction"
+      ],
+      "19": [
+        "Benchmark construction",
+        "Dataset combination",
+        "Dataset expansion",
+        "Task reformulation"
+      ],
+      "derma": [
+        "Benchmark construction",
+        "Format conversion"
+      ],
+      "19m": [
+        "Benchmark construction",
+        "Multimodal integration"
+      ],
+      "seg": [
+        "Annotation enrichment",
+        "Task reformulation"
+      ],
+      "t45": [
+        "Annotation enrichment",
+        "Task reformulation"
+      ],
+      "ins": [
+        "Annotation enrichment",
+        "Dataset combination",
+        "Task reformulation"
+      ],
+      "t50": [
+        "Annotation enrichment",
+        "Dataset expansion"
+      ],
+      "box": [
+        "Annotation enrichment",
+        "Task reformulation"
+      ],
+      "mask": [
+        "Annotation enrichment",
+        "Task reformulation"
+      ]
+    }
+  }
+}

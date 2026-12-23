@@ -13871,6 +13871,492 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-d181f22495f2a949",
+    "release_id": "r-c82c7fa161c9ba89",
+    "subset_id": null,
+    "objective": "Multiclass classification",
+    "status": "original",
+    "source": "https://datasets.simula.no/kvasir/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-34290891e0cb962d",
+    "release_id": "r-c82c7fa161c9ba89",
+    "subset_id": null,
+    "objective": "Kvasir-SEG — Polyp subset of Kvasir v2 with masks. Parent edition unspecified in import.",
+    "status": "subsequent",
+    "source": "https://datasets.simula.no/kvasir-seg/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-08ef5cd70bb74beb",
+    "release_id": "r-19c8d782618aa93f",
+    "subset_id": null,
+    "objective": "Camera pose estimation",
+    "status": "original",
+    "source": "https://github.com/CapsuleEndoscope/EndoSLAM",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-7094005ad231f2ed",
+    "release_id": "r-8ec9c7ff68f960c8",
+    "subset_id": null,
+    "objective": "Action detection",
+    "status": "original",
+    "source": "https://saras-mesad.grand-challenge.org/dataset/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e40bb8a8fc28abe8",
+    "release_id": "r-44a5eb65131fc8d3",
+    "subset_id": null,
+    "objective": "Artifact detection",
+    "status": "original",
+    "source": "https://ead2019.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-52727d6506526dca",
+    "release_id": "r-44a5eb65131fc8d3",
+    "subset_id": null,
+    "objective": "Artifact segmentation",
+    "status": "original",
+    "source": "https://ead2019.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-9c4735816f232786",
+    "release_id": "r-44a5eb65131fc8d3",
+    "subset_id": null,
+    "objective": "Generalization",
+    "status": "original",
+    "source": "https://ead2019.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f138be15a1fa3955",
+    "release_id": "r-28d3d9ed143d19c7",
+    "subset_id": null,
+    "objective": "Artifact detection",
+    "status": "original",
+    "source": "https://endocv.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-de89e8dd9faca68d",
+    "release_id": "r-28d3d9ed143d19c7",
+    "subset_id": null,
+    "objective": "Artifact segmentation",
+    "status": "original",
+    "source": "https://endocv.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-bb2d4a4f9dd4ebbc",
+    "release_id": "r-28d3d9ed143d19c7",
+    "subset_id": null,
+    "objective": "Generalization",
+    "status": "original",
+    "source": "https://endocv.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-7b9ce829d905f1d8",
+    "release_id": "r-51e520b784566061",
+    "subset_id": null,
+    "objective": "Polyp detection",
+    "status": "original",
+    "source": "https://polyp.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-9b1229b58e7195d2",
+    "release_id": "r-f48bf95b416d2c94",
+    "subset_id": null,
+    "objective": "Tool presence detection",
+    "status": "original",
+    "source": "https://camma.unistra.fr/datasets/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-d09baad043352978",
+    "release_id": "r-b2126b24d93f3931",
+    "subset_id": null,
+    "objective": "Celiac mucosa classification",
+    "status": "original",
+    "source": "https://aidasub-cleceliachy.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f9ef90a40fc2f28a",
+    "release_id": "r-5a0f515b1a6a1aba",
+    "subset_id": null,
+    "objective": "Barrett mucosa classification",
+    "status": "original",
+    "source": "https://aidasub-clebarrett.grand-challenge.org/home/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-bf061553cad6559d",
+    "release_id": "r-d6cc06fcec0d697b",
+    "subset_id": null,
+    "objective": "Gastric tissue classification",
+    "status": "original",
+    "source": "https://aidasub-chromogastro.grand-challenge.org/home/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-a6544372b61d3a7a",
+    "release_id": "r-38946b06c489d601",
+    "subset_id": null,
+    "objective": "Polyp segmentation",
+    "status": "original",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5549472/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f491cb154d44deb0",
+    "release_id": "r-4e45f0eab6a0c9ff",
+    "subset_id": null,
+    "objective": "Polyp segmentation",
+    "status": "original",
+    "source": "https://datasets.simula.no/kvasir-seg/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-8ff8fcab2611f75a",
+    "release_id": "r-0a44a51a2d3a2c9c",
+    "subset_id": null,
+    "objective": "Mosaicking",
+    "status": "original",
+    "source": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25313156/wiki/610166",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-5a018f18ef41c212",
+    "release_id": "r-0a44a51a2d3a2c9c",
+    "subset_id": null,
+    "objective": "Placental segmentation",
+    "status": "original",
+    "source": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25313156/wiki/610166",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-bcac1f68017939d2",
+    "release_id": "r-1abf31a516a59413",
+    "subset_id": null,
+    "objective": "Action detection",
+    "status": "original",
+    "source": "https://saras-esad.grand-challenge.org",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ea63215cac5643f6",
+    "release_id": "r-9daca6413c6c1edc",
+    "subset_id": null,
+    "objective": "Celiac mucosa classification",
+    "status": "original",
+    "source": "https://aidasub-cleceliachy.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-5774fb7df9e8e948",
+    "release_id": "r-de0f6b61f88daa6c",
+    "subset_id": null,
+    "objective": "Video polyp segmentation",
+    "status": "original",
+    "source": "https://github.com/GewelsJI/VPS/blob/main/docs/DATA_DESCRIPTION.md",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-6b0ff1ace5390dbe",
+    "release_id": "r-de0f6b61f88daa6c",
+    "subset_id": null,
+    "objective": "Endo-FM — SUN-SEG in pretraining table.",
+    "status": "subsequent",
+    "source": "https://arxiv.org/pdf/2306.16741",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1cb96a30a4c1139f",
+    "release_id": "r-c9c5ceac9442f926",
+    "subset_id": null,
+    "objective": "Classification",
+    "status": "original",
+    "source": "https://www.nature.com/articles/s41597-020-00622-y",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-8232ef1d014f3cd6",
+    "release_id": "r-c9c5ceac9442f926",
+    "subset_id": null,
+    "objective": "Polyp segmentation",
+    "status": "original",
+    "source": "https://www.nature.com/articles/s41597-020-00622-y",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-03ed21dd52172a14",
+    "release_id": "r-c9c5ceac9442f926",
+    "subset_id": null,
+    "objective": "Endo-FM — HyperKvasir in pretraining table.",
+    "status": "subsequent",
+    "source": "https://arxiv.org/pdf/2306.16741",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-5a538d414ddef814",
+    "release_id": "r-aeee670f784b73e2",
+    "subset_id": null,
+    "objective": "Polyp classification",
+    "status": "original",
+    "source": "https://giana.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-79d5d691e4b1f4c7",
+    "release_id": "r-aeee670f784b73e2",
+    "subset_id": null,
+    "objective": "Polyp detection",
+    "status": "original",
+    "source": "https://giana.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-db8c9547989455c1",
+    "release_id": "r-aeee670f784b73e2",
+    "subset_id": null,
+    "objective": "Polyp segmentation",
+    "status": "original",
+    "source": "https://giana.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-876a7325305009b5",
+    "release_id": "r-55de7a9f3b643af8",
+    "subset_id": null,
+    "objective": "Abnormality detection",
+    "status": "original",
+    "source": "https://endovissub-abnormal.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-60b7805fd2058f72",
+    "release_id": "r-203e6cb087784f55",
+    "subset_id": null,
+    "objective": "Early cancer detection",
+    "status": "original",
+    "source": "https://endovissub-barrett.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-84aa6714d6179c23",
+    "release_id": "r-203e6cb087784f55",
+    "subset_id": null,
+    "objective": "Lesion delineation",
+    "status": "original",
+    "source": "https://endovissub-barrett.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-5f9fd801ca9706ee",
+    "release_id": "r-884e332c51734c29",
+    "subset_id": null,
+    "objective": "Disease detection",
+    "status": "original",
+    "source": "https://edd2020.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-7bb92e2b9d3de64c",
+    "release_id": "r-884e332c51734c29",
+    "subset_id": null,
+    "objective": "Disease segmentation",
+    "status": "original",
+    "source": "https://edd2020.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b8856ad20955842e",
+    "release_id": "r-b78022e807972b25",
+    "subset_id": null,
+    "objective": "Polyp detection",
+    "status": "original",
+    "source": "https://polyp.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-0792bcc3a399e5b8",
+    "release_id": "r-f58a63b2c9b304ed",
+    "subset_id": null,
+    "objective": "Instrument segmentation",
+    "status": "original",
+    "source": "https://endovissub-instrument.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-bd704248c1a974fa",
+    "release_id": "r-f58a63b2c9b304ed",
+    "subset_id": null,
+    "objective": "Instrument tracking",
+    "status": "original",
+    "source": "https://endovissub-instrument.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-d7ec7ba82919bc3d",
+    "release_id": "r-0ebe8ab897c8039a",
+    "subset_id": null,
+    "objective": "Scene segmentation",
+    "status": "original",
+    "source": "https://endovissub2018-roboticscenesegmentation.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-5f110abfd342d322",
+    "release_id": "r-bec6b82b47fd2e3b",
+    "subset_id": null,
+    "objective": "Barrett mucosa classification",
+    "status": "original",
+    "source": "https://aidasub-clebarrett.grand-challenge.org/home/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-480422e516cda73d",
+    "release_id": "r-7a59c432290a06ab",
+    "subset_id": null,
+    "objective": "Gastric tissue classification",
+    "status": "original",
+    "source": "https://aidasub-chromogastro.grand-challenge.org/home/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3dd8c51a68df1fb7",
+    "release_id": "r-0cf8f7bbf63c26e4",
+    "subset_id": null,
+    "objective": "Instrument type segmentation",
+    "status": "original",
+    "source": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn47193563/wiki/621973",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c5ed125f9b1bc928",
+    "release_id": "r-8a5c1a63a9d6a61d",
+    "subset_id": null,
+    "objective": "Instrument part segmentation",
+    "status": "original",
+    "source": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn50908388/wiki/623004",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ef2cf8ff6532ba2c",
+    "release_id": "r-3b995cbc5f9f492f",
+    "subset_id": null,
+    "objective": "2D to 3D registration",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2401.15753",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-457ddec89c08cf0a",
+    "release_id": "r-3b995cbc5f9f492f",
+    "subset_id": null,
+    "objective": "Curve segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2401.15753",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-bcb40828d61ab0de",
+    "release_id": "r-77910a5618322d4a",
+    "subset_id": null,
+    "objective": "Occluded pose estimation",
+    "status": "original",
+    "source": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn51471789/wiki/622266",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e3de3baa07e51d9b",
+    "release_id": "r-77910a5618322d4a",
+    "subset_id": null,
+    "objective": "Unoccluded pose estimation",
+    "status": "original",
+    "source": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn51471789/wiki/622266",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1a1f1fd637ffcfd3",
+    "release_id": "r-dc158d30aaf502a0",
+    "subset_id": null,
+    "objective": "Semantic segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2008.10134",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-61e57f1309d69172",
+    "release_id": "r-32e745cd136e030f",
+    "subset_id": null,
+    "objective": "Video pretraining",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/2306.16741",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-9f9f4a9397ed36e8",
+    "release_id": "r-f32e885f79fab35e",
+    "subset_id": null,
+    "objective": "Robust instrument segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2407.11906",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-bcd846b2349367f9",
+    "release_id": "r-4764542acb7dbc64",
+    "subset_id": null,
+    "objective": "Semantic segmentation",
+    "status": "original",
+    "source": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn54124209/wiki/628031",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-243b2b4519784aa0",
+    "release_id": "r-c77505163c998b4c",
+    "subset_id": null,
+    "objective": "Per-center grading",
+    "status": "original",
+    "source": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn53137385/wiki/626696",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3623f7d33fe09ba7",
+    "release_id": "r-c77505163c998b4c",
+    "subset_id": null,
+    "objective": "Unseen-center grading",
+    "status": "original",
+    "source": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn53137385/wiki/626696",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-102bb87e66b7d75c",
+    "release_id": "r-c34a1b63e1e7e42d",
+    "subset_id": null,
+    "objective": "Instruction tuning",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2410.17241",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-8c1044f5421924dd",
+    "release_id": "r-4131746ec0011d7b",
+    "subset_id": null,
+    "objective": "Visual question answering",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/2512.03667",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-e16fb0f50e146c9f",
     "release_id": "r-71a035efaaab0612",
     "subset_id": null,
@@ -14066,6 +14552,15 @@
     "objective": "Breast tissue localization",
     "status": "original",
     "source": "https://iciar2018-challenge.grand-challenge.org/Dataset/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-cafcee5f38c6768b",
+    "release_id": "r-8a2a67e267d55339",
+    "subset_id": null,
+    "objective": "Polyp segmentation",
+    "status": "original",
+    "source": "https://github.com/DebeshJha/Kvasircapsule-SEG",
     "subset_ids": []
   },
   {
@@ -14395,6 +14890,33 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-59d557e065e9b27d",
+    "release_id": "r-cec623fed2d14156",
+    "subset_id": null,
+    "objective": "Action triplet recognition",
+    "status": "original",
+    "source": "https://github.com/CAMMA-public/cholect50",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-0a0835a472c15cb2",
+    "release_id": "r-144e662f40a21850",
+    "subset_id": null,
+    "objective": "Action triplet recognition",
+    "status": "original",
+    "source": "https://cholectriplet2021.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3274b68e021e0f97",
+    "release_id": "r-84c28cc47fc6a791",
+    "subset_id": null,
+    "objective": "Cross-domain activity recognition",
+    "status": "original",
+    "source": "https://surgvisdom.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-cd162b6071bb941d",
     "release_id": "r-5a98265b01a2128f",
     "subset_id": null,
@@ -14413,12 +14935,156 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-0715360b1fa83657",
+    "release_id": "r-43d123c191533689",
+    "subset_id": null,
+    "objective": "Workflow recognition",
+    "status": "original",
+    "source": "https://endovissub2017-workflow.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-72cfbdfc60e33cdf",
+    "release_id": "r-7d8fc51f4ad2fb2d",
+    "subset_id": null,
+    "objective": "Action recognition",
+    "status": "original",
+    "source": "https://endovissub-workflowandskill.grand-challenge.org/EndoVisSub-WorkflowAndSkill/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-703b962b1186c44f",
+    "release_id": "r-7d8fc51f4ad2fb2d",
+    "subset_id": null,
+    "objective": "Phase recognition",
+    "status": "original",
+    "source": "https://endovissub-workflowandskill.grand-challenge.org/EndoVisSub-WorkflowAndSkill/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-05285ed2404083b2",
+    "release_id": "r-7d8fc51f4ad2fb2d",
+    "subset_id": null,
+    "objective": "Skill assessment",
+    "status": "original",
+    "source": "https://endovissub-workflowandskill.grand-challenge.org/EndoVisSub-WorkflowAndSkill/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-21718ba1306752fa",
+    "release_id": "r-7d8fc51f4ad2fb2d",
+    "subset_id": null,
+    "objective": "Tool presence detection",
+    "status": "original",
+    "source": "https://endovissub-workflowandskill.grand-challenge.org/EndoVisSub-WorkflowAndSkill/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-341bc955a0e30642",
     "release_id": "r-e401909192df8ead",
     "subset_id": null,
     "objective": "Workflow recognition",
     "status": "original",
     "source": "https://opencas.dkfz.de/endovis/challenges/2020/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-7950d92402e11f9b",
+    "release_id": "r-7ab282bdbf1f6402",
+    "subset_id": null,
+    "objective": "Tool localization",
+    "status": "original",
+    "source": "https://surgtoolloc23.grand-challenge.org/data-description/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b74a93956e2f574b",
+    "release_id": "r-7ab282bdbf1f6402",
+    "subset_id": null,
+    "objective": "Tool presence detection",
+    "status": "original",
+    "source": "https://surgtoolloc23.grand-challenge.org/data-description/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-65a7cc071e552946",
+    "release_id": "r-7ab282bdbf1f6402",
+    "subset_id": null,
+    "objective": "EndoVis23-SurgToolLoc — Shared training clips across editions.",
+    "status": "subsequent",
+    "source": "https://surgtoolloc23.grand-challenge.org/data-description/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-33c4b71cf1d89588",
+    "release_id": "r-18f039843f8e5b26",
+    "subset_id": null,
+    "objective": "Video pretraining",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/2306.16741",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f21be13108cd4c43",
+    "release_id": "r-33820d1a37de8b62",
+    "subset_id": null,
+    "objective": "Per-center grading",
+    "status": "original",
+    "source": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn53137385/wiki/626696",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c0f7ad09d2243ba5",
+    "release_id": "r-33820d1a37de8b62",
+    "subset_id": null,
+    "objective": "Unseen-center grading",
+    "status": "original",
+    "source": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn53137385/wiki/626696",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2670a57278980dd0",
+    "release_id": "r-9b0c18e520fc7586",
+    "subset_id": null,
+    "objective": "Tool presence detection",
+    "status": "original",
+    "source": "https://camma.unistra.fr/datasets/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e06b10f3d04ea398",
+    "release_id": "r-9b0c18e520fc7586",
+    "subset_id": null,
+    "objective": "m2cai16-tool-locations — Box annotations on frames from ten source videos.",
+    "status": "subsequent",
+    "source": "https://ai.stanford.edu/~syyeung/tooldetection.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f98cade8b0ad37d5",
+    "release_id": "r-7852b0f4972c46f4",
+    "subset_id": null,
+    "objective": "Phase recognition",
+    "status": "original",
+    "source": "https://camma.unistra.fr/datasets/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-743a5c1786a87907",
+    "release_id": "r-7852b0f4972c46f4",
+    "subset_id": null,
+    "objective": "Tool presence detection",
+    "status": "original",
+    "source": "https://camma.unistra.fr/datasets/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1eb6fc52f2d6972a",
+    "release_id": "r-1dfac672d77b1fda",
+    "subset_id": null,
+    "objective": "Critical view of safety assessment",
+    "status": "original",
+    "source": "https://www.cvschallenge.org/the-challenge-2",
     "subset_ids": []
   },
   {
@@ -14431,12 +15097,372 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-3354cd69e9ecfb8a",
+    "release_id": "r-fbd94132e0086364",
+    "subset_id": null,
+    "objective": "Action classification",
+    "status": "original",
+    "source": "https://ftp.itec.aau.at/datasets/SurgicalActions160/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c0c05d03220c7a30",
+    "release_id": "r-a9ee1166ebe0125e",
+    "subset_id": null,
+    "objective": "Phase recognition",
+    "status": "original",
+    "source": "https://camma.unistra.fr/datasets/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2833ae26d30d8210",
+    "release_id": "r-fcd3d58e2b5993d8",
+    "subset_id": null,
+    "objective": "Generalization",
+    "status": "original",
+    "source": "https://endocv2021.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f562cc9d425fbe13",
+    "release_id": "r-fcd3d58e2b5993d8",
+    "subset_id": null,
+    "objective": "Polyp detection",
+    "status": "original",
+    "source": "https://endocv2021.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1f142e8fea61b012",
+    "release_id": "r-fcd3d58e2b5993d8",
+    "subset_id": null,
+    "objective": "Polyp segmentation",
+    "status": "original",
+    "source": "https://endocv2021.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-9d8768bb44c6350f",
+    "release_id": "r-54a80da4e79224eb",
+    "subset_id": null,
+    "objective": "Landmark detection",
+    "status": "original",
+    "source": "https://adaptor2021.github.io/datasetinfo/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c47279031401650f",
+    "release_id": "r-66dc631c6da0520e",
+    "subset_id": null,
+    "objective": "Action triplet localization",
+    "status": "original",
+    "source": "https://cholectriplet2022.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-69b220412c85b18e",
+    "release_id": "r-df123fcd0c52257a",
+    "subset_id": null,
+    "objective": "Tool detection",
+    "status": "original",
+    "source": "https://ai.stanford.edu/~syyeung/tooldetection.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1f647acfb2af6038",
+    "release_id": "r-23779951aa9c8b86",
+    "subset_id": null,
+    "objective": "Polyp classification",
+    "status": "original",
+    "source": "https://giana.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-99ca26d649bd9dbf",
+    "release_id": "r-23779951aa9c8b86",
+    "subset_id": null,
+    "objective": "Polyp detection",
+    "status": "original",
+    "source": "https://giana.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ac27bd49c8ce25da",
+    "release_id": "r-23779951aa9c8b86",
+    "subset_id": null,
+    "objective": "Polyp segmentation",
+    "status": "original",
+    "source": "https://giana.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-6fba3d49e5ab34aa",
+    "release_id": "r-4cbbc19a4c7732e4",
+    "subset_id": null,
+    "objective": "Real pose estimation",
+    "status": "original",
+    "source": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn28548633/wiki/617244",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-75ce1b2aea20ff1d",
+    "release_id": "r-4cbbc19a4c7732e4",
+    "subset_id": null,
+    "objective": "Simulated depth estimation",
+    "status": "original",
+    "source": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn28548633/wiki/617244",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-baf011f76bf5bedb",
+    "release_id": "r-4cbbc19a4c7732e4",
+    "subset_id": null,
+    "objective": "Simulated pose estimation",
+    "status": "original",
+    "source": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn28548633/wiki/617244",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-cd354fc5aef7b2db",
+    "release_id": "r-250067903134ed08",
+    "subset_id": null,
+    "objective": "Boundary detection",
+    "status": "original",
+    "source": "https://endovissub2017-kidneyboundarydetection.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-841711a580a7706e",
+    "release_id": "r-b64bfc62ce570801",
+    "subset_id": null,
+    "objective": "Instrument segmentation",
+    "status": "original",
+    "source": "https://endovissub-instrument.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e948f1b7a344072f",
+    "release_id": "r-b64bfc62ce570801",
+    "subset_id": null,
+    "objective": "Instrument tracking",
+    "status": "original",
+    "source": "https://endovissub-instrument.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3d704d58316fe614",
+    "release_id": "r-678bdd66c4ac0314",
+    "subset_id": null,
+    "objective": "Instrument segmentation",
+    "status": "original",
+    "source": "https://discovery.ucl.ac.uk/id/eprint/10069480/1/1902.06426v2.pdf",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3c8b60e32b311b72",
+    "release_id": "r-7b9e63e09d0ea6d6",
+    "subset_id": null,
+    "objective": "Binary segmentation",
+    "status": "original",
+    "source": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn18779624/wiki",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ecc12cb82293d059",
+    "release_id": "r-7b9e63e09d0ea6d6",
+    "subset_id": null,
+    "objective": "Multiple instance detection",
+    "status": "original",
+    "source": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn18779624/wiki",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c89ebb5f45b84a1d",
+    "release_id": "r-7b9e63e09d0ea6d6",
+    "subset_id": null,
+    "objective": "Multiple instance segmentation",
+    "status": "original",
+    "source": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn18779624/wiki",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-b38246acb4f475c9",
     "release_id": "r-59559bfb7367ff79",
     "subset_id": null,
     "objective": "Semantic segmentation",
     "status": "original",
     "source": "https://arxiv.org/abs/2110.10965",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-15de8dd808b69e2e",
+    "release_id": "r-02f32946ef738031",
+    "subset_id": null,
+    "objective": "Scene segmentation",
+    "status": "original",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10092953/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-00a6df1336854cad",
+    "release_id": "r-c467c9a9ec48af07",
+    "subset_id": null,
+    "objective": "2D to 3D registration",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2401.15753",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ed4e00f1e7714893",
+    "release_id": "r-c467c9a9ec48af07",
+    "subset_id": null,
+    "objective": "Curve segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2401.15753",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-6845b94ce2b6b49d",
+    "release_id": "r-b6d5d530792ee68f",
+    "subset_id": null,
+    "objective": "Robust instrument segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2407.11906",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-5b97ff98726bf09e",
+    "release_id": "r-572ec375676f0fed",
+    "subset_id": null,
+    "objective": "Semantic segmentation",
+    "status": "original",
+    "source": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn54124209/wiki/628031",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-82fc0a47ce69e87a",
+    "release_id": "r-3a102baf717a2fd9",
+    "subset_id": null,
+    "objective": "Mosaicking",
+    "status": "original",
+    "source": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25313156/wiki/610166",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b76e67ee0031a6d7",
+    "release_id": "r-3a102baf717a2fd9",
+    "subset_id": null,
+    "objective": "Placental segmentation",
+    "status": "original",
+    "source": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25313156/wiki/610166",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f498fdf5a7ab12f8",
+    "release_id": "r-d335075043b2e87f",
+    "subset_id": null,
+    "objective": "Instrument recognition",
+    "status": "original",
+    "source": "https://huggingface.co/datasets/drdreets/PitVis-2023",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-633cfa7608d7f797",
+    "release_id": "r-d335075043b2e87f",
+    "subset_id": null,
+    "objective": "Step recognition",
+    "status": "original",
+    "source": "https://huggingface.co/datasets/drdreets/PitVis-2023",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e14b2bf1cae83365",
+    "release_id": "r-14f048f697840995",
+    "subset_id": null,
+    "objective": "Tool localization",
+    "status": "original",
+    "source": "https://surgtoolloc23.grand-challenge.org/data-description/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3d4075b945b2d3be",
+    "release_id": "r-14f048f697840995",
+    "subset_id": null,
+    "objective": "Tool presence detection",
+    "status": "original",
+    "source": "https://surgtoolloc23.grand-challenge.org/data-description/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-842f2f55e85ff5af",
+    "release_id": "r-14f048f697840995",
+    "subset_id": null,
+    "objective": "SurgVU — Expanded training data and task labels.",
+    "status": "subsequent",
+    "source": "https://surgvu24.grand-challenge.org/data-description/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1145f450cf98848b",
+    "release_id": "r-6ee2093879bd48a7",
+    "subset_id": null,
+    "objective": "Scene segmentation",
+    "status": "original",
+    "source": "https://endovissub2018-roboticscenesegmentation.grand-challenge.org/Data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b5e3f13dce63e0b1",
+    "release_id": "r-0cfd380788183e92",
+    "subset_id": null,
+    "objective": "Action recognition",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2401.00496",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-406b4e993ff64723",
+    "release_id": "r-0cfd380788183e92",
+    "subset_id": null,
+    "objective": "Instrument segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2401.00496",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f4de02b331b1d4a8",
+    "release_id": "r-7198f7b10296369b",
+    "subset_id": null,
+    "objective": "Instrument segmentation",
+    "status": "original",
+    "source": "https://phakir.re-mic.de/images/PhaKIR_Data_Description_and_Labeling_Instructions_v2.pdf",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b36fe1f09e491e68",
+    "release_id": "r-7198f7b10296369b",
+    "subset_id": null,
+    "objective": "Keypoint localization",
+    "status": "original",
+    "source": "https://phakir.re-mic.de/images/PhaKIR_Data_Description_and_Labeling_Instructions_v2.pdf",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-394a24c221eb7e6a",
+    "release_id": "r-7198f7b10296369b",
+    "subset_id": null,
+    "objective": "Phase recognition",
+    "status": "original",
+    "source": "https://phakir.re-mic.de/images/PhaKIR_Data_Description_and_Labeling_Instructions_v2.pdf",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2d363ccc448d77ff",
+    "release_id": "r-7c090ba3d1b185fb",
+    "subset_id": null,
+    "objective": "Workflow recognition",
+    "status": "original",
+    "source": "https://surgvu24.grand-challenge.org/data-description/",
     "subset_ids": []
   },
   {
@@ -14485,6 +15511,33 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-4b09383897e58695",
+    "release_id": "r-d950c1330bc2bce4",
+    "subset_id": null,
+    "objective": "Camera motion prediction",
+    "status": "original",
+    "source": "https://autolaparo.github.io/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1d487dac8d688a53",
+    "release_id": "r-d950c1330bc2bce4",
+    "subset_id": null,
+    "objective": "Phase recognition",
+    "status": "original",
+    "source": "https://autolaparo.github.io/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-9d543a7c11938940",
+    "release_id": "r-d950c1330bc2bce4",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://autolaparo.github.io/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-e000c1546e1320ee",
     "release_id": "r-63b8064da6b410a6",
     "subset_id": null,
@@ -14494,12 +15547,174 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-c78045696a1a885a",
+    "release_id": "r-137eb5483194e203",
+    "subset_id": null,
+    "objective": "Instrument detection",
+    "status": "original",
+    "source": "https://github.com/cai4cai/cholec_instance_seg",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-0e654b767e2820bf",
+    "release_id": "r-137eb5483194e203",
+    "subset_id": null,
+    "objective": "Instrument instance segmentation",
+    "status": "original",
+    "source": "https://github.com/cai4cai/cholec_instance_seg",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-e3142897e90e48af",
     "release_id": "r-32ded821e57921c5",
     "subset_id": null,
     "objective": "Semantic segmentation",
     "status": "original",
     "source": "https://arxiv.org/abs/2110.10965",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-846b51ba68cb6419",
+    "release_id": "r-736bae8333ef7e3a",
+    "subset_id": null,
+    "objective": "Critical view of safety assessment",
+    "status": "original",
+    "source": "https://github.com/CAMMA-public/Endoscapes",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-55691215640e8fad",
+    "release_id": "r-736bae8333ef7e3a",
+    "subset_id": null,
+    "objective": "Object detection",
+    "status": "original",
+    "source": "https://github.com/CAMMA-public/Endoscapes",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-36002c7bade2cda1",
+    "release_id": "r-736bae8333ef7e3a",
+    "subset_id": null,
+    "objective": "Scene segmentation",
+    "status": "original",
+    "source": "https://github.com/CAMMA-public/Endoscapes",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f921dde4037ed375",
+    "release_id": "r-bddbd412e873a13a",
+    "subset_id": null,
+    "objective": "Anatomical segmentation",
+    "status": "original",
+    "source": "https://www.nature.com/articles/s41597-022-01719-2",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e3be8df1415a77b3",
+    "release_id": "r-e2d7295e6e231635",
+    "subset_id": null,
+    "objective": "Polyp detection",
+    "status": "original",
+    "source": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn26376615/wiki",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-7094999aeb5ddc83",
+    "release_id": "r-e2d7295e6e231635",
+    "subset_id": null,
+    "objective": "Polyp segmentation",
+    "status": "original",
+    "source": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn26376615/wiki",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-a8861f81344fdfdc",
+    "release_id": "r-5079ffd5a2805a8c",
+    "subset_id": null,
+    "objective": "Polyp detection",
+    "status": "original",
+    "source": "https://knowledge.lancashire.ac.uk/id/eprint/17023/2/17023%20Final%20Version.pdf",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1f1a1c3dd45edcf2",
+    "release_id": "r-a8878d24dd6044b9",
+    "subset_id": null,
+    "objective": "Action recognition",
+    "status": "original",
+    "source": "https://ftp.itec.aau.at/datasets/GynSurge/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-7b1c1da735c2f006",
+    "release_id": "r-a8878d24dd6044b9",
+    "subset_id": null,
+    "objective": "Anatomy segmentation",
+    "status": "original",
+    "source": "https://ftp.itec.aau.at/datasets/GynSurge/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-d24cefe1b900e6bd",
+    "release_id": "r-a8878d24dd6044b9",
+    "subset_id": null,
+    "objective": "Instrument segmentation",
+    "status": "original",
+    "source": "https://ftp.itec.aau.at/datasets/GynSurge/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-4fa10739ebf15fee",
+    "release_id": "r-a8878d24dd6044b9",
+    "subset_id": null,
+    "objective": "Side effect recognition",
+    "status": "original",
+    "source": "https://ftp.itec.aau.at/datasets/GynSurge/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-114e5c8dd3abe588",
+    "release_id": "r-b1d2cad9c195f844",
+    "subset_id": null,
+    "objective": "Surgical tracking",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2302.03022",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-0225b1ddeb4678fe",
+    "release_id": "r-f910fae330546b17",
+    "subset_id": null,
+    "objective": "Tissue tracking",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2309.16782",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2385f3594676d50e",
+    "release_id": "r-5cbca508a6fb72dc",
+    "subset_id": null,
+    "objective": "Activity recognition",
+    "status": "original",
+    "source": "https://opencas.dkfz.de/endovis/wp-content/uploads/2024/05/39-Endoscopic-Vision-Challenge-2024.pdf",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-6ae61fde38bb73b4",
+    "release_id": "r-5cbca508a6fb72dc",
+    "subset_id": null,
+    "objective": "Step recognition",
+    "status": "original",
+    "source": "https://opencas.dkfz.de/endovis/wp-content/uploads/2024/05/39-Endoscopic-Vision-Challenge-2024.pdf",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-15321bedce050172",
+    "release_id": "r-5cbca508a6fb72dc",
+    "subset_id": null,
+    "objective": "Task recognition",
+    "status": "original",
+    "source": "https://opencas.dkfz.de/endovis/wp-content/uploads/2024/05/39-Endoscopic-Vision-Challenge-2024.pdf",
     "subset_ids": []
   },
   {
@@ -14518,6 +15733,42 @@
     "objective": "Action relevance detection",
     "status": "subsequent",
     "source": "https://ftp.itec.aau.at/datasets/ovid/relevant-cat-actions/index.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-eb78790f5df09dcf",
+    "release_id": "r-7e0d0a9b8e815f68",
+    "subset_id": null,
+    "objective": "Depth estimation",
+    "status": "original",
+    "source": "https://endovissub2019-scared.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ef916cdf235a57ec",
+    "release_id": "r-c571b0bedd3b87ea",
+    "subset_id": null,
+    "objective": "Finding classification",
+    "status": "original",
+    "source": "https://cvlab.eti.pg.gda.pl/en/publications/endoscopy-dataset",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-82c899ef059288bb",
+    "release_id": "r-e6337a77b6c1d7f0",
+    "subset_id": null,
+    "objective": "Video polyp segmentation",
+    "status": "original",
+    "source": "https://github.com/GewelsJI/VPS/blob/main/docs/DATA_DESCRIPTION.md",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-6e3a129586332cec",
+    "release_id": "r-08b22fef45512b15",
+    "subset_id": null,
+    "objective": "Action detection",
+    "status": "original",
+    "source": "https://saras-mesad.grand-challenge.org/dataset/",
     "subset_ids": []
   },
   {

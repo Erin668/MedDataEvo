@@ -8,6 +8,14 @@ This research inventory follows changes in what a model observes, what supervisi
 
 **{s[releases]:,} candidate releases** · **{s[families]:,} families ({s[verified_families]} verified)** · **{s[partially_verified]} partially checked records** · [Migration audit](docs/migration.md)
 
+## Dataset Evolution Graph
+
+[Comparative study](docs/evolution/README.md) · [MIMIC-CXR](docs/evolution/mimic.md) · [ISIC and HAM10000](docs/evolution/isic.md) · [Cholec80](docs/evolution/cholec.md) · [Interactive HTML download](assets/figures/evolution/all.html) · [GraphML](data/exports/evolution/all.graphml)
+
+## Endoscopy evidence review
+
+[Scope and source tables](docs/endoscopy_verification_report.md) · [Evolution](docs/endoscopy_evolution.md) · [Records](data/exports/endoscopy_verified.jsonl) · [Corrections](data/exports/endoscopy_corrections.csv) · [Lineage](data/exports/endoscopy_lineage.jsonl)
+
 ## Pathology evidence review
 
 [Scope and source tables](docs/pathology_verification_report.md) · [Evolution](docs/pathology_evolution.md) · [Records](data/exports/pathology_verified.jsonl) · [Corrections](data/exports/pathology_corrections.csv) · [Lineage](data/exports/pathology_lineage.jsonl)

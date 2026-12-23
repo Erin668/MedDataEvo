@@ -8,6 +8,12 @@
 |---|---|---|
 | [Soltanian Optica 2021](../../dataset-cards/r-58d80aedb08ea5d0.md) [↗](https://people.duke.edu/~sf59/Soltanian_Optica_2021.htm) | 2021 | Seg |
 
+## Academic use only (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [AutoLaparo](../../dataset-cards/r-d950c1330bc2bce4.md) [↗](https://autolaparo.github.io/) | 2022 | Seg |
+
 ## Agreement required (1)
 
 | Dataset | Year | Task |
@@ -26,6 +32,17 @@
 |---|---|---|
 | [SD-128 / SD-198 / SD-260](../../dataset-cards/r-3f4fddb6f6f1ff18.md) [↗](https://workshop2021.isic-archive.com) | 2021 | Cls |
 
+## Challenge registration and download link (6)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [AIDA-E_1](../../dataset-cards/r-b2126b24d93f3931.md) [↗](https://aidasub-cleceliachy.grand-challenge.org/) | 2015 | Cls |
+| [AIDA-E_2](../../dataset-cards/r-5a0f515b1a6a1aba.md) [↗](https://aidasub-clebarrett.grand-challenge.org/home/) | 2015 | Cls |
+| [AIDA-E_3](../../dataset-cards/r-d6cc06fcec0d697b.md) [↗](https://aidasub-chromogastro.grand-challenge.org/home/) | 2015 | Cls |
+| [ISBI-AIDA-CECI](../../dataset-cards/r-9daca6413c6c1edc.md) [↗](https://aidasub-cleceliachy.grand-challenge.org/) | 2015 | Cls |
+| [ISBI-AIDA-EMIBS](../../dataset-cards/r-bec6b82b47fd2e3b.md) [↗](https://isbi-aida.grand-challenge.org) | 2015 | Cls |
+| [ISBI-AIDA-GCICS](../../dataset-cards/r-7a59c432290a06ab.md) [↗](https://isbi-aida.grand-challenge.org) | 2015 | Cls |
+
 ## Contact maintainers (1)
 
 | Dataset | Year | Task |
@@ -38,6 +55,12 @@
 |---|---|---|
 | [Anti-PD-1 Immunotherapy Melanoma](../../dataset-cards/r-cc0433994b86efce.md) [↗](https://www.cancerimagingarchive.net/collection/anti-pd-1_melanoma/) | 2018 | Cls |
 | [Anti-PD-1 Immunotherapy Melanoma](../../dataset-cards/r-edf3c44f416c270c.md) [↗](https://www.cancerimagingarchive.net/collection/anti-pd-1_melanoma/) | 2018 | Cls |
+
+## Gated access (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [EndoVis23-PitVis](../../dataset-cards/r-d335075043b2e87f.md) [↗](https://huggingface.co/datasets/UCL-WEISS/PitVis-2023) | 2024 | Seg, Det, Cls |
 
 ## Historical challenge registration (9)
 
@@ -58,6 +81,32 @@
 | Dataset | Year | Task |
 |---|---|---|
 | [PanNuke (Seg)](../../dataset-cards/r-a1a760d5bf342aa0.md) [↗](https://huggingface.co/datasets/RationAI/PanNuke) | 2021 | Seg |
+
+## Linked download (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [Cholec80](../../dataset-cards/r-7852b0f4972c46f4.md) [↗](https://github.com/CAMMA-public/TF-Cholec80) | 2016 | Cls |
+
+## Noncommercial research and education (2)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [SUN-SEG](../../dataset-cards/r-de0f6b61f88daa6c.md) [↗](https://github.com/GewelsJI/VPS) | 2022 | Seg, Det, Cls |
+| [SUN-SEG](../../dataset-cards/r-e6337a77b6c1d7f0.md) [↗](https://github.com/GewelsJI/VPS) | 2022 | Seg |
+
+## Open access to annotations and required images (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [CholecInstanceSeg](../../dataset-cards/r-137eb5483194e203.md) [↗](https://github.com/cai4cai/cholec_instance_seg) | 2024 | Seg |
+
+## Open for research and education (2)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [HyperKvasir](../../dataset-cards/r-c9c5ceac9442f926.md) [↗](https://datasets.simula.no/hyper-kvasir/) | 2020 | Cls, Caption, Loc |
+| [HyperKvasir](../../dataset-cards/r-99f7fa16c868f353.md) [↗](https://github.com/simula/hyper-kvasir) | 2020 | Seg, Det, Cls |
 
 ## Paid research licence (1)
 
@@ -157,6 +206,18 @@
 |---|---|---|
 | [PAD-UFES-20](../../dataset-cards/r-687e96b78d9cd121.md) [↗](https://data.mendeley.com/datasets/zr7vgbcyr2/1) | 2020 | Cls |
 
+## Public download via UCL (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [EndoVis 2022-SimCol-to-3D](../../dataset-cards/r-4cbbc19a4c7732e4.md) [↗](https://www.synapse.org/Synapse:syn28548633/wiki/617126) | 2022 | Est |
+
+## Public research subset. Seg201 private. (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [Endoscapes2023](../../dataset-cards/r-736bae8333ef7e3a.md) [↗](https://github.com/CAMMA-public/Endoscapes) | 2023 | Cls, Det, Seg |
+
 ## Public through ISIC and Harvard Dataverse (1)
 
 | Dataset | Year | Task |
@@ -174,6 +235,21 @@
 | Dataset | Year | Task |
 |---|---|---|
 | [DRISHTI-GS](../../dataset-cards/r-6925dbdd2667505e.md) [↗](https://cvit.iiit.ac.in/projects/mip/drishti-gs/mip-dataset2/Home.php) | 2014 | Seg |
+
+## Registration required (2)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [FetReg](../../dataset-cards/r-0a44a51a2d3a2c9c.md) [↗](https://www.synapse.org/%5C#%21Synapse:syn25313156/wiki/610166) | 2022 | Seg |
+| [FetReg](../../dataset-cards/r-3a102baf717a2fd9.md) [↗](https://www.synapse.org/%5C#%21Synapse:syn25313156/wiki/610166) | 2021 | Seg |
+
+## Request form (3)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [Surgical tool detection challenge (m2cai16-tool)](../../dataset-cards/r-f48bf95b416d2c94.md) [↗](http://camma.u-strasbg.fr/m2cai2016/) | 2016 | Det |
+| [m2cai16-tool](../../dataset-cards/r-9b0c18e520fc7586.md) [↗](https://service.tib.eu/ldmservice/dataset/m2cai16-tool) | 2016 | Cls, Det |
+| [m2cai16-workflow](../../dataset-cards/r-a9ee1166ebe0125e.md) [↗](https://camma.unistra.fr/datasets/) | 2016 | Cls |
 
 ## Request through challenge organizers (1)
 
@@ -194,6 +270,12 @@
 | Dataset | Year | Task |
 |---|---|---|
 | [PH2](../../dataset-cards/r-18f7f6bc494e0a35.md) [↗](https://www.fc.up.pt/addi/ph2%5C%20database.html) | 2013 | Cls |
+
+## Research by request (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [ERS](../../dataset-cards/r-c571b0bedd3b87ea.md) [↗](https://cvlab.eti.pg.gda.pl/publications/endoscopy-dataset) | 2022 | Cls, Seg |
 
 ## Research only (11)
 
@@ -217,13 +299,19 @@
 |---|---|---|
 | [HEROHE](../../dataset-cards/r-897005bf48b66d24.md) [↗](https://ecdp2020.grand-challenge.org/Home/) | 2019 | Cls |
 
+## Synapse only. Redistribution prohibited. (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [PolypGen](../../dataset-cards/r-e2d7295e6e231635.md) [↗](https://www.synapse.org/%5C#%21Synapse:syn26376615/wiki/613312) | 2023 | Seg |
+
 ## TCIA Data Retriever (1)
 
 | Dataset | Year | Task |
 |---|---|---|
 | [PDMR-425362-245-T](../../dataset-cards/r-2bafd39c2f0c44e9.md) [↗](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) | 2021 | Cls |
 
-## Unknown (260)
+## Unknown (254)
 
 | Dataset | Year | Task |
 |---|---|---|
@@ -290,8 +378,6 @@
 | [CLUST15](../../dataset-cards/r-a8dd5ec59a4c5db5.md) [↗](https://clust.ethz.ch/) | 2015 | Track |
 | [CAMUS](../../dataset-cards/r-0ec51d368ad4d9c9.md) [↗](http://camus.creatis.insa-lyon.fr/challenge/) | 2019 | Seg |
 | [Kavsir](../../dataset-cards/r-c82c7fa161c9ba89.md) [↗](https://datasets.simula.no/kvasir/) | 2017 | Cls |
-| [Surgical tool detection challenge (m2cai16-tool)](../../dataset-cards/r-f48bf95b416d2c94.md) [↗](http://camma.u-strasbg.fr/m2cai2016/) | 2016 | Det |
-| [HyperKvasir](../../dataset-cards/r-c9c5ceac9442f926.md) [↗](https://datasets.simula.no/hyper-kvasir/) | 2020 | Cls, Caption, Loc |
 | [CVC-EndoSceneStill](../../dataset-cards/r-1accd2aa40fe82c9.md) [↗](https://www.biobancovasco.org/en/Sample-and-data-catalog/Databases/PD178-PICCOLO-EN.html) | Unknown | Seg |
 | [ColonINST](../../dataset-cards/r-c34a1b63e1e7e42d.md) [↗](https://arxiv.org/abs/2410.17241) | 2024 | VQA |
 | [ColonVQA](../../dataset-cards/r-4131746ec0011d7b.md) [↗](https://arxiv.org/abs/2512.03667) | 2025 | VQA |
@@ -467,12 +553,10 @@
 | [3D Platelet EM](../../dataset-cards/r-a66134ebe5b3f18d.md) [↗](https://leapmanlab.github.io/dense-cell/) | 2021 | Seg |
 | [OCT Glaucoma Detection](../../dataset-cards/r-914b235528a72b0b.md) [↗](https://doi.org/10.5281/zenodo.1481223) | 2018 | Cls |
 | [STAGE](../../dataset-cards/r-9f2b358a5832f81d.md) [↗](https://doi.org/10.5281/zenodo.7835341) | 2023 | Reg/Cls |
-| [m2cai16-tool](../../dataset-cards/r-9b0c18e520fc7586.md) [↗](https://service.tib.eu/ldmservice/dataset/m2cai16-tool) | 2016 | Cls, Det |
 | [SAGES-CVS](../../dataset-cards/r-1dfac672d77b1fda.md) [↗](https://www.cvschallenge.org/the-challenge-2) | 2024 | Cls, Seg |
 | [CatRelDet](../../dataset-cards/r-73eeeb52b06d0555.md) [↗](https://ftp.itec.aau.at/datasets/ovid/relevant-cat-actions/index.html) | 2020 | Cls, Det |
 | [SurgicalActions160](../../dataset-cards/r-fbd94132e0086364.md) [↗](https://ftp.itec.aau.at/datasets/SurgicalActions160/) | 2017 | Cls, Retrieval |
 | [OphNet](../../dataset-cards/r-ca1241b49306755d.md) [↗](https://minghu0830.github.io/OphNet-benchmark/) | 2024 | Cls |
-| [m2cai16-workflow](../../dataset-cards/r-a9ee1166ebe0125e.md) [↗](https://camma.unistra.fr/datasets/) | 2016 | Cls |
 | [AdaptOR2021](../../dataset-cards/r-54a80da4e79224eb.md) [↗](https://adaptor2021.github.io/) | 2021 | Det |
 | [m2cai16-tool-locations](../../dataset-cards/r-df123fcd0c52257a.md) [↗](http://ai.stanford.edu/~syyeung/toolDet.html) | 2016 | Det, Track |
 | [AVOS](../../dataset-cards/r-c081e2a3a9fe42f1.md) [↗](https://research.bidmc.org/surgical-informatics/avos) | 2024 | Det, Track |
@@ -480,13 +564,11 @@
 | [EndoVis22-SAR-RARP50](../../dataset-cards/r-0cfd380788183e92.md) [↗](https://rdr.ucl.ac.uk/projects/SAR-RARP50_Seg_of_surgical_instrumentation_and_Action_Recognition_on_Robot-Assisted_Radical_Prostatectomy_Challenge/191091) | 2022 | Seg, Cls |
 | [PhaKIR](../../dataset-cards/r-7198f7b10296369b.md) [↗](https://phakir.re-mic.de/) | 2024 | Seg, Det, Cls |
 | [LensID](../../dataset-cards/r-20098c243d44406b.md) [↗](https://ftp.itec.aau.at/datasets/ovid/LensID/) | 2021 | Det, Seg |
-| [AutoLaparo](../../dataset-cards/r-d950c1330bc2bce4.md) [↗](https://autolaparo.github.io/) | 2022 | Seg |
 | [ASU-Mayo polyp database](../../dataset-cards/r-5079ffd5a2805a8c.md) [↗](https://service.tib.eu/ldmservice/dataset/asu-mayo-clinic) | 2022 | Seg |
 | [GynSurg](../../dataset-cards/r-a8878d24dd6044b9.md) [↗](https://ftp.itec.aau.at/datasets/GynSurge/) | 2025 | Cls, Seg |
 | [STIR](../../dataset-cards/r-f910fae330546b17.md) [↗](https://www.selectdataset.com/dataset/26e0a0e638714c2537a15140182e6f1c) | 2023 | Track |
 | [EchoNet-Dynamic](../../dataset-cards/r-e6ce6acff7c361d4.md) [↗](https://echonet.github.io/dynamic/index.html) | 2020 | Measurement |
 | [Gastrointestinal Atlas](../../dataset-cards/r-977305d930862bc3.md) [↗](http://www.gastrointestinalatlas.com/english/english.html) | 2000 | NA |
-| [ERS](../../dataset-cards/r-c571b0bedd3b87ea.md) [↗](https://cvlab.eti.pg.gda.pl/publications/endoscopy-dataset) | 2022 | Cls, Seg |
 
 ## application (8)
 
@@ -501,7 +583,7 @@
 | [ADNI](../../dataset-cards/r-097714cde08d39fc.md) [↗](https://adni.loni.usc.edu) | 2017 | Cls |
 | [ADNIDOD](../../dataset-cards/r-31df55f4bc11c546.md) [↗](https://ida.loni.usc.edu/login.jsp?project=ADNIDOD) | 2017 | Cls |
 
-## open (385)
+## open (378)
 
 | Dataset | Year | Task |
 |---|---|---|
@@ -558,7 +640,6 @@
 | [TN3K](../../dataset-cards/r-b67042d87c54342a.md) [↗](https://github.com/haifangong/TRFE-Net-for-thyroid-nodule-segmentation) | 2021 | Seg |
 | [DDTI](../../dataset-cards/r-0ea8712a00dde656.md) [↗](https://github.com/haifangong/TRFE-Net-for-thyroid-nodule-segmentation) | 2020 | Seg |
 | [EndoSlam](../../dataset-cards/r-19c8d782618aa93f.md) [↗](https://github.com/CapsuleEndoscope/EndoSLAM) | 2021 | Recon, Est |
-| [SUN-SEG](../../dataset-cards/r-de0f6b61f88daa6c.md) [↗](https://github.com/GewelsJI/VPS) | 2022 | Seg, Det, Cls |
 | [Endo-FM](../../dataset-cards/r-32e745cd136e030f.md) [↗](https://github.com/med-air/Endo-FM) | Unknown | Seg, Cls, Det |
 | [SegSTRONG-C](../../dataset-cards/r-f32e885f79fab35e.md) [↗](https://github.com/hding2455/CaRTS) | Unknown | Seg |
 | [CBC (Counting)](../../dataset-cards/r-5f464bc1d2bd2192.md) [↗](https://github.com/MahmudulAlam/Complete-Blood-Cell-Count-Dataset) | 2019 | Reg |
@@ -876,22 +957,16 @@
 | [Pelvic-Reference-Data](../../dataset-cards/r-20a4ee931932fdaa.md) [↗](https://www.cancerimagingarchive.net/collection/pelvic-reference-data/) | 2019 | Reg |
 | [OLIVES](../../dataset-cards/r-1a587f2f9448b537.md) [↗](https://github.com/olivesgatech/OLIVES_Dataset) | 2022 | Cls |
 | [Endo-FM](../../dataset-cards/r-18f039843f8e5b26.md) [↗](https://github.com/med-air/Endo-FM) | 2023 | NA |
-| [Cholec80](../../dataset-cards/r-7852b0f4972c46f4.md) [↗](https://github.com/CAMMA-public/TF-Cholec80) | 2016 | Cls |
 | [NurVid](../../dataset-cards/r-41fa4892a75ca84d.md) [↗](https://github.com/minghu0830/NurViD-benchmark) | 2023 | Cls |
 | [SegSTRONG-C](../../dataset-cards/r-b6d5d530792ee68f.md) [↗](https://github.com/hding2455/CaRTS) | 2024 | Seg |
-| [EndoVis23-PitVis](../../dataset-cards/r-d335075043b2e87f.md) [↗](https://huggingface.co/datasets/UCL-WEISS/PitVis-2023) | 2024 | Seg, Det, Cls |
 | [Cataract-1K](../../dataset-cards/r-c8fe2dbf9c09d0e4.md) [↗](https://github.com/Negin-Ghamsarian/Cataract-1K) | 2023 | Seg, Det, Cls |
 | [CholecSeg8k](../../dataset-cards/r-63b8064da6b410a6.md) [↗](https://huggingface.co/datasets/minwoosun/CholecSeg8k) | 2020 | Seg |
-| [CholecInstanceSeg](../../dataset-cards/r-137eb5483194e203.md) [↗](https://github.com/cai4cai/cholec_instance_seg) | 2024 | Seg |
-| [Endoscapes2023](../../dataset-cards/r-736bae8333ef7e3a.md) [↗](https://github.com/CAMMA-public/Endoscapes) | 2023 | Cls, Det, Seg |
 | [The Dresden Surgical Anatomy Dataset](../../dataset-cards/r-bddbd412e873a13a.md) [↗](https://zenodo.org/records/6958337) | 2023 | Seg |
 | [Egosurgery](../../dataset-cards/r-bdf88b11747b28b7.md) [↗](https://github.com/Fujiry0/EgoSurgery) | 2024 | Cls, Det |
 | [Cataract-101](../../dataset-cards/r-ee17729748444c30.md) [↗](https://zenodo.org/record/1220951) | 2018 | Cls |
-| [HyperKvasir](../../dataset-cards/r-99f7fa16c868f353.md) [↗](https://github.com/simula/hyper-kvasir) | 2020 | Seg, Det, Cls |
-| [SUN-SEG](../../dataset-cards/r-e6337a77b6c1d7f0.md) [↗](https://github.com/GewelsJI/VPS) | 2022 | Seg |
 | [Ophora-160K](../../dataset-cards/r-22ebe07fc5881a19.md) [↗](https://github.com/uni-medical/Ophora) | 2025 | Captioning |
 
-## registration (390)
+## registration (380)
 
 | Dataset | Year | Task |
 |---|---|---|
@@ -1065,14 +1140,9 @@
 | [EAD19](../../dataset-cards/r-44a5eb65131fc8d3.md) [↗](https://ead2019.grand-challenge.org/Data/) | 2018 | Det |
 | [EndoCV2020-Sub Challenge1](../../dataset-cards/r-28d3d9ed143d19c7.md) [↗](https://endocv.grand-challenge.org/) | 2019 | Det, Seg |
 | [EndoVis15](../../dataset-cards/r-51e520b784566061.md) [↗](https://polyp.grand-challenge.org/) | 2015 | Seg |
-| [AIDA-E_1](../../dataset-cards/r-b2126b24d93f3931.md) [↗](https://aidasub-cleceliachy.grand-challenge.org/) | 2015 | Cls |
-| [AIDA-E_2](../../dataset-cards/r-5a0f515b1a6a1aba.md) [↗](https://aidasub-clebarrett.grand-challenge.org/home/) | 2015 | Cls |
-| [AIDA-E_3](../../dataset-cards/r-d6cc06fcec0d697b.md) [↗](https://aidasub-chromogastro.grand-challenge.org/home/) | 2015 | Cls |
 | [CVC-ClinicDB](../../dataset-cards/r-38946b06c489d601.md) [↗](https://tianchi.aliyun.com/dataset/dataDetail?dataId=93690) | 2021 | Seg |
 | [Kvasir-SEG](../../dataset-cards/r-4e45f0eab6a0c9ff.md) [↗](https://tianchi.aliyun.com/dataset/dataDetail?dataId=84385) | 2020 | Seg |
-| [FetReg](../../dataset-cards/r-0a44a51a2d3a2c9c.md) [↗](https://www.synapse.org/%5C#%21Synapse:syn25313156/wiki/610166) | 2022 | Seg |
 | [SARAS-ESAD](../../dataset-cards/r-1abf31a516a59413.md) [↗](https://saras-esad.grand-challenge.org) | 2020 | Det |
-| [ISBI-AIDA-CECI](../../dataset-cards/r-9daca6413c6c1edc.md) [↗](https://aidasub-cleceliachy.grand-challenge.org/) | 2015 | Cls |
 | [Gastrointestinal Image ANAlysis (GIANA)](../../dataset-cards/r-aeee670f784b73e2.md) [↗](https://giana.grand-challenge.org/) | 2016 | Cls |
 | [EndoVis 2015 - DAGI](../../dataset-cards/r-55de7a9f3b643af8.md) [↗](https://endovissub-abnormal.grand-challenge.org/EndoVisSub-Abnormal/) | 2015 | Det |
 | [EndoVis 2015 - EBCD](../../dataset-cards/r-203e6cb087784f55.md) [↗](https://endovissub-barrett.grand-challenge.org/) | 2015 | Seg |
@@ -1080,8 +1150,6 @@
 | [EndoVis 2015 - APDCV](../../dataset-cards/r-b78022e807972b25.md) [↗](https://polyp.grand-challenge.org/) | 2015 | Seg |
 | [EndoVis 2015 - IST_2D-Endoscopy](../../dataset-cards/r-f58a63b2c9b304ed.md) [↗](https://endovissub-instrument.grand-challenge.org/EndoVisSub-Instrument/) | 2015 | Seg |
 | [EndoVis 2018 - RSS](../../dataset-cards/r-0ebe8ab897c8039a.md) [↗](https://endovissub2018-roboticscenesegmentation.grand-challenge.org/home/) | 2018 | Seg |
-| [ISBI-AIDA-EMIBS](../../dataset-cards/r-bec6b82b47fd2e3b.md) [↗](https://isbi-aida.grand-challenge.org) | 2015 | Cls |
-| [ISBI-AIDA-GCICS](../../dataset-cards/r-7a59c432290a06ab.md) [↗](https://isbi-aida.grand-challenge.org) | 2015 | Cls |
 | [EndoVis2023-SIMS](../../dataset-cards/r-0cf8f7bbf63c26e4.md) [↗](https://www.synapse.org/%5C#%21Synapse:syn47193563/wiki/620035) | 2023 | Seg |
 | [EndoVis2023-Syn-ISS](../../dataset-cards/r-8a5c1a63a9d6a61d.md) [↗](https://www.synapse.org/%5C#%21Synapse:syn50908388/wiki/620516) | 2023 | Seg |
 | [P2ILF](../../dataset-cards/r-3b995cbc5f9f492f.md) [↗](https://p2ilf.grand-challenge.org/) | 2022 | Reg |
@@ -1264,7 +1332,6 @@
 | [A-AFMA](../../dataset-cards/r-9c7eee18898d4104.md) [↗](https://a-afma.grand-challenge.org/) | 2020 | Det |
 | [GIANA](../../dataset-cards/r-23779951aa9c8b86.md) [↗](https://giana.grand-challenge.org/) | 2017 | Seg, Det |
 | [EndoVis 2021-SimSurgSkill](../../dataset-cards/r-53b36d9eaf365dcc.md) [↗](https://www.synapse.org/Synapse:syn25127311/wiki/608840) | 2021 | Det |
-| [EndoVis 2022-SimCol-to-3D](../../dataset-cards/r-4cbbc19a4c7732e4.md) [↗](https://www.synapse.org/Synapse:syn28548633/wiki/617126) | 2022 | Est |
 | [KBD](../../dataset-cards/r-250067903134ed08.md) [↗](https://endovissub2017-kidneyboundarydetection.grand-challenge.org/) | 2017 | Seg |
 | [EndoVis15-IST](../../dataset-cards/r-b64bfc62ce570801.md) [↗](https://endovissub-instrument.grand-challenge.org/) | 2015 | Seg, Track |
 | [Robotic Instrument Segmentation](../../dataset-cards/r-678bdd66c4ac0314.md) [↗](https://endovissub2017-roboticinstrumentSeg.grand-challenge.org/) | 2017 | Seg |
@@ -1273,11 +1340,9 @@
 | [EndoVis21-HeiSurf](../../dataset-cards/r-02f32946ef738031.md) [↗](https://www.synapse.org/%5C#%21Synapse:syn25101790/wiki/608802) | 2021 | Seg, Det, Track |
 | [EndoVis22-P2ILF](../../dataset-cards/r-c467c9a9ec48af07.md) [↗](https://p2ilf.grand-challenge.org/) | 2022 | Seg, Reg |
 | [SegCol](../../dataset-cards/r-572ec375676f0fed.md) [↗](https://www.synapse.org/%5C#%21Synapse:syn54124209) | 2024 | Seg |
-| [FetReg](../../dataset-cards/r-3a102baf717a2fd9.md) [↗](https://www.synapse.org/%5C#%21Synapse:syn25313156/wiki/610166) | 2021 | Seg |
 | [EndoVis18-RSS](../../dataset-cards/r-6ee2093879bd48a7.md) [↗](https://endovissub2018-roboticsceneSeg.grand-challenge.org/Data/) | 2018 | Seg, Track |
 | [SurgVU](../../dataset-cards/r-7c090ba3d1b185fb.md) [↗](https://surgvu24.grand-challenge.org/) | 2024 | Seg, Det, Cls |
 | [CaDIS](../../dataset-cards/r-32ded821e57921c5.md) [↗](https://cataracts.grand-challenge.org/CaDIS/) | 2019 | Seg |
-| [PolypGen](../../dataset-cards/r-e2d7295e6e231635.md) [↗](https://www.synapse.org/%5C#%21Synapse:syn26376615/wiki/613312) | 2023 | Seg |
 | [SurgT: Surgical Track](../../dataset-cards/r-b1d2cad9c195f844.md) [↗](https://surgt.grand-challenge.org/Home/) | 2022 | Track |
 | [HiSWA-RLLS](../../dataset-cards/r-5cbca508a6fb72dc.md) [↗](https://www.synapse.org/Synapse:syn54626087/wiki/626813) | 2024 | Det, Cls |
 | [TN-SCUI2020](../../dataset-cards/r-3d2cc121f072a6c4.md) [↗](https://tn-scui2020.grand-challenge.org/) | 2020 | Cls |

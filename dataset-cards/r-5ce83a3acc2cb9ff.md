@@ -56,3 +56,12 @@ No verified edge recorded.
 
 - [src-88245c0e4b5858ec](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L11074)
 - [src-763e65d5c323cd4e](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1018)
+
+## Endoscopy screening
+
+Excluded · [1](https://wiki.cancerimagingarchive.net/login.action?os_destination=%2Fpages%2Fviewpage.action%3FpageId%3D96338104&permissionViolation=true)
+
+Radiology including virtual views. No endoscopic stream identified in screening.
+
+
+[Methods and open questions](../docs/endoscopy_verification_report.md)

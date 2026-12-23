@@ -1,0 +1,229 @@
+release_id,name,source_id,imported_field,original,reviewed_field,reviewed_value,source_url
+r-c82c7fa161c9ba89,Kavsir,src-e48a6ffbee85dc9a,modality,Endoscopy,imaging_modality,Gastrointestinal endoscopy,https://datasets.simula.no/kvasir/
+r-c82c7fa161c9ba89,Kavsir,src-e48a6ffbee85dc9a,structure,Colon,anatomical_region,Gastrointestinal tract,https://datasets.simula.no/kvasir/
+r-c82c7fa161c9ba89,Kavsir,src-e48a6ffbee85dc9a,task,Cls,original_tasks,Multiclass classification,https://datasets.simula.no/kvasir/
+r-19c8d782618aa93f,EndoSlam,src-2452cedb76ae3358,structure,"Colon, Liver, Stomach, Kidney",anatomical_region,Gastrointestinal tract,https://github.com/CapsuleEndoscope/EndoSLAM
+r-19c8d782618aa93f,EndoSlam,src-2452cedb76ae3358,task,"Recon, Est",original_tasks,Camera pose estimation,https://github.com/CapsuleEndoscope/EndoSLAM
+r-8ec9c7ff68f960c8,SARAS-MESAD,src-bdd1a75ec8145966,modality,Endoscopy,imaging_modality,Robot-assisted endoscopy,https://saras-mesad.grand-challenge.org/dataset/
+r-8ec9c7ff68f960c8,SARAS-MESAD,src-bdd1a75ec8145966,task,Det,original_tasks,Action detection,https://saras-mesad.grand-challenge.org/dataset/
+r-44a5eb65131fc8d3,EAD19,src-a67db4f1547a1da4,modality,Endoscopy,imaging_modality,Gastrointestinal endoscopy,https://ead2019.grand-challenge.org/Data/
+r-44a5eb65131fc8d3,EAD19,src-a67db4f1547a1da4,structure,"Stomach, Bladder, Colon",anatomical_region,Gastrointestinal tract,https://ead2019.grand-challenge.org/Data/
+r-44a5eb65131fc8d3,EAD19,src-a67db4f1547a1da4,task,Det,original_tasks,"Artifact detection, Artifact segmentation, Generalization",https://ead2019.grand-challenge.org/Data/
+r-28d3d9ed143d19c7,EndoCV2020-Sub Challenge1,src-5549337422ec3d06,task,"Det, Seg",original_tasks,"Artifact detection, Artifact segmentation, Generalization",https://endocv.grand-challenge.org/
+r-51e520b784566061,EndoVis15,src-a6ff3d90060b202e,modality,Endoscopy,imaging_modality,Colonoscopy,https://polyp.grand-challenge.org/
+r-51e520b784566061,EndoVis15,src-a6ff3d90060b202e,diseases,Polyp,disease,Polyps,https://polyp.grand-challenge.org/
+r-51e520b784566061,EndoVis15,src-a6ff3d90060b202e,task,Seg,original_tasks,Polyp detection,https://polyp.grand-challenge.org/
+r-f48bf95b416d2c94,Surgical tool detection challenge (m2cai16-tool),src-edb33afb702ba19f,modality,Endoscopy,imaging_modality,Laparoscopy,https://camma.unistra.fr/datasets/
+r-f48bf95b416d2c94,Surgical tool detection challenge (m2cai16-tool),src-edb33afb702ba19f,task,Det,original_tasks,Tool presence detection,https://camma.unistra.fr/datasets/
+r-b2126b24d93f3931,AIDA-E_1,src-1992feefbadc4b0f,modality,Endoscopy,imaging_modality,Confocal laser endomicroscopy,https://aidasub-cleceliachy.grand-challenge.org/
+r-b2126b24d93f3931,AIDA-E_1,src-1992feefbadc4b0f,structure,"Stomach, Liver",anatomical_region,Small intestine,https://aidasub-cleceliachy.grand-challenge.org/
+r-b2126b24d93f3931,AIDA-E_1,src-1992feefbadc4b0f,diseases,Celiac Disease,disease,Celiac disease,https://aidasub-cleceliachy.grand-challenge.org/
+r-b2126b24d93f3931,AIDA-E_1,src-1992feefbadc4b0f,task,Cls,original_tasks,Celiac mucosa classification,https://aidasub-cleceliachy.grand-challenge.org/
+r-5a0f515b1a6a1aba,AIDA-E_2,src-fbaef62306c4255e,modality,Endoscopy,imaging_modality,Confocal laser endomicroscopy,https://aidasub-clebarrett.grand-challenge.org/home/
+r-5a0f515b1a6a1aba,AIDA-E_2,src-fbaef62306c4255e,diseases,Barrett's Esophagus,disease,Barrett's esophagus,https://aidasub-clebarrett.grand-challenge.org/home/
+r-5a0f515b1a6a1aba,AIDA-E_2,src-fbaef62306c4255e,task,Cls,original_tasks,Barrett mucosa classification,https://aidasub-clebarrett.grand-challenge.org/home/
+r-d6cc06fcec0d697b,AIDA-E_3,src-fc119de3005c11c5,modality,Endoscopy,imaging_modality,Chromoendoscopy,https://aidasub-chromogastro.grand-challenge.org/home/
+r-d6cc06fcec0d697b,AIDA-E_3,src-fc119de3005c11c5,structure,"Stomach, Colon",anatomical_region,Stomach,https://aidasub-chromogastro.grand-challenge.org/home/
+r-d6cc06fcec0d697b,AIDA-E_3,src-fc119de3005c11c5,task,Cls,original_tasks,Gastric tissue classification,https://aidasub-chromogastro.grand-challenge.org/home/
+r-38946b06c489d601,CVC-ClinicDB,src-575adf4911aabcbb,modality,Endoscopy,imaging_modality,Colonoscopy,https://pmc.ncbi.nlm.nih.gov/articles/PMC5549472/
+r-38946b06c489d601,CVC-ClinicDB,src-575adf4911aabcbb,structure,Bowel,anatomical_region,Colon,https://pmc.ncbi.nlm.nih.gov/articles/PMC5549472/
+r-38946b06c489d601,CVC-ClinicDB,src-575adf4911aabcbb,diseases,Polyp,disease,Polyps,https://pmc.ncbi.nlm.nih.gov/articles/PMC5549472/
+r-38946b06c489d601,CVC-ClinicDB,src-575adf4911aabcbb,task,Seg,original_tasks,Polyp segmentation,https://pmc.ncbi.nlm.nih.gov/articles/PMC5549472/
+r-4e45f0eab6a0c9ff,Kvasir-SEG,src-0c64bf66ad570b8e,modality,Endoscopy,imaging_modality,Colonoscopy,https://datasets.simula.no/kvasir-seg/
+r-4e45f0eab6a0c9ff,Kvasir-SEG,src-0c64bf66ad570b8e,structure,Bowel,anatomical_region,Colon,https://datasets.simula.no/kvasir-seg/
+r-4e45f0eab6a0c9ff,Kvasir-SEG,src-0c64bf66ad570b8e,diseases,NA,disease,Polyps,https://datasets.simula.no/kvasir-seg/
+r-4e45f0eab6a0c9ff,Kvasir-SEG,src-0c64bf66ad570b8e,task,Seg,original_tasks,Polyp segmentation,https://datasets.simula.no/kvasir-seg/
+r-4e45f0eab6a0c9ff,Kvasir-SEG,src-0c64bf66ad570b8e,samples,8k,number_of_images,1000,https://datasets.simula.no/kvasir-seg/
+r-0a44a51a2d3a2c9c,FetReg,src-50d197fca6d83ebb,modality,Endoscopy,imaging_modality,Fetoscopy,https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25313156/wiki/610166
+r-0a44a51a2d3a2c9c,FetReg,src-50d197fca6d83ebb,structure,Uterus,anatomical_region,Placenta,https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25313156/wiki/610166
+r-0a44a51a2d3a2c9c,FetReg,src-50d197fca6d83ebb,task,Seg,original_tasks,"Placental segmentation, Mosaicking",https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25313156/wiki/610166
+r-1abf31a516a59413,SARAS-ESAD,src-b24ea283e37a320b,modality,Endoscopy,imaging_modality,Robot-assisted endoscopy,https://saras-esad.grand-challenge.org
+r-1abf31a516a59413,SARAS-ESAD,src-b24ea283e37a320b,structure,Bowel,anatomical_region,Prostate,https://saras-esad.grand-challenge.org
+r-1abf31a516a59413,SARAS-ESAD,src-b24ea283e37a320b,task,Det,original_tasks,Action detection,https://saras-esad.grand-challenge.org
+r-9daca6413c6c1edc,ISBI-AIDA-CECI,src-3921b1c6e942722c,modality,Endoscopy,imaging_modality,Confocal laser endomicroscopy,https://aidasub-cleceliachy.grand-challenge.org/
+r-9daca6413c6c1edc,ISBI-AIDA-CECI,src-3921b1c6e942722c,structure,"Liver, Stomach",anatomical_region,Small intestine,https://aidasub-cleceliachy.grand-challenge.org/
+r-9daca6413c6c1edc,ISBI-AIDA-CECI,src-3921b1c6e942722c,diseases,Celiac diseases,disease,Celiac disease,https://aidasub-cleceliachy.grand-challenge.org/
+r-9daca6413c6c1edc,ISBI-AIDA-CECI,src-3921b1c6e942722c,task,Cls,original_tasks,Celiac mucosa classification,https://aidasub-cleceliachy.grand-challenge.org/
+r-de0f6b61f88daa6c,SUN-SEG,src-2836d6590ce9e7ba,modality,Endoscopy,imaging_modality,Colonoscopy,https://github.com/GewelsJI/VPS/blob/main/docs/DATA_DESCRIPTION.md
+r-de0f6b61f88daa6c,SUN-SEG,src-2836d6590ce9e7ba,diseases,Polyp,disease,Polyps,https://github.com/GewelsJI/VPS/blob/main/docs/DATA_DESCRIPTION.md
+r-de0f6b61f88daa6c,SUN-SEG,src-2836d6590ce9e7ba,task,"Seg, Det, Cls",original_tasks,Video polyp segmentation,https://github.com/GewelsJI/VPS/blob/main/docs/DATA_DESCRIPTION.md
+r-c9c5ceac9442f926,HyperKvasir,src-909424eb9abd0d71,modality,Endoscopy,imaging_modality,Gastrointestinal endoscopy,https://www.nature.com/articles/s41597-020-00622-y
+r-c9c5ceac9442f926,HyperKvasir,src-909424eb9abd0d71,structure,"Esophagus, Stomach, Colon",anatomical_region,Gastrointestinal tract,https://www.nature.com/articles/s41597-020-00622-y
+r-c9c5ceac9442f926,HyperKvasir,src-909424eb9abd0d71,diseases,GI disease,disease,Polyps,https://www.nature.com/articles/s41597-020-00622-y
+r-c9c5ceac9442f926,HyperKvasir,src-909424eb9abd0d71,task,"Cls, Caption, Loc",original_tasks,"Classification, Polyp segmentation",https://www.nature.com/articles/s41597-020-00622-y
+r-c9c5ceac9442f926,HyperKvasir,src-909424eb9abd0d71,samples,6.5k,number_of_images,110079,https://www.nature.com/articles/s41597-020-00622-y
+r-aeee670f784b73e2,Gastrointestinal Image ANAlysis (GIANA),src-1a66cbed9403d8cc,modality,Endoscopy,imaging_modality,Colonoscopy,https://giana.grand-challenge.org/
+r-aeee670f784b73e2,Gastrointestinal Image ANAlysis (GIANA),src-1a66cbed9403d8cc,diseases,Vascular Malformation,disease,Polyps,https://giana.grand-challenge.org/
+r-aeee670f784b73e2,Gastrointestinal Image ANAlysis (GIANA),src-1a66cbed9403d8cc,task,Cls,original_tasks,"Polyp detection, Polyp segmentation, Polyp classification",https://giana.grand-challenge.org/
+r-55de7a9f3b643af8,EndoVis 2015 - DAGI,src-901d979998b90fc2,modality,Endoscopy,imaging_modality,Gastroscopy,https://endovissub-abnormal.grand-challenge.org/Data/
+r-55de7a9f3b643af8,EndoVis 2015 - DAGI,src-901d979998b90fc2,structure,NA,anatomical_region,Stomach,https://endovissub-abnormal.grand-challenge.org/Data/
+r-55de7a9f3b643af8,EndoVis 2015 - DAGI,src-901d979998b90fc2,task,Det,original_tasks,Abnormality detection,https://endovissub-abnormal.grand-challenge.org/Data/
+r-203e6cb087784f55,EndoVis 2015 - EBCD,src-9ae5de1d5314f787,modality,Endoscopy,imaging_modality,Gastrointestinal endoscopy,https://endovissub-barrett.grand-challenge.org/
+r-203e6cb087784f55,EndoVis 2015 - EBCD,src-9ae5de1d5314f787,structure,NA,anatomical_region,Esophagus,https://endovissub-barrett.grand-challenge.org/
+r-203e6cb087784f55,EndoVis 2015 - EBCD,src-9ae5de1d5314f787,diseases,Barrett's Epithelium,disease,"Barrett's esophagus, Early esophageal cancer",https://endovissub-barrett.grand-challenge.org/
+r-203e6cb087784f55,EndoVis 2015 - EBCD,src-9ae5de1d5314f787,task,Seg,original_tasks,"Early cancer detection, Lesion delineation",https://endovissub-barrett.grand-challenge.org/
+r-884e332c51734c29,EndoCV2020-Sub Challenge2,src-9a03a37bba7b4a1a,task,Det,original_tasks,"Disease detection, Disease segmentation",https://edd2020.grand-challenge.org/
+r-b78022e807972b25,EndoVis 2015 - APDCV,src-8fe1afa55174d014,modality,Endoscopy,imaging_modality,Colonoscopy,https://polyp.grand-challenge.org/
+r-b78022e807972b25,EndoVis 2015 - APDCV,src-8fe1afa55174d014,structure,NA,anatomical_region,Colon,https://polyp.grand-challenge.org/
+r-b78022e807972b25,EndoVis 2015 - APDCV,src-8fe1afa55174d014,diseases,Colonic Polyp,disease,Polyps,https://polyp.grand-challenge.org/
+r-b78022e807972b25,EndoVis 2015 - APDCV,src-8fe1afa55174d014,task,Seg,original_tasks,Polyp detection,https://polyp.grand-challenge.org/
+r-f58a63b2c9b304ed,EndoVis 2015 - IST_2D-Endoscopy,src-db879ab33f2498c9,modality,Endoscopy,imaging_modality,Laparoscopy,https://endovissub-instrument.grand-challenge.org/Data/
+r-f58a63b2c9b304ed,EndoVis 2015 - IST_2D-Endoscopy,src-db879ab33f2498c9,structure,NA,anatomical_region,Abdomen,https://endovissub-instrument.grand-challenge.org/Data/
+r-f58a63b2c9b304ed,EndoVis 2015 - IST_2D-Endoscopy,src-db879ab33f2498c9,task,Seg,original_tasks,"Instrument segmentation, Instrument tracking",https://endovissub-instrument.grand-challenge.org/Data/
+r-0ebe8ab897c8039a,EndoVis 2018 - RSS,src-909f7b19b689735c,modality,Endoscopy,imaging_modality,Stereo endoscopy,https://endovissub2018-roboticscenesegmentation.grand-challenge.org/Data/
+r-0ebe8ab897c8039a,EndoVis 2018 - RSS,src-909f7b19b689735c,structure,NA,anatomical_region,Kidney,https://endovissub2018-roboticscenesegmentation.grand-challenge.org/Data/
+r-0ebe8ab897c8039a,EndoVis 2018 - RSS,src-909f7b19b689735c,task,Seg,original_tasks,Scene segmentation,https://endovissub2018-roboticscenesegmentation.grand-challenge.org/Data/
+r-bec6b82b47fd2e3b,ISBI-AIDA-EMIBS,src-98407d965b2fdf03,modality,Endoscopy,imaging_modality,Confocal laser endomicroscopy,https://aidasub-clebarrett.grand-challenge.org/home/
+r-bec6b82b47fd2e3b,ISBI-AIDA-EMIBS,src-98407d965b2fdf03,structure,NA,anatomical_region,Esophagus,https://aidasub-clebarrett.grand-challenge.org/home/
+r-bec6b82b47fd2e3b,ISBI-AIDA-EMIBS,src-98407d965b2fdf03,diseases,Gastric,disease,Barrett's esophagus,https://aidasub-clebarrett.grand-challenge.org/home/
+r-bec6b82b47fd2e3b,ISBI-AIDA-EMIBS,src-98407d965b2fdf03,task,Cls,original_tasks,Barrett mucosa classification,https://aidasub-clebarrett.grand-challenge.org/home/
+r-7a59c432290a06ab,ISBI-AIDA-GCICS,src-331fcd65527215f7,modality,Endoscopy,imaging_modality,Chromoendoscopy,https://aidasub-chromogastro.grand-challenge.org/home/
+r-7a59c432290a06ab,ISBI-AIDA-GCICS,src-331fcd65527215f7,structure,NA,anatomical_region,Stomach,https://aidasub-chromogastro.grand-challenge.org/home/
+r-7a59c432290a06ab,ISBI-AIDA-GCICS,src-331fcd65527215f7,diseases,Gastric,disease,"Metaplasia, Dysplasia",https://aidasub-chromogastro.grand-challenge.org/home/
+r-7a59c432290a06ab,ISBI-AIDA-GCICS,src-331fcd65527215f7,task,Cls,original_tasks,Gastric tissue classification,https://aidasub-chromogastro.grand-challenge.org/home/
+r-0cf8f7bbf63c26e4,EndoVis2023-SIMS,src-1d91ecc9608940ce,task,Seg,original_tasks,Instrument type segmentation,https://repo-prod.prod.sagebase.org/repo/v1/entity/syn47193563/wiki/621973
+r-8a5c1a63a9d6a61d,EndoVis2023-Syn-ISS,src-183af91ded4fbaa0,modality,Endoscopy,imaging_modality,Synthetic endoscopy,https://repo-prod.prod.sagebase.org/repo/v1/entity/syn50908388/wiki/623004
+r-8a5c1a63a9d6a61d,EndoVis2023-Syn-ISS,src-183af91ded4fbaa0,task,Seg,original_tasks,Instrument part segmentation,https://repo-prod.prod.sagebase.org/repo/v1/entity/syn50908388/wiki/623004
+r-3b995cbc5f9f492f,P2ILF,src-360d04bf60765d66,modality,Endoscopy,imaging_modality,Laparoscopy,https://arxiv.org/abs/2401.15753
+r-3b995cbc5f9f492f,P2ILF,src-360d04bf60765d66,structure,NA,anatomical_region,Liver,https://arxiv.org/abs/2401.15753
+r-3b995cbc5f9f492f,P2ILF,src-360d04bf60765d66,task,Reg,original_tasks,"Curve segmentation, 2D to 3D registration",https://arxiv.org/abs/2401.15753
+r-77910a5618322d4a,EndoVis2023-SurgRIPE,src-fae6c0a2533f3f9d,modality,Endoscopy,imaging_modality,Robot-assisted endoscopy,https://repo-prod.prod.sagebase.org/repo/v1/entity/syn51471789/wiki/622266
+r-77910a5618322d4a,EndoVis2023-SurgRIPE,src-fae6c0a2533f3f9d,task,Est,original_tasks,"Unoccluded pose estimation, Occluded pose estimation",https://repo-prod.prod.sagebase.org/repo/v1/entity/syn51471789/wiki/622266
+r-dc158d30aaf502a0,m2caiSeg,src-7772494f12db6742,modality,Endoscopy,imaging_modality,Laparoscopy,https://arxiv.org/abs/2008.10134
+r-dc158d30aaf502a0,m2caiSeg,src-7772494f12db6742,structure,Instrument,anatomical_region,Abdomen,https://arxiv.org/abs/2008.10134
+r-dc158d30aaf502a0,m2caiSeg,src-7772494f12db6742,task,Seg,original_tasks,Semantic segmentation,https://arxiv.org/abs/2008.10134
+r-32e745cd136e030f,Endo-FM,src-23bd4b8e8b07d2bb,task,"Seg, Cls, Det",original_tasks,Video pretraining,https://arxiv.org/pdf/2306.16741
+r-f32e885f79fab35e,SegSTRONG-C,src-f264f3357c700ef1,modality,Endoscopy,imaging_modality,Robot-assisted endoscopy,https://arxiv.org/abs/2407.11906
+r-f32e885f79fab35e,SegSTRONG-C,src-f264f3357c700ef1,task,Seg,original_tasks,Robust instrument segmentation,https://arxiv.org/abs/2407.11906
+r-4764542acb7dbc64,SegCol,src-d9a0c4f3182a4789,modality,"Colposcopy, Endoscopy",imaging_modality,Colonoscopy,https://repo-prod.prod.sagebase.org/repo/v1/entity/syn54124209/wiki/628031
+r-4764542acb7dbc64,SegCol,src-d9a0c4f3182a4789,structure,NA,anatomical_region,Colon,https://repo-prod.prod.sagebase.org/repo/v1/entity/syn54124209/wiki/628031
+r-4764542acb7dbc64,SegCol,src-d9a0c4f3182a4789,task,Seg,original_tasks,Semantic segmentation,https://repo-prod.prod.sagebase.org/repo/v1/entity/syn54124209/wiki/628031
+r-c77505163c998b4c,FedSurg,src-2ded7ecc96cd92e3,modality,Endoscopy,imaging_modality,Laparoscopy,https://repo-prod.prod.sagebase.org/repo/v1/entity/syn53137385/wiki/626516
+r-c77505163c998b4c,FedSurg,src-2ded7ecc96cd92e3,diseases,Laparoscopic appendectomy,disease,Appendicitis,https://repo-prod.prod.sagebase.org/repo/v1/entity/syn53137385/wiki/626516
+r-c77505163c998b4c,FedSurg,src-2ded7ecc96cd92e3,task,Cls,original_tasks,"Unseen-center grading, Per-center grading",https://repo-prod.prod.sagebase.org/repo/v1/entity/syn53137385/wiki/626696
+r-c34a1b63e1e7e42d,ColonINST,src-561856e345cc6be9,modality,Endoscopy,imaging_modality,Colonoscopy,https://arxiv.org/abs/2410.17241
+r-c34a1b63e1e7e42d,ColonINST,src-561856e345cc6be9,task,VQA,original_tasks,Instruction tuning,https://arxiv.org/abs/2410.17241
+r-4131746ec0011d7b,ColonVQA,src-74d8eb503209999c,modality,Endoscopy,imaging_modality,Colonoscopy,https://arxiv.org/pdf/2512.03667
+r-4131746ec0011d7b,ColonVQA,src-74d8eb503209999c,task,VQA,original_tasks,Visual question answering,https://arxiv.org/pdf/2512.03667
+r-4131746ec0011d7b,ColonVQA,src-74d8eb503209999c,samples,"212,742 images & 1,100,786 VQA entires",number_of_images,212742,https://arxiv.org/pdf/2512.03667
+r-8a2a67e267d55339,KvasirCapsule-SEG,src-1650dd05a243fc23,modality,Colposcopy (Capsule),imaging_modality,Capsule endoscopy,https://github.com/DebeshJha/Kvasircapsule-SEG
+r-8a2a67e267d55339,KvasirCapsule-SEG,src-1650dd05a243fc23,structure,Polyp,anatomical_region,Gastrointestinal tract,https://github.com/DebeshJha/Kvasircapsule-SEG
+r-8a2a67e267d55339,KvasirCapsule-SEG,src-1650dd05a243fc23,diseases,Polyp,disease,Polyps,https://github.com/DebeshJha/Kvasircapsule-SEG
+r-8a2a67e267d55339,KvasirCapsule-SEG,src-1650dd05a243fc23,task,Seg,original_tasks,Polyp segmentation,https://github.com/DebeshJha/Kvasircapsule-SEG
+r-cec623fed2d14156,CholecT50,src-609b72e139e42b77,modality,Endoscopy,imaging_modality,Laparoscopy,https://github.com/CAMMA-public/cholect50
+r-cec623fed2d14156,CholecT50,src-609b72e139e42b77,task,"Cls, Det",original_tasks,Action triplet recognition,https://github.com/CAMMA-public/cholect50
+r-144e662f40a21850,CholecTriplet 2021,src-feec279c209ec2df,modality,Endoscopy,imaging_modality,Laparoscopy,https://cholectriplet2021.grand-challenge.org/
+r-144e662f40a21850,CholecTriplet 2021,src-feec279c209ec2df,task,"Cls, Det",original_tasks,Action triplet recognition,https://cholectriplet2021.grand-challenge.org/
+r-84c28cc47fc6a791,SurgVisDom,src-98c81b0ac5f68767,task,Cls,original_tasks,Cross-domain activity recognition,https://surgvisdom.grand-challenge.org/
+r-43d123c191533689,EndoVis 2018-SWAS,src-5df1fa346e6fac6b,modality,Endoscopy,imaging_modality,Laparoscopy,https://endovissub2017-workflow.grand-challenge.org/
+r-43d123c191533689,EndoVis 2018-SWAS,src-5df1fa346e6fac6b,task,Cls,original_tasks,Workflow recognition,https://endovissub2017-workflow.grand-challenge.org/
+r-7d8fc51f4ad2fb2d,EndoVis 2019-SWSA,src-c9cbc5eb54c8903d,modality,Endoscopy,imaging_modality,Laparoscopy,https://endovissub-workflowandskill.grand-challenge.org/EndoVisSub-WorkflowAndSkill/
+r-7d8fc51f4ad2fb2d,EndoVis 2019-SWSA,src-c9cbc5eb54c8903d,task,Cls,original_tasks,"Phase recognition, Tool presence detection, Action recognition, Skill assessment",https://endovissub-workflowandskill.grand-challenge.org/EndoVisSub-WorkflowAndSkill/
+r-7ab282bdbf1f6402,EndoVis 2022-SurgToolLoc,src-1c339c3a26232eb7,modality,Endoscopy,imaging_modality,Robot-assisted endoscopy,https://surgtoolloc23.grand-challenge.org/data-description/
+r-7ab282bdbf1f6402,EndoVis 2022-SurgToolLoc,src-1c339c3a26232eb7,task,Cls,original_tasks,"Tool presence detection, Tool localization",https://surgtoolloc23.grand-challenge.org/data-description/
+r-18f039843f8e5b26,Endo-FM,src-ad9d7d668076985c,task,NA,original_tasks,Video pretraining,https://arxiv.org/pdf/2306.16741
+r-33820d1a37de8b62,FedSurg,src-165c8ed73244ac8b,modality,Endoscopy,imaging_modality,Laparoscopy,https://repo-prod.prod.sagebase.org/repo/v1/entity/syn53137385/wiki/626516
+r-33820d1a37de8b62,FedSurg,src-165c8ed73244ac8b,diseases,laparoscopic grading of the appendicitis,disease,Appendicitis,https://repo-prod.prod.sagebase.org/repo/v1/entity/syn53137385/wiki/626516
+r-33820d1a37de8b62,FedSurg,src-165c8ed73244ac8b,task,Cls,original_tasks,"Unseen-center grading, Per-center grading",https://repo-prod.prod.sagebase.org/repo/v1/entity/syn53137385/wiki/626696
+r-9b0c18e520fc7586,m2cai16-tool,src-140b82b1dac7b77c,modality,Endoscopy,imaging_modality,Laparoscopy,https://camma.unistra.fr/datasets/
+r-9b0c18e520fc7586,m2cai16-tool,src-140b82b1dac7b77c,task,"Cls, Det",original_tasks,Tool presence detection,https://camma.unistra.fr/datasets/
+r-7852b0f4972c46f4,Cholec80,src-3b69f2ddd1252cad,modality,Endoscopy,imaging_modality,Laparoscopy,https://camma.unistra.fr/datasets/
+r-7852b0f4972c46f4,Cholec80,src-3b69f2ddd1252cad,task,Cls,original_tasks,"Phase recognition, Tool presence detection",https://camma.unistra.fr/datasets/
+r-1dfac672d77b1fda,SAGES-CVS,src-5ac7a7c4792a37a2,modality,Endoscopy,imaging_modality,Laparoscopy,https://www.cvschallenge.org/the-challenge-2
+r-1dfac672d77b1fda,SAGES-CVS,src-5ac7a7c4792a37a2,structure,"Gallbladder, Cystic Duct, Cystic Artery, Hepatocystic Triangle, Liver",anatomical_region,Gallbladder,https://www.cvschallenge.org/the-challenge-2
+r-1dfac672d77b1fda,SAGES-CVS,src-5ac7a7c4792a37a2,task,"Cls, Seg",original_tasks,Critical view of safety assessment,https://www.cvschallenge.org/the-challenge-2
+r-fbd94132e0086364,SurgicalActions160,src-6df88b95ef6eb6a8,modality,Endoscopy,imaging_modality,Laparoscopy,https://ftp.itec.aau.at/datasets/SurgicalActions160/
+r-fbd94132e0086364,SurgicalActions160,src-6df88b95ef6eb6a8,task,"Cls, Retrieval",original_tasks,Action classification,https://ftp.itec.aau.at/datasets/SurgicalActions160/
+r-a9ee1166ebe0125e,m2cai16-workflow,src-e8f629742dbd917b,modality,Endoscopy,imaging_modality,Laparoscopy,https://camma.unistra.fr/datasets/
+r-a9ee1166ebe0125e,m2cai16-workflow,src-e8f629742dbd917b,task,Cls,original_tasks,Phase recognition,https://camma.unistra.fr/datasets/
+r-fcd3d58e2b5993d8,EndoCV 2021,src-92c9fbed04ba193e,modality,Endoscopy,imaging_modality,Colonoscopy,https://endocv2021.grand-challenge.org/
+r-fcd3d58e2b5993d8,EndoCV 2021,src-92c9fbed04ba193e,structure,Polyp,anatomical_region,Colon,https://endocv2021.grand-challenge.org/
+r-fcd3d58e2b5993d8,EndoCV 2021,src-92c9fbed04ba193e,diseases,surgical actions,disease,Polyps,https://endocv2021.grand-challenge.org/
+r-fcd3d58e2b5993d8,EndoCV 2021,src-92c9fbed04ba193e,task,Det,original_tasks,"Polyp detection, Polyp segmentation, Generalization",https://endocv2021.grand-challenge.org/
+r-54a80da4e79224eb,AdaptOR2021,src-6983760ced5d7aea,task,Det,original_tasks,Landmark detection,https://adaptor2021.github.io/datasetinfo/
+r-66dc631c6da0520e,CholecTriplet2022,src-9ecdcc66d718def2,modality,Endoscopy,imaging_modality,Laparoscopy,https://cholectriplet2022.grand-challenge.org/
+r-66dc631c6da0520e,CholecTriplet2022,src-9ecdcc66d718def2,task,"Cls, Det",original_tasks,Action triplet localization,https://cholectriplet2022.grand-challenge.org/
+r-df123fcd0c52257a,m2cai16-tool-locations,src-597e5a5d36a6f13d,modality,Endoscopy,imaging_modality,Laparoscopy,https://ai.stanford.edu/~syyeung/tooldetection.html
+r-df123fcd0c52257a,m2cai16-tool-locations,src-597e5a5d36a6f13d,task,"Det, Track",original_tasks,Tool detection,https://ai.stanford.edu/~syyeung/tooldetection.html
+r-23779951aa9c8b86,GIANA,src-90cd28a6beb9aa05,modality,Endoscopy,imaging_modality,Colonoscopy,https://giana.grand-challenge.org/
+r-23779951aa9c8b86,GIANA,src-90cd28a6beb9aa05,diseases,angiodysplasia,disease,Polyps,https://giana.grand-challenge.org/
+r-23779951aa9c8b86,GIANA,src-90cd28a6beb9aa05,task,"Seg, Det",original_tasks,"Polyp detection, Polyp segmentation, Polyp classification",https://giana.grand-challenge.org/
+r-4cbbc19a4c7732e4,EndoVis 2022-SimCol-to-3D,src-e70219e39ca7d97c,modality,Endoscopy,imaging_modality,Colonoscopy,https://repo-prod.prod.sagebase.org/repo/v1/entity/syn28548633/wiki/617244
+r-4cbbc19a4c7732e4,EndoVis 2022-SimCol-to-3D,src-e70219e39ca7d97c,task,Est,original_tasks,"Simulated depth estimation, Simulated pose estimation, Real pose estimation",https://repo-prod.prod.sagebase.org/repo/v1/entity/syn28548633/wiki/617244
+r-250067903134ed08,KBD,src-fab9b08eba9e7fb5,modality,Endoscopy,imaging_modality,Laparoscopy,https://endovissub2017-kidneyboundarydetection.grand-challenge.org/
+r-250067903134ed08,KBD,src-fab9b08eba9e7fb5,task,Seg,original_tasks,Boundary detection,https://endovissub2017-kidneyboundarydetection.grand-challenge.org/
+r-b64bfc62ce570801,EndoVis15-IST,src-c54a0c81ce7330b5,modality,Endoscopy,imaging_modality,Laparoscopy,https://endovissub-instrument.grand-challenge.org/Data/
+r-b64bfc62ce570801,EndoVis15-IST,src-c54a0c81ce7330b5,structure,NA,anatomical_region,Abdomen,https://endovissub-instrument.grand-challenge.org/Data/
+r-b64bfc62ce570801,EndoVis15-IST,src-c54a0c81ce7330b5,task,"Seg, Track",original_tasks,"Instrument segmentation, Instrument tracking",https://endovissub-instrument.grand-challenge.org/Data/
+r-678bdd66c4ac0314,Robotic Instrument Segmentation,src-a4fea3afeda77253,modality,Endoscopy,imaging_modality,Robot-assisted endoscopy,https://discovery.ucl.ac.uk/id/eprint/10069480/1/1902.06426v2.pdf
+r-678bdd66c4ac0314,Robotic Instrument Segmentation,src-a4fea3afeda77253,task,Seg,original_tasks,Instrument segmentation,https://discovery.ucl.ac.uk/id/eprint/10069480/1/1902.06426v2.pdf
+r-7b9e63e09d0ea6d6,ROBUST-MIS,src-0f1364a8f1641583,modality,Endoscopy,imaging_modality,Laparoscopy,https://repo-prod.prod.sagebase.org/repo/v1/entity/syn18779624/wiki
+r-7b9e63e09d0ea6d6,ROBUST-MIS,src-0f1364a8f1641583,task,"Seg, Det",original_tasks,"Binary segmentation, Multiple instance detection, Multiple instance segmentation",https://repo-prod.prod.sagebase.org/repo/v1/entity/syn18779624/wiki
+r-02f32946ef738031,EndoVis21-HeiSurf,src-abac21b5cb1c3650,modality,Endoscopy,imaging_modality,Laparoscopy,https://pmc.ncbi.nlm.nih.gov/articles/PMC10092953/
+r-02f32946ef738031,EndoVis21-HeiSurf,src-abac21b5cb1c3650,structure,NA,anatomical_region,Gallbladder,https://pmc.ncbi.nlm.nih.gov/articles/PMC10092953/
+r-02f32946ef738031,EndoVis21-HeiSurf,src-abac21b5cb1c3650,task,"Seg, Det, Track",original_tasks,Scene segmentation,https://pmc.ncbi.nlm.nih.gov/articles/PMC10092953/
+r-02f32946ef738031,EndoVis21-HeiSurf,src-abac21b5cb1c3650,samples,33,number_of_images,827,https://pmc.ncbi.nlm.nih.gov/articles/PMC10092953/
+r-c467c9a9ec48af07,EndoVis22-P2ILF,src-79948b20772660da,modality,Endoscopy,imaging_modality,Laparoscopy,https://arxiv.org/abs/2401.15753
+r-c467c9a9ec48af07,EndoVis22-P2ILF,src-79948b20772660da,task,"Seg, Reg",original_tasks,"Curve segmentation, 2D to 3D registration",https://arxiv.org/abs/2401.15753
+r-b6d5d530792ee68f,SegSTRONG-C,src-77a5edc37e55c8ff,modality,Endoscopy,imaging_modality,Robot-assisted endoscopy,https://arxiv.org/abs/2407.11906
+r-b6d5d530792ee68f,SegSTRONG-C,src-77a5edc37e55c8ff,task,Seg,original_tasks,Robust instrument segmentation,https://arxiv.org/abs/2407.11906
+r-572ec375676f0fed,SegCol,src-98e7ef475b8158a2,modality,Endoscopy,imaging_modality,Colonoscopy,https://repo-prod.prod.sagebase.org/repo/v1/entity/syn54124209/wiki/628031
+r-572ec375676f0fed,SegCol,src-98e7ef475b8158a2,structure,NA,anatomical_region,Colon,https://repo-prod.prod.sagebase.org/repo/v1/entity/syn54124209/wiki/628031
+r-572ec375676f0fed,SegCol,src-98e7ef475b8158a2,task,Seg,original_tasks,Semantic segmentation,https://repo-prod.prod.sagebase.org/repo/v1/entity/syn54124209/wiki/628031
+r-3a102baf717a2fd9,FetReg,src-594bfc6a381e21fc,modality,Endoscopy,imaging_modality,Fetoscopy,https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25313156/wiki/610166
+r-3a102baf717a2fd9,FetReg,src-594bfc6a381e21fc,task,Seg,original_tasks,"Placental segmentation, Mosaicking",https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25313156/wiki/610166
+r-d335075043b2e87f,EndoVis23-PitVis,src-d2ecfbb3b832f0c6,structure,"Brain, Pituitary gland",anatomical_region,Pituitary gland,https://huggingface.co/datasets/drdreets/PitVis-2023
+r-d335075043b2e87f,EndoVis23-PitVis,src-d2ecfbb3b832f0c6,task,"Seg, Det, Cls",original_tasks,"Step recognition, Instrument recognition",https://huggingface.co/datasets/drdreets/PitVis-2023
+r-14f048f697840995,EndoVis23-SurgToolLoc,src-49d779a988bee09f,modality,Endoscopy,imaging_modality,Robot-assisted endoscopy,https://surgtoolloc23.grand-challenge.org/data-description/
+r-14f048f697840995,EndoVis23-SurgToolLoc,src-49d779a988bee09f,task,"Seg, Det, Cls",original_tasks,"Tool presence detection, Tool localization",https://surgtoolloc23.grand-challenge.org/data-description/
+r-6ee2093879bd48a7,EndoVis18-RSS,src-fb4f13923ecfd6d7,modality,Endoscopy,imaging_modality,Stereo endoscopy,https://endovissub2018-roboticscenesegmentation.grand-challenge.org/Data/
+r-6ee2093879bd48a7,EndoVis18-RSS,src-fb4f13923ecfd6d7,structure,Abdomen,anatomical_region,Kidney,https://endovissub2018-roboticscenesegmentation.grand-challenge.org/Data/
+r-6ee2093879bd48a7,EndoVis18-RSS,src-fb4f13923ecfd6d7,task,"Seg, Track",original_tasks,Scene segmentation,https://endovissub2018-roboticscenesegmentation.grand-challenge.org/Data/
+r-0cfd380788183e92,EndoVis22-SAR-RARP50,src-db27cb2b8a1f1638,modality,Endoscopy,imaging_modality,Robot-assisted endoscopy,https://arxiv.org/abs/2401.00496
+r-0cfd380788183e92,EndoVis22-SAR-RARP50,src-db27cb2b8a1f1638,task,"Seg, Cls",original_tasks,"Action recognition, Instrument segmentation",https://arxiv.org/abs/2401.00496
+r-7198f7b10296369b,PhaKIR,src-af9e549173b63ae9,modality,Endoscopy,imaging_modality,Laparoscopy,https://phakir.re-mic.de/images/PhaKIR_Data_Description_and_Labeling_Instructions_v2.pdf
+r-7198f7b10296369b,PhaKIR,src-af9e549173b63ae9,task,"Seg, Det, Cls",original_tasks,"Phase recognition, Keypoint localization, Instrument segmentation",https://phakir.re-mic.de/images/PhaKIR_Data_Description_and_Labeling_Instructions_v2.pdf
+r-7c090ba3d1b185fb,SurgVU,src-23af03ee5f585e28,modality,Endoscopy,imaging_modality,Robot-assisted endoscopy,https://surgvu24.grand-challenge.org/data-description/
+r-7c090ba3d1b185fb,SurgVU,src-23af03ee5f585e28,task,"Seg, Det, Cls",original_tasks,Workflow recognition,https://surgvu24.grand-challenge.org/data-description/
+r-d950c1330bc2bce4,AutoLaparo,src-12fe6caed5fc8254,modality,Endoscopy,imaging_modality,Laparoscopy,https://autolaparo.github.io/
+r-d950c1330bc2bce4,AutoLaparo,src-12fe6caed5fc8254,task,Seg,original_tasks,"Phase recognition, Camera motion prediction, Segmentation",https://autolaparo.github.io/
+r-63b8064da6b410a6,CholecSeg8k,src-eb6554ce05158bd8,modality,Endoscopy,imaging_modality,Laparoscopy,https://arxiv.org/abs/2012.12453
+r-63b8064da6b410a6,CholecSeg8k,src-eb6554ce05158bd8,task,Seg,original_tasks,Semantic segmentation,https://arxiv.org/abs/2012.12453
+r-137eb5483194e203,CholecInstanceSeg,src-1c3a6e6660ef4713,modality,Endoscopy,imaging_modality,Laparoscopy,https://github.com/cai4cai/cholec_instance_seg
+r-137eb5483194e203,CholecInstanceSeg,src-1c3a6e6660ef4713,task,Seg,original_tasks,"Instrument instance segmentation, Instrument detection",https://github.com/cai4cai/cholec_instance_seg
+r-736bae8333ef7e3a,Endoscapes2023,src-0284745954721cfa,modality,Endoscopy,imaging_modality,Laparoscopy,https://github.com/CAMMA-public/Endoscapes
+r-736bae8333ef7e3a,Endoscapes2023,src-0284745954721cfa,task,"Cls, Det, Seg",original_tasks,"Critical view of safety assessment, Object detection, Scene segmentation",https://github.com/CAMMA-public/Endoscapes
+r-bddbd412e873a13a,The Dresden Surgical Anatomy Dataset,src-bb7aeb1426dfa4d2,modality,Endoscopy,imaging_modality,Laparoscopy,https://www.nature.com/articles/s41597-022-01719-2
+r-bddbd412e873a13a,The Dresden Surgical Anatomy Dataset,src-bb7aeb1426dfa4d2,structure,"Abdominal organs, vessel structures",anatomical_region,Abdomen,https://www.nature.com/articles/s41597-022-01719-2
+r-bddbd412e873a13a,The Dresden Surgical Anatomy Dataset,src-bb7aeb1426dfa4d2,task,Seg,original_tasks,Anatomical segmentation,https://www.nature.com/articles/s41597-022-01719-2
+r-bddbd412e873a13a,The Dresden Surgical Anatomy Dataset,src-bb7aeb1426dfa4d2,samples,32,number_of_images,13195,https://www.nature.com/articles/s41597-022-01719-2
+r-e2d7295e6e231635,PolypGen,src-b225046fbdf0ef2b,modality,Endoscopy,imaging_modality,Colonoscopy,https://repo-prod.prod.sagebase.org/repo/v1/entity/syn26376615/wiki
+r-e2d7295e6e231635,PolypGen,src-b225046fbdf0ef2b,structure,Polyp,anatomical_region,Colon,https://repo-prod.prod.sagebase.org/repo/v1/entity/syn26376615/wiki
+r-e2d7295e6e231635,PolypGen,src-b225046fbdf0ef2b,diseases,polyp,disease,Polyps,https://repo-prod.prod.sagebase.org/repo/v1/entity/syn26376615/wiki
+r-e2d7295e6e231635,PolypGen,src-b225046fbdf0ef2b,task,Seg,original_tasks,"Polyp detection, Polyp segmentation",https://repo-prod.prod.sagebase.org/repo/v1/entity/syn26376615/wiki
+r-5079ffd5a2805a8c,ASU-Mayo polyp database,src-7a7e7acc7bfcedf3,modality,Endoscopy,imaging_modality,Colonoscopy,https://knowledge.lancashire.ac.uk/id/eprint/17023/2/17023%20Final%20Version.pdf
+r-5079ffd5a2805a8c,ASU-Mayo polyp database,src-7a7e7acc7bfcedf3,structure,Polyp,anatomical_region,Colon,https://knowledge.lancashire.ac.uk/id/eprint/17023/2/17023%20Final%20Version.pdf
+r-5079ffd5a2805a8c,ASU-Mayo polyp database,src-7a7e7acc7bfcedf3,diseases,polyp,disease,Polyps,https://knowledge.lancashire.ac.uk/id/eprint/17023/2/17023%20Final%20Version.pdf
+r-5079ffd5a2805a8c,ASU-Mayo polyp database,src-7a7e7acc7bfcedf3,task,Seg,original_tasks,Polyp detection,https://knowledge.lancashire.ac.uk/id/eprint/17023/2/17023%20Final%20Version.pdf
+r-a8878d24dd6044b9,GynSurg,src-aeb4af1c40274ea2,modality,Endoscopy,imaging_modality,Laparoscopy,https://ftp.itec.aau.at/datasets/GynSurge/
+r-a8878d24dd6044b9,GynSurg,src-aeb4af1c40274ea2,task,"Cls, Seg",original_tasks,"Action recognition, Side effect recognition, Instrument segmentation, Anatomy segmentation",https://ftp.itec.aau.at/datasets/GynSurge/
+r-b1d2cad9c195f844,SurgT: Surgical Track,src-3083a087a26f5380,modality,Endoscopy,imaging_modality,Stereo endoscopy,https://arxiv.org/abs/2302.03022
+r-b1d2cad9c195f844,SurgT: Surgical Track,src-3083a087a26f5380,task,Track,original_tasks,Surgical tracking,https://arxiv.org/abs/2302.03022
+r-f910fae330546b17,STIR,src-c4f0bc63313e1f46,task,Track,original_tasks,Tissue tracking,https://arxiv.org/abs/2309.16782
+r-5cbca508a6fb72dc,HiSWA-RLLS,src-30b397247a1c2fcc,modality,Endoscopy,imaging_modality,Robot-assisted endoscopy,https://opencas.dkfz.de/endovis/wp-content/uploads/2024/05/39-Endoscopic-Vision-Challenge-2024.pdf
+r-5cbca508a6fb72dc,HiSWA-RLLS,src-30b397247a1c2fcc,task,"Det, Cls",original_tasks,"Step recognition, Task recognition, Activity recognition",https://opencas.dkfz.de/endovis/wp-content/uploads/2024/05/39-Endoscopic-Vision-Challenge-2024.pdf
+r-977305d930862bc3,Gastrointestinal Atlas,src-5ad3ceb5d28a9e0b,modality,Endoscopy,imaging_modality,Gastrointestinal endoscopy,http://www.gastrointestinalatlas.com/english/english.html
+r-977305d930862bc3,Gastrointestinal Atlas,src-5ad3ceb5d28a9e0b,structure,"Bowel, Stomach",anatomical_region,Gastrointestinal tract,http://www.gastrointestinalatlas.com/english/english.html
+r-7e0d0a9b8e815f68,Endovis 2019-SCRE,src-f6a3bc89aeb81c4c,modality,Endoscopy,imaging_modality,Stereo endoscopy,https://endovissub2019-scared.grand-challenge.org/
+r-7e0d0a9b8e815f68,Endovis 2019-SCRE,src-f6a3bc89aeb81c4c,task,"Recon, Est, Stereo Matching",original_tasks,Depth estimation,https://endovissub2019-scared.grand-challenge.org/
+r-99f7fa16c868f353,HyperKvasir,src-7c841576bc0227ac,modality,Endoscopy,imaging_modality,Gastrointestinal endoscopy,https://www.nature.com/articles/s41597-020-00622-y
+r-99f7fa16c868f353,HyperKvasir,src-7c841576bc0227ac,structure,"Colon, Esophagus, Stomach",anatomical_region,Gastrointestinal tract,https://www.nature.com/articles/s41597-020-00622-y
+r-c571b0bedd3b87ea,ERS,src-755a7794d9c226ba,modality,Endoscopy,imaging_modality,"Flexible endoscopy, Capsule endoscopy",https://cvlab.eti.pg.gda.pl/en/publications/endoscopy-dataset
+r-c571b0bedd3b87ea,ERS,src-755a7794d9c226ba,structure,Gastrointestinal,anatomical_region,Gastrointestinal tract,https://cvlab.eti.pg.gda.pl/en/publications/endoscopy-dataset
+r-c571b0bedd3b87ea,ERS,src-755a7794d9c226ba,task,"Cls, Seg",original_tasks,Finding classification,https://cvlab.eti.pg.gda.pl/en/publications/endoscopy-dataset
+r-e6337a77b6c1d7f0,SUN-SEG,src-8b6fc8f4efb9cff0,modality,Endoscopy,imaging_modality,Colonoscopy,https://github.com/GewelsJI/VPS/blob/main/docs/DATA_DESCRIPTION.md
+r-e6337a77b6c1d7f0,SUN-SEG,src-8b6fc8f4efb9cff0,diseases,Polyp,disease,Polyps,https://github.com/GewelsJI/VPS/blob/main/docs/DATA_DESCRIPTION.md
+r-e6337a77b6c1d7f0,SUN-SEG,src-8b6fc8f4efb9cff0,task,Seg,original_tasks,Video polyp segmentation,https://github.com/GewelsJI/VPS/blob/main/docs/DATA_DESCRIPTION.md
+r-08b22fef45512b15,SARAS-MESAD,src-041d2934bb4ca176,modality,Endoscopy,imaging_modality,Robot-assisted endoscopy,https://saras-mesad.grand-challenge.org/dataset/
+r-08b22fef45512b15,SARAS-MESAD,src-041d2934bb4ca176,structure,"Prostate, Bladder",anatomical_region,Prostate,https://saras-mesad.grand-challenge.org/dataset/
+r-08b22fef45512b15,SARAS-MESAD,src-041d2934bb4ca176,task,Det,original_tasks,Action detection,https://saras-mesad.grand-challenge.org/dataset/

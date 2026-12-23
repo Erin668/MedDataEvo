@@ -1,0 +1,3539 @@
+{
+  "records": [
+    {
+      "release_id": "r-f0f241275a6ee0ec",
+      "name": "DigestPath19",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://digestpath2019.grand-challenge.org/Home/"
+      ],
+      "claims": [],
+      "note": "Pathology. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-2f602d93a5187f10",
+      "name": "Endo-Aid",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://endo-aid.grand-challenge.org/"
+      ],
+      "claims": [],
+      "note": "Pathology. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-2f8a0007762a3123",
+      "name": "Hungarian-Colorectal-Screening",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=91357370",
+        "https://www.cancerimagingarchive.net/collection/hungarian-colorectal-screening/",
+        "https://doi.org/10.1038/s41597-022-01450-y"
+      ],
+      "claims": [],
+      "note": "Pathology. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-c82c7fa161c9ba89",
+      "name": "Kavsir",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Multiclass classification",
+          "annotation": "Class labels",
+          "scope": null,
+          "evidence_url": "https://datasets.simula.no/kvasir/"
+        }
+      ],
+      "sources": [
+        "https://datasets.simula.no/kvasir/",
+        "https://doi.org/10.1145/3083187.3083212",
+        "https://www.nature.com/articles/s41597-020-00622-y",
+        "https://datasets.simula.no/kvasir-seg/"
+      ],
+      "claims": [
+        "ev-dc51fd10019671ea",
+        "ev-118c891f6221c711",
+        "ev-e7e0b67a8affd38f"
+      ],
+      "note": "Landmarks, pathology and interventions. Edition unspecified.",
+      "observations": [
+        {
+          "count": 4000,
+          "unit": "images",
+          "scope": "v1",
+          "url": "https://www.nature.com/articles/s41597-020-00622-y"
+        },
+        {
+          "count": 8000,
+          "unit": "images",
+          "scope": "v2",
+          "url": "https://www.nature.com/articles/s41597-020-00622-y"
+        }
+      ],
+      "uses": [
+        {
+          "task": "Kvasir-SEG — Polyp subset of Kvasir v2 with masks. Parent edition unspecified in import.",
+          "url": "https://datasets.simula.no/kvasir-seg/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-19c8d782618aa93f",
+      "name": "EndoSlam",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Camera pose estimation",
+          "annotation": "Camera poses",
+          "scope": null,
+          "evidence_url": "https://github.com/CapsuleEndoscope/EndoSLAM"
+        }
+      ],
+      "sources": [
+        "https://github.com/CapsuleEndoscope/EndoSLAM",
+        "https://doi.org/10.1016/j.media.2021.102058"
+      ],
+      "claims": [
+        "ev-e4bd0a82886c67e0",
+        "ev-fd43cb833328cf29"
+      ],
+      "note": "Ex vivo and synthetic streams are separate.",
+      "observations": [
+        {
+          "count": 42700,
+          "unit": "frames",
+          "scope": "Ex vivo",
+          "url": "https://github.com/CapsuleEndoscope/EndoSLAM"
+        },
+        {
+          "count": 21887,
+          "unit": "frames",
+          "scope": "Synthetic",
+          "url": "https://github.com/CapsuleEndoscope/EndoSLAM"
+        }
+      ]
+    },
+    {
+      "release_id": "r-8ec9c7ff68f960c8",
+      "name": "SARAS-MESAD",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Action detection",
+          "annotation": "Action annotations",
+          "scope": null,
+          "evidence_url": "https://saras-mesad.grand-challenge.org/dataset/"
+        }
+      ],
+      "sources": [
+        "https://saras-mesad.grand-challenge.org/dataset/"
+      ],
+      "claims": [
+        "ev-2aeaf163326e0c34",
+        "ev-fddc82ba9dc1839c",
+        "ev-08cb79af7d396507"
+      ],
+      "note": "Real and phantom domains have 21 and 14 classes with 11 shared.",
+      "observations": [
+        {
+          "count": 23366,
+          "unit": "frames",
+          "scope": "Training real",
+          "url": "https://saras-mesad.grand-challenge.org/dataset/"
+        },
+        {
+          "count": 22609,
+          "unit": "frames",
+          "scope": "Training phantom",
+          "url": "https://saras-mesad.grand-challenge.org/dataset/"
+        },
+        {
+          "count": 2024,
+          "unit": "frames",
+          "scope": "Validation real",
+          "url": "https://saras-mesad.grand-challenge.org/dataset/"
+        },
+        {
+          "count": 2285,
+          "unit": "frames",
+          "scope": "Validation phantom",
+          "url": "https://saras-mesad.grand-challenge.org/dataset/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-44a5eb65131fc8d3",
+      "name": "EAD19",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Artifact detection",
+          "annotation": "Bounding boxes",
+          "scope": null,
+          "evidence_url": "https://ead2019.grand-challenge.org/Data/"
+        },
+        {
+          "objective": "Artifact segmentation",
+          "annotation": "Masks",
+          "scope": null,
+          "evidence_url": "https://ead2019.grand-challenge.org/Data/"
+        },
+        {
+          "objective": "Generalization",
+          "annotation": "Bounding boxes/Masks",
+          "scope": null,
+          "evidence_url": "https://ead2019.grand-challenge.org/Data/"
+        }
+      ],
+      "sources": [
+        "https://ead2019.grand-challenge.org/Data/"
+      ],
+      "claims": [
+        "ev-94115c4da6965aae"
+      ],
+      "note": "Artifact classes describe image quality."
+    },
+    {
+      "release_id": "r-28d3d9ed143d19c7",
+      "name": "EndoCV2020-Sub Challenge1",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Artifact detection",
+          "annotation": "Bounding boxes",
+          "scope": null,
+          "evidence_url": "https://endocv.grand-challenge.org/"
+        },
+        {
+          "objective": "Artifact segmentation",
+          "annotation": "Masks",
+          "scope": null,
+          "evidence_url": "https://endocv.grand-challenge.org/"
+        },
+        {
+          "objective": "Generalization",
+          "annotation": "Bounding boxes/Masks",
+          "scope": null,
+          "evidence_url": "https://endocv.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://endocv.grand-challenge.org/",
+        "https://doi.org/10.1016/j.media.2021.102002",
+        "https://arxiv.org/abs/2010.06034"
+      ],
+      "claims": [
+        "ev-604e434c044fccf1",
+        "ev-02277cf900254752"
+      ],
+      "note": "EAD track only.",
+      "uses": [
+        {
+          "task": "Multi-team comparison of detection and segmentation methods",
+          "url": "https://arxiv.org/abs/2010.06034"
+        }
+      ]
+    },
+    {
+      "release_id": "r-51e520b784566061",
+      "name": "EndoVis15",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Polyp detection",
+          "annotation": "Polyp locations",
+          "scope": null,
+          "evidence_url": "https://polyp.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://polyp.grand-challenge.org/",
+        "https://polyp.grand-challenge.org/CVCClinicDB/"
+      ],
+      "claims": [
+        "ev-17f1c5c3bd54e2c5"
+      ],
+      "note": "Training component is not the challenge total."
+    },
+    {
+      "release_id": "r-f48bf95b416d2c94",
+      "name": "Surgical tool detection challenge (m2cai16-tool)",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Tool presence detection",
+          "annotation": "Tool presence labels",
+          "scope": null,
+          "evidence_url": "https://camma.unistra.fr/datasets/"
+        }
+      ],
+      "sources": [
+        "https://camma.unistra.fr/datasets/"
+      ],
+      "claims": [
+        "ev-91cede10e716ac94",
+        "ev-e60cfc81ba7444d1",
+        "ev-67bd74ec91460257"
+      ],
+      "note": "Laparoscopic cholecystectomy."
+    },
+    {
+      "release_id": "r-b2126b24d93f3931",
+      "name": "AIDA-E_1",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Celiac mucosa classification",
+          "annotation": "Mucosal damage classes",
+          "scope": null,
+          "evidence_url": "https://aidasub-cleceliachy.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://aidasub-cleceliachy.grand-challenge.org/"
+      ],
+      "claims": [
+        "ev-ae7aefc93faebf7d",
+        "ev-ba8b65d8d764dad1"
+      ],
+      "note": "Small bowel mucosa. First training release scheduled for November 2015."
+    },
+    {
+      "release_id": "r-5a0f515b1a6a1aba",
+      "name": "AIDA-E_2",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Barrett mucosa classification",
+          "annotation": "Mucosal classes",
+          "scope": null,
+          "evidence_url": "https://aidasub-clebarrett.grand-challenge.org/home/"
+        }
+      ],
+      "sources": [
+        "https://aidasub-clebarrett.grand-challenge.org/home/"
+      ],
+      "claims": [
+        "ev-beeba8aa8b2a5a0a",
+        "ev-6cecdba74b6e6cb3"
+      ],
+      "note": "In vivo microscopy. First training release scheduled for November 2015."
+    },
+    {
+      "release_id": "r-d6cc06fcec0d697b",
+      "name": "AIDA-E_3",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Gastric tissue classification",
+          "annotation": "Normal or abnormal regions",
+          "scope": null,
+          "evidence_url": "https://aidasub-chromogastro.grand-challenge.org/home/"
+        }
+      ],
+      "sources": [
+        "https://aidasub-chromogastro.grand-challenge.org/home/"
+      ],
+      "claims": [
+        "ev-9a0683df25937bdd",
+        "ev-22df1494fec5f144",
+        "ev-60b207fdf47ec49c"
+      ],
+      "note": "Contrast-enhanced mucosal surface. First training release scheduled for November 2015."
+    },
+    {
+      "release_id": "r-38946b06c489d601",
+      "name": "CVC-ClinicDB",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Polyp segmentation",
+          "annotation": "Polyp masks",
+          "scope": null,
+          "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5549472/"
+        }
+      ],
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5549472/"
+      ],
+      "claims": [
+        "ev-8eb963f3598377a3",
+        "ev-ee00e3d7ed95cf1e"
+      ],
+      "note": "Original CVC-ClinicDB. Mirror contents unconfirmed.",
+      "observations": [
+        {
+          "count": 31,
+          "unit": "sequences",
+          "scope": "Source videos",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5549472/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-4e45f0eab6a0c9ff",
+      "name": "Kvasir-SEG",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Polyp segmentation",
+          "annotation": "Polyp masks",
+          "scope": null,
+          "evidence_url": "https://datasets.simula.no/kvasir-seg/"
+        }
+      ],
+      "sources": [
+        "https://datasets.simula.no/kvasir-seg/",
+        "https://doi.org/10.1007/978-3-030-37734-2_37"
+      ],
+      "claims": [
+        "ev-5b10db30a5e27ab2",
+        "ev-605a12bb4f0d234c",
+        "ev-cc7fb724bba4a842",
+        "ev-7a65ea456c0c7e46"
+      ],
+      "note": "Manual delineations of Kvasir polyps."
+    },
+    {
+      "release_id": "r-0a44a51a2d3a2c9c",
+      "name": "FetReg",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Placental segmentation",
+          "annotation": "Masks",
+          "scope": "2060 images from 18 procedures",
+          "evidence_url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25313156/wiki/610166"
+        },
+        {
+          "objective": "Mosaicking",
+          "annotation": "Aligned mosaics",
+          "scope": "7411 images from 18 clips",
+          "evidence_url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25313156/wiki/610166"
+        }
+      ],
+      "sources": [
+        "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25313156/wiki/610166",
+        "https://www.sciencedirect.com/science/article/pii/S1361841523003262"
+      ],
+      "claims": [
+        "ev-262c08e8af182d3a",
+        "ev-e91584e6fffdeb35",
+        "ev-c3adee8a592b5f5d"
+      ],
+      "note": "Registration required. No reference mosaic supplied.",
+      "observations": [
+        {
+          "count": 2060,
+          "unit": "images",
+          "scope": "Segmentation",
+          "url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25313156/wiki/610166"
+        },
+        {
+          "count": 18,
+          "unit": "procedures",
+          "scope": "Segmentation",
+          "url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25313156/wiki/610166"
+        },
+        {
+          "count": 7411,
+          "unit": "images",
+          "scope": "Mosaicking",
+          "url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25313156/wiki/610166"
+        },
+        {
+          "count": 18,
+          "unit": "clips",
+          "scope": "Mosaicking",
+          "url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25313156/wiki/610166"
+        }
+      ]
+    },
+    {
+      "release_id": "r-1abf31a516a59413",
+      "name": "SARAS-ESAD",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Action detection",
+          "annotation": "Action labels",
+          "scope": null,
+          "evidence_url": "https://saras-esad.grand-challenge.org"
+        }
+      ],
+      "sources": [
+        "https://saras-esad.grand-challenge.org"
+      ],
+      "claims": [
+        "ev-76ee1baf5dfe3753"
+      ],
+      "note": "Prostatectomy. Scheduled training release in 2020 only. Actual deposit date pending."
+    },
+    {
+      "release_id": "r-1c11c51bb44eb5d8",
+      "name": "ImageCLEF 2016",
+      "group": "uncertain",
+      "tasks": [],
+      "sources": [
+        "https://www.imageclef.org/2016/medical"
+      ],
+      "claims": [],
+      "note": "Mixed challenge. No isolated endoscopy cohort established."
+    },
+    {
+      "release_id": "r-9daca6413c6c1edc",
+      "name": "ISBI-AIDA-CECI",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Celiac mucosa classification",
+          "annotation": "Mucosal damage classes",
+          "scope": null,
+          "evidence_url": "https://aidasub-cleceliachy.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://aidasub-cleceliachy.grand-challenge.org/"
+      ],
+      "claims": [
+        "ev-bb1d522f3fe8f073",
+        "ev-eea0043488c89f9b"
+      ],
+      "note": "Small bowel mucosa. First training release scheduled for November 2015."
+    },
+    {
+      "release_id": "r-de0f6b61f88daa6c",
+      "name": "SUN-SEG",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Video polyp segmentation",
+          "annotation": "Polyp masks",
+          "scope": null,
+          "evidence_url": "https://github.com/GewelsJI/VPS/blob/main/docs/DATA_DESCRIPTION.md"
+        }
+      ],
+      "sources": [
+        "https://github.com/GewelsJI/VPS/blob/main/docs/DATA_DESCRIPTION.md",
+        "https://github.com/GewelsJI/VPS",
+        "https://doi.org/10.1007/s11633-022-1371-y",
+        "https://arxiv.org/pdf/2306.16741"
+      ],
+      "claims": [
+        "ev-3100e03eb6e5f324",
+        "ev-14ab7cb9be7152db",
+        "ev-eedd89ad06dbcce4",
+        "ev-06d2344e1f37e77f",
+        "ev-9cdc2aced25da300",
+        "ev-4ad470df773db8fc"
+      ],
+      "note": "Positive and negative frame counts partition one collection. Clip totals withheld.",
+      "observations": [
+        {
+          "count": 49136,
+          "unit": "frames",
+          "scope": "Positive",
+          "url": "https://github.com/GewelsJI/VPS/blob/main/docs/DATA_DESCRIPTION.md"
+        },
+        {
+          "count": 109554,
+          "unit": "frames",
+          "scope": "Negative",
+          "url": "https://github.com/GewelsJI/VPS/blob/main/docs/DATA_DESCRIPTION.md"
+        }
+      ],
+      "uses": [
+        {
+          "task": "Endo-FM — SUN-SEG in pretraining table.",
+          "url": "https://arxiv.org/pdf/2306.16741"
+        }
+      ]
+    },
+    {
+      "release_id": "r-c9c5ceac9442f926",
+      "name": "HyperKvasir",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Classification",
+          "annotation": "Class labels",
+          "scope": null,
+          "evidence_url": "https://www.nature.com/articles/s41597-020-00622-y"
+        },
+        {
+          "objective": "Polyp segmentation",
+          "annotation": "Polyp masks",
+          "scope": null,
+          "evidence_url": "https://www.nature.com/articles/s41597-020-00622-y"
+        }
+      ],
+      "sources": [
+        "https://www.nature.com/articles/s41597-020-00622-y",
+        "https://doi.org/10.1038/s41597-020-00622-y",
+        "https://arxiv.org/pdf/2306.16741",
+        "https://github.com/simula/hyper-kvasir"
+      ],
+      "claims": [
+        "ev-89c7d6ab7316eb79",
+        "ev-fa08f88628cdad62",
+        "ev-871368f78ea1adad",
+        "ev-4ca97f92d141c1d1",
+        "ev-d39ca05dfef6299d",
+        "ev-f9e48e9c0cc88a1e"
+      ],
+      "note": "Still images and videos are separate media.",
+      "observations": [
+        {
+          "count": 10662,
+          "unit": "images",
+          "scope": "Labeled",
+          "url": "https://www.nature.com/articles/s41597-020-00622-y"
+        },
+        {
+          "count": 99417,
+          "unit": "images",
+          "scope": "Unlabeled",
+          "url": "https://www.nature.com/articles/s41597-020-00622-y"
+        }
+      ],
+      "uses": [
+        {
+          "task": "Endo-FM — HyperKvasir in pretraining table.",
+          "url": "https://arxiv.org/pdf/2306.16741"
+        }
+      ]
+    },
+    {
+      "release_id": "r-aeee670f784b73e2",
+      "name": "Gastrointestinal Image ANAlysis (GIANA)",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Polyp detection",
+          "annotation": "Polyp locations",
+          "scope": null,
+          "evidence_url": "https://giana.grand-challenge.org/"
+        },
+        {
+          "objective": "Polyp segmentation",
+          "annotation": "Masks",
+          "scope": null,
+          "evidence_url": "https://giana.grand-challenge.org/"
+        },
+        {
+          "objective": "Polyp classification",
+          "annotation": "Class labels",
+          "scope": null,
+          "evidence_url": "https://giana.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://giana.grand-challenge.org/"
+      ],
+      "claims": [
+        "ev-aad89f9393cab9bb"
+      ],
+      "note": "Edition-specific tasks. No pooled total."
+    },
+    {
+      "release_id": "r-55de7a9f3b643af8",
+      "name": "EndoVis 2015 - DAGI",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Abnormality detection",
+          "annotation": "Abnormal region masks",
+          "scope": null,
+          "evidence_url": "https://endovissub-abnormal.grand-challenge.org/Data/"
+        }
+      ],
+      "sources": [
+        "https://endovissub-abnormal.grand-challenge.org/Data/"
+      ],
+      "claims": [
+        "ev-2460626f1f681b25",
+        "ev-8457a569f9b34c1e",
+        "ev-0be528e4d934f370"
+      ],
+      "note": "Organizer describes approximately 800 images from 137 volunteers. Partition table retained separately.",
+      "observations": [
+        {
+          "count": 260,
+          "unit": "images",
+          "scope": "Training abnormal",
+          "url": "https://endovissub-abnormal.grand-challenge.org/Data/"
+        },
+        {
+          "count": 205,
+          "unit": "images",
+          "scope": "Training normal",
+          "url": "https://endovissub-abnormal.grand-challenge.org/Data/"
+        },
+        {
+          "count": 129,
+          "unit": "images",
+          "scope": "Test abnormal",
+          "url": "https://endovissub-abnormal.grand-challenge.org/Data/"
+        },
+        {
+          "count": 104,
+          "unit": "images",
+          "scope": "Test normal",
+          "url": "https://endovissub-abnormal.grand-challenge.org/Data/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-203e6cb087784f55",
+      "name": "EndoVis 2015 - EBCD",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Early cancer detection",
+          "annotation": "Lesion outlines",
+          "scope": null,
+          "evidence_url": "https://endovissub-barrett.grand-challenge.org/"
+        },
+        {
+          "objective": "Lesion delineation",
+          "annotation": "Lesion outlines",
+          "scope": null,
+          "evidence_url": "https://endovissub-barrett.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://endovissub-barrett.grand-challenge.org/"
+      ],
+      "claims": [
+        "ev-62147b654437271a",
+        "ev-733fd6babf09dba7"
+      ],
+      "note": "Validation set only.",
+      "observations": [
+        {
+          "count": 100,
+          "unit": "images",
+          "scope": "Validation",
+          "url": "https://endovissub-barrett.grand-challenge.org/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-884e332c51734c29",
+      "name": "EndoCV2020-Sub Challenge2",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Disease detection",
+          "annotation": "Bounding boxes",
+          "scope": null,
+          "evidence_url": "https://edd2020.grand-challenge.org/"
+        },
+        {
+          "objective": "Disease segmentation",
+          "annotation": "Masks",
+          "scope": null,
+          "evidence_url": "https://edd2020.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://edd2020.grand-challenge.org/",
+        "https://doi.org/10.1016/j.media.2021.102002",
+        "https://arxiv.org/abs/2010.06034"
+      ],
+      "claims": [
+        "ev-1b1b2ba50538488c",
+        "ev-38b4bd65862ba455"
+      ],
+      "note": "EDD track only. Proposed organ list also mentions bladder. Generalization is struck out. Final organ breakdown withheld.",
+      "uses": [
+        {
+          "task": "Multi-team comparison of detection and segmentation methods",
+          "url": "https://arxiv.org/abs/2010.06034"
+        }
+      ]
+    },
+    {
+      "release_id": "r-b78022e807972b25",
+      "name": "EndoVis 2015 - APDCV",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Polyp detection",
+          "annotation": "Polyp locations",
+          "scope": null,
+          "evidence_url": "https://polyp.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://polyp.grand-challenge.org/"
+      ],
+      "claims": [
+        "ev-6bca82f7912131c5"
+      ],
+      "note": "Training component is not the challenge total."
+    },
+    {
+      "release_id": "r-f58a63b2c9b304ed",
+      "name": "EndoVis 2015 - IST_2D-Endoscopy",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Instrument segmentation",
+          "annotation": "Instrument masks",
+          "scope": null,
+          "evidence_url": "https://endovissub-instrument.grand-challenge.org/Data/"
+        },
+        {
+          "objective": "Instrument tracking",
+          "annotation": "Tracks",
+          "scope": null,
+          "evidence_url": "https://endovissub-instrument.grand-challenge.org/Data/"
+        }
+      ],
+      "sources": [
+        "https://endovissub-instrument.grand-challenge.org/Data/"
+      ],
+      "claims": [
+        "ev-6bab92b7406c3c8e"
+      ],
+      "note": "Rigid and articulated instruments. Check view before comparing tracks."
+    },
+    {
+      "release_id": "r-0ebe8ab897c8039a",
+      "name": "EndoVis 2018 - RSS",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Scene segmentation",
+          "annotation": "Semantic masks",
+          "scope": null,
+          "evidence_url": "https://endovissub2018-roboticscenesegmentation.grand-challenge.org/Data/"
+        }
+      ],
+      "sources": [
+        "https://endovissub2018-roboticscenesegmentation.grand-challenge.org/Data/"
+      ],
+      "claims": [
+        "ev-3ca98b6406dd98f0"
+      ],
+      "note": "Porcine nephrectomy. Left image annotated. Site reports 149 frames per training procedure.",
+      "observations": [
+        {
+          "scope": "Training",
+          "count": 16,
+          "unit": "procedures",
+          "url": "https://endovissub2018-roboticscenesegmentation.grand-challenge.org/Data/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-bec6b82b47fd2e3b",
+      "name": "ISBI-AIDA-EMIBS",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Barrett mucosa classification",
+          "annotation": "Mucosal classes",
+          "scope": null,
+          "evidence_url": "https://aidasub-clebarrett.grand-challenge.org/home/"
+        }
+      ],
+      "sources": [
+        "https://aidasub-clebarrett.grand-challenge.org/home/"
+      ],
+      "claims": [
+        "ev-0ddca27c2405aaa6",
+        "ev-4683a8eb139afb7f"
+      ],
+      "note": "In vivo microscopy. First training release scheduled for November 2015."
+    },
+    {
+      "release_id": "r-7a59c432290a06ab",
+      "name": "ISBI-AIDA-GCICS",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Gastric tissue classification",
+          "annotation": "Normal or abnormal regions",
+          "scope": null,
+          "evidence_url": "https://aidasub-chromogastro.grand-challenge.org/home/"
+        }
+      ],
+      "sources": [
+        "https://aidasub-chromogastro.grand-challenge.org/home/"
+      ],
+      "claims": [
+        "ev-39fd6a610168f1c7",
+        "ev-0b662bac09d31fe7",
+        "ev-304ced7603703749"
+      ],
+      "note": "Contrast-enhanced mucosal surface. First training release scheduled for November 2015."
+    },
+    {
+      "release_id": "r-0cf8f7bbf63c26e4",
+      "name": "EndoVis2023-SIMS",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Instrument type segmentation",
+          "annotation": "Type masks",
+          "scope": null,
+          "evidence_url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn47193563/wiki/621973"
+        }
+      ],
+      "sources": [
+        "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn47193563/wiki/621973"
+      ],
+      "claims": [
+        "ev-0a2ee67ed0fcad20"
+      ],
+      "note": "Four domains spanning robotic and laparoscopic imaging."
+    },
+    {
+      "release_id": "r-8a5c1a63a9d6a61d",
+      "name": "EndoVis2023-Syn-ISS",
+      "group": "simulation or transfer",
+      "tasks": [
+        {
+          "objective": "Instrument part segmentation",
+          "annotation": "Instrument part masks",
+          "scope": null,
+          "evidence_url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn50908388/wiki/623004"
+        }
+      ],
+      "sources": [
+        "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn50908388/wiki/623004",
+        "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn50908388/wiki/623360"
+      ],
+      "claims": [
+        "ev-29adcd5904091d86"
+      ],
+      "note": "Shaft, wrist and jaws. Two virtual sets with approximately 1200 and 1800 scenes. Approximate counts are not clinical cases."
+    },
+    {
+      "release_id": "r-3b995cbc5f9f492f",
+      "name": "P2ILF",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Curve segmentation",
+          "annotation": "Curve labels",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/abs/2401.15753"
+        },
+        {
+          "objective": "2D to 3D registration",
+          "annotation": "Registration",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/abs/2401.15753"
+        }
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2401.15753",
+        "https://p2ilf.grand-challenge.org/"
+      ],
+      "claims": [
+        "ev-cdf0592eb52d9dfa",
+        "ev-ade14a27f479a910",
+        "ev-6596b526caa8fbf5"
+      ],
+      "note": "Laparoscopic images paired with preoperative liver models. Paper year records first arXiv posting (2024).",
+      "observations": [
+        {
+          "count": 167,
+          "unit": "images",
+          "scope": "Training",
+          "url": "https://arxiv.org/abs/2401.15753"
+        },
+        {
+          "count": 9,
+          "unit": "patients",
+          "scope": "Training",
+          "url": "https://arxiv.org/abs/2401.15753"
+        },
+        {
+          "count": 16,
+          "unit": "images",
+          "scope": "Evaluation",
+          "url": "https://arxiv.org/abs/2401.15753"
+        },
+        {
+          "count": 2,
+          "unit": "patients",
+          "scope": "Evaluation",
+          "url": "https://arxiv.org/abs/2401.15753"
+        }
+      ]
+    },
+    {
+      "release_id": "r-77910a5618322d4a",
+      "name": "EndoVis2023-SurgRIPE",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Unoccluded pose estimation",
+          "annotation": "Instrument poses",
+          "scope": null,
+          "evidence_url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn51471789/wiki/622266"
+        },
+        {
+          "objective": "Occluded pose estimation",
+          "annotation": "Instrument poses",
+          "scope": null,
+          "evidence_url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn51471789/wiki/622266"
+        }
+      ],
+      "sources": [
+        "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn51471789/wiki/622266",
+        "https://www.sciencedirect.com/science/article/pii/S136184152500221X"
+      ],
+      "claims": [
+        "ev-bd4594697f3813d6"
+      ],
+      "note": "RGB, masks and 3D models for two robotic tools."
+    },
+    {
+      "release_id": "r-dc158d30aaf502a0",
+      "name": "m2caiSeg",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Semantic segmentation",
+          "annotation": "Anatomy and instrument masks",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/abs/2008.10134"
+        }
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2008.10134",
+        "https://www.kaggle.com/api/v1/datasets/view/salmanmaq/m2caiseg"
+      ],
+      "claims": [
+        "ev-8d30e8c7a2387790",
+        "ev-40d592b37615b8d8",
+        "ev-7b0116a98de74af8",
+        "ev-5c20bda74b347332"
+      ],
+      "note": "Annotated frames counted once, separately from masks. Licence applies to Kaggle listing. Paper year records first arXiv posting (2020)."
+    },
+    {
+      "release_id": "r-1accd2aa40fe82c9",
+      "name": "CVC-EndoSceneStill",
+      "group": "uncertain",
+      "tasks": [],
+      "sources": [
+        "https://www.bioef.eus/es/actividad/necesitas-al-sistema-sanitario/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5549472/"
+      ],
+      "claims": [],
+      "note": "Name suggests EndoSceneStill (912 images, 44 sequences, 36 patients). Link describes PICCOLO (3433 images, 40 patients). Neither count transferred."
+    },
+    {
+      "release_id": "r-32e745cd136e030f",
+      "name": "Endo-FM",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Video pretraining",
+          "annotation": "Feature representations",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/pdf/2306.16741"
+        }
+      ],
+      "sources": [
+        "https://arxiv.org/pdf/2306.16741",
+        "https://arxiv.org/abs/2306.16741"
+      ],
+      "claims": [
+        "ev-2d4ad7e3b84cabce",
+        "ev-926260881cc6f1a4",
+        "ev-f3b56a73015e39f9"
+      ],
+      "note": "Aggregated pretraining streams. Clips are not procedures. Paper year records first arXiv posting (2023).",
+      "observations": [
+        {
+          "count": 32896,
+          "unit": "clips",
+          "scope": "Pretraining",
+          "url": "https://arxiv.org/pdf/2306.16741"
+        }
+      ]
+    },
+    {
+      "release_id": "r-f32e885f79fab35e",
+      "name": "SegSTRONG-C",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Robust instrument segmentation",
+          "annotation": "Instrument masks",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/abs/2407.11906"
+        }
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2407.11906",
+        "https://github.com/hding2455/CaRTS"
+      ],
+      "claims": [
+        "ev-fc9ddbac651496cd",
+        "ev-a8af0574dadb3501"
+      ],
+      "note": "Paired clean and corrupted replays. Imported project link does not establish release identity. Paper year records first arXiv posting (2024)."
+    },
+    {
+      "release_id": "r-4764542acb7dbc64",
+      "name": "SegCol",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Semantic segmentation",
+          "annotation": "Fold and instrument masks",
+          "scope": null,
+          "evidence_url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn54124209/wiki/628031"
+        }
+      ],
+      "sources": [
+        "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn54124209/wiki/628031",
+        "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn54124209/wiki/628023"
+      ],
+      "claims": [
+        "ev-277e4e7b2ecd7039",
+        "ev-0e5164783c5ebf8d",
+        "ev-9c9d23e6ebdf8b79"
+      ],
+      "note": "Consecutive batches of 40 from EndoMapper.",
+      "observations": [
+        {
+          "count": 2000,
+          "unit": "frames",
+          "scope": "Training",
+          "url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn54124209/wiki/628031"
+        },
+        {
+          "count": 560,
+          "unit": "frames",
+          "scope": "Validation",
+          "url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn54124209/wiki/628031"
+        }
+      ]
+    },
+    {
+      "release_id": "r-c77505163c998b4c",
+      "name": "FedSurg",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Unseen-center grading",
+          "annotation": "Appendicitis grades",
+          "scope": "Global model on a held-out client",
+          "evidence_url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn53137385/wiki/626696"
+        },
+        {
+          "objective": "Per-center grading",
+          "annotation": "Appendicitis grades",
+          "scope": "Local models evaluated separately",
+          "evidence_url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn53137385/wiki/626696"
+        }
+      ],
+      "sources": [
+        "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn53137385/wiki/626696",
+        "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn53137385/wiki/626516"
+      ],
+      "claims": [
+        "ev-c843ac86416aa952",
+        "ev-472fb41beefed880"
+      ],
+      "note": "Four centers. Each video contributes 200 frames around keyframe 100."
+    },
+    {
+      "release_id": "r-c34a1b63e1e7e42d",
+      "name": "ColonINST",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Instruction tuning",
+          "annotation": "Text responses",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/abs/2410.17241"
+        }
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2410.17241",
+        "https://doi.org/10.1007/s11633-025-1597-6",
+        "https://huggingface.co/ai4colonoscopy/ColonGPT-stg1"
+      ],
+      "claims": [
+        "ev-84bf8e95c8ccc82d",
+        "ev-33c154fc1ac970a1"
+      ],
+      "note": "ColonINST versions require separate denominators."
+    },
+    {
+      "release_id": "r-4131746ec0011d7b",
+      "name": "ColonVQA",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Visual question answering",
+          "annotation": "Answers",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/pdf/2512.03667"
+        }
+      ],
+      "sources": [
+        "https://arxiv.org/pdf/2512.03667",
+        "https://arxiv.org/abs/2512.03667"
+      ],
+      "claims": [
+        "ev-6f169afce8ee56e2",
+        "ev-c0a24a37cf0952cf",
+        "ev-5a203078fdfd201b"
+      ],
+      "note": "76 findings across 18 tasks. Questions can reuse images. Paper year records first arXiv posting (2025)."
+    },
+    {
+      "release_id": "r-4bc3c616831c19d7",
+      "name": "Intel & MobileODT Cervical Cancer Screening",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [],
+      "claims": [],
+      "note": "Colposcopy outside luminal and operative scope. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-8a2a67e267d55339",
+      "name": "KvasirCapsule-SEG",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Polyp segmentation",
+          "annotation": "Polyp masks",
+          "scope": null,
+          "evidence_url": "https://github.com/DebeshJha/Kvasircapsule-SEG"
+        }
+      ],
+      "sources": [
+        "https://github.com/DebeshJha/Kvasircapsule-SEG"
+      ],
+      "claims": [
+        "ev-e9791a653b7e55e0",
+        "ev-6566d3b8c72c5701",
+        "ev-1e6f91c6b211bc96"
+      ],
+      "note": "Capsule frames, imported under colposcopy."
+    },
+    {
+      "release_id": "r-a349f0f6b3ad42a4",
+      "name": "UniMedVL-5M",
+      "group": "uncertain",
+      "tasks": [],
+      "sources": [],
+      "claims": [],
+      "note": "Mixed vision-language collection. Endoscopic subset not established."
+    },
+    {
+      "release_id": "r-60105cd9528d2c64",
+      "name": "SegTHOR",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://competitions.codalab.org/competitions/21145"
+      ],
+      "claims": [],
+      "note": "Radiology including virtual views. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-b2294bee1df89c43",
+      "name": "CT COLONOGRAPHY",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/ct-colonography/"
+      ],
+      "claims": [],
+      "note": "Radiology including virtual views. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-1d9e2bb51ece5688",
+      "name": "TCGA-ESCA",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-esca/"
+      ],
+      "claims": [],
+      "note": "Radiology including virtual views. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-79901dc929ab8554",
+      "name": "CMB-GEC",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cmb-gec/"
+      ],
+      "claims": [],
+      "note": "Radiology including virtual views. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-07804dc01f2f694a",
+      "name": "EndoVis 2022 - P2ILF 3D-CT",
+      "group": "linked or simulated",
+      "tasks": [],
+      "sources": [
+        "https://arxiv.org/abs/2401.15753"
+      ],
+      "claims": [],
+      "note": "Preoperative 3D input paired with laparoscopic views. CT is not a laparoscopic frame.",
+      "component": {
+        "scope": "Challenge component",
+        "url": "https://arxiv.org/abs/2401.15753",
+        "training_models": 9,
+        "evaluation_models": 2
+      }
+    },
+    {
+      "release_id": "r-5ce83a3acc2cb9ff",
+      "name": "APOLLO-5-ESCA",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://wiki.cancerimagingarchive.net/login.action?os_destination=%2Fpages%2Fviewpage.action%3FpageId%3D96338104&permissionViolation=true"
+      ],
+      "claims": [],
+      "note": "Radiology including virtual views. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-b76b789ee029b02b",
+      "name": "UW-Madison GI Tract Image Segmentation",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://www.kaggle.com/competitions/uw-madison-gi-tract-image-segmentation"
+      ],
+      "claims": [],
+      "note": "Radiology including virtual views. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-52092998783fa4c8",
+      "name": "CMB-GEC",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [],
+      "claims": [],
+      "note": "Radiology including virtual views. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-cec623fed2d14156",
+      "name": "CholecT50",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Action triplet recognition",
+          "annotation": "Action triplets",
+          "scope": null,
+          "evidence_url": "https://github.com/CAMMA-public/cholect50"
+        }
+      ],
+      "sources": [
+        "https://github.com/CAMMA-public/cholect50",
+        "https://cholectriplet2022.grand-challenge.org/",
+        "https://github.com/cai4cai/cholec_instance_seg",
+        "https://github.com/CAMMA-public/camma_dataset_overlaps"
+      ],
+      "claims": [
+        "ev-46c63f6cb8bcaaed",
+        "ev-c83caa2d74d7c7b1",
+        "ev-c4c4a64571e571d7",
+        "ev-36c976e824ec23ca",
+        "ev-84ea86763d17c5a4",
+        "ev-5e0d761b8f40fdc4"
+      ],
+      "note": "45 Cholec80 videos and five from Cholec120.",
+      "uses": [
+        {
+          "task": "CholecTriplet2022 — Triplet challenge uses CholecT50.",
+          "url": "https://cholectriplet2022.grand-challenge.org/"
+        },
+        {
+          "task": "CholecInstanceSeg — Includes frames from CholecT50.",
+          "url": "https://github.com/cai4cai/cholec_instance_seg"
+        }
+      ]
+    },
+    {
+      "release_id": "r-144e662f40a21850",
+      "name": "CholecTriplet 2021",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Action triplet recognition",
+          "annotation": "Action triplets",
+          "scope": null,
+          "evidence_url": "https://cholectriplet2021.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://cholectriplet2021.grand-challenge.org/"
+      ],
+      "claims": [
+        "ev-7a3464d9951af8fc"
+      ],
+      "note": "CholecT45 excludes challenge test cases. Its deposit date does not date the challenge."
+    },
+    {
+      "release_id": "r-84c28cc47fc6a791",
+      "name": "SurgVisDom",
+      "group": "simulation or transfer",
+      "tasks": [
+        {
+          "objective": "Cross-domain activity recognition",
+          "annotation": "Activity labels",
+          "scope": null,
+          "evidence_url": "https://surgvisdom.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://surgvisdom.grand-challenge.org/"
+      ],
+      "claims": [
+        "ev-0dc97e858c88b175"
+      ],
+      "note": "Porcine and simulated surgery."
+    },
+    {
+      "release_id": "r-5a98265b01a2128f",
+      "name": "CATARACTS",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://cataracts.grand-challenge.org/",
+        "https://cataracts.grand-challenge.org/Data/",
+        "https://arxiv.org/abs/2110.10965"
+      ],
+      "claims": [],
+      "note": "Ophthalmic imaging or surgery. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-43d123c191533689",
+      "name": "EndoVis 2018-SWAS",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Workflow recognition",
+          "annotation": "Phase labels",
+          "scope": null,
+          "evidence_url": "https://endovissub2017-workflow.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://endovissub2017-workflow.grand-challenge.org/"
+      ],
+      "claims": [
+        "ev-33b563ddf8a1a9aa"
+      ],
+      "note": "Colorectal surgery."
+    },
+    {
+      "release_id": "r-7d8fc51f4ad2fb2d",
+      "name": "EndoVis 2019-SWSA",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Phase recognition",
+          "annotation": "Phase labels",
+          "scope": null,
+          "evidence_url": "https://endovissub-workflowandskill.grand-challenge.org/EndoVisSub-WorkflowAndSkill/"
+        },
+        {
+          "objective": "Tool presence detection",
+          "annotation": "Tool labels",
+          "scope": null,
+          "evidence_url": "https://endovissub-workflowandskill.grand-challenge.org/EndoVisSub-WorkflowAndSkill/"
+        },
+        {
+          "objective": "Action recognition",
+          "annotation": "Action labels",
+          "scope": null,
+          "evidence_url": "https://endovissub-workflowandskill.grand-challenge.org/EndoVisSub-WorkflowAndSkill/"
+        },
+        {
+          "objective": "Skill assessment",
+          "annotation": "Skill scores",
+          "scope": null,
+          "evidence_url": "https://endovissub-workflowandskill.grand-challenge.org/EndoVisSub-WorkflowAndSkill/"
+        }
+      ],
+      "sources": [
+        "https://endovissub-workflowandskill.grand-challenge.org/EndoVisSub-WorkflowAndSkill/"
+      ],
+      "claims": [
+        "ev-06399a1cadfd8295"
+      ],
+      "note": "Cholecystectomy."
+    },
+    {
+      "release_id": "r-e401909192df8ead",
+      "name": "EndoVis 2020-CATARACTS Workflow",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://cataracts2020.grand-challenge.org/",
+        "https://opencas.dkfz.de/endovis/challenges/2020/"
+      ],
+      "claims": [],
+      "note": "Ophthalmic imaging or surgery. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-fab630055dd22b08",
+      "name": "EndoVis 2020-MISAW",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://www.synapse.org/Synapse:syn21776936/wiki/601700",
+        "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn21776936/wiki/601701"
+      ],
+      "claims": [],
+      "note": "Microscope simulation. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-05d9681cebe974e5",
+      "name": "EndoVis 2021-PETRAW",
+      "group": "linked or simulated",
+      "tasks": [],
+      "sources": [
+        "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25147789/wiki/608879"
+      ],
+      "claims": [],
+      "note": "Virtual peg transfer with video, kinematics and masks. No clinical procedures counted.",
+      "component": {
+        "scope": "Challenge component",
+        "url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25147789/wiki/608879",
+        "trials": 150
+      }
+    },
+    {
+      "release_id": "r-7ab282bdbf1f6402",
+      "name": "EndoVis 2022-SurgToolLoc",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Tool presence detection",
+          "annotation": "Tool presence",
+          "scope": null,
+          "evidence_url": "https://surgtoolloc23.grand-challenge.org/data-description/"
+        },
+        {
+          "objective": "Tool localization",
+          "annotation": "Bounding boxes",
+          "scope": null,
+          "evidence_url": "https://surgtoolloc23.grand-challenge.org/data-description/"
+        }
+      ],
+      "sources": [
+        "https://surgtoolloc23.grand-challenge.org/data-description/"
+      ],
+      "claims": [
+        "ev-364578f54a38ec63",
+        "ev-f580dcd5879bca73",
+        "ev-e7cb0acd3782399b"
+      ],
+      "note": "Training clips shared across editions. Test data differ.",
+      "observations": [
+        {
+          "count": 24695,
+          "unit": "clips",
+          "scope": "Shared 30-second training set",
+          "url": "https://surgtoolloc23.grand-challenge.org/data-description/"
+        }
+      ],
+      "uses": [
+        {
+          "task": "EndoVis23-SurgToolLoc — Shared training clips across editions.",
+          "url": "https://surgtoolloc23.grand-challenge.org/data-description/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-6874e7f1cd35f866",
+      "name": "T3 Challenge",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://thompson-challenge.grand-challenge.org/"
+      ],
+      "claims": [],
+      "note": "External, open or instructional video. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-18f039843f8e5b26",
+      "name": "Endo-FM",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Video pretraining",
+          "annotation": "Feature representations",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/pdf/2306.16741"
+        }
+      ],
+      "sources": [
+        "https://arxiv.org/pdf/2306.16741",
+        "https://arxiv.org/abs/2306.16741"
+      ],
+      "claims": [
+        "ev-c41415fcc9544d2c",
+        "ev-741c19d0e1d3edd8",
+        "ev-94a241553797225c"
+      ],
+      "note": "Aggregated pretraining streams. Clips are not procedures. Paper year records first arXiv posting (2023).",
+      "observations": [
+        {
+          "count": 32896,
+          "unit": "clips",
+          "scope": "Pretraining",
+          "url": "https://arxiv.org/pdf/2306.16741"
+        }
+      ]
+    },
+    {
+      "release_id": "r-a234acfe4b2aa7f9",
+      "name": "OSS",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://www.synapse.org/Synapse:syn54123724/wiki/626561",
+        "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn54123724/wiki/626578"
+      ],
+      "claims": [],
+      "note": "External, open or instructional video. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-33820d1a37de8b62",
+      "name": "FedSurg",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Unseen-center grading",
+          "annotation": "Appendicitis grades",
+          "scope": "Global model on a held-out client",
+          "evidence_url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn53137385/wiki/626696"
+        },
+        {
+          "objective": "Per-center grading",
+          "annotation": "Appendicitis grades",
+          "scope": "Local models evaluated separately",
+          "evidence_url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn53137385/wiki/626696"
+        }
+      ],
+      "sources": [
+        "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn53137385/wiki/626696",
+        "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn53137385/wiki/626516"
+      ],
+      "claims": [
+        "ev-7edc7c19dc02b063",
+        "ev-161b0bc62e637f8b"
+      ],
+      "note": "Four centers. Each video contributes 200 frames around keyframe 100."
+    },
+    {
+      "release_id": "r-46a56d60e885b7f7",
+      "name": "CardiacUDC",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://www.kaggle.com/datasets/xiaoweixumedicalai/cardiacudc-dataset",
+        "https://ultrasound-open-access.nidusai.ca/"
+      ],
+      "claims": [],
+      "note": "Ultrasound. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-9b0c18e520fc7586",
+      "name": "m2cai16-tool",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Tool presence detection",
+          "annotation": "Tool presence labels",
+          "scope": null,
+          "evidence_url": "https://camma.unistra.fr/datasets/"
+        }
+      ],
+      "sources": [
+        "https://camma.unistra.fr/datasets/",
+        "https://ai.stanford.edu/~syyeung/tooldetection.html"
+      ],
+      "claims": [
+        "ev-e012ce7ae87164df",
+        "ev-3b314237103d134c",
+        "ev-b9571de63c10902c",
+        "ev-d95d0bc918afa674"
+      ],
+      "note": "Laparoscopic cholecystectomy.",
+      "uses": [
+        {
+          "task": "m2cai16-tool-locations — Box annotations on frames from ten source videos.",
+          "url": "https://ai.stanford.edu/~syyeung/tooldetection.html"
+        }
+      ]
+    },
+    {
+      "release_id": "r-7852b0f4972c46f4",
+      "name": "Cholec80",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Phase recognition",
+          "annotation": "Phase labels",
+          "scope": "25 fps",
+          "evidence_url": "https://camma.unistra.fr/datasets/"
+        },
+        {
+          "objective": "Tool presence detection",
+          "annotation": "Tool labels",
+          "scope": "1 fps",
+          "evidence_url": "https://camma.unistra.fr/datasets/"
+        }
+      ],
+      "sources": [
+        "https://camma.unistra.fr/datasets/",
+        "https://doi.org/10.1109/tmi.2016.2593957",
+        "https://github.com/cai4cai/cholec_instance_seg",
+        "https://github.com/CAMMA-public/camma_dataset_overlaps"
+      ],
+      "claims": [
+        "ev-a631469b951c7692",
+        "ev-ef87f381fe81e920",
+        "ev-f675b77ef5b4d926",
+        "ev-ba549ddb4f1ec3de",
+        "ev-90f566fbe40fff20"
+      ],
+      "note": "13 surgeons. Different annotation rates.",
+      "uses": [
+        {
+          "task": "CholecInstanceSeg — Includes Cholec80 material.",
+          "url": "https://github.com/cai4cai/cholec_instance_seg"
+        },
+        {
+          "task": "m2cai16-workflow — Shared cholecystectomy videos.",
+          "url": "https://camma.unistra.fr/datasets/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-1dfac672d77b1fda",
+      "name": "SAGES-CVS",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Critical view of safety assessment",
+          "annotation": "Binary safety criteria",
+          "scope": null,
+          "evidence_url": "https://www.cvschallenge.org/the-challenge-2"
+        }
+      ],
+      "sources": [
+        "https://www.cvschallenge.org/the-challenge-2"
+      ],
+      "claims": [
+        "ev-0c349a0bb1d07fed",
+        "ev-8acd80f8c9e32205"
+      ],
+      "note": "Three criteria and 18 frames per case."
+    },
+    {
+      "release_id": "r-73eeeb52b06d0555",
+      "name": "CatRelDet",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://ftp.itec.aau.at/datasets/ovid/relevant-cat-actions/index.html"
+      ],
+      "claims": [],
+      "note": "Ophthalmic imaging or surgery. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-fbd94132e0086364",
+      "name": "SurgicalActions160",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Action classification",
+          "annotation": "Action classes",
+          "scope": null,
+          "evidence_url": "https://ftp.itec.aau.at/datasets/SurgicalActions160/"
+        }
+      ],
+      "sources": [
+        "https://ftp.itec.aau.at/datasets/SurgicalActions160/",
+        "https://doi.org/10.1007/s11042-017-5252-2"
+      ],
+      "claims": [
+        "ev-518a732dc1c9778b",
+        "ev-84004b8d54858e49",
+        "ev-552cdd260090fc8a"
+      ],
+      "note": "16 gynecological action categories with ten clips each.",
+      "observations": [
+        {
+          "count": 160,
+          "unit": "clips",
+          "scope": "Action classification",
+          "url": "https://ftp.itec.aau.at/datasets/SurgicalActions160/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-ca1241b49306755d",
+      "name": "OphNet",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://minghu0830.github.io/OphNet-benchmark/"
+      ],
+      "claims": [],
+      "note": "Ophthalmic imaging or surgery. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-41fa4892a75ca84d",
+      "name": "NurVid",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://github.com/minghu0830/NurViD-benchmark",
+        "https://arxiv.org/abs/2310.13347"
+      ],
+      "claims": [],
+      "note": "External, open or instructional video. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-a9ee1166ebe0125e",
+      "name": "m2cai16-workflow",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Phase recognition",
+          "annotation": "Phase labels",
+          "scope": null,
+          "evidence_url": "https://camma.unistra.fr/datasets/"
+        }
+      ],
+      "sources": [
+        "https://camma.unistra.fr/datasets/"
+      ],
+      "claims": [
+        "ev-f16000434e6da4f0",
+        "ev-32677c9394ea9c35",
+        "ev-8d8416b8adeb4ad8"
+      ],
+      "note": "Some procedures also appear in Cholec80."
+    },
+    {
+      "release_id": "r-fcd3d58e2b5993d8",
+      "name": "EndoCV 2021",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Polyp detection",
+          "annotation": "Polyp locations",
+          "scope": null,
+          "evidence_url": "https://endocv2021.grand-challenge.org/"
+        },
+        {
+          "objective": "Polyp segmentation",
+          "annotation": "Masks",
+          "scope": null,
+          "evidence_url": "https://endocv2021.grand-challenge.org/"
+        },
+        {
+          "objective": "Generalization",
+          "annotation": "Polyp locations/Masks",
+          "scope": null,
+          "evidence_url": "https://endocv2021.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://endocv2021.grand-challenge.org/",
+        "https://doi.org/10.1038/s41598-024-52063-x",
+        "https://www.nature.com/articles/s41597-023-01981-y"
+      ],
+      "claims": [
+        "ev-ec45a7649942f231",
+        "ev-407370ce4ca35a14",
+        "ev-3e51505d7b3dca0c"
+      ],
+      "note": "Cross-center evaluation. Training release announced February 5, 2021."
+    },
+    {
+      "release_id": "r-54a80da4e79224eb",
+      "name": "AdaptOR2021",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Landmark detection",
+          "annotation": "Suture landmarks",
+          "scope": null,
+          "evidence_url": "https://adaptor2021.github.io/datasetinfo/"
+        }
+      ],
+      "sources": [
+        "https://adaptor2021.github.io/datasetinfo/"
+      ],
+      "claims": [
+        "ev-5feb6ada171058a7",
+        "ev-29153b07ea9d8c6c"
+      ],
+      "note": "Mitral valve repair. Simulation and intraoperative samples kept separate.",
+      "observations": [
+        {
+          "count": 2708,
+          "unit": "frames",
+          "scope": "Training simulation",
+          "url": "https://adaptor2021.github.io/datasetinfo/"
+        },
+        {
+          "count": 33872,
+          "unit": "landmarks",
+          "scope": "Training simulation",
+          "url": "https://adaptor2021.github.io/datasetinfo/"
+        },
+        {
+          "count": 2376,
+          "unit": "frames",
+          "scope": "Training intraoperative",
+          "url": "https://adaptor2021.github.io/datasetinfo/"
+        },
+        {
+          "count": 23938,
+          "unit": "landmarks",
+          "scope": "Training intraoperative",
+          "url": "https://adaptor2021.github.io/datasetinfo/"
+        },
+        {
+          "count": 4,
+          "unit": "patients",
+          "scope": "Training intraoperative",
+          "url": "https://adaptor2021.github.io/datasetinfo/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-66dc631c6da0520e",
+      "name": "CholecTriplet2022",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Action triplet localization",
+          "annotation": "Localized triplets",
+          "scope": null,
+          "evidence_url": "https://cholectriplet2022.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://cholectriplet2022.grand-challenge.org/"
+      ],
+      "claims": [
+        "ev-72b0708fd2aec930"
+      ],
+      "note": "CholecT50 challenge view."
+    },
+    {
+      "release_id": "r-df123fcd0c52257a",
+      "name": "m2cai16-tool-locations",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Tool detection",
+          "annotation": "Tool bounding boxes",
+          "scope": null,
+          "evidence_url": "https://ai.stanford.edu/~syyeung/tooldetection.html"
+        }
+      ],
+      "sources": [
+        "https://ai.stanford.edu/~syyeung/tooldetection.html"
+      ],
+      "claims": [
+        "ev-8d28acebe67e392a",
+        "ev-8912ac3a99f75f4d",
+        "ev-da5630fc72ce49a1"
+      ],
+      "note": "Seven categories. First ten source videos.",
+      "observations": [
+        {
+          "count": 3141,
+          "unit": "boxes",
+          "scope": "Tool detection",
+          "url": "https://ai.stanford.edu/~syyeung/tooldetection.html"
+        }
+      ]
+    },
+    {
+      "release_id": "r-9c7eee18898d4104",
+      "name": "A-AFMA",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://a-afma.grand-challenge.org/"
+      ],
+      "claims": [],
+      "note": "Ultrasound. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-23779951aa9c8b86",
+      "name": "GIANA",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Polyp detection",
+          "annotation": "Polyp locations",
+          "scope": null,
+          "evidence_url": "https://giana.grand-challenge.org/"
+        },
+        {
+          "objective": "Polyp segmentation",
+          "annotation": "Masks",
+          "scope": null,
+          "evidence_url": "https://giana.grand-challenge.org/"
+        },
+        {
+          "objective": "Polyp classification",
+          "annotation": "Class labels",
+          "scope": null,
+          "evidence_url": "https://giana.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://giana.grand-challenge.org/"
+      ],
+      "claims": [
+        "ev-d198e0c40a8addad"
+      ],
+      "note": "Edition-specific tasks. No pooled total."
+    },
+    {
+      "release_id": "r-53b36d9eaf365dcc",
+      "name": "EndoVis 2021-SimSurgSkill",
+      "group": "uncertain",
+      "tasks": [],
+      "sources": [
+        "https://www.synapse.org/Synapse:syn25127311/wiki/608840",
+        "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25127311/wiki"
+      ],
+      "claims": [],
+      "note": "Virtual skills evaluated with simulator metrics such as needle drops. Endoscope view unconfirmed."
+    },
+    {
+      "release_id": "r-c081e2a3a9fe42f1",
+      "name": "AVOS",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://research.bidmc.org/surgical-informatics/avos"
+      ],
+      "claims": [],
+      "note": "External, open or instructional video. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-4cbbc19a4c7732e4",
+      "name": "EndoVis 2022-SimCol-to-3D",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Simulated depth estimation",
+          "annotation": "Depth maps",
+          "scope": null,
+          "evidence_url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn28548633/wiki/617244"
+        },
+        {
+          "objective": "Simulated pose estimation",
+          "annotation": "Camera poses",
+          "scope": null,
+          "evidence_url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn28548633/wiki/617244"
+        },
+        {
+          "objective": "Real pose estimation",
+          "annotation": "Camera poses",
+          "scope": null,
+          "evidence_url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn28548633/wiki/617244"
+        }
+      ],
+      "sources": [
+        "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn28548633/wiki/617244",
+        "https://github.com/anitarau/simcol",
+        "https://arxiv.org/abs/2307.11261"
+      ],
+      "claims": [
+        "ev-3f8d298043c79be4",
+        "ev-405e899106f1f982",
+        "ev-f047f45604d5b4a5"
+      ],
+      "note": "Synthetic depth and synthetic or real camera motion."
+    },
+    {
+      "release_id": "r-250067903134ed08",
+      "name": "KBD",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Boundary detection",
+          "annotation": "Kidney boundaries",
+          "scope": null,
+          "evidence_url": "https://endovissub2017-kidneyboundarydetection.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://endovissub2017-kidneyboundarydetection.grand-challenge.org/"
+      ],
+      "claims": [
+        "ev-997ec0deb82546f7"
+      ],
+      "note": "Laparoscopic kidney images."
+    },
+    {
+      "release_id": "r-b64bfc62ce570801",
+      "name": "EndoVis15-IST",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Instrument segmentation",
+          "annotation": "Instrument masks",
+          "scope": null,
+          "evidence_url": "https://endovissub-instrument.grand-challenge.org/Data/"
+        },
+        {
+          "objective": "Instrument tracking",
+          "annotation": "Tracks",
+          "scope": null,
+          "evidence_url": "https://endovissub-instrument.grand-challenge.org/Data/"
+        }
+      ],
+      "sources": [
+        "https://endovissub-instrument.grand-challenge.org/Data/"
+      ],
+      "claims": [
+        "ev-df5cc1149baee3cb"
+      ],
+      "note": "Rigid and articulated instruments. Check view before comparing tracks."
+    },
+    {
+      "release_id": "r-678bdd66c4ac0314",
+      "name": "Robotic Instrument Segmentation",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Instrument segmentation",
+          "annotation": "Instrument masks",
+          "scope": null,
+          "evidence_url": "https://discovery.ucl.ac.uk/id/eprint/10069480/1/1902.06426v2.pdf"
+        }
+      ],
+      "sources": [
+        "https://discovery.ucl.ac.uk/id/eprint/10069480/1/1902.06426v2.pdf",
+        "https://arxiv.org/abs/1902.06426"
+      ],
+      "claims": [
+        "ev-39aeca6352c430e5",
+        "ev-dc21593efaf26636"
+      ],
+      "note": "Ten porcine robotic sequences. Paper year records first arXiv posting (2019)."
+    },
+    {
+      "release_id": "r-7b9e63e09d0ea6d6",
+      "name": "ROBUST-MIS",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Binary segmentation",
+          "annotation": "Binary masks",
+          "scope": null,
+          "evidence_url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn18779624/wiki"
+        },
+        {
+          "objective": "Multiple instance detection",
+          "annotation": "Instance IDs",
+          "scope": null,
+          "evidence_url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn18779624/wiki"
+        },
+        {
+          "objective": "Multiple instance segmentation",
+          "annotation": "Instance masks",
+          "scope": null,
+          "evidence_url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn18779624/wiki"
+        }
+      ],
+      "sources": [
+        "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn18779624/wiki",
+        "https://doi.org/10.1016/j.media.2020.101920"
+      ],
+      "claims": [
+        "ev-836f30088b94af1e",
+        "ev-abd3851074b947e8"
+      ],
+      "note": "Approximately ten thousand frames across 30 procedures. The target is the last frame. Detection uses instance IDs.",
+      "observations": [
+        {
+          "count": 30,
+          "unit": "procedures",
+          "scope": "Source recordings",
+          "url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn18779624/wiki"
+        }
+      ]
+    },
+    {
+      "release_id": "r-59559bfb7367ff79",
+      "name": "EndoVis20-CATARACTS",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://arxiv.org/abs/2110.10965"
+      ],
+      "claims": [],
+      "note": "Ophthalmic imaging or surgery. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-02f32946ef738031",
+      "name": "EndoVis21-HeiSurf",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Scene segmentation",
+          "annotation": "Surgical scene masks",
+          "scope": null,
+          "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10092953/"
+        }
+      ],
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10092953/",
+        "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25101790/wiki"
+      ],
+      "claims": [
+        "ev-36f6f57e4e68a518",
+        "ev-4f76786a589a16e2"
+      ],
+      "note": "HeiSurF annotations cover selected images."
+    },
+    {
+      "release_id": "r-c467c9a9ec48af07",
+      "name": "EndoVis22-P2ILF",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Curve segmentation",
+          "annotation": "Curve labels",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/abs/2401.15753"
+        },
+        {
+          "objective": "2D to 3D registration",
+          "annotation": "Registration",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/abs/2401.15753"
+        }
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2401.15753"
+      ],
+      "claims": [
+        "ev-881e5b7a1b61128b",
+        "ev-c7a1a241a0309b55",
+        "ev-9fdc3323b20eb597"
+      ],
+      "note": "Laparoscopic images paired with preoperative liver models. Paper year records first arXiv posting (2024).",
+      "observations": [
+        {
+          "count": 167,
+          "unit": "images",
+          "scope": "Training",
+          "url": "https://arxiv.org/abs/2401.15753"
+        },
+        {
+          "count": 9,
+          "unit": "patients",
+          "scope": "Training",
+          "url": "https://arxiv.org/abs/2401.15753"
+        },
+        {
+          "count": 16,
+          "unit": "images",
+          "scope": "Evaluation",
+          "url": "https://arxiv.org/abs/2401.15753"
+        },
+        {
+          "count": 2,
+          "unit": "patients",
+          "scope": "Evaluation",
+          "url": "https://arxiv.org/abs/2401.15753"
+        }
+      ]
+    },
+    {
+      "release_id": "r-b6d5d530792ee68f",
+      "name": "SegSTRONG-C",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Robust instrument segmentation",
+          "annotation": "Instrument masks",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/abs/2407.11906"
+        }
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2407.11906"
+      ],
+      "claims": [
+        "ev-637ae3b3aa6cda93",
+        "ev-6bff7cfbf8752616"
+      ],
+      "note": "Paired clean and corrupted replays. Imported project link does not establish release identity. Paper year records first arXiv posting (2024)."
+    },
+    {
+      "release_id": "r-572ec375676f0fed",
+      "name": "SegCol",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Semantic segmentation",
+          "annotation": "Fold and instrument masks",
+          "scope": null,
+          "evidence_url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn54124209/wiki/628031"
+        }
+      ],
+      "sources": [
+        "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn54124209/wiki/628031"
+      ],
+      "claims": [
+        "ev-a97c582ddca9487b",
+        "ev-2f098785f6e6b70e",
+        "ev-ef395280828f4274"
+      ],
+      "note": "Consecutive batches of 40 from EndoMapper.",
+      "observations": [
+        {
+          "count": 2000,
+          "unit": "frames",
+          "scope": "Training",
+          "url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn54124209/wiki/628031"
+        },
+        {
+          "count": 560,
+          "unit": "frames",
+          "scope": "Validation",
+          "url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn54124209/wiki/628031"
+        }
+      ]
+    },
+    {
+      "release_id": "r-3a102baf717a2fd9",
+      "name": "FetReg",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Placental segmentation",
+          "annotation": "Masks",
+          "scope": "2060 images from 18 procedures",
+          "evidence_url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25313156/wiki/610166"
+        },
+        {
+          "objective": "Mosaicking",
+          "annotation": "Aligned mosaics",
+          "scope": "7411 images from 18 clips",
+          "evidence_url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25313156/wiki/610166"
+        }
+      ],
+      "sources": [
+        "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25313156/wiki/610166",
+        "https://www.sciencedirect.com/science/article/pii/S1361841523003262"
+      ],
+      "claims": [
+        "ev-01172ddafa1aee96",
+        "ev-53bd946a2dd4635d",
+        "ev-019096fa48cd01ec"
+      ],
+      "note": "Registration required. No reference mosaic supplied.",
+      "observations": [
+        {
+          "count": 2060,
+          "unit": "images",
+          "scope": "Segmentation",
+          "url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25313156/wiki/610166"
+        },
+        {
+          "count": 18,
+          "unit": "procedures",
+          "scope": "Segmentation",
+          "url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25313156/wiki/610166"
+        },
+        {
+          "count": 7411,
+          "unit": "images",
+          "scope": "Mosaicking",
+          "url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25313156/wiki/610166"
+        },
+        {
+          "count": 18,
+          "unit": "clips",
+          "scope": "Mosaicking",
+          "url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25313156/wiki/610166"
+        }
+      ]
+    },
+    {
+      "release_id": "r-d335075043b2e87f",
+      "name": "EndoVis23-PitVis",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Step recognition",
+          "annotation": "Step labels",
+          "scope": null,
+          "evidence_url": "https://huggingface.co/datasets/drdreets/PitVis-2023"
+        },
+        {
+          "objective": "Instrument recognition",
+          "annotation": "Tool labels",
+          "scope": null,
+          "evidence_url": "https://huggingface.co/datasets/drdreets/PitVis-2023"
+        }
+      ],
+      "sources": [
+        "https://huggingface.co/datasets/drdreets/PitVis-2023",
+        "https://arxiv.org/abs/2409.01184"
+      ],
+      "claims": [
+        "ev-fd707f3d42551e20",
+        "ev-585a8aa8d1987b9c",
+        "ev-92f69758d2e13f8e",
+        "ev-3b1eb60ebe790a04",
+        "ev-df5d81c3c279e4c1"
+      ],
+      "note": "Transsphenoidal pituitary surgery. Dataset card ties release to MICCAI 2024 despite PitVis-2023 naming. Paper year records first arXiv posting (2024)."
+    },
+    {
+      "release_id": "r-14f048f697840995",
+      "name": "EndoVis23-SurgToolLoc",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Tool presence detection",
+          "annotation": "Tool presence",
+          "scope": null,
+          "evidence_url": "https://surgtoolloc23.grand-challenge.org/data-description/"
+        },
+        {
+          "objective": "Tool localization",
+          "annotation": "Bounding boxes",
+          "scope": null,
+          "evidence_url": "https://surgtoolloc23.grand-challenge.org/data-description/"
+        }
+      ],
+      "sources": [
+        "https://surgtoolloc23.grand-challenge.org/data-description/",
+        "https://surgvu24.grand-challenge.org/data-description/"
+      ],
+      "claims": [
+        "ev-fa90f6f69324ff09",
+        "ev-7f500db22b9cc171",
+        "ev-5af5493a40fcefa4"
+      ],
+      "note": "Training clips shared across editions. Test data differ.",
+      "observations": [
+        {
+          "count": 24695,
+          "unit": "clips",
+          "scope": "Shared 30-second training set",
+          "url": "https://surgtoolloc23.grand-challenge.org/data-description/"
+        }
+      ],
+      "uses": [
+        {
+          "task": "SurgVU — Expanded training data and task labels.",
+          "url": "https://surgvu24.grand-challenge.org/data-description/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-6ee2093879bd48a7",
+      "name": "EndoVis18-RSS",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Scene segmentation",
+          "annotation": "Semantic masks",
+          "scope": null,
+          "evidence_url": "https://endovissub2018-roboticscenesegmentation.grand-challenge.org/Data/"
+        }
+      ],
+      "sources": [
+        "https://endovissub2018-roboticscenesegmentation.grand-challenge.org/Data/"
+      ],
+      "claims": [
+        "ev-4169c049414991bb"
+      ],
+      "note": "Porcine nephrectomy. Left image annotated. Site reports 149 frames per training procedure.",
+      "observations": [
+        {
+          "scope": "Training",
+          "count": 16,
+          "unit": "procedures",
+          "url": "https://endovissub2018-roboticscenesegmentation.grand-challenge.org/Data/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-0cfd380788183e92",
+      "name": "EndoVis22-SAR-RARP50",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Action recognition",
+          "annotation": "Action labels",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/abs/2401.00496"
+        },
+        {
+          "objective": "Instrument segmentation",
+          "annotation": "Instrument masks",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/abs/2401.00496"
+        }
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2401.00496"
+      ],
+      "claims": [
+        "ev-5049354154ae4f86",
+        "ev-d4185311883d0f67"
+      ],
+      "note": "50 suturing segments from robot-assisted prostatectomy. Paper year records first arXiv posting (2023).",
+      "observations": [
+        {
+          "count": 50,
+          "unit": "segments",
+          "scope": "Suturing",
+          "url": "https://arxiv.org/abs/2401.00496"
+        }
+      ]
+    },
+    {
+      "release_id": "r-7198f7b10296369b",
+      "name": "PhaKIR",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Phase recognition",
+          "annotation": "Phase labels",
+          "scope": null,
+          "evidence_url": "https://phakir.re-mic.de/images/PhaKIR_Data_Description_and_Labeling_Instructions_v2.pdf"
+        },
+        {
+          "objective": "Keypoint localization",
+          "annotation": "Keypoints",
+          "scope": null,
+          "evidence_url": "https://phakir.re-mic.de/images/PhaKIR_Data_Description_and_Labeling_Instructions_v2.pdf"
+        },
+        {
+          "objective": "Instrument segmentation",
+          "annotation": "Instrument masks",
+          "scope": null,
+          "evidence_url": "https://phakir.re-mic.de/images/PhaKIR_Data_Description_and_Labeling_Instructions_v2.pdf"
+        }
+      ],
+      "sources": [
+        "https://phakir.re-mic.de/images/PhaKIR_Data_Description_and_Labeling_Instructions_v2.pdf",
+        "https://phakir.re-mic.de/"
+      ],
+      "claims": [
+        "ev-245eac39b2620c6e",
+        "ev-37eba41e9dc4c97d",
+        "ev-5ed1cceb1ea1d58a"
+      ],
+      "note": "Human cholecystectomy. Scheduled training release in 2024 only. Actual deposit date pending."
+    },
+    {
+      "release_id": "r-7c090ba3d1b185fb",
+      "name": "SurgVU",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Workflow recognition",
+          "annotation": "Surgical workflow labels",
+          "scope": null,
+          "evidence_url": "https://surgvu24.grand-challenge.org/data-description/"
+        }
+      ],
+      "sources": [
+        "https://surgvu24.grand-challenge.org/data-description/"
+      ],
+      "claims": [
+        "ev-2412952ebbd435e7"
+      ],
+      "note": "Training sessions can span multiple video files.",
+      "observations": [
+        {
+          "count": 280,
+          "unit": "videos",
+          "scope": "Training",
+          "url": "https://surgvu24.grand-challenge.org/data-description/"
+        },
+        {
+          "count": 155,
+          "unit": "sessions",
+          "scope": "Training",
+          "url": "https://surgvu24.grand-challenge.org/data-description/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-c8fe2dbf9c09d0e4",
+      "name": "Cataract-1K",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://github.com/Negin-Ghamsarian/Cataract-1K",
+        "https://github.com/Negin-Ghamsarian/Cataract-1K/blob/main/README.md"
+      ],
+      "claims": [],
+      "note": "Ophthalmic imaging or surgery. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-20098c243d44406b",
+      "name": "LensID",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://ftp.itec.aau.at/datasets/ovid/LensID/"
+      ],
+      "claims": [],
+      "note": "Ophthalmic imaging or surgery. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-d950c1330bc2bce4",
+      "name": "AutoLaparo",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Phase recognition",
+          "annotation": "Phase labels",
+          "scope": "21 videos",
+          "evidence_url": "https://autolaparo.github.io/"
+        },
+        {
+          "objective": "Camera motion prediction",
+          "annotation": "Motion labels",
+          "scope": "300 ten-second clips",
+          "evidence_url": "https://autolaparo.github.io/"
+        },
+        {
+          "objective": "Segmentation",
+          "annotation": "Masks",
+          "scope": "6 selected frames per clip",
+          "evidence_url": "https://autolaparo.github.io/"
+        }
+      ],
+      "sources": [
+        "https://autolaparo.github.io/"
+      ],
+      "claims": [
+        "ev-13758da7b40daf3a",
+        "ev-b8b64b41a99b6207",
+        "ev-b9676c1c24dff79b",
+        "ev-e0b8cc457015b642"
+      ],
+      "note": "Academic use. Clips nest within hysterectomy procedures.",
+      "observations": [
+        {
+          "count": 300,
+          "unit": "clips",
+          "scope": "Motion prediction",
+          "url": "https://autolaparo.github.io/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-63b8064da6b410a6",
+      "name": "CholecSeg8k",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Semantic segmentation",
+          "annotation": "Semantic masks",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/abs/2012.12453"
+        }
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2012.12453",
+        "https://github.com/cai4cai/cholec_instance_seg"
+      ],
+      "claims": [
+        "ev-44ed5e3a02c1f412",
+        "ev-3e2e86105768ad37",
+        "ev-751ef0c88b169c56"
+      ],
+      "note": "17 clips sampled from Cholec80. Paper year records first arXiv posting (2020).",
+      "uses": [
+        {
+          "task": "CholecInstanceSeg — Reuses CholecSeg8k frames.",
+          "url": "https://github.com/cai4cai/cholec_instance_seg"
+        }
+      ]
+    },
+    {
+      "release_id": "r-137eb5483194e203",
+      "name": "CholecInstanceSeg",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Instrument instance segmentation",
+          "annotation": "Instance masks",
+          "scope": null,
+          "evidence_url": "https://github.com/cai4cai/cholec_instance_seg"
+        },
+        {
+          "objective": "Instrument detection",
+          "annotation": "Bounding boxes",
+          "scope": null,
+          "evidence_url": "https://github.com/cai4cai/cholec_instance_seg"
+        }
+      ],
+      "sources": [
+        "https://github.com/cai4cai/cholec_instance_seg",
+        "https://doi.org/10.1038/s41597-025-05163-w"
+      ],
+      "claims": [
+        "ev-3149b23b659b0a47",
+        "ev-bbfbba96324e13e7",
+        "ev-3e99d34730598ac9",
+        "ev-161bb81f855a4c46"
+      ],
+      "note": "Approximately 41.9k frames and 64.4k tools across 85 procedures."
+    },
+    {
+      "release_id": "r-32ded821e57921c5",
+      "name": "CaDIS",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://cataracts.grand-challenge.org/CaDIS/",
+        "https://arxiv.org/abs/2110.10965",
+        "https://doi.org/10.1016/j.media.2021.102053"
+      ],
+      "claims": [],
+      "note": "Ophthalmic imaging or surgery. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-736bae8333ef7e3a",
+      "name": "Endoscapes2023",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Critical view of safety assessment",
+          "annotation": "Safety criteria",
+          "scope": "11090 frames",
+          "evidence_url": "https://github.com/CAMMA-public/Endoscapes"
+        },
+        {
+          "objective": "Object detection",
+          "annotation": "Bounding boxes",
+          "scope": "1933 frames",
+          "evidence_url": "https://github.com/CAMMA-public/Endoscapes"
+        },
+        {
+          "objective": "Scene segmentation",
+          "annotation": "Masks",
+          "scope": "493 public frames nested in 1933 private annotations",
+          "evidence_url": "https://github.com/CAMMA-public/Endoscapes"
+        }
+      ],
+      "sources": [
+        "https://github.com/CAMMA-public/Endoscapes",
+        "https://doi.org/10.1109/tmi.2023.3333034",
+        "https://github.com/CAMMA-public/camma_dataset_overlaps"
+      ],
+      "claims": [
+        "ev-44971e819dd8c8ff",
+        "ev-fddc52661de4ba53",
+        "ev-d955c5251a5d9a74",
+        "ev-a510550f918c8d63",
+        "ev-a86035ab61ace7c5"
+      ],
+      "note": "Subsets share procedures.",
+      "observations": [
+        {
+          "count": 11090,
+          "unit": "frames",
+          "scope": "CVS201",
+          "url": "https://github.com/CAMMA-public/Endoscapes"
+        },
+        {
+          "count": 1933,
+          "unit": "frames",
+          "scope": "BBox201",
+          "url": "https://github.com/CAMMA-public/Endoscapes"
+        },
+        {
+          "count": 493,
+          "unit": "frames",
+          "scope": "Public Seg50 within BBox201",
+          "url": "https://github.com/CAMMA-public/Endoscapes"
+        },
+        {
+          "count": 1933,
+          "unit": "frames",
+          "scope": "Private Seg201 within BBox201",
+          "url": "https://github.com/CAMMA-public/Endoscapes"
+        }
+      ]
+    },
+    {
+      "release_id": "r-bddbd412e873a13a",
+      "name": "The Dresden Surgical Anatomy Dataset",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Anatomical segmentation",
+          "annotation": "Organ masks",
+          "scope": null,
+          "evidence_url": "https://www.nature.com/articles/s41597-022-01719-2"
+        }
+      ],
+      "sources": [
+        "https://www.nature.com/articles/s41597-022-01719-2",
+        "https://doi.org/10.1038/s41597-022-01719-2",
+        "https://api.datacite.org/dois/10.5281/zenodo.6958337"
+      ],
+      "claims": [
+        "ev-890c298aed16adcb",
+        "ev-8b975d29233165a2",
+        "ev-fd04fe729edcf06e"
+      ],
+      "note": "Script deposit is distinct from image archive."
+    },
+    {
+      "release_id": "r-e2d7295e6e231635",
+      "name": "PolypGen",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Polyp detection",
+          "annotation": "Polyp locations",
+          "scope": null,
+          "evidence_url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn26376615/wiki"
+        },
+        {
+          "objective": "Polyp segmentation",
+          "annotation": "Masks",
+          "scope": null,
+          "evidence_url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn26376615/wiki"
+        }
+      ],
+      "sources": [
+        "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn26376615/wiki",
+        "https://doi.org/10.1038/s41597-023-01981-y"
+      ],
+      "claims": [
+        "ev-7b342f98644d4bc7",
+        "ev-620ebeaf9a998e37",
+        "ev-476850d7e2007523",
+        "ev-ee0c68e99d5bd93e"
+      ],
+      "note": "Single images and sequence frames. Redistribution prohibited by the source."
+    },
+    {
+      "release_id": "r-5079ffd5a2805a8c",
+      "name": "ASU-Mayo polyp database",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Polyp detection",
+          "annotation": "Polyp locations",
+          "scope": null,
+          "evidence_url": "https://knowledge.lancashire.ac.uk/id/eprint/17023/2/17023%20Final%20Version.pdf"
+        }
+      ],
+      "sources": [
+        "https://knowledge.lancashire.ac.uk/id/eprint/17023/2/17023%20Final%20Version.pdf"
+      ],
+      "claims": [
+        "ev-32367e9fff17874e"
+      ],
+      "note": "ASU-Mayo challenge component."
+    },
+    {
+      "release_id": "r-a8878d24dd6044b9",
+      "name": "GynSurg",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Action recognition",
+          "annotation": "Action labels",
+          "scope": "152 videos",
+          "evidence_url": "https://ftp.itec.aau.at/datasets/GynSurge/"
+        },
+        {
+          "objective": "Side effect recognition",
+          "annotation": "Side effect labels",
+          "scope": null,
+          "evidence_url": "https://ftp.itec.aau.at/datasets/GynSurge/"
+        },
+        {
+          "objective": "Instrument segmentation",
+          "annotation": "Instrument masks",
+          "scope": "11352 frames from 10 videos",
+          "evidence_url": "https://ftp.itec.aau.at/datasets/GynSurge/"
+        },
+        {
+          "objective": "Anatomy segmentation",
+          "annotation": "Anatomy masks",
+          "scope": "1010 frames from 5 videos",
+          "evidence_url": "https://ftp.itec.aau.at/datasets/GynSurge/"
+        }
+      ],
+      "sources": [
+        "https://ftp.itec.aau.at/datasets/GynSurge/"
+      ],
+      "claims": [
+        "ev-5b66ae208e0b1849"
+      ],
+      "note": "Gynecological procedures. Subsets overlap. Licence paragraph names ENID. Applicability to GynSurg remains uncertain.",
+      "observations": [
+        {
+          "count": 152,
+          "unit": "videos",
+          "scope": "Gynecologic actions",
+          "url": "https://ftp.itec.aau.at/datasets/GynSurge/"
+        },
+        {
+          "count": 11352,
+          "unit": "frames",
+          "scope": "Instrument segmentation",
+          "url": "https://ftp.itec.aau.at/datasets/GynSurge/"
+        },
+        {
+          "count": 1010,
+          "unit": "frames",
+          "scope": "Anatomy segmentation",
+          "url": "https://ftp.itec.aau.at/datasets/GynSurge/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-b1d2cad9c195f844",
+      "name": "SurgT: Surgical Track",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Surgical tracking",
+          "annotation": "Tracks",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/abs/2302.03022"
+        }
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2302.03022"
+      ],
+      "claims": [
+        "ev-fd711cded1e3891d",
+        "ev-a3bc0daf4557396e",
+        "ev-370ce2aef0769ce8"
+      ],
+      "note": "Stereo views share cases. Paper year records first arXiv posting (2023).",
+      "observations": [
+        {
+          "count": 20,
+          "unit": "cases",
+          "scope": "Clinical",
+          "url": "https://arxiv.org/abs/2302.03022"
+        }
+      ]
+    },
+    {
+      "release_id": "r-f910fae330546b17",
+      "name": "STIR",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Tissue tracking",
+          "annotation": "Infrared reference points",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/abs/2309.16782"
+        }
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2309.16782"
+      ],
+      "claims": [
+        "ev-534bfefd24d40e20",
+        "ev-27521c385ed0cbc1"
+      ],
+      "note": "Over 3000 infrared labels. Paper year records first arXiv posting (2023)."
+    },
+    {
+      "release_id": "r-5cbca508a6fb72dc",
+      "name": "HiSWA-RLLS",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Step recognition",
+          "annotation": "Step labels",
+          "scope": null,
+          "evidence_url": "https://opencas.dkfz.de/endovis/wp-content/uploads/2024/05/39-Endoscopic-Vision-Challenge-2024.pdf"
+        },
+        {
+          "objective": "Task recognition",
+          "annotation": "Task labels",
+          "scope": null,
+          "evidence_url": "https://opencas.dkfz.de/endovis/wp-content/uploads/2024/05/39-Endoscopic-Vision-Challenge-2024.pdf"
+        },
+        {
+          "objective": "Activity recognition",
+          "annotation": "Activity labels",
+          "scope": null,
+          "evidence_url": "https://opencas.dkfz.de/endovis/wp-content/uploads/2024/05/39-Endoscopic-Vision-Challenge-2024.pdf"
+        }
+      ],
+      "sources": [
+        "https://opencas.dkfz.de/endovis/wp-content/uploads/2024/05/39-Endoscopic-Vision-Challenge-2024.pdf",
+        "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn54626087/wiki"
+      ],
+      "claims": [
+        "ev-fe636c51ebb85663",
+        "ev-ef99e7a2dcd7ab12"
+      ],
+      "note": "Four steps, 12 tasks and 34 activities."
+    },
+    {
+      "release_id": "r-bdf88b11747b28b7",
+      "name": "Egosurgery",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://github.com/Fujiry0/EgoSurgery"
+      ],
+      "claims": [],
+      "note": "External, open or instructional video. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-3d2cc121f072a6c4",
+      "name": "TN-SCUI2020",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://tn-scui2020.grand-challenge.org/"
+      ],
+      "claims": [],
+      "note": "Ultrasound. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-e6ce6acff7c361d4",
+      "name": "EchoNet-Dynamic",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://echonet.github.io/dynamic/index.html"
+      ],
+      "claims": [],
+      "note": "Ultrasound. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-977305d930862bc3",
+      "name": "Gastrointestinal Atlas",
+      "group": "endoscopy",
+      "tasks": [],
+      "sources": [
+        "http://www.gastrointestinalatlas.com/english/english.html"
+      ],
+      "claims": [
+        "ev-1eaa96171b76d55b"
+      ],
+      "note": "Educational atlas with over 5000 videos. No benchmark inferred."
+    },
+    {
+      "release_id": "r-ee17729748444c30",
+      "name": "Cataract-101",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://api.datacite.org/dois/10.5281/zenodo.1220951",
+        "https://ftp.itec.aau.at/datasets/ovid/relevant-cat-actions/index.html"
+      ],
+      "claims": [],
+      "note": "Ophthalmic imaging or surgery. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-17c5597bda0055a3",
+      "name": "MedVidQA",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://opendatalab.org.cn/MedVidQA/download"
+      ],
+      "claims": [],
+      "note": "External, open or instructional video. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-54b4a5349873b5a9",
+      "name": "HMC-QU",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://aistudio.baidu.com/datasetdetail/102406"
+      ],
+      "claims": [],
+      "note": "Ultrasound. No endoscopic stream identified in screening."
+    },
+    {
+      "release_id": "r-7e0d0a9b8e815f68",
+      "name": "Endovis 2019-SCRE",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Depth estimation",
+          "annotation": "Depth maps",
+          "scope": null,
+          "evidence_url": "https://endovissub2019-scared.grand-challenge.org/"
+        }
+      ],
+      "sources": [
+        "https://endovissub2019-scared.grand-challenge.org/"
+      ],
+      "claims": [
+        "ev-c34184b63b7e5cee"
+      ],
+      "note": "Stereo reconstruction."
+    },
+    {
+      "release_id": "r-99f7fa16c868f353",
+      "name": "HyperKvasir",
+      "group": "endoscopy",
+      "tasks": [],
+      "sources": [
+        "https://www.nature.com/articles/s41597-020-00622-y",
+        "https://github.com/simula/hyper-kvasir"
+      ],
+      "claims": [
+        "ev-8a13f21d10b53af8",
+        "ev-b72a6ddb07258a38",
+        "ev-7e813640bc4e87d4"
+      ],
+      "note": "Video view of HyperKvasir. Do not add to parent."
+    },
+    {
+      "release_id": "r-c571b0bedd3b87ea",
+      "name": "ERS",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Finding classification",
+          "annotation": "Finding labels",
+          "scope": null,
+          "evidence_url": "https://cvlab.eti.pg.gda.pl/en/publications/endoscopy-dataset"
+        }
+      ],
+      "sources": [
+        "https://cvlab.eti.pg.gda.pl/en/publications/endoscopy-dataset"
+      ],
+      "claims": [
+        "ev-cb3acac657e04799",
+        "ev-83f6baddd129f5a1",
+        "ev-e04b6498183e2dad",
+        "ev-6d78bb7794d660b2",
+        "ev-bc08653451b00bce"
+      ],
+      "note": "Approximately 3600 precise and 22600 approximate masks in flexible and capsule video. Approximate neighboring labels differ from precise annotations."
+    },
+    {
+      "release_id": "r-e6337a77b6c1d7f0",
+      "name": "SUN-SEG",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Video polyp segmentation",
+          "annotation": "Polyp masks",
+          "scope": null,
+          "evidence_url": "https://github.com/GewelsJI/VPS/blob/main/docs/DATA_DESCRIPTION.md"
+        }
+      ],
+      "sources": [
+        "https://github.com/GewelsJI/VPS/blob/main/docs/DATA_DESCRIPTION.md",
+        "https://github.com/GewelsJI/VPS",
+        "https://doi.org/10.1007/s11633-022-1371-y"
+      ],
+      "claims": [
+        "ev-2133187774da0fa9",
+        "ev-c81c6f4e1a81deee",
+        "ev-4bb1f42b5ac7f666",
+        "ev-be4dbffec0685fa6",
+        "ev-1e08350732b16e6c"
+      ],
+      "note": "Positive and negative frame counts partition one collection. Clip totals withheld.",
+      "observations": [
+        {
+          "count": 49136,
+          "unit": "frames",
+          "scope": "Positive",
+          "url": "https://github.com/GewelsJI/VPS/blob/main/docs/DATA_DESCRIPTION.md"
+        },
+        {
+          "count": 109554,
+          "unit": "frames",
+          "scope": "Negative",
+          "url": "https://github.com/GewelsJI/VPS/blob/main/docs/DATA_DESCRIPTION.md"
+        }
+      ]
+    },
+    {
+      "release_id": "r-08b22fef45512b15",
+      "name": "SARAS-MESAD",
+      "group": "endoscopy",
+      "tasks": [
+        {
+          "objective": "Action detection",
+          "annotation": "Action annotations",
+          "scope": null,
+          "evidence_url": "https://saras-mesad.grand-challenge.org/dataset/"
+        }
+      ],
+      "sources": [
+        "https://saras-mesad.grand-challenge.org/dataset/"
+      ],
+      "claims": [
+        "ev-72024c8e585bc2f6",
+        "ev-d90873db5ecd295e",
+        "ev-12b0b32e1e393c89"
+      ],
+      "note": "Real and phantom domains have 21 and 14 classes with 11 shared.",
+      "observations": [
+        {
+          "count": 23366,
+          "unit": "frames",
+          "scope": "Training real",
+          "url": "https://saras-mesad.grand-challenge.org/dataset/"
+        },
+        {
+          "count": 22609,
+          "unit": "frames",
+          "scope": "Training phantom",
+          "url": "https://saras-mesad.grand-challenge.org/dataset/"
+        },
+        {
+          "count": 2024,
+          "unit": "frames",
+          "scope": "Validation real",
+          "url": "https://saras-mesad.grand-challenge.org/dataset/"
+        },
+        {
+          "count": 2285,
+          "unit": "frames",
+          "scope": "Validation phantom",
+          "url": "https://saras-mesad.grand-challenge.org/dataset/"
+        }
+      ]
+    },
+    {
+      "release_id": "r-22ebe07fc5881a19",
+      "name": "Ophora-160K",
+      "group": "excluded",
+      "tasks": [],
+      "sources": [
+        "https://github.com/uni-medical/Ophora",
+        "https://arxiv.org/abs/2505.07449"
+      ],
+      "claims": [],
+      "note": "Ophthalmic imaging or surgery. No endoscopic stream identified in screening."
+    }
+  ],
+  "edges": [
+    {
+      "from_release": "r-08b22fef45512b15",
+      "to_release": "r-8ec9c7ff68f960c8",
+      "description": "Shared project documentation. Check task, edition and sample identifiers before pooling.",
+      "relation": "related view",
+      "source_url": "https://saras-mesad.grand-challenge.org/dataset/"
+    },
+    {
+      "from_release": "r-b78022e807972b25",
+      "to_release": "r-51e520b784566061",
+      "description": "Shared project documentation. Check task, edition and sample identifiers before pooling.",
+      "relation": "related view",
+      "source_url": "https://polyp.grand-challenge.org/"
+    },
+    {
+      "from_release": "r-9b0c18e520fc7586",
+      "to_release": "r-f48bf95b416d2c94",
+      "description": "Shared project documentation. Check task, edition and sample identifiers before pooling.",
+      "relation": "related view",
+      "source_url": "https://camma.unistra.fr/datasets/"
+    },
+    {
+      "from_release": "r-9daca6413c6c1edc",
+      "to_release": "r-b2126b24d93f3931",
+      "description": "Shared project documentation. Check task, edition and sample identifiers before pooling.",
+      "relation": "related view",
+      "source_url": "https://aidasub-cleceliachy.grand-challenge.org/"
+    },
+    {
+      "from_release": "r-bec6b82b47fd2e3b",
+      "to_release": "r-5a0f515b1a6a1aba",
+      "description": "Shared project documentation. Check task, edition and sample identifiers before pooling.",
+      "relation": "related view",
+      "source_url": "https://aidasub-clebarrett.grand-challenge.org/home/"
+    },
+    {
+      "from_release": "r-7a59c432290a06ab",
+      "to_release": "r-d6cc06fcec0d697b",
+      "description": "Shared project documentation. Check task, edition and sample identifiers before pooling.",
+      "relation": "related view",
+      "source_url": "https://aidasub-chromogastro.grand-challenge.org/home/"
+    },
+    {
+      "from_release": "r-3a102baf717a2fd9",
+      "to_release": "r-0a44a51a2d3a2c9c",
+      "description": "Shared project documentation. Check task, edition and sample identifiers before pooling.",
+      "relation": "related view",
+      "source_url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25313156/wiki/610166"
+    },
+    {
+      "from_release": "r-e6337a77b6c1d7f0",
+      "to_release": "r-de0f6b61f88daa6c",
+      "description": "Shared project documentation. Check task, edition and sample identifiers before pooling.",
+      "relation": "related view",
+      "source_url": "https://github.com/GewelsJI/VPS/blob/main/docs/DATA_DESCRIPTION.md"
+    },
+    {
+      "from_release": "r-23779951aa9c8b86",
+      "to_release": "r-aeee670f784b73e2",
+      "description": "Shared project documentation. Check task, edition and sample identifiers before pooling.",
+      "relation": "related view",
+      "source_url": "https://giana.grand-challenge.org/"
+    },
+    {
+      "from_release": "r-b64bfc62ce570801",
+      "to_release": "r-f58a63b2c9b304ed",
+      "description": "Shared project documentation. Check task, edition and sample identifiers before pooling.",
+      "relation": "related view",
+      "source_url": "https://endovissub-instrument.grand-challenge.org/Data/"
+    },
+    {
+      "from_release": "r-6ee2093879bd48a7",
+      "to_release": "r-0ebe8ab897c8039a",
+      "description": "Shared project documentation. Check task, edition and sample identifiers before pooling.",
+      "relation": "related view",
+      "source_url": "https://endovissub2018-roboticscenesegmentation.grand-challenge.org/Data/"
+    },
+    {
+      "from_release": "r-c467c9a9ec48af07",
+      "to_release": "r-3b995cbc5f9f492f",
+      "description": "Shared project documentation. Check task, edition and sample identifiers before pooling.",
+      "relation": "related view",
+      "source_url": "https://arxiv.org/abs/2401.15753"
+    },
+    {
+      "from_release": "r-18f039843f8e5b26",
+      "to_release": "r-32e745cd136e030f",
+      "description": "Shared project documentation. Check task, edition and sample identifiers before pooling.",
+      "relation": "related view",
+      "source_url": "https://arxiv.org/pdf/2306.16741"
+    },
+    {
+      "from_release": "r-b6d5d530792ee68f",
+      "to_release": "r-f32e885f79fab35e",
+      "description": "Shared project documentation. Check task, edition and sample identifiers before pooling.",
+      "relation": "related view",
+      "source_url": "https://arxiv.org/abs/2407.11906"
+    },
+    {
+      "from_release": "r-572ec375676f0fed",
+      "to_release": "r-4764542acb7dbc64",
+      "description": "Shared project documentation. Check task, edition and sample identifiers before pooling.",
+      "relation": "related view",
+      "source_url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn54124209/wiki/628031"
+    },
+    {
+      "from_release": "r-33820d1a37de8b62",
+      "to_release": "r-c77505163c998b4c",
+      "description": "Shared project documentation. Check task, edition and sample identifiers before pooling.",
+      "relation": "related view",
+      "source_url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn53137385/wiki/626696"
+    },
+    {
+      "from_release": "r-99f7fa16c868f353",
+      "to_release": "r-c9c5ceac9442f926",
+      "description": "Shared project documentation. Check task, edition and sample identifiers before pooling.",
+      "relation": "related view",
+      "source_url": "https://www.nature.com/articles/s41597-020-00622-y"
+    },
+    {
+      "from_release": "r-07804dc01f2f694a",
+      "to_release": "r-3b995cbc5f9f492f",
+      "description": "Shared project documentation. Check task, edition and sample identifiers before pooling.",
+      "relation": "related view",
+      "source_url": "https://arxiv.org/abs/2401.15753"
+    },
+    {
+      "from_release": "r-4e45f0eab6a0c9ff",
+      "to_release": "r-c82c7fa161c9ba89",
+      "description": "Polyp subset of Kvasir v2 with masks. Parent edition unspecified in import.",
+      "relation": "derived_from",
+      "source_url": "https://datasets.simula.no/kvasir-seg/"
+    },
+    {
+      "from_release": "r-df123fcd0c52257a",
+      "to_release": "r-9b0c18e520fc7586",
+      "description": "Box annotations on frames from ten source videos.",
+      "relation": "extracted_from",
+      "source_url": "https://ai.stanford.edu/~syyeung/tooldetection.html"
+    },
+    {
+      "from_release": "r-14f048f697840995",
+      "to_release": "r-7ab282bdbf1f6402",
+      "description": "Shared training clips across editions.",
+      "relation": "overlaps_with",
+      "source_url": "https://surgtoolloc23.grand-challenge.org/data-description/"
+    },
+    {
+      "from_release": "r-66dc631c6da0520e",
+      "to_release": "r-cec623fed2d14156",
+      "description": "Triplet challenge uses CholecT50.",
+      "relation": "derived_from",
+      "source_url": "https://cholectriplet2022.grand-challenge.org/"
+    },
+    {
+      "from_release": "r-137eb5483194e203",
+      "to_release": "r-63b8064da6b410a6",
+      "description": "Reuses CholecSeg8k frames.",
+      "relation": "overlaps_with",
+      "source_url": "https://github.com/cai4cai/cholec_instance_seg"
+    },
+    {
+      "from_release": "r-137eb5483194e203",
+      "to_release": "r-cec623fed2d14156",
+      "description": "Includes frames from CholecT50.",
+      "relation": "overlaps_with",
+      "source_url": "https://github.com/cai4cai/cholec_instance_seg"
+    },
+    {
+      "from_release": "r-137eb5483194e203",
+      "to_release": "r-7852b0f4972c46f4",
+      "description": "Includes Cholec80 material.",
+      "relation": "overlaps_with",
+      "source_url": "https://github.com/cai4cai/cholec_instance_seg"
+    },
+    {
+      "from_release": "r-a9ee1166ebe0125e",
+      "to_release": "r-7852b0f4972c46f4",
+      "description": "Shared cholecystectomy videos.",
+      "relation": "overlaps_with",
+      "source_url": "https://camma.unistra.fr/datasets/"
+    },
+    {
+      "from_release": "r-7c090ba3d1b185fb",
+      "to_release": "r-14f048f697840995",
+      "description": "Expanded training data and task labels.",
+      "relation": "overlaps_with",
+      "source_url": "https://surgvu24.grand-challenge.org/data-description/"
+    },
+    {
+      "from_release": "r-32e745cd136e030f",
+      "to_release": "r-c9c5ceac9442f926",
+      "description": "HyperKvasir in pretraining table.",
+      "relation": "derived_from",
+      "source_url": "https://arxiv.org/pdf/2306.16741"
+    },
+    {
+      "from_release": "r-32e745cd136e030f",
+      "to_release": "r-de0f6b61f88daa6c",
+      "description": "SUN-SEG in pretraining table.",
+      "relation": "derived_from",
+      "source_url": "https://arxiv.org/pdf/2306.16741"
+    },
+    {
+      "from_release": "r-cec623fed2d14156",
+      "to_release": "r-7852b0f4972c46f4",
+      "description": "45 shared videos.",
+      "relation": "related view",
+      "source_url": "https://github.com/CAMMA-public/cholect50"
+    },
+    {
+      "from_release": "r-63b8064da6b410a6",
+      "to_release": "r-7852b0f4972c46f4",
+      "description": "17 source clips.",
+      "relation": "related view",
+      "source_url": "https://arxiv.org/abs/2012.12453"
+    },
+    {
+      "from_release": "r-fcd3d58e2b5993d8",
+      "to_release": "r-e2d7295e6e231635",
+      "description": "PolypGen centers used in challenge.",
+      "relation": "related view",
+      "source_url": "https://www.nature.com/articles/s41597-023-01981-y"
+    },
+    {
+      "from_release": "r-51e520b784566061",
+      "to_release": "r-38946b06c489d601",
+      "description": "CVC-ClinicDB training component.",
+      "relation": "related view",
+      "source_url": "https://polyp.grand-challenge.org/CVCClinicDB/"
+    },
+    {
+      "from_release": "r-1accd2aa40fe82c9",
+      "to_release": "r-38946b06c489d601",
+      "description": "EndoSceneStill includes ClinicDB if name is correct.",
+      "relation": "related view",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5549472/"
+    },
+    {
+      "from_release": "r-de0f6b61f88daa6c",
+      "to_release": null,
+      "description": "Video polyp annotations.",
+      "relation": "related view",
+      "source_url": "https://github.com/GewelsJI/VPS/blob/main/docs/DATA_DESCRIPTION.md",
+      "source_collection": "SUN"
+    },
+    {
+      "from_release": "r-8a2a67e267d55339",
+      "to_release": null,
+      "description": "Capsule polyp masks.",
+      "relation": "related view",
+      "source_url": "https://github.com/DebeshJha/Kvasircapsule-SEG",
+      "source_collection": "Kvasir-Capsule"
+    },
+    {
+      "from_release": "r-4764542acb7dbc64",
+      "to_release": null,
+      "description": "Selected colonoscopy batches.",
+      "relation": "related view",
+      "source_url": "https://repo-prod.prod.sagebase.org/repo/v1/entity/syn54124209/wiki/628031",
+      "source_collection": "EndoMapper"
+    },
+    {
+      "from_release": "r-32e745cd136e030f",
+      "to_release": null,
+      "description": "Capsule pretraining input.",
+      "relation": "related view",
+      "source_url": "https://arxiv.org/pdf/2306.16741",
+      "source_collection": "Kvasir-Capsule"
+    },
+    {
+      "from_release": "r-736bae8333ef7e3a",
+      "to_release": "r-7852b0f4972c46f4",
+      "description": "Five Endoscapes training videos and one validation video appear in Cholec80 test.",
+      "relation": "overlaps_with",
+      "source_url": "https://github.com/CAMMA-public/camma_dataset_overlaps"
+    },
+    {
+      "from_release": "r-736bae8333ef7e3a",
+      "to_release": "r-cec623fed2d14156",
+      "description": "Four training and two validation videos overlap CholecT50 training.",
+      "relation": "overlaps_with",
+      "source_url": "https://github.com/CAMMA-public/camma_dataset_overlaps"
+    }
+  ]
+}

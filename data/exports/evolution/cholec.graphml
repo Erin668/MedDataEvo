@@ -1,0 +1,331 @@
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d30" for="edge" attr.name="evidence_urls" attr.type="string" />
+  <key id="d29" for="edge" attr.name="references" attr.type="string" />
+  <key id="d28" for="edge" attr.name="evidence" attr.type="string" />
+  <key id="d27" for="edge" attr.name="types" attr.type="string" />
+  <key id="d26" for="edge" attr.name="status" attr.type="string" />
+  <key id="d25" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d24" for="edge" attr.name="target" attr.type="string" />
+  <key id="d23" for="edge" attr.name="source" attr.type="string" />
+  <key id="d22" for="edge" attr.name="id" attr.type="string" />
+  <key id="d21" for="edge" attr.name="case" attr.type="string" />
+  <key id="d20" for="edge" attr.name="directional" attr.type="boolean" />
+  <key id="d19" for="node" attr.name="evidence_urls" attr.type="string" />
+  <key id="d18" for="node" attr.name="position" attr.type="string" />
+  <key id="d17" for="node" attr.name="inventory_release" attr.type="string" />
+  <key id="d16" for="node" attr.name="references" attr.type="string" />
+  <key id="d15" for="node" attr.name="observations" attr.type="string" />
+  <key id="d14" for="node" attr.name="capability" attr.type="string" />
+  <key id="d13" for="node" attr.name="objective" attr.type="string" />
+  <key id="d12" for="node" attr.name="supervision" attr.type="string" />
+  <key id="d11" for="node" attr.name="sample" attr.type="string" />
+  <key id="d10" for="node" attr.name="origin" attr.type="string" />
+  <key id="d9" for="node" attr.name="event" attr.type="string" />
+  <key id="d8" for="node" attr.name="year" attr.type="long" />
+  <key id="d7" for="node" attr.name="name" attr.type="string" />
+  <key id="d6" for="node" attr.name="id" attr.type="string" />
+  <key id="d5" for="node" attr.name="case" attr.type="string" />
+  <key id="d4" for="graph" attr.name="sources" attr.type="string" />
+  <key id="d3" for="graph" attr.name="taxonomy" attr.type="string" />
+  <key id="d2" for="graph" attr.name="ledger" attr.type="string" />
+  <key id="d1" for="graph" attr.name="scope" attr.type="string" />
+  <key id="d0" for="graph" attr.name="directed" attr.type="boolean" />
+  <graph edgedefault="directed">
+    <node id="c80">
+      <data key="d5">cholec</data>
+      <data key="d6">c80</data>
+      <data key="d7">Cholec80</data>
+      <data key="d8">2016</data>
+      <data key="d9">EndoNet preprint</data>
+      <data key="d10">Hospital of Strasbourg, 13 surgeons</data>
+      <data key="d11">80 laparoscopic cholecystectomy videos</data>
+      <data key="d12">Phase at 25 Hz and tool presence at 1 Hz</data>
+      <data key="d13">Recognize operative phases and tools</data>
+      <data key="d14">Workflow recognition</data>
+      <data key="d15">Source surgical recordings</data>
+      <data key="d16">["O", "F"]</data>
+      <data key="d17">r-7852b0f4972c46f4</data>
+      <data key="d18">[0, 0]</data>
+      <data key="d19">["https://arxiv.org/pdf/1602.03012", "https://camma.unistra.fr/datasets/"]</data>
+    </node>
+    <node id="seg">
+      <data key="d5">cholec</data>
+      <data key="d6">seg</data>
+      <data key="d7">CholecSeg8k</data>
+      <data key="d8">2020</data>
+      <data key="d9">Preprint</data>
+      <data key="d10">17 Cholec80 clips</data>
+      <data key="d11">8,080 frames with semantic labels</data>
+      <data key="d12">Thirteen pixel classes</data>
+      <data key="d13">Delineate instruments and surgical anatomy</data>
+      <data key="d14">Semantic scene segmentation</data>
+      <data key="d15">Reused frames with new targets</data>
+      <data key="d16">["G"]</data>
+      <data key="d17">r-63b8064da6b410a6</data>
+      <data key="d18">[1, 0]</data>
+      <data key="d19">["https://arxiv.org/abs/2012.12453"]</data>
+    </node>
+    <node id="ins">
+      <data key="d5">cholec</data>
+      <data key="d6">ins</data>
+      <data key="d7">CholecInstanceSeg</data>
+      <data key="d8">2025</data>
+      <data key="d9">Dataset paper</data>
+      <data key="d10">CholecSeg8k, CholecT50 and additional Cholec80 videos</data>
+      <data key="d11">Approximately 41,900 annotated frames from 85 procedures</data>
+      <data key="d12">Tool masks with instance identifiers</data>
+      <data key="d13">Separate individual instruments</data>
+      <data key="d14">Instance segmentation and detection</data>
+      <data key="d15">Pooled recordings with new instance supervision</data>
+      <data key="d16">["Z"]</data>
+      <data key="d17">r-137eb5483194e203</data>
+      <data key="d18">[2, 0]</data>
+      <data key="d19">["https://github.com/cai4cai/cholec_instance_seg"]</data>
+    </node>
+    <node id="t45">
+      <data key="d5">cholec</data>
+      <data key="d6">t45</data>
+      <data key="d7">CholecT45</data>
+      <data key="d8">2022</data>
+      <data key="d9">Public release</data>
+      <data key="d10">45 Cholec80 operations</data>
+      <data key="d11">Video frames with instrument, verb and target</data>
+      <data key="d12">Action triplets at sampled times</data>
+      <data key="d13">Recognize fine-grained activity</data>
+      <data key="d14">Compositional action recognition</data>
+      <data key="d15">Reused operations with new action labels</data>
+      <data key="d16">["F", "T"]</data>
+      <data key="d18">[0, 1]</data>
+      <data key="d19">["https://camma.unistra.fr/datasets/", "https://github.com/CAMMA-public/cholect50"]</data>
+    </node>
+    <node id="t50">
+      <data key="d5">cholec</data>
+      <data key="d6">t50</data>
+      <data key="d7">CholecT50</data>
+      <data key="d8">2023</data>
+      <data key="d9">Public release</data>
+      <data key="d10">45 Cholec80 videos plus five from the larger Cholec120 pool</data>
+      <data key="d11">50 videos sampled at 1 Hz</data>
+      <data key="d12">100 triplet categories and spatial links on five videos</data>
+      <data key="d13">Recognize and localize actions</data>
+      <data key="d14">Instrument&#8211;action&#8211;target grounding</data>
+      <data key="d15">Five additional archived videos relative to T45</data>
+      <data key="d16">["F", "T"]</data>
+      <data key="d17">r-cec623fed2d14156</data>
+      <data key="d18">[1, 1]</data>
+      <data key="d19">["https://camma.unistra.fr/datasets/", "https://github.com/CAMMA-public/cholect50"]</data>
+    </node>
+    <node id="esc">
+      <data key="d5">cholec</data>
+      <data key="d6">esc</data>
+      <data key="d7">Endoscapes2023</data>
+      <data key="d8">2023</data>
+      <data key="d9">Edition label</data>
+      <data key="d10">201 laparoscopic procedures with documented CAMMA overlap</data>
+      <data key="d11">Selected dissection frames from 201 videos</data>
+      <data key="d12">Three experts assessed the critical view of safety on 11,090 frames</data>
+      <data key="d13">Assess safety criteria during dissection</data>
+      <data key="d14">Frame-level safety assessment</data>
+      <data key="d15">Partially shared operations, remainder unlinked</data>
+      <data key="d16">["U", "X"]</data>
+      <data key="d17">r-736bae8333ef7e3a</data>
+      <data key="d18">[0, 2]</data>
+      <data key="d19">["https://github.com/CAMMA-public/Endoscapes", "https://github.com/CAMMA-public/camma_dataset_overlaps"]</data>
+    </node>
+    <node id="box">
+      <data key="d5">cholec</data>
+      <data key="d6">box</data>
+      <data key="d7">Endoscapes BBox201</data>
+      <data key="d8">2023</data>
+      <data key="d9">Edition subset</data>
+      <data key="d10">Endoscapes dissection regions</data>
+      <data key="d11">1,933 frames from 201 procedures</data>
+      <data key="d12">Six categories of anatomy and tool boxes</data>
+      <data key="d13">Locate relevant structures</data>
+      <data key="d14">Object detection</data>
+      <data key="d15">Same procedures with new spatial annotations</data>
+      <data key="d16">["U"]</data>
+      <data key="d17">r-736bae8333ef7e3a</data>
+      <data key="d18">[1, 2]</data>
+      <data key="d19">["https://github.com/CAMMA-public/Endoscapes"]</data>
+    </node>
+    <node id="mask">
+      <data key="d5">cholec</data>
+      <data key="d6">mask</data>
+      <data key="d7">Endoscapes Seg50</data>
+      <data key="d8">2023</data>
+      <data key="d9">Edition subset</data>
+      <data key="d10">Public subset of BBox201</data>
+      <data key="d11">493 frames from 50 procedures</data>
+      <data key="d12">Semantic and instance masks</data>
+      <data key="d13">Delineate objects within the selected scenes</data>
+      <data key="d14">Semantic and instance segmentation</data>
+      <data key="d15">Subset of annotated frames with new masks</data>
+      <data key="d16">["U"]</data>
+      <data key="d17">r-736bae8333ef7e3a</data>
+      <data key="d18">[2, 2]</data>
+      <data key="d19">["https://github.com/CAMMA-public/Endoscapes"]</data>
+    </node>
+    <edge source="c80" target="seg">
+      <data key="d20">True</data>
+      <data key="d21">cholec</data>
+      <data key="d22">E17</data>
+      <data key="d23">c80</data>
+      <data key="d24">seg</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Task reformulation"]</data>
+      <data key="d28">All 8,080 labeled frames were sampled from 17 source clips. Semantic masks change temporal recognition into dense prediction.</data>
+      <data key="d29">["G"]</data>
+      <data key="d30">["https://arxiv.org/abs/2012.12453"]</data>
+    </edge>
+    <edge source="c80" target="t45">
+      <data key="d20">True</data>
+      <data key="d21">cholec</data>
+      <data key="d22">E18</data>
+      <data key="d23">c80</data>
+      <data key="d24">t45</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Task reformulation"]</data>
+      <data key="d28">The initial triplet release annotates 45 videos from the workflow collection with structured actions.</data>
+      <data key="d29">["F", "T"]</data>
+      <data key="d30">["https://camma.unistra.fr/datasets/", "https://github.com/CAMMA-public/cholect50"]</data>
+    </edge>
+    <edge source="c80" target="t50">
+      <data key="d20">True</data>
+      <data key="d21">cholec</data>
+      <data key="d22">E20</data>
+      <data key="d23">c80</data>
+      <data key="d24">t50</data>
+      <data key="d25">composition</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">[]</data>
+      <data key="d28">The parent contributes 45 of 50 videos. This redundant composition fact is excluded as a separate transformation.</data>
+      <data key="d29">["T"]</data>
+      <data key="d30">["https://github.com/CAMMA-public/cholect50"]</data>
+    </edge>
+    <edge source="c80" target="ins">
+      <data key="d20">True</data>
+      <data key="d21">cholec</data>
+      <data key="d22">E21</data>
+      <data key="d23">c80</data>
+      <data key="d24">ins</data>
+      <data key="d25">integration</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Task reformulation", "Dataset combination"]</data>
+      <data key="d28">The sparse partition samples 28 Cholec80 videos outside both the triplet and semantic sources.</data>
+      <data key="d29">["Z"]</data>
+      <data key="d30">["https://github.com/cai4cai/cholec_instance_seg"]</data>
+    </edge>
+    <edge source="c80" target="esc">
+      <data key="d20">False</data>
+      <data key="d21">cholec</data>
+      <data key="d22">E24</data>
+      <data key="d23">c80</data>
+      <data key="d24">esc</data>
+      <data key="d25">overlap</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">[]</data>
+      <data key="d28">The authors match five Cholec80 test videos to Endoscapes training and one to validation. The matrix establishes shared operations only.</data>
+      <data key="d29">["X"]</data>
+      <data key="d30">["https://github.com/CAMMA-public/camma_dataset_overlaps"]</data>
+    </edge>
+    <edge source="seg" target="ins">
+      <data key="d20">True</data>
+      <data key="d21">cholec</data>
+      <data key="d22">E22</data>
+      <data key="d23">seg</data>
+      <data key="d24">ins</data>
+      <data key="d25">integration</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Task reformulation", "Dataset combination"]</data>
+      <data key="d28">All 8,080 source frames are retained. Tool instance IDs allow separate objects of one class to be distinguished.</data>
+      <data key="d29">["Z"]</data>
+      <data key="d30">["https://github.com/cai4cai/cholec_instance_seg"]</data>
+    </edge>
+    <edge source="seg" target="t45">
+      <data key="d20">False</data>
+      <data key="d21">cholec</data>
+      <data key="d22">E28</data>
+      <data key="d23">seg</data>
+      <data key="d24">t45</data>
+      <data key="d25">candidate</data>
+      <data key="d26">suspected</data>
+      <data key="d27">[]</data>
+      <data key="d28">Both select Cholec80 material. A common operation or frame requires a source mapping between the clips and the 45 videos.</data>
+      <data key="d29">["G", "T"]</data>
+      <data key="d30">["https://arxiv.org/abs/2012.12453", "https://github.com/CAMMA-public/cholect50"]</data>
+    </edge>
+    <edge source="t45" target="t50">
+      <data key="d20">True</data>
+      <data key="d21">cholec</data>
+      <data key="d22">E19</data>
+      <data key="d23">t45</data>
+      <data key="d24">t50</data>
+      <data key="d25">expansion</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Dataset expansion", "Annotation enrichment"]</data>
+      <data key="d28">The authors explicitly identify the smaller subset. The full edition includes five further videos and spatial box-to-triplet links on five videos. The identity of those two groups need not coincide.</data>
+      <data key="d29">["T"]</data>
+      <data key="d30">["https://github.com/CAMMA-public/cholect50"]</data>
+    </edge>
+    <edge source="t50" target="ins">
+      <data key="d20">True</data>
+      <data key="d21">cholec</data>
+      <data key="d22">E23</data>
+      <data key="d23">t50</data>
+      <data key="d24">ins</data>
+      <data key="d25">integration</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Task reformulation", "Dataset combination"]</data>
+      <data key="d28">Fifteen sequences contribute all provided frames and 35 are sampled sparsely. The resulting task identifies individual tools.</data>
+      <data key="d29">["Z"]</data>
+      <data key="d30">["https://github.com/cai4cai/cholec_instance_seg"]</data>
+    </edge>
+    <edge source="t50" target="esc">
+      <data key="d20">False</data>
+      <data key="d21">cholec</data>
+      <data key="d22">E25</data>
+      <data key="d23">t50</data>
+      <data key="d24">esc</data>
+      <data key="d25">overlap</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">[]</data>
+      <data key="d28">Four Endoscapes training and two validation videos match CholecT50 training videos. This is a pairwise count.</data>
+      <data key="d29">["X"]</data>
+      <data key="d30">["https://github.com/CAMMA-public/camma_dataset_overlaps"]</data>
+    </edge>
+    <edge source="esc" target="box">
+      <data key="d20">True</data>
+      <data key="d21">cholec</data>
+      <data key="d22">E26</data>
+      <data key="d23">esc</data>
+      <data key="d24">box</data>
+      <data key="d25">task_view</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Task reformulation"]</data>
+      <data key="d28">The box view samples dissection regions every 30 seconds from the same 201 videos. Exact correspondence to every safety rating is unasserted.</data>
+      <data key="d29">["U"]</data>
+      <data key="d30">["https://github.com/CAMMA-public/Endoscapes"]</data>
+    </edge>
+    <edge source="box" target="mask">
+      <data key="d20">True</data>
+      <data key="d21">cholec</data>
+      <data key="d22">E27</data>
+      <data key="d23">box</data>
+      <data key="d24">mask</data>
+      <data key="d25">task_view</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Task reformulation"]</data>
+      <data key="d28">The public mask subset lies strictly inside BBox201. Pixel-level delineation is added on selected frames.</data>
+      <data key="d29">["U"]</data>
+      <data key="d30">["https://github.com/CAMMA-public/Endoscapes"]</data>
+    </edge>
+    <data key="d0">True</data>
+    <data key="d1">cholec</data>
+    <data key="d2">data/verified/evolution.json</data>
+    <data key="d3">{"New clinical data collection": "Newly acquired patient imaging or procedures documented for a derivative. Reader studies count separately from acquisition.", "Dataset expansion": "Additional observations relative to a specified parent, including previously recorded material.", "Re-annotation": "A fresh reading of an existing clinical observation, including independently dictated interpretations.", "Annotation enrichment": "Additional target information or finer granularity on observations, including a new localization layer.", "Task reformulation": "A different prediction target or prediction unit. A change in input alone is insufficient.", "Multimodal integration": "A distinct linked signal such as gaze, audio or clinical covariates is introduced.", "Synthetic annotation generation": "Software generates labels, relations or questions. Generated pixels are not implied.", "Dataset combination": "Several documented source collections or partitions are assembled for the target.", "Benchmark construction": "An explicit evaluation protocol or challenge track is constructed.", "Format conversion": "Re-encoding or resizing existing observations into a standardized image representation."}</data>
+    <data key="d4">{"F": {"title": "CAMMA, Cholec80 and triplet data descriptions and release history", "url": "https://camma.unistra.fr/datasets/"}, "G": {"title": "Hong et al., CholecSeg8k, abstract", "url": "https://arxiv.org/abs/2012.12453"}, "O": {"title": "Twinanda et al., EndoNet, Cholec80 acquisition and annotation", "url": "https://arxiv.org/pdf/1602.03012"}, "T": {"title": "CAMMA, CholecT50 composition and spatial annotations", "url": "https://github.com/CAMMA-public/cholect50"}, "U": {"title": "CAMMA, Endoscapes overview and subset definitions", "url": "https://github.com/CAMMA-public/Endoscapes"}, "X": {"title": "CAMMA, split overlap matrix and video IDs", "url": "https://github.com/CAMMA-public/camma_dataset_overlaps"}, "Z": {"title": "CholecInstanceSeg authors, dataset partitions and citation", "url": "https://github.com/cai4cai/cholec_instance_seg"}}</data>
+  </graph>
+</graphml>

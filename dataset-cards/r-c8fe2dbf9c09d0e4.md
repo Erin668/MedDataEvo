@@ -61,6 +61,15 @@ Latest verified release field: 2026-12-22
 - [src-3b1e2aad71efa586](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L18002)
 - [src-44ca38763ab21666](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1520)
 
+## Endoscopy screening
+
+Excluded · [1](https://github.com/Negin-Ghamsarian/Cataract-1K) [2](https://github.com/Negin-Ghamsarian/Cataract-1K/blob/main/README.md)
+
+Ophthalmic imaging or surgery. No endoscopic stream identified in screening.
+
+
+[Methods and open questions](../docs/endoscopy_verification_report.md)
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://github.com/Negin-Ghamsarian/Cataract-1K/blob/main/README.md)

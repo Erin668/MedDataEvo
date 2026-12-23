@@ -66,7 +66,7 @@ def render(t, table, show, export, subject, scope_text, scope_rules):
     PREFIX = f"data/exports/{subject}_"
     keys = FIELDS + (
         ["number_of_qa_pairs", "number_of_annotators", "official_split"]
-        if subject == "pathology"
+        if subject in ("pathology", "endoscopy")
         else []
     )
     if not Path(LEDGER).exists():
@@ -245,7 +245,7 @@ def render(t, table, show, export, subject, scope_text, scope_rules):
                 )
                 + "\n"
             )
-        for use in x.get("uses", []) if subject == "pathology" else []:
+        for use in x.get("uses", []) if subject in ("pathology", "endoscopy") else []:
             body += f"- [Documented use]({use['url']}) — {use['task']}\n"
         for e in links[rid]:
             if not e.get("to_release"):
@@ -326,7 +326,7 @@ The review used accessible author pages, repository metadata, article abstracts,
             summary,
         )
     )
-    if subject == "pathology":
+    if subject in ("pathology", "endoscopy"):
         report += (
             "\n## Reported partitions and annotation counts\n\nCounts may overlap or disagree with a published total. Each row retains its original scope.\n\n"
             + table(
@@ -338,6 +338,7 @@ The review used accessible author pages, repository metadata, article abstracts,
                 ],
             )
         )
+    if subject == "pathology":
         parts = {}
         for row in rows:
             a = row.get("verified_component")

@@ -1,9 +1,21 @@
 medical_specialty,target_capabilities,release_count
+Cardiac surgery,C2,1
 Dermatology,C1,13
 Dermatology,C2,3
 Dermatology,C3,5
 Dermatology,C6,1
 Diabetic foot care,C2,1
+Fetal surgery,C3,2
+Gastroenterology,C1,12
+Gastroenterology,C10,2
+Gastroenterology,C2,7
+Gastroenterology,C3,15
+Gastroenterology,C4,1
+Gynecology,C1,2
+Gynecology,C3,2
+Neurosurgery,C1,1
+Neurosurgery,C2,1
+Neurosurgery,C3,1
 Oncology,C1,9
 Oncology,C3,6
 Ophthalmology,C1,53
@@ -16,7 +28,8 @@ Pathology,C3,46
 Preclinical oncology,C1,1
 Radiology,C1,9
 Radiology,C3,6
-Surgery,C1,1
-Surgery,C2,1
-Surgery,C3,1
+Surgery,C1,20
+Surgery,C2,17
+Surgery,C3,23
+Surgery,C4,1
 Veterinary pathology,C3,1

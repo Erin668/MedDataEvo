@@ -6,7 +6,15 @@ How has the evolution of medical datasets reflected and shaped the development o
 
 This research inventory follows changes in what a model observes, what supervision accompanies each sample and which capabilities researchers evaluate. It supports survey screening and evidence review. It contains metadata only.
 
-**1,124 candidate releases** · **990 families (1 verified)** · **237 partially checked records** · [Migration audit](docs/migration.md)
+**1,124 candidate releases** · **990 families (1 verified)** · **324 partially checked records** · [Migration audit](docs/migration.md)
+
+## Dataset Evolution Graph
+
+[Comparative study](docs/evolution/README.md) · [MIMIC-CXR](docs/evolution/mimic.md) · [ISIC and HAM10000](docs/evolution/isic.md) · [Cholec80](docs/evolution/cholec.md) · [Interactive HTML download](assets/figures/evolution/all.html) · [GraphML](data/exports/evolution/all.graphml)
+
+## Endoscopy evidence review
+
+[Scope and source tables](docs/endoscopy_verification_report.md) · [Evolution](docs/endoscopy_evolution.md) · [Records](data/exports/endoscopy_verified.jsonl) · [Corrections](data/exports/endoscopy_corrections.csv) · [Lineage](data/exports/endoscopy_lineage.jsonl)
 
 ## Pathology evidence review
 

@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Surgery | verified_present |
 | Reported anatomy | Gallbladder | reported |
 | Organ | Unknown | unknown |
 | Reported condition | surgical phase, action, instrument | reported |
@@ -25,21 +25,21 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | Videos | verified_present |
+| Output structure | Phase labels, Tool labels, Action labels, Skill scores | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Annotation type | Phase labels, Tool labels, Action labels, Skill scores | verified_present |
+| Annotation granularity | Phase, frame and procedure | verified_present |
 | Reported label | True | reported |
 | Reported task | Cls | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Phase recognition, Tool presence detection, Action recognition, Skill assessment | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | registration | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | unverified | inferred |
+| Verification status | partial | inferred |
 | Review notes | Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,5 +54,27 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-22
+
+[EndoVis 2019-SWSA — endovissub-workflowandskill.grand-challenge.org](https://endovissub-workflowandskill.grand-challenge.org/EndoVisSub-WorkflowAndSkill/) — Source reports imaging modality: &#91;'Laparoscopy'&#93;, input structure: Videos, anatomical region: &#91;'Gallbladder'&#93;, medical specialty: &#91;'Surgery'&#93;, annotation type: &#91;'Phase labels', 'Tool labels', 'Action labels', 'Skill scores'&#93;, annotation granularity: Phase, frame and procedure, output structure: Phase labels, Tool labels, Action labels, Skill scores, original tasks: &#91;'Phase recognition', 'Tool presence detection', 'Action recognition', 'Skill assessment'&#93;
+
 - [src-c9cbc5eb54c8903d](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L17314)
 - [src-caf6e317f497a9ad](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1477)
+
+## Endoscopy screening
+
+Endoscopy · partial · [1](https://endovissub-workflowandskill.grand-challenge.org/EndoVisSub-WorkflowAndSkill/)
+
+Cholecystectomy.
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Phase recognition | Phase labels | Unknown |
+| Tool presence detection | Tool labels | Unknown |
+| Action recognition | Action labels | Unknown |
+| Skill assessment | Skill scores | Unknown |
+
+
+[Methods and open questions](../docs/endoscopy_verification_report.md)

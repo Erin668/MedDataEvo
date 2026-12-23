@@ -28,19 +28,25 @@ The existing inventory now supports scoped evidence, independent family membersh
 | documented corrections | 1 |
 | families | 990 |
 | releases | 1124 |
-| task assertions | 1614 |
+| task assertions | 1753 |
 | subsets | 2 |
-| verified edges | 19 |
+| verified edges | 32 |
 | fully verified | 0 |
-| partially verified | 237 |
+| partially verified | 324 |
 | provisional matches | 0 |
 | unresolved | 900 |
 | manual review | 1124 |
 | inferred labels | 2637 |
 | releases with inference | 1106 |
 | provisional families | 989 |
-| release status counts | {'partial': 237, 'requires_manual_review': 726, 'unverified': 161} |
+| release status counts | {'partial': 324, 'requires_manual_review': 663, 'unverified': 137} |
 
+
+The [Dataset Evolution Graph](docs/evolution/README.md) tracks documented reuse and uncertain overlaps independently of canonical release verification.
+
+## Endoscopy evidence review
+
+[Scope and source tables](docs/endoscopy_verification_report.md) · [Evolution](docs/endoscopy_evolution.md) · [Records](data/exports/endoscopy_verified.jsonl) · [Corrections](data/exports/endoscopy_corrections.csv) · [Lineage](data/exports/endoscopy_lineage.jsonl)
 
 ## Pathology evidence review
 

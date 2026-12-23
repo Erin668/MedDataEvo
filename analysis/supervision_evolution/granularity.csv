@@ -16,18 +16,28 @@ release_year,annotation_granularity,release_count
 2014,pixel,1
 2014,volume,1
 2015,Figure and subfigure,2
-2015,Image,1
+2015,Frame,2
+2015,Image,5
 2015,Object,1
-2015,Pixel,2
+2015,Pixel,3
+2015,Pixel and trajectory,2
+2015,Region,3
 2015,lesion,1
 2015,vessel,1
 2016,Figure and subfigure,7
+2016,Frame,4
 2016,Image,1
+2016,Object,1
+2016,"Object, pixel and lesion",1
 2016,"Patient, Contour",1
 2016,"Pixel, Superpixel, Image",1
 2016,patch,1
 2016,vessel,1
-2017,Image,2
+2017,Clip,1
+2017,Contour,1
+2017,Image,3
+2017,"Object, pixel and lesion",1
+2017,Pixel,1
 2017,"Pixel, Superpixel, Image",1
 2017,Voxel,2
 2017,frame,1
@@ -40,9 +50,11 @@ release_year,annotation_granularity,release_count
 2018,Landmark,1
 2018,Lesion case,1
 2018,Nucleus,1
+2018,Object and pixel,1
 2018,Patch,3
+2018,Phase,1
 2018,Phase onset,1
-2018,Pixel,1
+2018,Pixel,3
 2018,"Pixel, Image",1
 2018,Voxel,1
 2018,eye,1
@@ -51,7 +63,10 @@ release_year,annotation_granularity,release_count
 2019,Cell,2
 2019,Image,4
 2019,Object,4
-2019,Pixel,2
+2019,Object and pixel,2
+2019,"Phase, frame and procedure",1
+2019,Pixel,3
+2019,Pixel and instance,1
 2019,"Pixel, Cell",1
 2019,Slide,2
 2019,Tile,1
@@ -61,12 +76,15 @@ release_year,annotation_granularity,release_count
 2019,image,2
 2019,"image, pixel, landmark, lesion",1
 2019,pixel,1
+2020,Activity,1
 2020,Cell,1
 2020,Cell and paired section,1
+2020,Frame,1
 2020,Image,1
+2020,Image and pixel,1
 2020,Lesion linked to images,1
 2020,Nucleus,1
-2020,Pixel,3
+2020,Pixel,5
 2020,Question,1
 2020,Slide,3
 2020,"Slide, Image",1
@@ -76,36 +94,66 @@ release_year,annotation_granularity,release_count
 2020,"image, pixel, landmark, lesion",1
 2020,pixel,1
 2021,Cell,1
+2021,Frame,4
 2021,Image,4
 2021,Image and pixel,1
 2021,Nucleus,2
 2021,Object,1
+2021,Object and pixel,1
 2021,"Object, Pixel, Cell",1
 2021,Patient,7
-2021,Pixel,3
-2021,Point,1
+2021,Pixel,6
+2021,Pixel and sequence,1
+2021,Point,2
 2021,Vessel centerline and pixel,1
 2021,cell,1
 2021,"clip, pixel",1
 2021,"landmark, pixel",1
+2022,Action and pixel,1
 2022,Cell,1
+2022,Clip and object,1
+2022,Curve and patient,2
+2022,Frame,2
+2022,Instrument and action,1
 2022,Pair,1
-2022,Pixel,2
+2022,"Phase, clip and pixel",1
+2022,Pixel,4
+2022,Pixel and frame,1
 2022,Pixel and image,1
+2022,Pixel and sequence,1
 2022,"Pixel, Cell, Image",1
 2022,"Pixel, Object",1
 2022,"Region, nucleus and case",1
 2022,"Region, slide and patient",1
 2022,Slide,3
 2022,Tissue region,1
+2022,Trajectory,1
 2022,"eye, contour",1
 2022,image,1
 2022,pixel,1
+2023,Clip and object,1
+2023,Frame,1
+2023,"Frame, object and pixel",1
+2023,Instrument,1
 2023,Landmark,2
 2023,Object,1
+2023,Object and pixel,1
 2023,Pair,1
 2023,Phase and pixel,1
+2023,Pixel,2
+2023,Pixel and instance,1
+2023,Point,1
 2023,Visual field and test location,1
 2023,Voxel and patient,1
 2023,contour,1
+2024,Criterion,1
+2024,Image,2
+2024,Instance,1
+2024,"Phase, point and pixel",1
+2024,Pixel,2
+2024,Step and frame,1
+2024,Temporal hierarchy,1
+2024,Temporal segment,1
+2025,Question,1
+2025,Temporal interval and pixel,1
 2025,video,1

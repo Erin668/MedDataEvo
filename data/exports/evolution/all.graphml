@@ -1,0 +1,881 @@
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d32" for="edge" attr.name="identifier_matches" attr.type="string" />
+  <key id="d31" for="edge" attr.name="manifest_years" attr.type="string" />
+  <key id="d30" for="edge" attr.name="evidence_urls" attr.type="string" />
+  <key id="d29" for="edge" attr.name="references" attr.type="string" />
+  <key id="d28" for="edge" attr.name="evidence" attr.type="string" />
+  <key id="d27" for="edge" attr.name="types" attr.type="string" />
+  <key id="d26" for="edge" attr.name="status" attr.type="string" />
+  <key id="d25" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d24" for="edge" attr.name="target" attr.type="string" />
+  <key id="d23" for="edge" attr.name="source" attr.type="string" />
+  <key id="d22" for="edge" attr.name="id" attr.type="string" />
+  <key id="d21" for="edge" attr.name="case" attr.type="string" />
+  <key id="d20" for="edge" attr.name="directional" attr.type="boolean" />
+  <key id="d19" for="node" attr.name="inventory_release" attr.type="string" />
+  <key id="d18" for="node" attr.name="evidence_urls" attr.type="string" />
+  <key id="d17" for="node" attr.name="position" attr.type="string" />
+  <key id="d16" for="node" attr.name="references" attr.type="string" />
+  <key id="d15" for="node" attr.name="observations" attr.type="string" />
+  <key id="d14" for="node" attr.name="capability" attr.type="string" />
+  <key id="d13" for="node" attr.name="objective" attr.type="string" />
+  <key id="d12" for="node" attr.name="supervision" attr.type="string" />
+  <key id="d11" for="node" attr.name="sample" attr.type="string" />
+  <key id="d10" for="node" attr.name="origin" attr.type="string" />
+  <key id="d9" for="node" attr.name="event" attr.type="string" />
+  <key id="d8" for="node" attr.name="year" attr.type="long" />
+  <key id="d7" for="node" attr.name="name" attr.type="string" />
+  <key id="d6" for="node" attr.name="id" attr.type="string" />
+  <key id="d5" for="node" attr.name="case" attr.type="string" />
+  <key id="d4" for="graph" attr.name="sources" attr.type="string" />
+  <key id="d3" for="graph" attr.name="taxonomy" attr.type="string" />
+  <key id="d2" for="graph" attr.name="ledger" attr.type="string" />
+  <key id="d1" for="graph" attr.name="scope" attr.type="string" />
+  <key id="d0" for="graph" attr.name="directed" attr.type="boolean" />
+  <graph edgedefault="directed">
+    <node id="cx">
+      <data key="d5">mimic</data>
+      <data key="d6">cx</data>
+      <data key="d7">MIMIC-CXR</data>
+      <data key="d8">2019</data>
+      <data key="d9">Release 2.0.0</data>
+      <data key="d10">BIDMC, Boston. Patients with emergency chest imaging in 2011&#8211;2016, followed across the hospital archive in that interval.</data>
+      <data key="d11">Study with one or more DICOM views and a free-text report. 377,110 images in 227,835 studies.</data>
+      <data key="d12">Clinical narrative at study level</data>
+      <data key="d13">Support image and report research</data>
+      <data key="d14">Joint image and text modelling</data>
+      <data key="d15">Retrospective source studies</data>
+      <data key="d16">["C"]</data>
+      <data key="d17">[0, 0]</data>
+      <data key="d18">["https://physionet.org/content/mimic-cxr/2.0.0/"]</data>
+    </node>
+    <node id="jpg">
+      <data key="d5">mimic</data>
+      <data key="d6">jpg</data>
+      <data key="d7">MIMIC-CXR-JPG</data>
+      <data key="d8">2019</data>
+      <data key="d9">Release 2.0.0</data>
+      <data key="d10">MIMIC-CXR DICOM files and reports</data>
+      <data key="d11">Normalized JPEG linked to a study label row</data>
+      <data key="d12">NegBio and CheXpert report labels with uncertainty</data>
+      <data key="d13">Standardize preprocessing and structured targets</data>
+      <data key="d14">Weakly supervised finding classification</data>
+      <data key="d15">Same radiographs, new encoding and labels</data>
+      <data key="d16">["J"]</data>
+      <data key="d17">[1, 0]</data>
+      <data key="d18">["https://physionet.org/content/mimic-cxr-jpg/2.0.0/"]</data>
+    </node>
+    <node id="ref">
+      <data key="d5">mimic</data>
+      <data key="d6">ref</data>
+      <data key="d7">REFLACX</data>
+      <data key="d8">2021</data>
+      <data key="d9">Release 1.0</data>
+      <data key="d10">MIMIC frontal radiographs with eligible JPG label records</data>
+      <data key="d11">3,032 reading cases across five readers with synchronized gaze and transcription</data>
+      <data key="d12">Reader labels, anomaly ellipses and fixations</data>
+      <data key="d13">Study implicit localization during dictation</data>
+      <data key="d14">Spatial grounding from reader behaviour</data>
+      <data key="d15">Reused imaging with new reader measurements</data>
+      <data key="d16">["R"]</data>
+      <data key="d17">[2, 0]</data>
+      <data key="d18">["https://physionet.org/content/reflacx-xray-localization/1.0.0/"]</data>
+    </node>
+    <node id="egd">
+      <data key="d5">mimic</data>
+      <data key="d6">egd</data>
+      <data key="d7">Eye Gaze Data</data>
+      <data key="d8">2020</data>
+      <data key="d9">Release 1.0</data>
+      <data key="d10">MIMIC images selected using emergency notes from MIMIC-IV</data>
+      <data key="d11">1,083 cases linking images, audio, gaze and transcripts</data>
+      <data key="d12">Reader attention and dictation aligned to images</data>
+      <data key="d13">Study interpretation across three clinical groups</data>
+      <data key="d14">Multimodal fusion and explanation</data>
+      <data key="d15">Reused imaging with new reader measurements</data>
+      <data key="d16">["E"]</data>
+      <data key="d17">[1, 2]</data>
+      <data key="d18">["https://physionet.org/content/egd-cxr/1.0.0/"]</data>
+    </node>
+    <node id="iv">
+      <data key="d5">mimic</data>
+      <data key="d6">iv</data>
+      <data key="d7">MIMIC-IV</data>
+      <data key="d8">2020</data>
+      <data key="d9">Use documented by Eye Gaze Data</data>
+      <data key="d10">BIDMC clinical systems. Version used by each derivative unspecified.</data>
+      <data key="d11">Patient-linked clinical records including emergency notes</data>
+      <data key="d12">Clinical context for cohort selection</data>
+      <data key="d13">Enable secondary analysis of routine care</data>
+      <data key="d14">Clinical record linkage</data>
+      <data key="d15">Existing clinical records, separate source</data>
+      <data key="d16">["E", "M"]</data>
+      <data key="d17">[2, 2]</data>
+      <data key="d18">["https://physionet.org/content/egd-cxr/1.0.0/", "https://physionet.org/content/mimiciv/2.2/"]</data>
+    </node>
+    <node id="ima">
+      <data key="d5">mimic</data>
+      <data key="d6">ima</data>
+      <data key="d7">Chest ImaGenome</data>
+      <data key="d8">2021</data>
+      <data key="d9">Release 1.0</data>
+      <data key="d10">MIMIC-CXR images and reports</data>
+      <data key="d11">Frontal radiograph linked to an anatomy-centred scene graph</data>
+      <data key="d12">Atlas boxes, report-derived attributes and temporal comparisons with curated reference data</data>
+      <data key="d13">Structure localized observations and change</data>
+      <data key="d14">Anatomical grounding and longitudinal reasoning</data>
+      <data key="d15">Reused imaging with generated and curated supervision</data>
+      <data key="d16">["I"]</data>
+      <data key="d17">[0, 1]</data>
+      <data key="d18">["https://physionet.org/content/chest-imagenome/1.0.0/"]</data>
+    </node>
+    <node id="vqa">
+      <data key="d5">mimic</data>
+      <data key="d6">vqa</data>
+      <data key="d7">MIMIC-CXR-VQA</data>
+      <data key="d8">2024</data>
+      <data key="d9">Release 1.0</data>
+      <data key="d10">MIMIC-CXR-JPG, Chest ImaGenome and MIMIC-IV</data>
+      <data key="d11">Representative frontal image with generated questions and answers</data>
+      <data key="d12">48 question templates with paraphrases, silver training and validation, gold-source testing</data>
+      <data key="d13">Benchmark medical question answering</data>
+      <data key="d14">Image-conditioned queries and verification</data>
+      <data key="d15">Reused imaging and records with generated questions</data>
+      <data key="d16">["V"]</data>
+      <data key="d17">[1, 1]</data>
+      <data key="d18">["https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/"]</data>
+    </node>
+    <node id="16">
+      <data key="d5">isic</data>
+      <data key="d6">16</data>
+      <data key="d7">ISIC 2016</data>
+      <data key="d8">2016</data>
+      <data key="d9">Challenge</data>
+      <data key="d10">ISIC challenge archive</data>
+      <data key="d11">900 classification training images. Task 3B also provides masks</data>
+      <data key="d12">Malignancy status</data>
+      <data key="d13">Evaluate lesion recognition with supplied contours</data>
+      <data key="d14">Mask-conditioned malignancy classification</data>
+      <data key="d15">Archive benchmark, cross-edition identity unresolved</data>
+      <data key="d16">["D"]</data>
+      <data key="d19">r-be073cdac7b1d809</data>
+      <data key="d17">[0, 0]</data>
+      <data key="d18">["https://challenge.isic-archive.com/data/"]</data>
+    </node>
+    <node id="17">
+      <data key="d5">isic</data>
+      <data key="d6">17</data>
+      <data key="d7">ISIC 2017</data>
+      <data key="d8">2017</data>
+      <data key="d9">Challenge</data>
+      <data key="d10">ISIC challenge archive</data>
+      <data key="d11">2,000 training images shared across task views</data>
+      <data key="d12">Contours, regional features and diagnoses</data>
+      <data key="d13">Evaluate localization and diagnostic prediction</data>
+      <data key="d14">Segmentation and multiclass diagnosis</data>
+      <data key="d15">Archive benchmark, cross-edition identity unresolved</data>
+      <data key="d16">["D", "S"]</data>
+      <data key="d19">r-bd2df1377d736f92</data>
+      <data key="d17">[1, 0]</data>
+      <data key="d18">["https://challenge.isic-archive.com/data/", "https://arxiv.org/pdf/1710.05006"]</data>
+    </node>
+    <node id="18m">
+      <data key="d5">isic</data>
+      <data key="d6">18m</data>
+      <data key="d7">ISIC 2018 spatial</data>
+      <data key="d8">2018</data>
+      <data key="d9">Challenge tasks 1&#8211;2</data>
+      <data key="d10">ISIC challenge archive</data>
+      <data key="d11">2,594 training images for spatial tasks</data>
+      <data key="d12">Lesion boundaries and 12,970 attribute masks across five attributes</data>
+      <data key="d13">Evaluate spatial delineation</data>
+      <data key="d14">Pixel-level attribute prediction</data>
+      <data key="d15">Archive benchmark, cross-edition identity unresolved</data>
+      <data key="d16">["D", "A"]</data>
+      <data key="d19">r-7e148077144fc00c</data>
+      <data key="d17">[2, 0]</data>
+      <data key="d18">["https://challenge.isic-archive.com/data/", "https://arxiv.org/pdf/1902.03368"]</data>
+    </node>
+    <node id="20">
+      <data key="d5">isic</data>
+      <data key="d6">20</data>
+      <data key="d7">SIIM-ISIC 2020</data>
+      <data key="d8">2020</data>
+      <data key="d9">Challenge</data>
+      <data key="d10">Multicentre series from three continents</data>
+      <data key="d11">33,126 dermoscopic images grouped by 2,056 patients</data>
+      <data key="d12">Patient identifiers and metadata with melanoma outcomes</data>
+      <data key="d13">Assess lesions in the context of other lesions</data>
+      <data key="d14">Patient-conditioned melanoma discrimination</data>
+      <data key="d15">Patient-linked cohort, independence from earlier years unknown</data>
+      <data key="d16">["D", "Y"]</data>
+      <data key="d19">r-e4864bdc0c75448f</data>
+      <data key="d17">[3, 0]</data>
+      <data key="d18">["https://challenge.isic-archive.com/data/", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7843971/"]</data>
+    </node>
+    <node id="ham">
+      <data key="d5">isic</data>
+      <data key="d6">ham</data>
+      <data key="d7">HAM10000</data>
+      <data key="d8">2018</data>
+      <data key="d9">Dataset paper</data>
+      <data key="d10">Vienna dermatology department and Queensland skin cancer practice</data>
+      <data key="d11">10,015 dermoscopic images with lesion identity and diagnosis</data>
+      <data key="d12">Seven categories supported by pathology, follow-up, consensus or confocal examination</data>
+      <data key="d13">Diversify pigmented lesion training data</data>
+      <data key="d14">Multiclass classification and reader comparison</data>
+      <data key="d15">Two historical clinical collections</data>
+      <data key="d16">["H", "D"]</data>
+      <data key="d19">r-e7871498b90e77aa</data>
+      <data key="d17">[1, 2]</data>
+      <data key="d18">["https://arxiv.org/pdf/1803.10417", "https://challenge.isic-archive.com/data/"]</data>
+    </node>
+    <node id="18c">
+      <data key="d5">isic</data>
+      <data key="d6">18c</data>
+      <data key="d7">ISIC 2018 diagnosis</data>
+      <data key="d8">2018</data>
+      <data key="d9">Challenge task 3</data>
+      <data key="d10">HAM10000 training images</data>
+      <data key="d11">10,015 training images with separate validation and test partitions</data>
+      <data key="d12">Seven diagnosis targets and a held-out evaluation</data>
+      <data key="d13">Compare diagnostic classifiers</data>
+      <data key="d14">Standardized diagnostic evaluation</data>
+      <data key="d15">Reused training images, separate evaluation data</data>
+      <data key="d16">["A", "D"]</data>
+      <data key="d19">r-7e148077144fc00c</data>
+      <data key="d17">[2, 2]</data>
+      <data key="d18">["https://arxiv.org/pdf/1902.03368", "https://challenge.isic-archive.com/data/"]</data>
+    </node>
+    <node id="bcn">
+      <data key="d5">isic</data>
+      <data key="d6">bcn</data>
+      <data key="d7">BCN20000</data>
+      <data key="d8">2019</data>
+      <data key="d9">Original preprint</data>
+      <data key="d10">Hospital Cl&#237;nic, Barcelona, 2010&#8211;2016</data>
+      <data key="d11">19,424 dermoscopic images in the original description</data>
+      <data key="d12">Clinical lesion categories in challenging presentations</data>
+      <data key="d13">Study unconstrained classification</data>
+      <data key="d14">Recognition across varied acquisition conditions</data>
+      <data key="d15">Clinical archive, contribution subset unspecified</data>
+      <data key="d16">["B"]</data>
+      <data key="d17">[0, 1]</data>
+      <data key="d18">["https://arxiv.org/abs/1908.02288"]</data>
+    </node>
+    <node id="19">
+      <data key="d5">isic</data>
+      <data key="d6">19</data>
+      <data key="d7">ISIC 2019 images</data>
+      <data key="d8">2019</data>
+      <data key="d9">Challenge task 1</data>
+      <data key="d10">HAM10000 and Barcelona sources documented for training</data>
+      <data key="d11">25,331 training images with eight represented categories</data>
+      <data key="d12">Diagnosis labels and an additional test-only category</data>
+      <data key="d13">Evaluate recognition under class shift</data>
+      <data key="d14">Outlier-aware diagnosis</data>
+      <data key="d15">Wider training pool than HAM10000, no new acquisition inferred</data>
+      <data key="d16">["D", "N", "P"]</data>
+      <data key="d19">r-5d23b94c459411cd</data>
+      <data key="d17">[1, 1]</data>
+      <data key="d18">["https://challenge.isic-archive.com/data/", "https://challenge.isic-archive.com/landing/2019/", "https://pmc.ncbi.nlm.nih.gov/articles/PMC9295694/"]</data>
+    </node>
+    <node id="19m">
+      <data key="d5">isic</data>
+      <data key="d6">19m</data>
+      <data key="d7">ISIC 2019 context</data>
+      <data key="d8">2019</data>
+      <data key="d9">Challenge task 2</data>
+      <data key="d10">Same challenge image pool as task 1</data>
+      <data key="d11">Image with age, sex and anatomical site metadata</data>
+      <data key="d12">Common lesion identifier in training metadata</data>
+      <data key="d13">Evaluate diagnosis with patient covariates</data>
+      <data key="d14">Image and tabular fusion</data>
+      <data key="d15">Same images with additional covariates</data>
+      <data key="d16">["D", "N"]</data>
+      <data key="d19">r-5d23b94c459411cd</data>
+      <data key="d17">[2, 1]</data>
+      <data key="d18">["https://challenge.isic-archive.com/data/", "https://challenge.isic-archive.com/landing/2019/"]</data>
+    </node>
+    <node id="c80">
+      <data key="d5">cholec</data>
+      <data key="d6">c80</data>
+      <data key="d7">Cholec80</data>
+      <data key="d8">2016</data>
+      <data key="d9">EndoNet preprint</data>
+      <data key="d10">Hospital of Strasbourg, 13 surgeons</data>
+      <data key="d11">80 laparoscopic cholecystectomy videos</data>
+      <data key="d12">Phase at 25 Hz and tool presence at 1 Hz</data>
+      <data key="d13">Recognize operative phases and tools</data>
+      <data key="d14">Workflow recognition</data>
+      <data key="d15">Source surgical recordings</data>
+      <data key="d16">["O", "F"]</data>
+      <data key="d19">r-7852b0f4972c46f4</data>
+      <data key="d17">[0, 0]</data>
+      <data key="d18">["https://arxiv.org/pdf/1602.03012", "https://camma.unistra.fr/datasets/"]</data>
+    </node>
+    <node id="seg">
+      <data key="d5">cholec</data>
+      <data key="d6">seg</data>
+      <data key="d7">CholecSeg8k</data>
+      <data key="d8">2020</data>
+      <data key="d9">Preprint</data>
+      <data key="d10">17 Cholec80 clips</data>
+      <data key="d11">8,080 frames with semantic labels</data>
+      <data key="d12">Thirteen pixel classes</data>
+      <data key="d13">Delineate instruments and surgical anatomy</data>
+      <data key="d14">Semantic scene segmentation</data>
+      <data key="d15">Reused frames with new targets</data>
+      <data key="d16">["G"]</data>
+      <data key="d19">r-63b8064da6b410a6</data>
+      <data key="d17">[1, 0]</data>
+      <data key="d18">["https://arxiv.org/abs/2012.12453"]</data>
+    </node>
+    <node id="ins">
+      <data key="d5">cholec</data>
+      <data key="d6">ins</data>
+      <data key="d7">CholecInstanceSeg</data>
+      <data key="d8">2025</data>
+      <data key="d9">Dataset paper</data>
+      <data key="d10">CholecSeg8k, CholecT50 and additional Cholec80 videos</data>
+      <data key="d11">Approximately 41,900 annotated frames from 85 procedures</data>
+      <data key="d12">Tool masks with instance identifiers</data>
+      <data key="d13">Separate individual instruments</data>
+      <data key="d14">Instance segmentation and detection</data>
+      <data key="d15">Pooled recordings with new instance supervision</data>
+      <data key="d16">["Z"]</data>
+      <data key="d19">r-137eb5483194e203</data>
+      <data key="d17">[2, 0]</data>
+      <data key="d18">["https://github.com/cai4cai/cholec_instance_seg"]</data>
+    </node>
+    <node id="t45">
+      <data key="d5">cholec</data>
+      <data key="d6">t45</data>
+      <data key="d7">CholecT45</data>
+      <data key="d8">2022</data>
+      <data key="d9">Public release</data>
+      <data key="d10">45 Cholec80 operations</data>
+      <data key="d11">Video frames with instrument, verb and target</data>
+      <data key="d12">Action triplets at sampled times</data>
+      <data key="d13">Recognize fine-grained activity</data>
+      <data key="d14">Compositional action recognition</data>
+      <data key="d15">Reused operations with new action labels</data>
+      <data key="d16">["F", "T"]</data>
+      <data key="d17">[0, 1]</data>
+      <data key="d18">["https://camma.unistra.fr/datasets/", "https://github.com/CAMMA-public/cholect50"]</data>
+    </node>
+    <node id="t50">
+      <data key="d5">cholec</data>
+      <data key="d6">t50</data>
+      <data key="d7">CholecT50</data>
+      <data key="d8">2023</data>
+      <data key="d9">Public release</data>
+      <data key="d10">45 Cholec80 videos plus five from the larger Cholec120 pool</data>
+      <data key="d11">50 videos sampled at 1 Hz</data>
+      <data key="d12">100 triplet categories and spatial links on five videos</data>
+      <data key="d13">Recognize and localize actions</data>
+      <data key="d14">Instrument&#8211;action&#8211;target grounding</data>
+      <data key="d15">Five additional archived videos relative to T45</data>
+      <data key="d16">["F", "T"]</data>
+      <data key="d19">r-cec623fed2d14156</data>
+      <data key="d17">[1, 1]</data>
+      <data key="d18">["https://camma.unistra.fr/datasets/", "https://github.com/CAMMA-public/cholect50"]</data>
+    </node>
+    <node id="esc">
+      <data key="d5">cholec</data>
+      <data key="d6">esc</data>
+      <data key="d7">Endoscapes2023</data>
+      <data key="d8">2023</data>
+      <data key="d9">Edition label</data>
+      <data key="d10">201 laparoscopic procedures with documented CAMMA overlap</data>
+      <data key="d11">Selected dissection frames from 201 videos</data>
+      <data key="d12">Three experts assessed the critical view of safety on 11,090 frames</data>
+      <data key="d13">Assess safety criteria during dissection</data>
+      <data key="d14">Frame-level safety assessment</data>
+      <data key="d15">Partially shared operations, remainder unlinked</data>
+      <data key="d16">["U", "X"]</data>
+      <data key="d19">r-736bae8333ef7e3a</data>
+      <data key="d17">[0, 2]</data>
+      <data key="d18">["https://github.com/CAMMA-public/Endoscapes", "https://github.com/CAMMA-public/camma_dataset_overlaps"]</data>
+    </node>
+    <node id="box">
+      <data key="d5">cholec</data>
+      <data key="d6">box</data>
+      <data key="d7">Endoscapes BBox201</data>
+      <data key="d8">2023</data>
+      <data key="d9">Edition subset</data>
+      <data key="d10">Endoscapes dissection regions</data>
+      <data key="d11">1,933 frames from 201 procedures</data>
+      <data key="d12">Six categories of anatomy and tool boxes</data>
+      <data key="d13">Locate relevant structures</data>
+      <data key="d14">Object detection</data>
+      <data key="d15">Same procedures with new spatial annotations</data>
+      <data key="d16">["U"]</data>
+      <data key="d19">r-736bae8333ef7e3a</data>
+      <data key="d17">[1, 2]</data>
+      <data key="d18">["https://github.com/CAMMA-public/Endoscapes"]</data>
+    </node>
+    <node id="mask">
+      <data key="d5">cholec</data>
+      <data key="d6">mask</data>
+      <data key="d7">Endoscapes Seg50</data>
+      <data key="d8">2023</data>
+      <data key="d9">Edition subset</data>
+      <data key="d10">Public subset of BBox201</data>
+      <data key="d11">493 frames from 50 procedures</data>
+      <data key="d12">Semantic and instance masks</data>
+      <data key="d13">Delineate objects within the selected scenes</data>
+      <data key="d14">Semantic and instance segmentation</data>
+      <data key="d15">Subset of annotated frames with new masks</data>
+      <data key="d16">["U"]</data>
+      <data key="d19">r-736bae8333ef7e3a</data>
+      <data key="d17">[2, 2]</data>
+      <data key="d18">["https://github.com/CAMMA-public/Endoscapes"]</data>
+    </node>
+    <node id="derma">
+      <data key="d5">isic</data>
+      <data key="d6">derma</data>
+      <data key="d7">DermaMNIST</data>
+      <data key="d8">2020</data>
+      <data key="d9">MedMNIST preprint</data>
+      <data key="d10">HAM10000 component only</data>
+      <data key="d11">RGB images resized to 28 &#215; 28 pixels. Original benchmark split 7,007 / 1,003 / 2,005.</data>
+      <data key="d12">Seven diagnostic categories retained</data>
+      <data key="d13">Compare automated learning methods on compact images</data>
+      <data key="d14">Low-resolution diagnostic classification</data>
+      <data key="d15">Resampled images with inherited labels</data>
+      <data key="d16">["L"]</data>
+      <data key="d17">[0, 2]</data>
+      <data key="d18">["https://arxiv.org/pdf/2010.14925"]</data>
+    </node>
+    <edge source="cx" target="jpg">
+      <data key="d20">True</data>
+      <data key="d21">mimic</data>
+      <data key="d22">E01</data>
+      <data key="d23">cx</data>
+      <data key="d24">jpg</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Synthetic annotation generation", "Format conversion"]</data>
+      <data key="d28">Original DICOMs undergo normalization and conversion. Two rule-based systems extract study labels from the reports.</data>
+      <data key="d29">["C", "J"]</data>
+      <data key="d30">["https://physionet.org/content/mimic-cxr/2.0.0/", "https://physionet.org/content/mimic-cxr-jpg/2.0.0/"]</data>
+    </edge>
+    <edge source="cx" target="ima">
+      <data key="d20">True</data>
+      <data key="d21">mimic</data>
+      <data key="d22">E02</data>
+      <data key="d23">cx</data>
+      <data key="d24">ima</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Task reformulation", "Synthetic annotation generation"]</data>
+      <data key="d28">The authors generated 242,072 frontal scene graphs from imaging and 217,013 reports using atlas localization and text rules.</data>
+      <data key="d29">["C", "I"]</data>
+      <data key="d30">["https://physionet.org/content/mimic-cxr/2.0.0/", "https://physionet.org/content/chest-imagenome/1.0.0/"]</data>
+    </edge>
+    <edge source="cx" target="egd">
+      <data key="d20">True</data>
+      <data key="d21">mimic</data>
+      <data key="d22">E03</data>
+      <data key="d23">cx</data>
+      <data key="d24">egd</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Re-annotation", "Annotation enrichment", "Task reformulation", "Multimodal integration"]</data>
+      <data key="d28">The investigators retrieved matching MIMIC radiographs for the selected cases and recorded fresh interpretations with gaze.</data>
+      <data key="d29">["C", "E"]</data>
+      <data key="d30">["https://physionet.org/content/mimic-cxr/2.0.0/", "https://physionet.org/content/egd-cxr/1.0.0/"]</data>
+    </edge>
+    <edge source="cx" target="ref">
+      <data key="d20">True</data>
+      <data key="d21">mimic</data>
+      <data key="d22">E05</data>
+      <data key="d23">cx</data>
+      <data key="d24">ref</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Re-annotation", "Annotation enrichment", "Task reformulation", "Multimodal integration"]</data>
+      <data key="d28">Five radiologists re-read selected frontal images, recorded dictations and provided localized findings.</data>
+      <data key="d29">["R"]</data>
+      <data key="d30">["https://physionet.org/content/reflacx-xray-localization/1.0.0/"]</data>
+    </edge>
+    <edge source="jpg" target="ref">
+      <data key="d20">True</data>
+      <data key="d21">mimic</data>
+      <data key="d22">E06</data>
+      <data key="d23">jpg</data>
+      <data key="d24">ref</data>
+      <data key="d25">selection</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">[]</data>
+      <data key="d28">Eligibility required presence in the JPG label table. This establishes a filter only.</data>
+      <data key="d29">["R"]</data>
+      <data key="d30">["https://physionet.org/content/reflacx-xray-localization/1.0.0/"]</data>
+    </edge>
+    <edge source="jpg" target="vqa">
+      <data key="d20">True</data>
+      <data key="d21">mimic</data>
+      <data key="d22">E07</data>
+      <data key="d23">jpg</data>
+      <data key="d24">vqa</data>
+      <data key="d25">integration</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Task reformulation", "Dataset combination", "Benchmark construction"]</data>
+      <data key="d28">The data description names JPG among the inputs. One frontal view represents a study in the question benchmark.</data>
+      <data key="d29">["V"]</data>
+      <data key="d30">["https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/"]</data>
+    </edge>
+    <edge source="egd" target="ref">
+      <data key="d20">False</data>
+      <data key="d21">mimic</data>
+      <data key="d22">E10</data>
+      <data key="d23">egd</data>
+      <data key="d24">ref</data>
+      <data key="d25">candidate</data>
+      <data key="d26">suspected</data>
+      <data key="d27">[]</data>
+      <data key="d28">Both reading studies sampled MIMIC images. A shared radiograph remains possible until DICOM identifiers are intersected.</data>
+      <data key="d29">["E", "R"]</data>
+      <data key="d30">["https://physionet.org/content/egd-cxr/1.0.0/", "https://physionet.org/content/reflacx-xray-localization/1.0.0/"]</data>
+    </edge>
+    <edge source="iv" target="egd">
+      <data key="d20">True</data>
+      <data key="d21">mimic</data>
+      <data key="d22">E04</data>
+      <data key="d23">iv</data>
+      <data key="d24">egd</data>
+      <data key="d25">selection</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">[]</data>
+      <data key="d28">Emergency notes supplied inclusion and exclusion criteria. No specific database version is inferred.</data>
+      <data key="d29">["E"]</data>
+      <data key="d30">["https://physionet.org/content/egd-cxr/1.0.0/"]</data>
+    </edge>
+    <edge source="iv" target="vqa">
+      <data key="d20">True</data>
+      <data key="d21">mimic</data>
+      <data key="d22">E09</data>
+      <data key="d23">iv</data>
+      <data key="d24">vqa</data>
+      <data key="d25">integration</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Multimodal integration", "Dataset combination"]</data>
+      <data key="d28">The authors identify linked structured records as a source. The extent of record use per question is unspecified.</data>
+      <data key="d29">["V"]</data>
+      <data key="d30">["https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/"]</data>
+    </edge>
+    <edge source="ima" target="vqa">
+      <data key="d20">True</data>
+      <data key="d21">mimic</data>
+      <data key="d22">E08</data>
+      <data key="d23">ima</data>
+      <data key="d24">vqa</data>
+      <data key="d25">integration</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Task reformulation", "Synthetic annotation generation", "Dataset combination", "Benchmark construction"]</data>
+      <data key="d28">ImaGenome relations provide answer supervision. Silver labels support development and gold labels support testing.</data>
+      <data key="d29">["V"]</data>
+      <data key="d30">["https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/"]</data>
+    </edge>
+    <edge source="16" target="17">
+      <data key="d20">False</data>
+      <data key="d21">isic</data>
+      <data key="d22">E29</data>
+      <data key="d23">16</data>
+      <data key="d24">17</data>
+      <data key="d25">overlap</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">[]</data>
+      <data key="d28">Classification manifests contain shared image identifiers. Exact matches by split &#8212; 2016-train / 2017-train (746), 2016-train / 2017-validation (3), 2016-test / 2017-train (305).</data>
+      <data key="d29">["D", "2016-test", "2016-train", "2017-train", "2017-validation"]</data>
+      <data key="d31">["2016", "2017"]</data>
+      <data key="d32">[{"left": "2016-train", "right": "2017-train", "common": 746, "normalized": 746}, {"left": "2016-train", "right": "2017-validation", "common": 3, "normalized": 3}, {"left": "2016-test", "right": "2017-train", "common": 305, "normalized": 305}]</data>
+      <data key="d30">["https://challenge.isic-archive.com/data/", "https://isic-archive.s3.amazonaws.com/challenges/2016/ISBI2016_ISIC_Part3_Test_GroundTruth.csv", "https://isic-archive.s3.amazonaws.com/challenges/2016/ISBI2016_ISIC_Part3_Training_GroundTruth.csv", "https://isic-archive.s3.amazonaws.com/challenges/2017/ISIC-2017_Training_Part3_GroundTruth.csv", "https://isic-archive.s3.amazonaws.com/challenges/2017/ISIC-2017_Validation_Part3_GroundTruth.csv"]</data>
+    </edge>
+    <edge source="16" target="19">
+      <data key="d20">False</data>
+      <data key="d21">isic</data>
+      <data key="d22">E30</data>
+      <data key="d23">16</data>
+      <data key="d24">19</data>
+      <data key="d25">overlap</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">[]</data>
+      <data key="d28">Classification manifests contain shared image identifiers. Exact matches by split &#8212; 2016-train / 2019-train (568), 2016-test / 2019-train (258).</data>
+      <data key="d29">["D", "2016-test", "2016-train", "2019-train"]</data>
+      <data key="d31">["2016", "2019"]</data>
+      <data key="d32">[{"left": "2016-train", "right": "2019-train", "common": 568, "normalized": 859}, {"left": "2016-test", "right": "2019-train", "common": 258, "normalized": 353}]</data>
+      <data key="d30">["https://challenge.isic-archive.com/data/", "https://isic-archive.s3.amazonaws.com/challenges/2016/ISBI2016_ISIC_Part3_Test_GroundTruth.csv", "https://isic-archive.s3.amazonaws.com/challenges/2016/ISBI2016_ISIC_Part3_Training_GroundTruth.csv", "https://isic-archive.s3.amazonaws.com/challenges/2019/ISIC_2019_Training_GroundTruth.csv"]</data>
+    </edge>
+    <edge source="17" target="18m">
+      <data key="d20">False</data>
+      <data key="d21">isic</data>
+      <data key="d22">E15</data>
+      <data key="d23">17</data>
+      <data key="d24">18m</data>
+      <data key="d25">candidate</data>
+      <data key="d26">suspected</data>
+      <data key="d27">[]</data>
+      <data key="d28">Both competitions distributed lesion boundary data through ISIC. The cited descriptions do not establish a matched image list or inherited masks.</data>
+      <data key="d29">["D", "S", "A"]</data>
+      <data key="d30">["https://challenge.isic-archive.com/data/", "https://arxiv.org/pdf/1710.05006", "https://arxiv.org/pdf/1902.03368"]</data>
+    </edge>
+    <edge source="17" target="19">
+      <data key="d20">False</data>
+      <data key="d21">isic</data>
+      <data key="d22">E31</data>
+      <data key="d23">17</data>
+      <data key="d24">19</data>
+      <data key="d25">overlap</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">[]</data>
+      <data key="d28">Classification manifests contain shared image identifiers. Exact matches by split &#8212; 2017-train / 2019-train (717), 2017-validation / 2019-train (2), 2017-test / 2019-train (1).</data>
+      <data key="d29">["D", "2017-test", "2017-train", "2017-validation", "2019-train"]</data>
+      <data key="d31">["2017", "2019"]</data>
+      <data key="d32">[{"left": "2017-train", "right": "2019-train", "common": 717, "normalized": 2000}, {"left": "2017-validation", "right": "2019-train", "common": 2, "normalized": 150}, {"left": "2017-test", "right": "2019-train", "common": 1, "normalized": 595}]</data>
+      <data key="d30">["https://challenge.isic-archive.com/data/", "https://isic-archive.s3.amazonaws.com/challenges/2017/ISIC-2017_Test_v2_Part3_GroundTruth.csv", "https://isic-archive.s3.amazonaws.com/challenges/2017/ISIC-2017_Training_Part3_GroundTruth.csv", "https://isic-archive.s3.amazonaws.com/challenges/2017/ISIC-2017_Validation_Part3_GroundTruth.csv", "https://isic-archive.s3.amazonaws.com/challenges/2019/ISIC_2019_Training_GroundTruth.csv"]</data>
+    </edge>
+    <edge source="ham" target="18c">
+      <data key="d20">True</data>
+      <data key="d21">isic</data>
+      <data key="d22">E11</data>
+      <data key="d23">ham</data>
+      <data key="d24">18c</data>
+      <data key="d25">benchmark</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Benchmark construction"]</data>
+      <data key="d28">The task report attributes its seven-class training set to HAM10000. This attribution excludes the validation and test sets.</data>
+      <data key="d29">["H", "A"]</data>
+      <data key="d30">["https://arxiv.org/pdf/1803.10417", "https://arxiv.org/pdf/1902.03368"]</data>
+    </edge>
+    <edge source="ham" target="19">
+      <data key="d20">True</data>
+      <data key="d21">isic</data>
+      <data key="d22">E12</data>
+      <data key="d23">ham</data>
+      <data key="d24">19</data>
+      <data key="d25">integration</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Dataset expansion", "Task reformulation", "Dataset combination", "Benchmark construction"]</data>
+      <data key="d28">The challenge study identifies HAM10000 in the pooled training collection. The evaluation also requires outlier recognition.</data>
+      <data key="d29">["D", "P", "N"]</data>
+      <data key="d30">["https://challenge.isic-archive.com/data/", "https://pmc.ncbi.nlm.nih.gov/articles/PMC9295694/", "https://challenge.isic-archive.com/landing/2019/"]</data>
+    </edge>
+    <edge source="ham" target="derma">
+      <data key="d20">True</data>
+      <data key="d21">isic</data>
+      <data key="d22">E32</data>
+      <data key="d23">ham</data>
+      <data key="d24">derma</data>
+      <data key="d25">benchmark</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Benchmark construction", "Format conversion"]</data>
+      <data key="d28">The original MedMNIST study identifies HAM10000 as the source of DermaMNIST and documents resizing. This attribution does not extend to the rest of MedMNIST.</data>
+      <data key="d29">["L"]</data>
+      <data key="d30">["https://arxiv.org/pdf/2010.14925"]</data>
+    </edge>
+    <edge source="18c" target="19">
+      <data key="d20">False</data>
+      <data key="d21">isic</data>
+      <data key="d22">E16</data>
+      <data key="d23">18c</data>
+      <data key="d24">19</data>
+      <data key="d25">overlap</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">[]</data>
+      <data key="d28">The diagnosis editions share training and test image identifiers. Exact matches by split &#8212; 2018-train / 2019-train (10,015), 2018-test / 2019-test (1,512).</data>
+      <data key="d29">["D", "A", "P", "2018-test", "2018-train", "2019-test", "2019-train"]</data>
+      <data key="d31">["2018", "2019"]</data>
+      <data key="d32">[{"left": "2018-train", "right": "2019-train", "common": 10015, "normalized": 10015}, {"left": "2018-test", "right": "2019-test", "common": 1512, "normalized": 1512}]</data>
+      <data key="d30">["https://challenge.isic-archive.com/data/", "https://arxiv.org/pdf/1902.03368", "https://pmc.ncbi.nlm.nih.gov/articles/PMC9295694/", "https://isic-archive.s3.amazonaws.com/challenges/2018/ISIC2018_Task3_Test_Supplement.csv", "https://isic-archive.s3.amazonaws.com/challenges/2018/ISIC2018_Task3_Training_LesionGroupings.csv", "https://isic-archive.s3.amazonaws.com/challenges/2019/ISIC_2019_Test_GroundTruth.csv", "https://isic-archive.s3.amazonaws.com/challenges/2019/ISIC_2019_Training_GroundTruth.csv"]</data>
+    </edge>
+    <edge source="bcn" target="19">
+      <data key="d20">True</data>
+      <data key="d21">isic</data>
+      <data key="d22">E13</data>
+      <data key="d23">bcn</data>
+      <data key="d24">19</data>
+      <data key="d25">integration</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Dataset combination", "Benchmark construction"]</data>
+      <data key="d28">The Barcelona group describes the planned contribution and the challenge study confirms inclusion. Its entire archive cannot be assigned to training.</data>
+      <data key="d29">["B", "P"]</data>
+      <data key="d30">["https://arxiv.org/abs/1908.02288", "https://pmc.ncbi.nlm.nih.gov/articles/PMC9295694/"]</data>
+    </edge>
+    <edge source="19" target="19m">
+      <data key="d20">True</data>
+      <data key="d21">isic</data>
+      <data key="d22">E14</data>
+      <data key="d23">19</data>
+      <data key="d24">19m</data>
+      <data key="d25">task_view</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Multimodal integration", "Benchmark construction"]</data>
+      <data key="d28">The second track supplies metadata for the image task. It introduces an input modality while retaining diagnosis as the target.</data>
+      <data key="d29">["D", "N"]</data>
+      <data key="d30">["https://challenge.isic-archive.com/data/", "https://challenge.isic-archive.com/landing/2019/"]</data>
+    </edge>
+    <edge source="c80" target="seg">
+      <data key="d20">True</data>
+      <data key="d21">cholec</data>
+      <data key="d22">E17</data>
+      <data key="d23">c80</data>
+      <data key="d24">seg</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Task reformulation"]</data>
+      <data key="d28">All 8,080 labeled frames were sampled from 17 source clips. Semantic masks change temporal recognition into dense prediction.</data>
+      <data key="d29">["G"]</data>
+      <data key="d30">["https://arxiv.org/abs/2012.12453"]</data>
+    </edge>
+    <edge source="c80" target="t45">
+      <data key="d20">True</data>
+      <data key="d21">cholec</data>
+      <data key="d22">E18</data>
+      <data key="d23">c80</data>
+      <data key="d24">t45</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Task reformulation"]</data>
+      <data key="d28">The initial triplet release annotates 45 videos from the workflow collection with structured actions.</data>
+      <data key="d29">["F", "T"]</data>
+      <data key="d30">["https://camma.unistra.fr/datasets/", "https://github.com/CAMMA-public/cholect50"]</data>
+    </edge>
+    <edge source="c80" target="t50">
+      <data key="d20">True</data>
+      <data key="d21">cholec</data>
+      <data key="d22">E20</data>
+      <data key="d23">c80</data>
+      <data key="d24">t50</data>
+      <data key="d25">composition</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">[]</data>
+      <data key="d28">The parent contributes 45 of 50 videos. This redundant composition fact is excluded as a separate transformation.</data>
+      <data key="d29">["T"]</data>
+      <data key="d30">["https://github.com/CAMMA-public/cholect50"]</data>
+    </edge>
+    <edge source="c80" target="ins">
+      <data key="d20">True</data>
+      <data key="d21">cholec</data>
+      <data key="d22">E21</data>
+      <data key="d23">c80</data>
+      <data key="d24">ins</data>
+      <data key="d25">integration</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Task reformulation", "Dataset combination"]</data>
+      <data key="d28">The sparse partition samples 28 Cholec80 videos outside both the triplet and semantic sources.</data>
+      <data key="d29">["Z"]</data>
+      <data key="d30">["https://github.com/cai4cai/cholec_instance_seg"]</data>
+    </edge>
+    <edge source="c80" target="esc">
+      <data key="d20">False</data>
+      <data key="d21">cholec</data>
+      <data key="d22">E24</data>
+      <data key="d23">c80</data>
+      <data key="d24">esc</data>
+      <data key="d25">overlap</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">[]</data>
+      <data key="d28">The authors match five Cholec80 test videos to Endoscapes training and one to validation. The matrix establishes shared operations only.</data>
+      <data key="d29">["X"]</data>
+      <data key="d30">["https://github.com/CAMMA-public/camma_dataset_overlaps"]</data>
+    </edge>
+    <edge source="seg" target="ins">
+      <data key="d20">True</data>
+      <data key="d21">cholec</data>
+      <data key="d22">E22</data>
+      <data key="d23">seg</data>
+      <data key="d24">ins</data>
+      <data key="d25">integration</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Task reformulation", "Dataset combination"]</data>
+      <data key="d28">All 8,080 source frames are retained. Tool instance IDs allow separate objects of one class to be distinguished.</data>
+      <data key="d29">["Z"]</data>
+      <data key="d30">["https://github.com/cai4cai/cholec_instance_seg"]</data>
+    </edge>
+    <edge source="seg" target="t45">
+      <data key="d20">False</data>
+      <data key="d21">cholec</data>
+      <data key="d22">E28</data>
+      <data key="d23">seg</data>
+      <data key="d24">t45</data>
+      <data key="d25">candidate</data>
+      <data key="d26">suspected</data>
+      <data key="d27">[]</data>
+      <data key="d28">Both select Cholec80 material. A common operation or frame requires a source mapping between the clips and the 45 videos.</data>
+      <data key="d29">["G", "T"]</data>
+      <data key="d30">["https://arxiv.org/abs/2012.12453", "https://github.com/CAMMA-public/cholect50"]</data>
+    </edge>
+    <edge source="t45" target="t50">
+      <data key="d20">True</data>
+      <data key="d21">cholec</data>
+      <data key="d22">E19</data>
+      <data key="d23">t45</data>
+      <data key="d24">t50</data>
+      <data key="d25">expansion</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Dataset expansion", "Annotation enrichment"]</data>
+      <data key="d28">The authors explicitly identify the smaller subset. The full edition includes five further videos and spatial box-to-triplet links on five videos. The identity of those two groups need not coincide.</data>
+      <data key="d29">["T"]</data>
+      <data key="d30">["https://github.com/CAMMA-public/cholect50"]</data>
+    </edge>
+    <edge source="t50" target="ins">
+      <data key="d20">True</data>
+      <data key="d21">cholec</data>
+      <data key="d22">E23</data>
+      <data key="d23">t50</data>
+      <data key="d24">ins</data>
+      <data key="d25">integration</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Task reformulation", "Dataset combination"]</data>
+      <data key="d28">Fifteen sequences contribute all provided frames and 35 are sampled sparsely. The resulting task identifies individual tools.</data>
+      <data key="d29">["Z"]</data>
+      <data key="d30">["https://github.com/cai4cai/cholec_instance_seg"]</data>
+    </edge>
+    <edge source="t50" target="esc">
+      <data key="d20">False</data>
+      <data key="d21">cholec</data>
+      <data key="d22">E25</data>
+      <data key="d23">t50</data>
+      <data key="d24">esc</data>
+      <data key="d25">overlap</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">[]</data>
+      <data key="d28">Four Endoscapes training and two validation videos match CholecT50 training videos. This is a pairwise count.</data>
+      <data key="d29">["X"]</data>
+      <data key="d30">["https://github.com/CAMMA-public/camma_dataset_overlaps"]</data>
+    </edge>
+    <edge source="esc" target="box">
+      <data key="d20">True</data>
+      <data key="d21">cholec</data>
+      <data key="d22">E26</data>
+      <data key="d23">esc</data>
+      <data key="d24">box</data>
+      <data key="d25">task_view</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Task reformulation"]</data>
+      <data key="d28">The box view samples dissection regions every 30 seconds from the same 201 videos. Exact correspondence to every safety rating is unasserted.</data>
+      <data key="d29">["U"]</data>
+      <data key="d30">["https://github.com/CAMMA-public/Endoscapes"]</data>
+    </edge>
+    <edge source="box" target="mask">
+      <data key="d20">True</data>
+      <data key="d21">cholec</data>
+      <data key="d22">E27</data>
+      <data key="d23">box</data>
+      <data key="d24">mask</data>
+      <data key="d25">task_view</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Task reformulation"]</data>
+      <data key="d28">The public mask subset lies strictly inside BBox201. Pixel-level delineation is added on selected frames.</data>
+      <data key="d29">["U"]</data>
+      <data key="d30">["https://github.com/CAMMA-public/Endoscapes"]</data>
+    </edge>
+    <data key="d0">True</data>
+    <data key="d1">all</data>
+    <data key="d2">data/verified/evolution.json</data>
+    <data key="d3">{"New clinical data collection": "Newly acquired patient imaging or procedures documented for a derivative. Reader studies count separately from acquisition.", "Dataset expansion": "Additional observations relative to a specified parent, including previously recorded material.", "Re-annotation": "A fresh reading of an existing clinical observation, including independently dictated interpretations.", "Annotation enrichment": "Additional target information or finer granularity on observations, including a new localization layer.", "Task reformulation": "A different prediction target or prediction unit. A change in input alone is insufficient.", "Multimodal integration": "A distinct linked signal such as gaze, audio or clinical covariates is introduced.", "Synthetic annotation generation": "Software generates labels, relations or questions. Generated pixels are not implied.", "Dataset combination": "Several documented source collections or partitions are assembled for the target.", "Benchmark construction": "An explicit evaluation protocol or challenge track is constructed.", "Format conversion": "Re-encoding or resizing existing observations into a standardized image representation."}</data>
+    <data key="d4">{"2016-test": {"title": "ISIC classification manifest 2016-test", "url": "https://isic-archive.s3.amazonaws.com/challenges/2016/ISBI2016_ISIC_Part3_Test_GroundTruth.csv", "sha256": "8f7718bfe5ed110e0235b0d9afc40fe89e52610c5687cc9cd7dd0c23352b82ce"}, "2016-train": {"title": "ISIC classification manifest 2016-train", "url": "https://isic-archive.s3.amazonaws.com/challenges/2016/ISBI2016_ISIC_Part3_Training_GroundTruth.csv", "sha256": "0ffadd63b7cec650cddfbe5df54d1d3167453fe6004c2bbf05824184b0c4d405"}, "2017-test": {"title": "ISIC classification manifest 2017-test", "url": "https://isic-archive.s3.amazonaws.com/challenges/2017/ISIC-2017_Test_v2_Part3_GroundTruth.csv", "sha256": "06ec5a85a29fb6b99d691a7d8c3f53fb2fe69d39d4d0c25f54503c8c279066ec"}, "2017-train": {"title": "ISIC classification manifest 2017-train", "url": "https://isic-archive.s3.amazonaws.com/challenges/2017/ISIC-2017_Training_Part3_GroundTruth.csv", "sha256": "b3ae90972e0a072083d3aa4a972b19aedcfa2b0216875bfe5e5691fd15fe9db3"}, "2017-validation": {"title": "ISIC classification manifest 2017-validation", "url": "https://isic-archive.s3.amazonaws.com/challenges/2017/ISIC-2017_Validation_Part3_GroundTruth.csv", "sha256": "161117bf8d8ca600163df88e9b06981313ddc08273d5109486ac9fc81869f413"}, "2018-test": {"title": "ISIC classification manifest 2018-test", "url": "https://isic-archive.s3.amazonaws.com/challenges/2018/ISIC2018_Task3_Test_Supplement.csv", "sha256": "a64317b08f64f29daadde9431cb6cb64215ffa6ce31106243d076a8199b87428"}, "2018-train": {"title": "ISIC classification manifest 2018-train", "url": "https://isic-archive.s3.amazonaws.com/challenges/2018/ISIC2018_Task3_Training_LesionGroupings.csv", "sha256": "b0352393dc54843e39a7c108781c54cc8a0ef282240330ac239a88c46ea0cc0f"}, "2019-test": {"title": "ISIC classification manifest 2019-test", "url": "https://isic-archive.s3.amazonaws.com/challenges/2019/ISIC_2019_Test_GroundTruth.csv", "sha256": "2efa18419283a388080c97a02d2341de4fcb7fd696cf8d966f1534eed90155fe"}, "2019-train": {"title": "ISIC classification manifest 2019-train", "url": "https://isic-archive.s3.amazonaws.com/challenges/2019/ISIC_2019_Training_GroundTruth.csv", "sha256": "aa88e9638fe4df9ef330dc4ba22fa4bd475c44af692fffb870c73091ab25cdcd"}, "A": {"title": "Codella et al., ISIC 2018, sections 2.1&#8211;2.3 and reference 11", "url": "https://arxiv.org/pdf/1902.03368"}, "B": {"title": "Combalia et al., BCN20000, original abstract", "url": "https://arxiv.org/abs/1908.02288"}, "C": {"title": "MIMIC-CXR 2.0.0, Abstract and Methods", "url": "https://physionet.org/content/mimic-cxr/2.0.0/"}, "D": {"title": "ISIC challenge downloads, task counts and attribution", "url": "https://challenge.isic-archive.com/data/"}, "E": {"title": "Eye Gaze Data 1.0, Abstract and cohort selection", "url": "https://physionet.org/content/egd-cxr/1.0.0/"}, "F": {"title": "CAMMA, Cholec80 and triplet data descriptions and release history", "url": "https://camma.unistra.fr/datasets/"}, "G": {"title": "Hong et al., CholecSeg8k, abstract", "url": "https://arxiv.org/abs/2012.12453"}, "H": {"title": "Tschandl et al., HAM10000, Methods and reference diagnoses", "url": "https://arxiv.org/pdf/1803.10417"}, "I": {"title": "Chest ImaGenome 1.0, Methods and gold standard", "url": "https://physionet.org/content/chest-imagenome/1.0.0/"}, "J": {"title": "MIMIC-CXR-JPG 2.0.0, Methods and Data description", "url": "https://physionet.org/content/mimic-cxr-jpg/2.0.0/"}, "L": {"title": "Yang et al., MedMNIST Classification Decathlon, DermaMNIST and Table 1", "url": "https://arxiv.org/pdf/2010.14925"}, "M": {"title": "MIMIC-IV 2.2, Methods (clinical database context only)", "url": "https://physionet.org/content/mimiciv/2.2/"}, "N": {"title": "ISIC 2019, training classes and outlier evaluation", "url": "https://challenge.isic-archive.com/landing/2019/"}, "O": {"title": "Twinanda et al., EndoNet, Cholec80 acquisition and annotation", "url": "https://arxiv.org/pdf/1602.03012"}, "P": {"title": "ISIC 2019 investigators, training population (indexed Methods excerpt)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9295694/"}, "R": {"title": "REFLACX 1.0, Methods and sampling criteria", "url": "https://physionet.org/content/reflacx-xray-localization/1.0.0/"}, "S": {"title": "Codella et al., ISIC 2017, challenge design", "url": "https://arxiv.org/pdf/1710.05006"}, "T": {"title": "CAMMA, CholecT50 composition and spatial annotations", "url": "https://github.com/CAMMA-public/cholect50"}, "U": {"title": "CAMMA, Endoscapes overview and subset definitions", "url": "https://github.com/CAMMA-public/Endoscapes"}, "V": {"title": "MIMIC-Ext-MIMIC-CXR-VQA 1.0, Abstract and Methods", "url": "https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/"}, "X": {"title": "CAMMA, split overlap matrix and video IDs", "url": "https://github.com/CAMMA-public/camma_dataset_overlaps"}, "Y": {"title": "Rotemberg et al., SIIM-ISIC 2020, Abstract and Background", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7843971/"}, "Z": {"title": "CholecInstanceSeg authors, dataset partitions and citation", "url": "https://github.com/cai4cai/cholec_instance_seg"}}</data>
+  </graph>
+</graphml>

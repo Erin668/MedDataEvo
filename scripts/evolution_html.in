@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MedDataEvo | Dataset Evolution Graph</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#172e45;background:#f1f5f7;font:16px/1.52 system-ui}header{background:#142f46;color:white;padding:20px 4%}h1,h2{margin:0;font-size:1.35rem}main{display:grid;grid-template-columns:minmax(0,2.6fr) minmax(280px,1fr);gap:18px;margin:18px auto;width:95%;max-width:1700px}aside,article{background:white;border-radius:10px;overflow:auto}aside{position:sticky;top:12px;height:fit-content;max-height:95vh;padding:22px}svg{width:100%;min-width:690px;height:auto;display:block}button,select{padding:8px;max-width:100%;border:1px solid #b8cbd0;border-radius:5px;background:white;color:#172e45;font:inherit}nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px}a{color:#096e69}p{margin:6px 0 14px}b{display:block;font-size:.84rem;color:#426077}g[data-key]{cursor:pointer}g[data-key]:hover{filter:brightness(.85)}.fade{opacity:.18}.selected{filter:drop-shadow(0 1px 3px #539c9c)}aside button{margin:4px;font-size:.86rem}@media(max-width:900px){main{display:flex;flex-direction:column}aside{position:static;max-height:none}article{max-height:59vh}}
+</style>
+<header><h1>MedDataEvo / Dataset Evolution Graph</h1><nav><select aria-label="Inspect a resource or link" id="pick"></select><label><input type="checkbox" id="confirmed"> Confirmed only</label><button id="reset">Reset</button></nav></header>
+<main><article>@IMAGE@</article><aside id="details" aria-live="polite"></aside></main>
+<script type="application/json" id="ledger">@DATA@</script>
+<script>
+const data=JSON.parse(document.getElementById('ledger').textContent),byId=id=>document.getElementById(id),panel=byId('details'),pick=byId('pick'),filter=byId('confirmed');
+const objects=new Map([...data.nodes,...data.edges].map(o=>[o.id,o]));
+const name=id=>objects.get(id).name;
+const caption=o=>o.name||o.id+' · '+name(o.source)+(o.directional?' → ':' ↔ ')+name(o.target);
+function put(tag,text){const e=document.createElement(tag);e.textContent=text;panel.append(e);return e}
+function jump(o){put('button',caption(o)).onclick=()=>show(o.id)}
+function show(id){
+ const o=objects.get(id),near=new Set([id]);panel.replaceChildren();pick.value=id;
+ for(const e of data.edges)if((!filter.checked||e.status==='confirmed')&&[e.id,e.source,e.target].includes(id))for(const item of [e.id,e.source,e.target])near.add(item);
+ document.querySelectorAll('[data-key]').forEach(el=>{const k=el.dataset.key;el.style.display=filter.checked&&objects.get(k).status==='suspected'?'none':'';el.classList.toggle('fade',!!id&&!near.has(k));el.classList.toggle('selected',k===id)});
+ if(!o){put('h2','Explore the evidence');put('p','Select a resource or edge ID to inspect its sources. Arrows show input roles. Lines without arrows indicate shared material or an open overlap question. Dates may identify a paper, an edition or a deposit.');return}
+ put('h2',caption(o));put('p',o.name?o.year+' · '+o.event:o.status+' · '+o.relation.replace('_',' '));
+ for(const k of ['origin','sample','supervision','objective','capability','observations','evidence','types'])if(o[k]?.length){put('b',k.toUpperCase());put('p',Array.isArray(o[k])?o[k].join(' · '):o[k])}
+ put('b','SOURCES');for(const r of o.references){const s=data.sources[r],a=put('a',r+' · '+s.title);a.href=s.url;a.target='_blank';a.rel='noopener';put('br','')}
+ put('b','CONNECTED RECORDS');if(o.name){for(const e of data.edges)if(near.has(e.id))jump(e)}else{jump(objects.get(o.source));jump(objects.get(o.target))}
+}
+for(const o of objects.values())for(const part of ['node','date','title','edge','tag']){const el=byId(part+'-'+o.id);if(el){el.dataset.key=o.id;el.onclick=()=>show(o.id)}}
+function reset(){pick.replaceChildren(new Option('All resources and links',''));for(const o of objects.values())if(!filter.checked||o.status!=='suspected')pick.add(new Option(caption(o),o.id));show('')}
+pick.onchange=()=>show(pick.value);filter.onchange=reset;byId('reset').onclick=()=>{filter.checked=false;reset()};reset()
+</script></html>
