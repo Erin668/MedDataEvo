@@ -2,7 +2,13 @@
 
 [Home](../../README.md) · ↗ opens the recorded source or the inventory row. Memberships can overlap.
 
-## Question-answer pairs (6)
+## Unlabelled data (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [FLARE22](../../dataset-cards/r-6d500f4558304150.md) [↗](https://flare22.grand-challenge.org/Dataset/) | 2022 | Seg |
+
+## Question-answer pairs (7)
 
 | Dataset | Year | Task |
 |---|---|---|
@@ -12,8 +18,9 @@
 | [ColonVQA](../../dataset-cards/r-4131746ec0011d7b.md) [↗](https://arxiv.org/abs/2512.03667) | 2025 | VQA |
 | [T3 Challenge](../../dataset-cards/r-6874e7f1cd35f866.md) [↗](https://thompson-challenge.grand-challenge.org/) | 2023 | Cls, Det, VQA |
 | [MedVidQA](../../dataset-cards/r-17c5597bda0055a3.md) [↗](https://opendatalab.org.cn/MedVidQA/download) | 2022 | VQA |
+| [MIMIC-Ext-MIMIC-CXR-VQA](../../dataset-cards/r-35be90875c607d30.md) [↗](https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/) | 2024 | Unknown |
 
-## Image-level or sample-level labels (337)
+## Image-level or sample-level labels (339)
 
 | Dataset | Year | Task |
 |---|---|---|
@@ -354,14 +361,18 @@
 | [HMC-QU](../../dataset-cards/r-54b4a5349873b5a9.md) [↗](https://aistudio.baidu.com/datasetdetail/102406) | 2021 | Cls |
 | [HyperKvasir](../../dataset-cards/r-99f7fa16c868f353.md) [↗](https://github.com/simula/hyper-kvasir) | 2020 | Seg, Det, Cls |
 | [ERS](../../dataset-cards/r-c571b0bedd3b87ea.md) [↗](https://cvlab.eti.pg.gda.pl/publications/endoscopy-dataset) | 2022 | Cls, Seg |
+| [MIMIC-CXR-JPG v2.0.0](../../dataset-cards/r-61c7bb9c296df102.md) [↗](https://physionet.org/content/mimic-cxr-jpg/2.0.0/) | 2019 | Unknown |
+| [MS-CXR-T v1.0.0](../../dataset-cards/r-c3fa70e0084f34ae.md) [↗](https://physionet.org/content/ms-cxr-t/1.0.0/) | 2023 | Unknown |
 
-## Bounding boxes (1)
+## Bounding boxes (3)
 
 | Dataset | Year | Task |
 |---|---|---|
 | [DFUC 2020](../../dataset-cards/r-298e2764196826f8.md) [↗](https://dfu-challenge.github.io/dfuc2020.html) | 2020 | Seg |
+| [Chest ImaGenome v1.0.0](../../dataset-cards/r-54a291876ddcaac6.md) [↗](https://physionet.org/content/chest-imagenome/1.0.0/) | 2021 | Unknown |
+| [MS-CXR v0.1](../../dataset-cards/r-46658e99671c7865.md) [↗](https://physionet.org/content/ms-cxr/0.1/) | 2022 | Unknown |
 
-## Pixel-level or voxel-level masks (10)
+## Pixel-level or voxel-level masks (26)
 
 | Dataset | Year | Task |
 |---|---|---|
@@ -371,10 +382,38 @@
 | [PH2](../../dataset-cards/r-18f7f6bc494e0a35.md) [↗](https://www.fc.up.pt/addi/ph2%5C%20database.html) | 2013 | Cls |
 | [Dermofit Image Library](../../dataset-cards/r-cdfdf508bc5f1b34.md) [↗](https://licensing.edinburgh-innovations.ed.ac.uk/product/dermofit-image-library) | 2021 | Cls |
 | [CATCH](../../dataset-cards/r-4a346a7aefd67746.md) [↗](https://www.cancerimagingarchive.net/collection/catch/) | 2022 | Seg |
+| [CT-ORG](../../dataset-cards/r-d7d4ddf2002ff168.md) [↗](https://www.cancerimagingarchive.net/collection/ct-org/) | 2020 | Seg |
+| [AMOS22](../../dataset-cards/r-ef8eca9ffb5a4bed.md) [↗](https://amos22.grand-challenge.org/) | 2022 | Seg |
+| [FLARE21](../../dataset-cards/r-52a42cd843f3c584.md) [↗](https://flare.grand-challenge.org/Data/) | 2021 | Seg |
+| [FLARE22](../../dataset-cards/r-6d500f4558304150.md) [↗](https://flare22.grand-challenge.org/Dataset/) | 2022 | Seg |
+| [WORD](../../dataset-cards/r-60777b866ace05e7.md) [↗](https://github.com/HiLab-git/WORD) | 2021 | Seg |
+| [LiTS](../../dataset-cards/r-3cd268e9762c791b.md) [↗](https://competitions.codalab.org/competitions/17094) | 2017 | Seg |
+| [Pancreas-CT](../../dataset-cards/r-1da80a4b0c3ec020.md) [↗](https://www.cancerimagingarchive.net/collection/pancreas-ct/) | 2015 | Seg |
+| [KiTS19](../../dataset-cards/r-1515c2195ec2c03b.md) [↗](https://kits.lib.umn.edu/) | 2019 | Seg |
+| [KiTS23](../../dataset-cards/r-763546dd3733edab.md) [↗](https://kits-challenge.org/kits23/) | 2023 | Seg |
+| [AbdomenCT-1K](../../dataset-cards/r-f42afee4a8243029.md) [↗](https://github.com/JunMa11/AbdomenCT-1K) | 2021 | Seg |
+| [MSD03-Liver](../../dataset-cards/r-b1390c95a282393b.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg |
+| [MSD07-Pancreas](../../dataset-cards/r-a3f65060c57e1860.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg |
+| [MSD08-HepaticVessel](../../dataset-cards/r-eabf170b18932411.md) [↗](http://medicaldecathlon.com/dataaws/) | 2018 | Seg |
+| [MSD09-Spleen](../../dataset-cards/r-e020c88026b4f715.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg |
+| [MSD10-Colon](../../dataset-cards/r-9c830a93834f354b.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg |
 | [MSD01 BrainTumour](../../dataset-cards/r-743de744bac02da8.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg |
 | [BraTS-TCGA-GBM](../../dataset-cards/r-e1007e75608c624f.md) [↗](https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/) | 2017 | Seg |
 | [BraTS-TCGA-LGG](../../dataset-cards/r-850fdab39ba5d432.md) [↗](https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/) | 2017 | Seg |
 | [CholecSeg8k](../../dataset-cards/r-63b8064da6b410a6.md) [↗](https://huggingface.co/datasets/minwoosun/CholecSeg8k) | 2020 | Seg |
+| [CheXmask v1.0.0](../../dataset-cards/r-967b0c42455a0cc6.md) [↗](https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/) | 2025 | Unknown |
+
+## Spatial relationships and scene graphs (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [Chest ImaGenome v1.0.0](../../dataset-cards/r-54a291876ddcaac6.md) [↗](https://physionet.org/content/chest-imagenome/1.0.0/) | 2021 | Unknown |
+
+## Clinical reports (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [MIMIC-CXR v2.0.0](../../dataset-cards/r-7c17108a9049e653.md) [↗](https://physionet.org/content/mimic-cxr/2.0.0/) | 2019 | Unknown |
 
 ## Captions and descriptions (7)
 
@@ -388,7 +427,7 @@
 | [ImageCLEF 2016](../../dataset-cards/r-1bf989677a87e175.md) [↗](https://www.imageclef.org/2016/medical) | 2016 | Cls |
 | [ImageCLEF 2016](../../dataset-cards/r-ce3e446857e69adf.md) [↗](https://www.imageclef.org/2016/medical) | 2016 | Cls |
 
-## Unknown (795)
+## Unknown (773)
 
 | Dataset | Year | Task |
 |---|---|---|
@@ -652,33 +691,18 @@
 | [AutoPET II](../../dataset-cards/r-b10ff5178a534a31.md) [↗](https://autopet-ii.grand-challenge.org/) | 2023 | Seg |
 | [ULS23](../../dataset-cards/r-e5cd5b47690d0f89.md) [↗](https://uls23.grand-challenge.org/uls23/) | 2023 | Seg |
 | [DeepLesion](../../dataset-cards/r-bd39d3adf1204f8d.md) [↗](https://nihcc.app.box.com/v/DeepLesion) | 2018 | Det |
-| [CT-ORG](../../dataset-cards/r-d7d4ddf2002ff168.md) [↗](https://www.cancerimagingarchive.net/collection/ct-org/) | 2019 | Seg |
 | [SegTHOR](../../dataset-cards/r-60105cd9528d2c64.md) [↗](https://competitions.codalab.org/competitions/21145) | 2019 | Seg |
 | [AbdomenAtlas](../../dataset-cards/r-b5f5bdc092e283a5.md) [↗](https://www.zongweiz.com/dataset) | 2024 | Seg |
 | [M3D](../../dataset-cards/r-5d79201f59ea149e.md) [↗](https://github.com/BAAI-DCAI/M3D) | 2024 | Seg/Rec/Reg/Loc |
-| [AMOS22](../../dataset-cards/r-ef8eca9ffb5a4bed.md) [↗](https://amos22.grand-challenge.org/) | 2022 | Seg |
-| [AMOS-MM](../../dataset-cards/r-b7a00151d932b583.md) [↗](https://doi.org/10.5281/zenodo.10992155) | 2024 | syn/Rec |
-| [FLARE21](../../dataset-cards/r-52a42cd843f3c584.md) [↗](https://flare.grand-challenge.org/FLARE21/) | 2021 | Seg |
-| [FLARE22](../../dataset-cards/r-6d500f4558304150.md) [↗](https://flare22.grand-challenge.org/) | 2022 | Seg |
+| [AMOS-MM](../../dataset-cards/r-b7a00151d932b583.md) [↗](https://zenodo.org/records/10992155) | 2024 | syn/Rec |
 | [FLARE23](../../dataset-cards/r-db76f69c2c6a55ce.md) [↗](https://codalab.lisn.upsaclay.fr/competitions/12239) | 2023 | Seg |
-| [WORD](../../dataset-cards/r-60777b866ace05e7.md) [↗](https://github.com/HiLab-git/WORD) | 2021 | Seg |
 | [RAOS](../../dataset-cards/r-20822f2ed9f03764.md) [↗](https://github.com/Luoxd1996/RAOS) | 2024 | Seg |
 | [SLIVER07](../../dataset-cards/r-c6cbe037bd6a787b.md) [↗](https://sliver07.grand-challenge.org/) | 2007 | Seg |
-| [LiTS](../../dataset-cards/r-3cd268e9762c791b.md) [↗](https://competitions.codalab.org/competitions/17094) | 2017 | Seg |
-| [Pancreas-CT](../../dataset-cards/r-1da80a4b0c3ec020.md) [↗](https://www.cancerimagingarchive.net/collection/pancreas-ct/) | 2016 | Seg |
 | [CHAOS CT](../../dataset-cards/r-d7fee76dbd7c5f42.md) [↗](https://chaos.grand-challenge.org/) | 2019 | Seg |
 | [CHAOS MRI](../../dataset-cards/r-282f0ace85b9372b.md) [↗](https://chaos.grand-challenge.org/) | 2019 | Seg |
-| [KiTS19](../../dataset-cards/r-1515c2195ec2c03b.md) [↗](https://kits19.grand-challenge.org/) | 2019 | Seg |
-| [KiTS21](../../dataset-cards/r-59fa5fa3abf1cb2f.md) [↗](https://kits21.kits-challenge.org/) | 2021 | Seg |
-| [KiTS23](../../dataset-cards/r-763546dd3733edab.md) [↗](https://kits-challenge.org/kits23/) | 2023 | Seg |
+| [KiTS21](../../dataset-cards/r-59fa5fa3abf1cb2f.md) [↗](https://github.com/neheller/kits21) | 2021 | Seg |
 | [KiPA22](../../dataset-cards/r-887105efbf0ae4c8.md) [↗](https://kipa22.grand-challenge.org/) | 2022 | Seg |
-| [AbdomenCT-1K](../../dataset-cards/r-f42afee4a8243029.md) [↗](https://github.com/JunMa11/AbdomenCT-1K) | 2021 | Seg |
-| [MSD03-Liver](../../dataset-cards/r-b1390c95a282393b.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg |
 | [MSD06-Lung](../../dataset-cards/r-219cbc57314c6bc7.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg |
-| [MSD07-Pancreas](../../dataset-cards/r-a3f65060c57e1860.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg |
-| [MSD08-HepaticVessel](../../dataset-cards/r-eabf170b18932411.md) [↗](http://medicaldecathlon.com/dataaws/) | 2018 | Seg |
-| [MSD09-Spleen](../../dataset-cards/r-e020c88026b4f715.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg |
-| [MSD10-Colon](../../dataset-cards/r-9c830a93834f354b.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg |
 | [EXACT09](../../dataset-cards/r-f37d3a0826ce36c9.md) [↗](https://image.diku.dk/exact/information.php) | 2009 | Seg |
 | [LOLA11](../../dataset-cards/r-b8a76611beda89e3.md) [↗](https://lola11.grand-challenge.org/Details/) | 2011 | Seg |
 | [ATM'22](../../dataset-cards/r-faaeb3230649814f.md) [↗](https://atm22.grand-challenge.org) | 2022 | Seg |
@@ -701,8 +725,8 @@
 | [StructSeg2019 Task 4](../../dataset-cards/r-0ba9ea65b0ef877a.md) [↗](https://structseg2019.grand-challenge.org/) | 2019 | Seg |
 | [Learn2Reg Lung CT](../../dataset-cards/r-c7a75507d7298935.md) [↗](https://learn2reg.grand-challenge.org/) | 2020 | Reg |
 | [Learn2Reg NLST](../../dataset-cards/r-b2aba8f511fdbb54.md) [↗](https://learn2reg.grand-challenge.org/learn2reg-2022/) | 2022 | Reg |
-| [Learn2Reg Abdomen CT-CT](../../dataset-cards/r-5d0c7c8070ec09ca.md) [↗](https://learn2reg.grand-challenge.org/) | 2020 | Reg |
-| [Learn2Reg Abdomen MR-CT](../../dataset-cards/r-fc2996915736a0ad.md) [↗](https://learn2reg.grand-challenge.org/) | 2021 | Reg |
+| [Learn2Reg Abdomen CT-CT](../../dataset-cards/r-5d0c7c8070ec09ca.md) [↗](https://learn2reg.grand-challenge.org/Datasets/) | 2020 | Reg |
+| [Learn2Reg Abdomen MR-CT](../../dataset-cards/r-fc2996915736a0ad.md) [↗](https://learn2reg.grand-challenge.org/Datasets/) | 2021 | Reg |
 | [Continuous Registration](../../dataset-cards/r-451fc2e7f9d23c4c.md) [↗](https://continuousregistration.grand-challenge.org/home/) | 2019 | Reg |
 | [Continuous Registration DIRLAB](../../dataset-cards/r-6087dfcc0fd030da.md) [↗](https://continuousregistration.grand-challenge.org/data/) | 2018 | Reg/lmk |
 | [Continuous Registration EMPIRE](../../dataset-cards/r-b64cf4098595c5b5.md) [↗](https://empire10.grand-challenge.org/) | 2010 | Reg |
@@ -1168,23 +1192,16 @@
 | [SUN-SEG](../../dataset-cards/r-e6337a77b6c1d7f0.md) [↗](https://github.com/GewelsJI/VPS) | 2022 | Seg |
 | [SARAS-MESAD](../../dataset-cards/r-08b22fef45512b15.md) [↗](https://saras-mesad.grand-challenge.org/dataset/) | 2021 | Det |
 | [Ophora-160K](../../dataset-cards/r-22ebe07fc5881a19.md) [↗](https://github.com/uni-medical/Ophora) | 2025 | Captioning |
-| [MIMIC-CXR v2.0.0](../../dataset-cards/r-7c17108a9049e653.md) [↗](https://physionet.org/content/mimic-cxr/2.0.0/) | 2019 | Unknown |
-| [MIMIC-CXR-JPG v2.0.0](../../dataset-cards/r-61c7bb9c296df102.md) [↗](https://physionet.org/content/mimic-cxr-jpg/2.0.0/) | 2019 | Unknown |
-| [Chest ImaGenome v1.0.0](../../dataset-cards/r-54a291876ddcaac6.md) [↗](https://physionet.org/content/chest-imagenome/1.0.0/) | 2021 | Unknown |
 | [REFLACX v1.0.0](../../dataset-cards/r-4192e9a062efd2f9.md) [↗](https://physionet.org/content/reflacx-xray-localization/1.0.0/) | 2021 | Unknown |
 | [Eye Gaze Data for Chest X-rays](../../dataset-cards/r-b871a602d150fc0d.md) [↗](https://physionet.org/content/egd-cxr/1.0.0/) | 2020 | Unknown |
-| [MIMIC-Ext-MIMIC-CXR-VQA](../../dataset-cards/r-35be90875c607d30.md) [↗](https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/) | 2024 | Unknown |
 | [CAD-Chest v1.0](../../dataset-cards/r-e7e31222acb46487.md) [↗](https://physionet.org/content/cad-chest/1.0/) | 2023 | Unknown |
 | [ChestX-ray8 (CVPR paper)](../../dataset-cards/r-d9c2f9cd69d954d7.md) [↗](https://openaccess.thecvf.com/content_cvpr_2017/papers/Wang_ChestX-ray8_Hospital-Scale_Chest_CVPR_2017_paper.pdf) | Unknown | Unknown |
 | [CheXpert Plus](../../dataset-cards/r-1709263e9943fa5f.md) [↗](https://arxiv.org/pdf/2405.19538) | Unknown | Unknown |
 | [PadChest](../../dataset-cards/r-3e83a57966a8368d.md) [↗](https://bimcv.cipf.es/bimcv-projects/padchest/) | Unknown | Unknown |
 | [PadChest-GR](../../dataset-cards/r-46c89bc7da716bf1.md) [↗](https://bimcv.cipf.es/bimcv-projects/padchest-gr/) | Unknown | Unknown |
-| [CheXmask v1.0.0](../../dataset-cards/r-967b0c42455a0cc6.md) [↗](https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/) | 2025 | Unknown |
 | [ChestMNIST v1](../../dataset-cards/r-14331ba64490f49a.md) [↗](https://medmnist.com/v1) | Unknown | Unknown |
 | [PneumoniaMNIST v1](../../dataset-cards/r-e9bf4227ff44329e.md) [↗](https://medmnist.com/v1) | Unknown | Unknown |
 | [NIH four-finding adjudication](../../dataset-cards/r-2794ded36d36ff0e.md) [↗](https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest) | Unknown | Unknown |
 | [NIH PA expert test labels](../../dataset-cards/r-a1fb7b3f6f8e435d.md) [↗](https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest) | Unknown | Unknown |
 | [CheXlocalize](../../dataset-cards/r-19de5cc05fe484a2.md) [↗](https://aimi.stanford.edu/datasets/chexlocalize) | Unknown | Unknown |
-| [MS-CXR v0.1](../../dataset-cards/r-46658e99671c7865.md) [↗](https://physionet.org/content/ms-cxr/0.1/) | 2022 | Unknown |
-| [MS-CXR-T v1.0.0](../../dataset-cards/r-c3fa70e0084f34ae.md) [↗](https://physionet.org/content/ms-cxr-t/1.0.0/) | 2023 | Unknown |
 

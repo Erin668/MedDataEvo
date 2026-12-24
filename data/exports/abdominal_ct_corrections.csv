@@ -1,0 +1,56 @@
+release_id,name,source_id,imported_field,original,reviewed_field,reviewed_value,source_url
+r-d7d4ddf2002ff168,CT-ORG,src-43bf90eac0c375a6,structure,"Bladder, Bone, Brain, Kidney, Liver, Lung",anatomical_region,"Abdomen, Chest",https://www.cancerimagingarchive.net/collection/ct-org/
+r-d7d4ddf2002ff168,CT-ORG,src-43bf90eac0c375a6,task,Seg,original_tasks,Segmentation,https://www.cancerimagingarchive.net/collection/ct-org/
+r-d7d4ddf2002ff168,CT-ORG,src-43bf90eac0c375a6,year,2019,release_year,2020,https://www.cancerimagingarchive.net/collection/ct-org/
+r-b5f5bdc092e283a5,AbdomenAtlas,src-5f8fbd46051ba606,task,Seg,original_tasks,Segmentation,https://pubmed.ncbi.nlm.nih.gov/39116766/
+r-ef8eca9ffb5a4bed,AMOS22,src-2109c7ea105a809f,modality,CT/MR,imaging_modality,"CT, MRI",https://arxiv.org/abs/2206.08023
+r-ef8eca9ffb5a4bed,AMOS22,src-2109c7ea105a809f,task,Seg,original_tasks,Segmentation,https://arxiv.org/abs/2206.08023
+r-b7a00151d932b583,AMOS-MM,src-ae5907d0b9f0027a,modality,CT,imaging_modality,Medical imaging,https://zenodo.org/records/10992155
+r-b7a00151d932b583,AMOS-MM,src-ae5907d0b9f0027a,task,syn/Rec,original_tasks,"Report generation, Visual question answering",https://zenodo.org/records/10992155
+r-b7a00151d932b583,AMOS-MM,src-ae5907d0b9f0027a,url,https://doi.org/10.5281/zenodo.10992155,homepage_url,https://zenodo.org/records/10992155,https://zenodo.org/records/10992155
+r-52a42cd843f3c584,FLARE21,src-95218a7d46b6eacc,structure,"Liver, Kidney, Spleen, Pancreas",anatomical_region,Abdomen,https://github.com/JunMa11/FLARE/blob/main/README.md
+r-52a42cd843f3c584,FLARE21,src-95218a7d46b6eacc,task,Seg,original_tasks,Organ segmentation,https://github.com/JunMa11/FLARE/blob/main/README.md
+r-52a42cd843f3c584,FLARE21,src-95218a7d46b6eacc,url,https://flare.grand-challenge.org/FLARE21/,homepage_url,https://flare.grand-challenge.org/Data/,https://flare.grand-challenge.org/Data/
+r-6d500f4558304150,FLARE22,src-835f89bde56cfd57,task,Seg,original_tasks,Organ segmentation,https://github.com/JunMa11/FLARE/blob/main/README.md
+r-6d500f4558304150,FLARE22,src-835f89bde56cfd57,url,https://flare22.grand-challenge.org/,homepage_url,https://flare22.grand-challenge.org/Dataset/,https://flare22.grand-challenge.org/Dataset/
+r-db76f69c2c6a55ce,FLARE23,src-70673cce889cf1c5,task,Seg,original_tasks,"Organ segmentation, Tumour segmentation",https://github.com/JunMa11/FLARE/blob/main/README.md
+r-60777b866ace05e7,WORD,src-13c989d06e1f9ab1,task,Seg,original_tasks,Segmentation,https://arxiv.org/abs/2111.02403
+r-20822f2ed9f03764,RAOS,src-25582db967de19b6,modality,CT/MR,imaging_modality,"CT, MRI",https://github.com/Luoxd1996/RAOS
+r-20822f2ed9f03764,RAOS,src-25582db967de19b6,task,Seg,original_tasks,Segmentation,https://github.com/Luoxd1996/RAOS
+r-c6cbe037bd6a787b,SLIVER07,src-da9d0547359e70db,task,Seg,original_tasks,Segmentation,https://sliver07.grand-challenge.org/
+r-3cd268e9762c791b,LiTS,src-74beb20626b0df0d,diseases,Liver tumors,disease,Primary and secondary liver tumours,https://pmc.ncbi.nlm.nih.gov/articles/PMC10631490/
+r-3cd268e9762c791b,LiTS,src-74beb20626b0df0d,task,Seg,original_tasks,"Liver segmentation, Tumour segmentation",https://pmc.ncbi.nlm.nih.gov/articles/PMC10631490/
+r-1da80a4b0c3ec020,Pancreas-CT,src-8b603b3f00889fa1,task,Seg,original_tasks,Segmentation,https://www.cancerimagingarchive.net/collection/pancreas-ct/
+r-1da80a4b0c3ec020,Pancreas-CT,src-8b603b3f00889fa1,year,2016,release_year,2015,https://www.cancerimagingarchive.net/collection/pancreas-ct/
+r-d7fee76dbd7c5f42,CHAOS CT,src-274ae2dcc55f6d05,task,Seg,original_tasks,Segmentation,https://zenodo.org/records/3431873
+r-1515c2195ec2c03b,KiTS19,src-d6791a79c2db33b0,structure,Kidneys,anatomical_region,Kidney,https://arxiv.org/abs/1904.00445
+r-1515c2195ec2c03b,KiTS19,src-d6791a79c2db33b0,diseases,Kidney cancer,disease,Kidney tumours,https://arxiv.org/abs/1904.00445
+r-1515c2195ec2c03b,KiTS19,src-d6791a79c2db33b0,task,Seg,original_tasks,"Kidney segmentation, Tumour segmentation",https://arxiv.org/abs/1904.00445
+r-1515c2195ec2c03b,KiTS19,src-d6791a79c2db33b0,url,https://kits19.grand-challenge.org/,homepage_url,https://kits.lib.umn.edu/,https://kits.lib.umn.edu/
+r-59fa5fa3abf1cb2f,KiTS21,src-87e725e46db70ab2,structure,Kidneys,anatomical_region,Kidney,https://github.com/neheller/kits21
+r-59fa5fa3abf1cb2f,KiTS21,src-87e725e46db70ab2,diseases,Kidney diseases,disease,Kidney tumours,https://github.com/neheller/kits21
+r-59fa5fa3abf1cb2f,KiTS21,src-87e725e46db70ab2,task,Seg,original_tasks,Segmentation,https://github.com/neheller/kits21
+r-59fa5fa3abf1cb2f,KiTS21,src-87e725e46db70ab2,url,https://kits21.kits-challenge.org/,homepage_url,https://github.com/neheller/kits21,https://github.com/neheller/kits21
+r-763546dd3733edab,KiTS23,src-9a5f04362b7259bf,structure,Kidneys,anatomical_region,Kidney,https://kits-challenge.org/kits23/
+r-763546dd3733edab,KiTS23,src-9a5f04362b7259bf,diseases,Kidney cancer,disease,Kidney tumours,https://kits-challenge.org/kits23/
+r-763546dd3733edab,KiTS23,src-9a5f04362b7259bf,task,Seg,original_tasks,Segmentation,https://kits-challenge.org/kits23/
+r-887105efbf0ae4c8,KiPA22,src-4743d93d69a5105b,modality,CT,imaging_modality,CT angiography,https://kipa22.grand-challenge.org/
+r-887105efbf0ae4c8,KiPA22,src-4743d93d69a5105b,diseases,Renal Cancer,disease,Renal cancer,https://kipa22.grand-challenge.org/
+r-887105efbf0ae4c8,KiPA22,src-4743d93d69a5105b,task,Seg,original_tasks,Segmentation,https://kipa22.grand-challenge.org/
+r-f42afee4a8243029,AbdomenCT-1K,src-2c97dc6a3904c38a,task,Seg,original_tasks,Segmentation,https://hdl.handle.net/10754/665793#page=7
+r-b1390c95a282393b,MSD03-Liver,src-9d4cb5c3a54c60c9,task,Seg,original_tasks,Segmentation,https://arxiv.org/pdf/2106.05735
+r-a3f65060c57e1860,MSD07-Pancreas,src-3d4bca47a4e20877,task,Seg,original_tasks,Segmentation,https://arxiv.org/pdf/2106.05735
+r-eabf170b18932411,MSD08-HepaticVessel,src-d95d21cb3599891a,task,Seg,original_tasks,Segmentation,https://arxiv.org/pdf/2106.05735
+r-e020c88026b4f715,MSD09-Spleen,src-f2be991c99a33b80,task,Seg,original_tasks,Segmentation,https://arxiv.org/pdf/2106.05735
+r-9c830a93834f354b,MSD10-Colon,src-29b40a199987fdc1,task,Seg,original_tasks,Segmentation,https://arxiv.org/pdf/2106.05735
+r-5d0c7c8070ec09ca,Learn2Reg Abdomen CT-CT,src-cdf307c43ec4cf6a,task,Reg,original_tasks,Image registration,https://learn2reg.grand-challenge.org/Datasets/
+r-5d0c7c8070ec09ca,Learn2Reg Abdomen CT-CT,src-cdf307c43ec4cf6a,url,https://learn2reg.grand-challenge.org/,homepage_url,https://learn2reg.grand-challenge.org/Datasets/,https://learn2reg.grand-challenge.org/Datasets/
+r-fc2996915736a0ad,Learn2Reg Abdomen MR-CT,src-44fc3b939e650516,modality,CT/MRI,imaging_modality,"CT, MRI",https://learn2reg.grand-challenge.org/Datasets/
+r-fc2996915736a0ad,Learn2Reg Abdomen MR-CT,src-44fc3b939e650516,task,Reg,original_tasks,Multimodal registration,https://learn2reg.grand-challenge.org/Datasets/
+r-fc2996915736a0ad,Learn2Reg Abdomen MR-CT,src-44fc3b939e650516,url,https://learn2reg.grand-challenge.org/,homepage_url,https://learn2reg.grand-challenge.org/Datasets/,https://learn2reg.grand-challenge.org/Datasets/
+r-2dda9da1b6531312,CTPelvic1K,src-7ed948000d59b6c4,structure,Pelvic,anatomical_region,Pelvis,https://github.com/MIRACLE-Center/CTPelvic1K
+r-2dda9da1b6531312,CTPelvic1K,src-7ed948000d59b6c4,task,Seg,original_tasks,Segmentation,https://github.com/MIRACLE-Center/CTPelvic1K
+r-6cc77189496164a5,BTCV Abdomen,src-2f85135746a2b14b,task,Seg,original_tasks,Segmentation,https://arxiv.org/pdf/2103.10504
+r-bb5703b9f30789a6,3D-IRCADb,src-3924c1837172bf3e,task,Seg,original_tasks,Segmentation,https://www.ircad.fr/research/data-sets/liver-segmentation-3d-ircadb-01/
+r-86a91275107f2d93,Pancreatic-CT-CBCT-SEG,src-f16f99a6ec2efb82,modality,CBCT/CT,imaging_modality,"CT, Cone-beam CT",https://www.cancerimagingarchive.net/collection/pancreatic-ct-cbct-seg/
+r-86a91275107f2d93,Pancreatic-CT-CBCT-SEG,src-f16f99a6ec2efb82,task,Seg,original_tasks,Deformable registration,https://www.cancerimagingarchive.net/collection/pancreatic-ct-cbct-seg/

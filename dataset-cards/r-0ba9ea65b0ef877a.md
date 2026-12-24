@@ -63,6 +63,12 @@ Latest verified release field: 2026-12-23
 - [src-b11121269723e93e](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L8498)
 - [src-a7ae5aa57cc2d60d](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L857)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Gross tumour volume segmentation · Radiotherapy planning CT + Gross tumour volume contours · 50 shared training patients, 10 test patients per task · ev-6dfaa21fb5273c7a
+
 ## Chest CT screening
 
 Thoracic Ct · partial · [1](https://structseg2019.grand-challenge.org/)
@@ -83,3 +89,12 @@ Task scope
 - [related view](r-f58dec11c3b6eb74.md) — Same 50 training patients, independent annotations. No direction of derivation established. [Source](https://structseg2019.grand-challenge.org/)
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
+
+## Abdominal CT screening
+
+Excluded · Source not established
+
+Imported target outside abdominal CT.
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)

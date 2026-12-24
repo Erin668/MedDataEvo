@@ -63,6 +63,12 @@ Latest verified release field: 2026-12-22
 - [src-49a78f7b1933b7d0](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L482)
 - [src-1c307495190498ac](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L194)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Leakage segmentation · Fluorescein angiography image + lesion regions · release task · ev-ff00159ca0fb936b
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://people.duke.edu/~sf59/software.html)

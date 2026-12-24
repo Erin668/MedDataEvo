@@ -69,6 +69,13 @@ Latest verified release field: 2026-12-23
 - [src-ebce18a817e1461a](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L1666)
 - [src-35a98d8b02772a4b](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L307)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Abnormality detection · NIH chest radiograph + Bounding boxes · release task · ev-41cc23cd96bed18e
+- Region delineation · NIH chest radiograph + Polygons · release task · ev-41cc23cd96bed18e
+
 ## Chest X-ray screening
 
 Chest Radiography · partial · [1](https://github.com/Deepwise-AILab/ChestX-Det-Dataset) [2](https://arxiv.org/abs/2104.10326)

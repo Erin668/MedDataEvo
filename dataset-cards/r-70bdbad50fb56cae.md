@@ -56,3 +56,7 @@ No verified edge recorded.
 
 - [src-9819a9a076adb41c](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L12082)
 - [src-191beb742eaa6d4f](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1094)
+
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.

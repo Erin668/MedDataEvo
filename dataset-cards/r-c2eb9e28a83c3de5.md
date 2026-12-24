@@ -61,6 +61,13 @@ Latest verified release field: 2026-12-22
 - [src-d372bfee1d4513b4](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L2610)
 - [src-b34c08e94a3872f2](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L392)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Disease identification · Fundus photography image + multi-label vector · release task · ev-b53a100b0d81a277
+- Disease risk classification · Fundus photography image + image label · release task · ev-b53a100b0d81a277
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://www.mdpi.com/2306-5729/6/2/14)

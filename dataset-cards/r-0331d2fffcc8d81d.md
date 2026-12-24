@@ -57,6 +57,10 @@ No verified edge recorded.
 - [src-0d9d90523ae8ae98](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L4626)
 - [src-47d2485511359473](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L531)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
 ## Pathology screening
 
 Candidate · unresolved · [1](https://bioimage.ucsb.edu/research/bio-segmentation)

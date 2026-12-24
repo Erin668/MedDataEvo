@@ -215,14 +215,19 @@ def publish(t, s):
 
     from chest_xray import render as render_chest_xray
     from chest_ct import render as render_chest_ct
+    from abdominal_ct import render as render_abdominal_ct
     from endoscopy import render as render_endoscopy
     from pathology import render as render_pathology
 
     chest_xray_cards = render_chest_xray(t, table, show, export)
     chest_ct_cards = render_chest_ct(t, table, show, export)
+    abdominal_ct_cards = render_abdominal_ct(t, table, show, export)
     endoscopy_cards = render_endoscopy(t, table, show, export)
     pathology_cards = render_pathology(t, table, show, export)
     eye_cards = render_eye(t, table, show, export)
+    import phase2a
+
+    research_cards = phase2a.build(t, export, table, s)
     pages = {}
     byid = {r["release_id"]: r for r in rows}
     sources = {x["upstream_record_id"]: x for x in t["evidence"]}
@@ -314,9 +319,11 @@ def publish(t, s):
             card += f"- [{i}]({sources[i]['upstream_url']})\n"
         pages["dataset-cards/" + r["release_id"] + ".md"] = (
             card
+            + research_cards[r["release_id"]]
             + skin_cards.get(r["release_id"], "")
             + chest_xray_cards.get(r["release_id"], "")
             + chest_ct_cards.get(r["release_id"], "")
+            + abdominal_ct_cards.get(r["release_id"], "")
             + endoscopy_cards.get(r["release_id"], "")
             + pathology_cards.get(r["release_id"], "")
             + eye_cards.get(r["release_id"], "")
@@ -373,6 +380,7 @@ def publish(t, s):
         "ophthalmology_scope",
         "chest_xray_scope",
         "chest_ct_scope",
+        "abdominal_ct_scope",
         "endoscopy_scope",
         "pathology_scope",
     ):
@@ -444,7 +452,7 @@ def publish(t, s):
     cov = read("data/processed/coverage.json")
     write(
         "docs/coverage.md",
-        "# Release field coverage\n\nCount and percentage of all candidate releases.\n\n"
+        "# Release field coverage\n\nCount and percentage of all candidate releases. [Phase 2A audit](phase2a_audit.md) · [Eligibility by analysis](analysis_readiness.md)\n\n"
         + table(
             ["Field", *next(iter(cov.values())).keys()],
             [

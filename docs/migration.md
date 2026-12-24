@@ -11,7 +11,7 @@
 | independent releases | 19 |
 | independent datasets | 19 |
 | datasets | 1013 |
-| verified families | 1 |
+| verified families | 3 |
 | conflicting releases | 0 |
 | repeated names | 106 |
 | paired | 1152 |
@@ -24,20 +24,20 @@
 | candidate releases | 382 |
 | conflicting identity groups | 108 |
 | documented corrections | 1 |
-| families | 1009 |
+| families | 1005 |
 | releases | 1143 |
-| task assertions | 1898 |
+| task assertions | 1931 |
 | subsets | 2 |
-| verified edges | 86 |
-| fully verified | 0 |
-| partially verified | 431 |
+| verified edges | 103 |
+| fully verified | 3 |
+| partially verified | 457 |
 | provisional matches | 0 |
-| unresolved | 919 |
-| manual review | 1143 |
-| inferred labels | 2637 |
-| releases with inference | 1106 |
-| provisional families | 1008 |
-| release status counts | {'partial': 431, 'requires_manual_review': 605, 'unverified': 107} |
+| unresolved | 902 |
+| manual review | 1140 |
+| inferred labels | 2607 |
+| releases with inference | 1091 |
+| provisional families | 1002 |
+| release status counts | {'partial': 457, 'requires_manual_review': 576, 'unverified': 107, 'verified': 3} |
 
 [Source matching](../data/review/reconciliation.json) · [Duplicate groups](../data/review/duplicates.json) · [Review queue](../data/review/queue.json)
 

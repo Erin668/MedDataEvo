@@ -1,5 +1,7 @@
 # Specialty reviews and engineering status
 
+[Phase 2A audit](docs/phase2a_audit.md) · [Analysis readiness](docs/analysis_readiness.md) · [Eligible releases](browse/by-readiness/README.md)
+
 The existing inventory now supports scoped evidence, independent family membership, source registration, page ownership checks and per-field coverage. Review the [quality report](QUALITY_REPORT.md) and [verification workflow](docs/verification_workflow.md).
 
 | Indicator | Count |
@@ -13,7 +15,7 @@ The existing inventory now supports scoped evidence, independent family membersh
 | independent releases | 19 |
 | independent datasets | 19 |
 | datasets | 1013 |
-| verified families | 1 |
+| verified families | 3 |
 | conflicting releases | 0 |
 | repeated names | 106 |
 | paired | 1152 |
@@ -26,23 +28,27 @@ The existing inventory now supports scoped evidence, independent family membersh
 | candidate releases | 382 |
 | conflicting identity groups | 108 |
 | documented corrections | 1 |
-| families | 1009 |
+| families | 1005 |
 | releases | 1143 |
-| task assertions | 1898 |
+| task assertions | 1931 |
 | subsets | 2 |
-| verified edges | 86 |
-| fully verified | 0 |
-| partially verified | 431 |
+| verified edges | 103 |
+| fully verified | 3 |
+| partially verified | 457 |
 | provisional matches | 0 |
-| unresolved | 919 |
-| manual review | 1143 |
-| inferred labels | 2637 |
-| releases with inference | 1106 |
-| provisional families | 1008 |
-| release status counts | {'partial': 431, 'requires_manual_review': 605, 'unverified': 107} |
+| unresolved | 902 |
+| manual review | 1140 |
+| inferred labels | 2607 |
+| releases with inference | 1091 |
+| provisional families | 1002 |
+| release status counts | {'partial': 457, 'requires_manual_review': 576, 'unverified': 107, 'verified': 3} |
 
 
 The [Dataset Evolution Graph](docs/evolution/README.md) tracks documented reuse and uncertain overlaps independently of canonical release verification.
+
+## Abdominal CT evidence review
+
+[Verification](docs/abdominal_ct_verification_report.md) · [Evolution](docs/abdominal_ct_evolution.md) · [Graph](docs/evolution/abdomen.md) · [Records](data/exports/abdominal_ct_verified.jsonl) · [Corrections](data/exports/abdominal_ct_corrections.csv) · [Lineage](data/exports/abdominal_ct_lineage.jsonl)
 
 ## Chest CT evidence review
 

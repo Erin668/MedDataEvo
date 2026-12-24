@@ -61,6 +61,12 @@ Latest verified release field: 2026-12-22
 - [src-eedab8a39c06c30b](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L6674)
 - [src-a0bd8fcfb47da685](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L698)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Nerve tortuosity grading · In vivo confocal microscopy image + image grade · release task · ev-67f455409339395a
+
 ## Pathology screening
 
 Excluded · [1](https://pubmed.ncbi.nlm.nih.gov/21775658/)

@@ -61,6 +61,24 @@ Latest verified release field: 2026-12-22
 - [src-c9cbc5eb54c8903d](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L17314)
 - [src-caf6e317f497a9ad](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1477)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Action recognition · Videos + Action labels · release task · ev-06399a1cadfd8295
+- Phase recognition · Videos + Phase labels · release task · ev-06399a1cadfd8295
+- Skill assessment · Videos + Skill scores · release task · ev-06399a1cadfd8295
+- Tool presence detection · Videos + Tool labels · release task · ev-06399a1cadfd8295
+
+## Abdominal CT screening
+
+Excluded · Source not established
+
+Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities.
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)
+
 ## Endoscopy screening
 
 Endoscopy · partial · [1](https://endovissub-workflowandskill.grand-challenge.org/EndoVisSub-WorkflowAndSkill/)

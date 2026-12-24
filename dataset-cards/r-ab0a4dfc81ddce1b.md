@@ -57,6 +57,10 @@ No verified edge recorded.
 - [src-e6732b376fc57c52](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L9202)
 - [src-6db63b86b332ce8a](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L901)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
 ## Chest CT screening
 
 Excluded · Source not established
@@ -65,6 +69,17 @@ Imported target or modality is outside dedicated thoracic CT. This does not excl
 
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
+
+## Abdominal CT screening
+
+Mixed Collection · component_only · [1](https://www.cancerimagingarchive.net/collection/tcga-kirc/)
+
+Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.
+
+[Kidney](https://www.cancerimagingarchive.net/collection/tcga-kirc/) — modality CT
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)
 
 ## Pathology screening
 

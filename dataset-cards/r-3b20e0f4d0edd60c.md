@@ -65,6 +65,10 @@ Latest verified release field: 2026-12-22
 - [src-de5c5f9c102067a2](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L9442)
 - [src-a221713fc20faad9](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L916)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
 ## Dermatology review
 
 Current TCIA collection, version 12. This is a collection-level crosswalk. The imported row has no version identifier. Version 12 counts cannot be backfilled as historical counts. Do not add modality-specific subjects. Release year refers to the first collection version.
@@ -94,6 +98,15 @@ Unconfirmed CT scope or release identity. Check original protocol and series met
 
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
+
+## Abdominal CT screening
+
+Review Queue · unresolved · Source not established
+
+Abdominal CT series coverage, edition or primary evidence pending. See the original record.
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)
 
 ## Pathology screening
 

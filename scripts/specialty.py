@@ -45,7 +45,7 @@ def chart(counts, subject):
             else "Imported release records (including unresolved matches)"
         )
         ax.set_title(
-            f"{subject.replace('_',' ').title().replace('Xray','X-ray').replace('Chest Ct','Chest CT')} screening by scope",
+            f"{subject.replace('_',' ').title().replace('Xray','X-ray').replace('Chest Ct','Chest CT').replace('Abdominal Ct','Abdominal CT')} screening by scope",
             loc="left",
             weight="bold",
             pad=14,
@@ -71,10 +71,21 @@ def chart(counts, subject):
 def render(t, table, show, export, subject, scope_text, scope_rules):
     LEDGER = f"data/verified/{subject}.json"
     PREFIX = f"data/exports/{subject}_"
-    keys = FIELDS + (
-        ["number_of_qa_pairs", "number_of_annotators", "official_split"]
-        if subject in ("pathology", "endoscopy", "chest_xray", "chest_ct")
-        else []
+    keys = (
+        FIELDS
+        + [
+            "dataset_name",
+            "representation",
+            "supervision",
+            "target_capabilities",
+            "sample_representation",
+        ]
+        + (
+            ["number_of_qa_pairs", "number_of_annotators", "official_split"]
+            if subject
+            in ("pathology", "endoscopy", "chest_xray", "chest_ct", "abdominal_ct")
+            else []
+        )
     )
     if not Path(LEDGER).exists():
         return {}
@@ -112,6 +123,19 @@ def render(t, table, show, export, subject, scope_text, scope_rules):
                 )
                 if c["source_url"] not in evidence.setdefault(k, []):
                     evidence[k].append(c["source_url"])
+        if evidence:
+            for field in (
+                "dataset_name",
+                "representation",
+                "supervision",
+                "target_capabilities",
+                "sample_representation",
+            ):
+                prov = r["field_level_provenance"].get(field, {})
+                if prov.get("status") == "verified_present" and prov.get("evidence_id"):
+                    evidence.setdefault(field, [prov["source"]])
+                    if prov["source"] not in x["sources"]:
+                        x["sources"].append(prov["source"])
         fields = {k: r[k] for k in evidence}
         for a in raw:
             for src, k in MAP.items():
@@ -163,6 +187,8 @@ def render(t, table, show, export, subject, scope_text, scope_rules):
                 else "component_only" if x.get("component") else "unresolved"
             )
         )
+        if status == "partial" and r["verification_status"] == "verified":
+            status = "fully_verified"
         missing = [k for k in keys if k not in fields]
         rows.append(
             dict(
@@ -206,7 +232,7 @@ def render(t, table, show, export, subject, scope_text, scope_rules):
             ]
         )
         body = (
-            f"\n## {subject.replace('_',' ').title().replace('Xray','X-ray').replace('Chest Ct','Chest CT')} screening\n\n"
+            f"\n## {subject.replace('_',' ').title().replace('Xray','X-ray').replace('Chest Ct','Chest CT').replace('Abdominal Ct','Abdominal CT')} screening\n\n"
             + (
                 x["group"].title()
                 if x["group"] == status
@@ -258,7 +284,8 @@ def render(t, table, show, export, subject, scope_text, scope_rules):
             )
         for use in (
             x.get("uses", [])
-            if subject in ("pathology", "endoscopy", "chest_xray", "chest_ct")
+            if subject
+            in ("pathology", "endoscopy", "chest_xray", "chest_ct", "abdominal_ct")
             else []
         ):
             body += f"- [Documented use]({use['url']}) — {use['task']}\n"
@@ -298,7 +325,7 @@ def render(t, table, show, export, subject, scope_text, scope_rules):
         source_rows=sum(sections.values()),
         sections=sections,
         groups=groups,
-        fully_verified=0,
+        fully_verified=counts.pop("fully_verified", 0),
         **counts,
         changed_records=len(corrected),
         changed_fields=len(changes),
@@ -318,13 +345,13 @@ def render(t, table, show, export, subject, scope_text, scope_rules):
         else ""
     )
     report = (
-        f"""# {subject.replace('_',' ').title().replace('Xray','X-ray').replace('Chest Ct','Chest CT')} verification audit
+        f"""# {subject.replace('_',' ').title().replace('Xray','X-ray').replace('Chest Ct','Chest CT').replace('Abdominal Ct','Abdominal CT')} verification audit
 
 [Evolution]({subject}_evolution.md) · [Field evidence](../{PREFIX}verified.jsonl) · [Changes](../{PREFIX}corrections.csv) · [Lineage](../{PREFIX}lineage.jsonl) · [Statistics](../analysis/{subject}/statistics.json)
 
 Screened {stats['source_rows']} imported JSON rows representing {len(rows)} release records. README copies are excluded from the denominator. {scope_text}
 
-**{counts['partial']} partial reviews, {extra}{counts['unresolved']} unresolved, {counts['excluded']} excluded, 0 fully verified.** A partial review establishes individual fields only. {len(corrected)} records have {len(changes)} changed field comparisons including terminology normalization, missing values and exclusions. {len(split)} releases have {stats['task_views']} separate original task views. No release was physically split or merged.
+**{counts['partial']} partial reviews, {extra}{counts['unresolved']} unresolved, {counts['excluded']} excluded, {stats['fully_verified']} fully verified.** A partial review establishes individual fields only. {len(corrected)} records have {len(changes)} changed field comparisons including terminology normalization, missing values and exclusions. {len(split)} releases have {stats['task_views']} separate original task views. No release was physically split or merged.
 
 ![Scope](../assets/figures/{subject}_scope.svg)
 
@@ -344,7 +371,7 @@ The review used accessible author pages, repository metadata, article abstracts,
             summary,
         )
     )
-    if subject in ("pathology", "endoscopy", "chest_xray", "chest_ct"):
+    if subject in ("pathology", "endoscopy", "chest_xray", "chest_ct", "abdominal_ct"):
         report += (
             "\n## Reported partitions and annotation counts\n\nCounts may overlap or disagree with a published total. Each row retains its original scope.\n\n"
             + table(

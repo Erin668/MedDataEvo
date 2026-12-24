@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Radiology | verified_present |
 | Reported anatomy | Abdomen | reported |
 | Organ | Unknown | unknown |
 | Reported condition | Multi-disease | reported |
@@ -25,37 +25,53 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | Abdomen CT/MRI volume | verified_present |
+| Output structure | 15 organ masks | verified_present |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Annotation type | 15 organ masks | verified_present |
+| Annotation granularity | Voxel | verified_present |
 | Reported label | True | reported |
 | Reported task | Seg | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Segmentation | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | registration | inferred |
 | Licence | Unknown | unknown |
-| Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
-| Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
+| Paper url | https://arxiv.org/abs/2206.08023 | verified_present |
+| Verification status | partial | inferred |
+| Review notes | Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
 
-- Three-dimensional medical volumes (inferred)
-- Other or unknown supervision (inferred)
-- Segmentation (inferred)
+- Three-dimensional medical volumes, Multimodal medical imaging (verified_present)
+- Pixel-level or voxel-level masks (verified_present)
+- Segmentation (verified_present)
 
 ## Lineage
 
-No verified edge recorded.
+| Source | Relation | Target | Evidence |
+|---|---|---|---|
+| [AMOS-MM](../dataset-cards/r-b7a00151d932b583.md) [↗](https://zenodo.org/records/10992155) | derived_from | [AMOS22](../dataset-cards/r-ef8eca9ffb5a4bed.md) [↗](https://amos22.grand-challenge.org/) | [The organizers explicitly extend AMOS with language tasks.](https://zenodo.org/records/10992155) — The organizers explicitly extend AMOS with language tasks. |
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[AMOS22 — arxiv.org](https://arxiv.org/abs/2206.08023) — Documented medical specialty = &#91;'Radiology'&#93;, imaging modality = &#91;'CT', 'MRI'&#93;, anatomical region = &#91;'Abdomen'&#93;, input structure = Abdomen CT/MRI volume, output structure = 15 organ masks, annotation type = &#91;'15 organ masks'&#93;, annotation granularity = Voxel, original tasks = &#91;'Segmentation'&#93;, publication year = 2022, paper url = https://arxiv.org/abs/2206.08023
+
+[AMOS22 study and segmentation protocol](https://arxiv.org/abs/2206.08023) — AMOS22 documents volumetric imaging with spatial segmentation targets. 15 organ masks.
+
 - [src-2109c7ea105a809f](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L7666)
 - [src-070019b37c65e533](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L805)
+
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: manual_review. Eligible analyses: none.
+
+Identity evidence: [AMOS22](https://arxiv.org/abs/2206.08023).
+
+- Segmentation · Alternative inputs or conditional labels · release task · ev-381b13c62e9a17bd
 
 ## Chest CT screening
 
@@ -65,3 +81,24 @@ Imported target or modality is outside dedicated thoracic CT. This does not excl
 
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
+
+## Abdominal CT screening
+
+Multiple Modalities · partial · [1](https://arxiv.org/abs/2206.08023) [2](https://zenodo.org/records/10992155)
+
+Original catalogue URL retained for version checks.
+
+| Reported subset | Unit | Count |
+|---|---|---|
+| CT | scans | 500 |
+| MRI | scans | 100 |
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Segmentation | 15 organ masks | Unknown |
+
+- [Documented use](https://zenodo.org/records/10992155) — The organizers explicitly extend AMOS with language tasks.
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)

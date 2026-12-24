@@ -8,15 +8,15 @@
 |---|---|---|
 | [AbdomenAtlas](../../dataset-cards/r-b5f5bdc092e283a5.md) [↗](https://www.zongweiz.com/dataset) | 2024 | Seg |
 | [AMOS22](../../dataset-cards/r-ef8eca9ffb5a4bed.md) [↗](https://amos22.grand-challenge.org/) | 2022 | Seg |
-| [AMOS-MM](../../dataset-cards/r-b7a00151d932b583.md) [↗](https://doi.org/10.5281/zenodo.10992155) | 2024 | syn/Rec |
-| [FLARE22](../../dataset-cards/r-6d500f4558304150.md) [↗](https://flare22.grand-challenge.org/) | 2022 | Seg |
+| [AMOS-MM](../../dataset-cards/r-b7a00151d932b583.md) [↗](https://zenodo.org/records/10992155) | 2024 | syn/Rec |
+| [FLARE22](../../dataset-cards/r-6d500f4558304150.md) [↗](https://flare22.grand-challenge.org/Dataset/) | 2022 | Seg |
 | [FLARE23](../../dataset-cards/r-db76f69c2c6a55ce.md) [↗](https://codalab.lisn.upsaclay.fr/competitions/12239) | 2023 | Seg |
 | [WORD](../../dataset-cards/r-60777b866ace05e7.md) [↗](https://github.com/HiLab-git/WORD) | 2021 | Seg |
 | [RAOS](../../dataset-cards/r-20822f2ed9f03764.md) [↗](https://github.com/Luoxd1996/RAOS) | 2024 | Seg |
 | [CHAOS MRI](../../dataset-cards/r-282f0ace85b9372b.md) [↗](https://chaos.grand-challenge.org/) | 2019 | Seg |
 | [AbdomenCT-1K](../../dataset-cards/r-f42afee4a8243029.md) [↗](https://github.com/JunMa11/AbdomenCT-1K) | 2021 | Seg |
-| [Learn2Reg Abdomen CT-CT](../../dataset-cards/r-5d0c7c8070ec09ca.md) [↗](https://learn2reg.grand-challenge.org/) | 2020 | Reg |
-| [Learn2Reg Abdomen MR-CT](../../dataset-cards/r-fc2996915736a0ad.md) [↗](https://learn2reg.grand-challenge.org/) | 2021 | Reg |
+| [Learn2Reg Abdomen CT-CT](../../dataset-cards/r-5d0c7c8070ec09ca.md) [↗](https://learn2reg.grand-challenge.org/Datasets/) | 2020 | Reg |
+| [Learn2Reg Abdomen MR-CT](../../dataset-cards/r-fc2996915736a0ad.md) [↗](https://learn2reg.grand-challenge.org/Datasets/) | 2021 | Reg |
 | [BTCV Abdomen](../../dataset-cards/r-6cc77189496164a5.md) [↗](https://www.synapse.org/%5C#%21Synapse:syn3193805/wiki/217752) | 2015 | Seg |
 | [MOOD 2022-abdominal](../../dataset-cards/r-045475719e0bd5d6.md) [↗](http://medicalood.dkfz.de/web/) | 2022 | Seg/Cls |
 | [StageII-Colorectal-CT](../../dataset-cards/r-001f1335f19c6b9b.md) [↗](https://www.cancerimagingarchive.net/collection/stageii-colorectal-ct/) | 2022 | Cls |
@@ -93,7 +93,7 @@
 
 | Dataset | Year | Task |
 |---|---|---|
-| [CT-ORG](../../dataset-cards/r-d7d4ddf2002ff168.md) [↗](https://www.cancerimagingarchive.net/collection/ct-org/) | 2019 | Seg |
+| [CT-ORG](../../dataset-cards/r-d7d4ddf2002ff168.md) [↗](https://www.cancerimagingarchive.net/collection/ct-org/) | 2020 | Seg |
 
 ## Bladder/ Brain/ Colon/ Head-Neck/ Kidney/ Lung/ Pancr (1)
 
@@ -1020,8 +1020,8 @@
 
 | Dataset | Year | Task |
 |---|---|---|
-| [KiTS19](../../dataset-cards/r-1515c2195ec2c03b.md) [↗](https://kits19.grand-challenge.org/) | 2019 | Seg |
-| [KiTS21](../../dataset-cards/r-59fa5fa3abf1cb2f.md) [↗](https://kits21.kits-challenge.org/) | 2021 | Seg |
+| [KiTS19](../../dataset-cards/r-1515c2195ec2c03b.md) [↗](https://kits.lib.umn.edu/) | 2019 | Seg |
+| [KiTS21](../../dataset-cards/r-59fa5fa3abf1cb2f.md) [↗](https://github.com/neheller/kits21) | 2021 | Seg |
 | [KiTS23](../../dataset-cards/r-763546dd3733edab.md) [↗](https://kits-challenge.org/kits23/) | 2023 | Seg |
 
 ## Knee (4)
@@ -1078,7 +1078,7 @@
 
 | Dataset | Year | Task |
 |---|---|---|
-| [FLARE21](../../dataset-cards/r-52a42cd843f3c584.md) [↗](https://flare.grand-challenge.org/FLARE21/) | 2021 | Seg |
+| [FLARE21](../../dataset-cards/r-52a42cd843f3c584.md) [↗](https://flare.grand-challenge.org/Data/) | 2021 | Seg |
 
 ## Liver, Stomach (1)
 
@@ -1391,7 +1391,7 @@
 |---|---|---|
 | [PAIP 2023](../../dataset-cards/r-f6673bc60a63464f.md) [↗](https://2023paip.grand-challenge.org/) | 2022 | Seg |
 | [PAIP2023](../../dataset-cards/r-ee0e4f5f82ac27ee.md) [↗](https://2023paip.grand-challenge.org/) | 2022 | Seg |
-| [Pancreas-CT](../../dataset-cards/r-1da80a4b0c3ec020.md) [↗](https://www.cancerimagingarchive.net/collection/pancreas-ct/) | 2016 | Seg |
+| [Pancreas-CT](../../dataset-cards/r-1da80a4b0c3ec020.md) [↗](https://www.cancerimagingarchive.net/collection/pancreas-ct/) | 2015 | Seg |
 | [MSD07-Pancreas](../../dataset-cards/r-a3f65060c57e1860.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg |
 | [CPTAC-PDA](../../dataset-cards/r-f7e0ebb3377cd778.md) [↗](https://www.cancerimagingarchive.net/collection/cptac-pda/) | 2018 | Cls |
 | [PDMR-833975-119-R](../../dataset-cards/r-e361943d4550e667.md) [↗](https://doi.org/10.7937/TCIA.0ECK-C338) | 2020 | Cls |

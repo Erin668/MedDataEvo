@@ -73,6 +73,16 @@ Latest verified release field: 2026-12-22
 - [src-bcfcac24ff7dfb1b](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L499)
 - [src-77848824d0e96b4c](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L607)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: manual_review. Eligible analyses: none.
+
+- Caption prediction · Alternative inputs or conditional labels · release task · skin-da00161158eeb927
+- Compound figure detection · Alternative inputs or conditional labels · release task · skin-da00161158eeb927
+- Figure separation · Alternative inputs or conditional labels · release task · skin-da00161158eeb927
+- Multi-label classification · Alternative inputs or conditional labels · release task · skin-da00161158eeb927
+- Subfigure classification · Alternative inputs or conditional labels · release task · skin-da00161158eeb927
+
 ## Dermatology review
 
 Medical track only. DVDM is a dermatology modality class, not a diagnosis. No skin-only count, rights or unambiguous mapping of the imported sample string to a subtask. Repeated mentions are not pooled.
@@ -107,6 +117,15 @@ Unconfirmed CT scope or release identity. Check original protocol and series met
 
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
+
+## Abdominal CT screening
+
+Excluded · Source not established
+
+Imported target outside abdominal CT.
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)
 
 ## Pathology screening
 

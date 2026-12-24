@@ -9,7 +9,13 @@ Neurosurgery,B2,1
 Ophthalmology,B2,51
 Pathology,B10,2
 Pathology,B2,47
-Radiology,B2,33
+Radiology,B1,1
+Radiology,B10,1
+Radiology,B2,35
+Radiology,B3,2
+Radiology,B4,16
+Radiology,B6,1
+Radiology,B8,1
 Surgery,B2,19
 Surgery,B4,1
 Veterinary pathology,B4,1

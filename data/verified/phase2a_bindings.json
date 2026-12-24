@@ -1,0 +1,84 @@
+{
+  "r-7c17108a9049e653": {
+    "Image interpretation": {
+      "input_components": [
+        "One or more DICOM views"
+      ],
+      "output_components": [
+        "One radiology report"
+      ],
+      "temporal_structure": "unspecified",
+      "scope": "Study ID",
+      "evidence_ids": [
+        "phase2a-physio-r-7c17108a9049e653"
+      ],
+      "human_readable_representation": "One or more DICOM views + One radiology report"
+    }
+  },
+  "r-35be90875c607d30": {
+    "Visual question answering": {
+      "input_components": [
+        "Chest radiograph",
+        "Question"
+      ],
+      "output_components": [
+        "Answer"
+      ],
+      "temporal_structure": "unspecified",
+      "scope": "Image–question–answer triple",
+      "evidence_ids": [
+        "phase2a-physio-r-35be90875c607d30"
+      ],
+      "human_readable_representation": "Chest radiograph + Question + Answer"
+    }
+  },
+  "r-46658e99671c7865": {
+    "Phrase grounding": {
+      "input_components": [
+        "Chest radiograph",
+        "Finding sentence"
+      ],
+      "output_components": [
+        "Bounding box"
+      ],
+      "temporal_structure": "unspecified",
+      "scope": "One annotation per sentence–box link",
+      "evidence_ids": [
+        "phase2a-physio-r-46658e99671c7865"
+      ],
+      "human_readable_representation": "Chest radiograph + Finding sentence + Bounding box"
+    }
+  },
+  "r-c3fa70e0084f34ae": {
+    "Progression classification": {
+      "input_components": [
+        "Prior frontal radiograph",
+        "Current frontal radiograph"
+      ],
+      "output_components": [
+        "Progression class"
+      ],
+      "temporal_structure": "Ordered study pair",
+      "scope": "Image pair",
+      "evidence_ids": [
+        "phase2a-physio-r-c3fa70e0084f34ae"
+      ],
+      "human_readable_representation": "Prior frontal radiograph + Current frontal radiograph + Progression class"
+    },
+    "Temporal sentence similarity": {
+      "input_components": [
+        "Sentence 1",
+        "Sentence 2"
+      ],
+      "output_components": [
+        "Paraphrase or contradiction"
+      ],
+      "temporal_structure": "Temporal semantics",
+      "scope": "Sentence pair",
+      "evidence_ids": [
+        "phase2a-physio-r-c3fa70e0084f34ae"
+      ],
+      "human_readable_representation": "Sentence 1 + Sentence 2 + Paraphrase or contradiction"
+    }
+  }
+}

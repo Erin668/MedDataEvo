@@ -63,6 +63,10 @@ Latest verified release field: 2026-12-22
 - [src-008332fbc37964d6](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L2626)
 - [src-f3b6986f7bafd33b](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L393)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://www.adcis.net/en/third-party/messidor2/?highlight=messidor)

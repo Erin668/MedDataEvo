@@ -57,6 +57,10 @@ No verified edge recorded.
 - [src-f53b612c3d9f7537](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L2274)
 - [src-f313cc3bf7feac85](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L358)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
 ## Pathology screening
 
 Mixed · component_only · [1](https://www.cancerimagingarchive.net/collection/cmb-pca/)

@@ -61,6 +61,12 @@ Latest verified release field: 2026-12-22
 - [src-5c321b24c23eec90](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L17186)
 - [src-32832ffb3f11cf7c](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1452)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Ganglion cell segmentation · Adaptive optics OCT image + individual cells · release task · ev-27417449edc6652f
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://people.duke.edu/~sf59/Soltanian_Optica_2021.htm)

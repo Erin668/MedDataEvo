@@ -1042,6 +1042,12 @@
 |---|---|---|
 | [DRAC22](../../dataset-cards/r-a651904e592f1d64.md) [↗](https://drac22.grand-challenge.org/) | 2022 | DR grading, Lesion segmentation, Quality assessment, Seg |
 
+## Deformable registration (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [Pancreatic-CT-CBCT-SEG](../../dataset-cards/r-86a91275107f2d93.md) [↗](https://www.cancerimagingarchive.net/collection/pancreatic-ct-cbct-seg/) | 2021 | Deformable registration, Seg |
+
 ## Denoising (3)
 
 | Dataset | Year | Task |
@@ -1632,11 +1638,12 @@
 |---|---|---|
 | [Fitzpatrick17k](../../dataset-cards/r-0b045b0aa82c8765.md) [↗](https://github.com/mattgroh/fitzpatrick17k) | 2021 | Cls, Image quality and near-duplicate audit, Performance assessment across skin types, Skin condition classification |
 
-## Image registration (1)
+## Image registration (2)
 
 | Dataset | Year | Task |
 |---|---|---|
 | [Learn2Reg NLST](../../dataset-cards/r-b2aba8f511fdbb54.md) [↗](https://learn2reg.grand-challenge.org/learn2reg-2022/) | 2022 | Image registration, Reg |
+| [Learn2Reg Abdomen CT-CT](../../dataset-cards/r-5d0c7c8070ec09ca.md) [↗](https://learn2reg.grand-challenge.org/Datasets/) | 2020 | Image registration, Reg |
 
 ## Image-only classification (1)
 
@@ -1733,6 +1740,12 @@
 | Dataset | Year | Task |
 |---|---|---|
 | [PhaKIR](../../dataset-cards/r-7198f7b10296369b.md) [↗](https://phakir.re-mic.de/) | 2024 | Cls, Det, Instrument segmentation, Keypoint localization, Phase recognition, Seg |
+
+## Kidney segmentation (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [KiTS19](../../dataset-cards/r-1515c2195ec2c03b.md) [↗](https://kits.lib.umn.edu/) | 2019 | Kidney segmentation, Seg, Tumour segmentation |
 
 ## Kvasir-SEG — Polyp subset of Kvasir v2 with masks. Parent edition unspecified in import. (1)
 
@@ -1841,6 +1854,12 @@
 | Dataset | Year | Task |
 |---|---|---|
 | [RANZCR CLiP](../../dataset-cards/r-4495369308418dbc.md) [↗](https://www.kaggle.com/competitions/ranzcr-clip-catheter-line-classification/data) | 2020 | Cls, Device position classification, Line segmentation |
+
+## Liver segmentation (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [LiTS](../../dataset-cards/r-3cd268e9762c791b.md) [↗](https://competitions.codalab.org/competitions/17094) | 2017 | Liver segmentation, Seg, Tumour segmentation |
 
 ## Lobe segmentation (1)
 
@@ -2108,6 +2127,12 @@
 |---|---|---|
 | [Eye Gaze Data for Chest X-rays](../../dataset-cards/r-b871a602d150fc0d.md) [↗](https://physionet.org/content/egd-cxr/1.0.0/) | 2020 | Disease classification, Multimodal explanation |
 
+## Multimodal registration (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [Learn2Reg Abdomen MR-CT](../../dataset-cards/r-fc2996915736a0ad.md) [↗](https://learn2reg.grand-challenge.org/Datasets/) | 2021 | Multimodal registration, Reg |
+
 ## Multiple instance detection (1)
 
 | Dataset | Year | Task |
@@ -2270,6 +2295,14 @@
 | Dataset | Year | Task |
 |---|---|---|
 | [StructSeg2019 Task 3](../../dataset-cards/r-f58dec11c3b6eb74.md) [↗](https://structseg2019.grand-challenge.org/) | 2019 | Organ at risk segmentation, Seg |
+
+## Organ segmentation (3)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [FLARE21](../../dataset-cards/r-52a42cd843f3c584.md) [↗](https://flare.grand-challenge.org/Data/) | 2021 | Organ segmentation, Seg |
+| [FLARE22](../../dataset-cards/r-6d500f4558304150.md) [↗](https://flare22.grand-challenge.org/Dataset/) | 2022 | Organ segmentation, Seg |
+| [FLARE23](../../dataset-cards/r-db76f69c2c6a55ce.md) [↗](https://codalab.lisn.upsaclay.fr/competitions/12239) | 2023 | Organ segmentation, Seg, Tumour segmentation |
 
 ## Organs at risk segmentation (2)
 
@@ -2593,7 +2626,7 @@
 | Dataset | Year | Task |
 |---|---|---|
 | [M3D](../../dataset-cards/r-5d79201f59ea149e.md) [↗](https://github.com/BAAI-DCAI/M3D) | 2024 | Loc, Rec, Reg, Seg |
-| [AMOS-MM](../../dataset-cards/r-b7a00151d932b583.md) [↗](https://doi.org/10.5281/zenodo.10992155) | 2024 | Rec, syn |
+| [AMOS-MM](../../dataset-cards/r-b7a00151d932b583.md) [↗](https://zenodo.org/records/10992155) | 2024 | Rec, Report generation, Visual question answering, syn |
 | [Multi-Modality Vertebra Recognition](../../dataset-cards/r-1983b26f00e62b94.md) [↗](http://spineweb.digitalimaginggroup.ca/dataset.php) | 2015 | Loc, Rec, Reg |
 | [LDCT-and-Projection-data](../../dataset-cards/r-b29df58c2b366b3a.md) [↗](https://www.cancerimagingarchive.net/collection/ldct-and-projection-data/) | 2020 | Rec |
 | [BIMCV-R](../../dataset-cards/r-ba61cb0b55f85ba8.md) [↗](https://huggingface.co/datasets/cyd0806/BIMCV-R) | 2024 | Rec |
@@ -2647,8 +2680,8 @@
 | [M3D](../../dataset-cards/r-5d79201f59ea149e.md) [↗](https://github.com/BAAI-DCAI/M3D) | 2024 | Loc, Rec, Reg, Seg |
 | [Learn2Reg Lung CT](../../dataset-cards/r-c7a75507d7298935.md) [↗](https://learn2reg.grand-challenge.org/) | 2020 | Lung registration, Reg |
 | [Learn2Reg NLST](../../dataset-cards/r-b2aba8f511fdbb54.md) [↗](https://learn2reg.grand-challenge.org/learn2reg-2022/) | 2022 | Image registration, Reg |
-| [Learn2Reg Abdomen CT-CT](../../dataset-cards/r-5d0c7c8070ec09ca.md) [↗](https://learn2reg.grand-challenge.org/) | 2020 | Reg |
-| [Learn2Reg Abdomen MR-CT](../../dataset-cards/r-fc2996915736a0ad.md) [↗](https://learn2reg.grand-challenge.org/) | 2021 | Reg |
+| [Learn2Reg Abdomen CT-CT](../../dataset-cards/r-5d0c7c8070ec09ca.md) [↗](https://learn2reg.grand-challenge.org/Datasets/) | 2020 | Image registration, Reg |
+| [Learn2Reg Abdomen MR-CT](../../dataset-cards/r-fc2996915736a0ad.md) [↗](https://learn2reg.grand-challenge.org/Datasets/) | 2021 | Multimodal registration, Reg |
 | [Continuous Registration](../../dataset-cards/r-451fc2e7f9d23c4c.md) [↗](https://continuousregistration.grand-challenge.org/home/) | 2019 | Reg |
 | [Continuous Registration DIRLAB](../../dataset-cards/r-6087dfcc0fd030da.md) [↗](https://continuousregistration.grand-challenge.org/data/) | 2018 | Reg, lmk |
 | [Continuous Registration EMPIRE](../../dataset-cards/r-b64cf4098595c5b5.md) [↗](https://empire10.grand-challenge.org/) | 2010 | Lung registration, Reg |
@@ -2732,6 +2765,12 @@
 | Dataset | Year | Task |
 |---|---|---|
 | [DeepDR-Task1](../../dataset-cards/r-1731f3da2a5f58dc.md) [↗](https://isbi.deepdr.org/) | 2020 | Cls, Regular fundus DR grading |
+
+## Report generation (1)
+
+| Dataset | Year | Task |
+|---|---|---|
+| [AMOS-MM](../../dataset-cards/r-b7a00151d932b583.md) [↗](https://zenodo.org/records/10992155) | 2024 | Rec, Report generation, Visual question answering, syn |
 
 ## Residual convolutional network classification benchmark (2)
 
@@ -2970,32 +3009,32 @@
 | [AutoPET](../../dataset-cards/r-a3cacf203dc6d7b9.md) [↗](https://autopet.grand-challenge.org/) | 2022 | Seg |
 | [AutoPET II](../../dataset-cards/r-b10ff5178a534a31.md) [↗](https://autopet-ii.grand-challenge.org/) | 2023 | Seg |
 | [ULS23](../../dataset-cards/r-e5cd5b47690d0f89.md) [↗](https://uls23.grand-challenge.org/uls23/) | 2023 | Seg |
-| [CT-ORG](../../dataset-cards/r-d7d4ddf2002ff168.md) [↗](https://www.cancerimagingarchive.net/collection/ct-org/) | 2019 | Seg |
+| [CT-ORG](../../dataset-cards/r-d7d4ddf2002ff168.md) [↗](https://www.cancerimagingarchive.net/collection/ct-org/) | 2020 | Seg, Segmentation |
 | [SegTHOR](../../dataset-cards/r-60105cd9528d2c64.md) [↗](https://competitions.codalab.org/competitions/21145) | 2019 | Organs at risk segmentation, Seg |
-| [AbdomenAtlas](../../dataset-cards/r-b5f5bdc092e283a5.md) [↗](https://www.zongweiz.com/dataset) | 2024 | Seg |
+| [AbdomenAtlas](../../dataset-cards/r-b5f5bdc092e283a5.md) [↗](https://www.zongweiz.com/dataset) | 2024 | Seg, Segmentation |
 | [M3D](../../dataset-cards/r-5d79201f59ea149e.md) [↗](https://github.com/BAAI-DCAI/M3D) | 2024 | Loc, Rec, Reg, Seg |
-| [AMOS22](../../dataset-cards/r-ef8eca9ffb5a4bed.md) [↗](https://amos22.grand-challenge.org/) | 2022 | Seg |
-| [FLARE21](../../dataset-cards/r-52a42cd843f3c584.md) [↗](https://flare.grand-challenge.org/FLARE21/) | 2021 | Seg |
-| [FLARE22](../../dataset-cards/r-6d500f4558304150.md) [↗](https://flare22.grand-challenge.org/) | 2022 | Seg |
-| [FLARE23](../../dataset-cards/r-db76f69c2c6a55ce.md) [↗](https://codalab.lisn.upsaclay.fr/competitions/12239) | 2023 | Seg |
-| [WORD](../../dataset-cards/r-60777b866ace05e7.md) [↗](https://github.com/HiLab-git/WORD) | 2021 | Seg |
-| [RAOS](../../dataset-cards/r-20822f2ed9f03764.md) [↗](https://github.com/Luoxd1996/RAOS) | 2024 | Seg |
-| [SLIVER07](../../dataset-cards/r-c6cbe037bd6a787b.md) [↗](https://sliver07.grand-challenge.org/) | 2007 | Seg |
-| [LiTS](../../dataset-cards/r-3cd268e9762c791b.md) [↗](https://competitions.codalab.org/competitions/17094) | 2017 | Seg |
-| [Pancreas-CT](../../dataset-cards/r-1da80a4b0c3ec020.md) [↗](https://www.cancerimagingarchive.net/collection/pancreas-ct/) | 2016 | Seg |
-| [CHAOS CT](../../dataset-cards/r-d7fee76dbd7c5f42.md) [↗](https://chaos.grand-challenge.org/) | 2019 | Seg |
+| [AMOS22](../../dataset-cards/r-ef8eca9ffb5a4bed.md) [↗](https://amos22.grand-challenge.org/) | 2022 | Seg, Segmentation |
+| [FLARE21](../../dataset-cards/r-52a42cd843f3c584.md) [↗](https://flare.grand-challenge.org/Data/) | 2021 | Organ segmentation, Seg |
+| [FLARE22](../../dataset-cards/r-6d500f4558304150.md) [↗](https://flare22.grand-challenge.org/Dataset/) | 2022 | Organ segmentation, Seg |
+| [FLARE23](../../dataset-cards/r-db76f69c2c6a55ce.md) [↗](https://codalab.lisn.upsaclay.fr/competitions/12239) | 2023 | Organ segmentation, Seg, Tumour segmentation |
+| [WORD](../../dataset-cards/r-60777b866ace05e7.md) [↗](https://github.com/HiLab-git/WORD) | 2021 | Seg, Segmentation |
+| [RAOS](../../dataset-cards/r-20822f2ed9f03764.md) [↗](https://github.com/Luoxd1996/RAOS) | 2024 | Seg, Segmentation |
+| [SLIVER07](../../dataset-cards/r-c6cbe037bd6a787b.md) [↗](https://sliver07.grand-challenge.org/) | 2007 | Seg, Segmentation |
+| [LiTS](../../dataset-cards/r-3cd268e9762c791b.md) [↗](https://competitions.codalab.org/competitions/17094) | 2017 | Liver segmentation, Seg, Tumour segmentation |
+| [Pancreas-CT](../../dataset-cards/r-1da80a4b0c3ec020.md) [↗](https://www.cancerimagingarchive.net/collection/pancreas-ct/) | 2015 | Seg, Segmentation |
+| [CHAOS CT](../../dataset-cards/r-d7fee76dbd7c5f42.md) [↗](https://chaos.grand-challenge.org/) | 2019 | Seg, Segmentation |
 | [CHAOS MRI](../../dataset-cards/r-282f0ace85b9372b.md) [↗](https://chaos.grand-challenge.org/) | 2019 | Seg |
-| [KiTS19](../../dataset-cards/r-1515c2195ec2c03b.md) [↗](https://kits19.grand-challenge.org/) | 2019 | Seg |
-| [KiTS21](../../dataset-cards/r-59fa5fa3abf1cb2f.md) [↗](https://kits21.kits-challenge.org/) | 2021 | Seg |
-| [KiTS23](../../dataset-cards/r-763546dd3733edab.md) [↗](https://kits-challenge.org/kits23/) | 2023 | Seg |
-| [KiPA22](../../dataset-cards/r-887105efbf0ae4c8.md) [↗](https://kipa22.grand-challenge.org/) | 2022 | Seg |
-| [AbdomenCT-1K](../../dataset-cards/r-f42afee4a8243029.md) [↗](https://github.com/JunMa11/AbdomenCT-1K) | 2021 | Seg |
-| [MSD03-Liver](../../dataset-cards/r-b1390c95a282393b.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg |
+| [KiTS19](../../dataset-cards/r-1515c2195ec2c03b.md) [↗](https://kits.lib.umn.edu/) | 2019 | Kidney segmentation, Seg, Tumour segmentation |
+| [KiTS21](../../dataset-cards/r-59fa5fa3abf1cb2f.md) [↗](https://github.com/neheller/kits21) | 2021 | Seg, Segmentation |
+| [KiTS23](../../dataset-cards/r-763546dd3733edab.md) [↗](https://kits-challenge.org/kits23/) | 2023 | Seg, Segmentation |
+| [KiPA22](../../dataset-cards/r-887105efbf0ae4c8.md) [↗](https://kipa22.grand-challenge.org/) | 2022 | Seg, Segmentation |
+| [AbdomenCT-1K](../../dataset-cards/r-f42afee4a8243029.md) [↗](https://github.com/JunMa11/AbdomenCT-1K) | 2021 | Seg, Segmentation |
+| [MSD03-Liver](../../dataset-cards/r-b1390c95a282393b.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg, Segmentation |
 | [MSD06-Lung](../../dataset-cards/r-219cbc57314c6bc7.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg, Tumour segmentation |
-| [MSD07-Pancreas](../../dataset-cards/r-a3f65060c57e1860.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg |
-| [MSD08-HepaticVessel](../../dataset-cards/r-eabf170b18932411.md) [↗](http://medicaldecathlon.com/dataaws/) | 2018 | Seg |
-| [MSD09-Spleen](../../dataset-cards/r-e020c88026b4f715.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg |
-| [MSD10-Colon](../../dataset-cards/r-9c830a93834f354b.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg |
+| [MSD07-Pancreas](../../dataset-cards/r-a3f65060c57e1860.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg, Segmentation |
+| [MSD08-HepaticVessel](../../dataset-cards/r-eabf170b18932411.md) [↗](http://medicaldecathlon.com/dataaws/) | 2018 | Seg, Segmentation |
+| [MSD09-Spleen](../../dataset-cards/r-e020c88026b4f715.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg, Segmentation |
+| [MSD10-Colon](../../dataset-cards/r-9c830a93834f354b.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg, Segmentation |
 | [EXACT09](../../dataset-cards/r-f37d3a0826ce36c9.md) [↗](https://image.diku.dk/exact/information.php) | 2009 | Airway extraction, Seg |
 | [LOLA11](../../dataset-cards/r-b8a76611beda89e3.md) [↗](https://lola11.grand-challenge.org/Details/) | 2011 | Lobe segmentation, Lung segmentation, Seg |
 | [ATM'22](../../dataset-cards/r-faaeb3230649814f.md) [↗](https://atm22.grand-challenge.org) | 2022 | Airway segmentation, Seg |
@@ -3023,9 +3062,9 @@
 | [VerSe19](../../dataset-cards/r-773655dec54155ee.md) [↗](https://verse2019.grand-challenge.org/) | 2019 | Lab, Seg |
 | [VerSe20](../../dataset-cards/r-8d8071dc4668d604.md) [↗](https://verse2020.grand-challenge.org/) | 2020 | Lab, Seg |
 | [CTSpine1K](../../dataset-cards/r-d55b5e4f42a5c339.md) [↗](https://github.com/MIRACLE-Center/CTSpine1K) | 2021 | Seg |
-| [CTPelvic1K](../../dataset-cards/r-2dda9da1b6531312.md) [↗](https://github.com/MIRACLE-Center/CTPelvic1K) | 2020 | Seg |
+| [CTPelvic1K](../../dataset-cards/r-2dda9da1b6531312.md) [↗](https://github.com/MIRACLE-Center/CTPelvic1K) | 2020 | Seg, Segmentation |
 | [RibFrac2020](../../dataset-cards/r-4b08a3322ca45e44.md) [↗](https://ribfrac.grand-challenge.org/overview/) | 2020 | Cls, Det, Fracture classification, Fracture detection, Seg |
-| [BTCV Abdomen](../../dataset-cards/r-6cc77189496164a5.md) [↗](https://www.synapse.org/%5C#%21Synapse:syn3193805/wiki/217752) | 2015 | Seg |
+| [BTCV Abdomen](../../dataset-cards/r-6cc77189496164a5.md) [↗](https://www.synapse.org/%5C#%21Synapse:syn3193805/wiki/217752) | 2015 | Seg, Segmentation |
 | [BTCV Cervical](../../dataset-cards/r-d80501602e975ade.md) [↗](https://www.synapse.org/%5C#%21Synapse:syn3193805/wiki/217752) | 2015 | Seg |
 | [ACRIN-FMISO-Brain (ACRIN 6684)](../../dataset-cards/r-0fcd11c5d786320b.md) [↗](https://www.cancerimagingarchive.net/collection/acrin-fmiso-brain/) | 2016 | Cls, Seg |
 | [AREN0532-Tumor-Annotations](../../dataset-cards/r-1d31da6c43d6fdaf.md) [↗](https://www.cancerimagingarchive.net/analysis-result/aren0532-tumor-annotations/) | 2023 | Seg |
@@ -3108,7 +3147,7 @@
 | [RADCURE](../../dataset-cards/r-d3b86bab52d3cd31.md) [↗](https://www.cancerimagingarchive.net/collection/radcure/) | 2024 | Seg |
 | [Adrenal-ACC-Ki67-Seg](../../dataset-cards/r-49c0a19219d6db2c.md) [↗](https://www.cancerimagingarchive.net/collection/adrenal-acc-ki67-seg/) | 2023 | Seg |
 | [Prostate-Anatomical-Edge-Cases](../../dataset-cards/r-c5d8c393e7b282ee.md) [↗](https://www.cancerimagingarchive.net/collection/prostate-anatomical-edge-cases/) | 2023 | Seg |
-| [3D-IRCADb](../../dataset-cards/r-bb5703b9f30789a6.md) [↗](https://www.ircad.fr/research/data-sets/liver-segmentation-3d-ircadb-01/) | 2010 | Seg |
+| [3D-IRCADb](../../dataset-cards/r-bb5703b9f30789a6.md) [↗](https://www.ircad.fr/research/data-sets/liver-segmentation-3d-ircadb-01/) | 2010 | Seg, Segmentation |
 | [SEG.A. 2023](../../dataset-cards/r-8af6914ecf9db3a3.md) [↗](https://multicenteraorta.grand-challenge.org/) | 2023 | Seg |
 | [P2ILF](../../dataset-cards/r-87c011dab5120934.md) [↗](https://p2ilf.grand-challenge.org/) | 2022 | Reg, Seg |
 | [SynthStrip](../../dataset-cards/r-35f259590b1343d5.md) [↗](https://w3id.org/synthstrip) | 2022 | Seg |
@@ -3277,7 +3316,7 @@
 | [CADA-AS](../../dataset-cards/r-ea7e6927926c3956.md) [↗](https://cada-as.grand-challenge.org/) | 2020 | Seg |
 | [CADA-RRE](../../dataset-cards/r-d6e38cf6e855bee7.md) [↗](https://cada-rre.grand-challenge.org/) | 2020 | Cls, Seg |
 | [XPRESS2023](../../dataset-cards/r-e438129205a3f103.md) [↗](https://xpress.grand-challenge.org/) | 2023 | Seg |
-| [Pancreatic-CT-CBCT-SEG](../../dataset-cards/r-86a91275107f2d93.md) [↗](https://www.cancerimagingarchive.net/collection/pancreatic-ct-cbct-seg/) | 2021 | Seg |
+| [Pancreatic-CT-CBCT-SEG](../../dataset-cards/r-86a91275107f2d93.md) [↗](https://www.cancerimagingarchive.net/collection/pancreatic-ct-cbct-seg/) | 2021 | Deformable registration, Seg |
 | [ToothFairy2023](../../dataset-cards/r-7e58c60285f01493.md) [↗](https://toothfairy.grand-challenge.org/toothfairy/) | 2023 | Seg |
 | [RETOUCH](../../dataset-cards/r-191eef62af0de7ea.md) [↗](https://retouch.grand-challenge.org/Home/) | 2017 | Fluid detection, Fluid segmentation, Seg |
 | [GAMMA](../../dataset-cards/r-203f24cfb1bd0142.md) [↗](https://gamma.grand-challenge.org/) | 2021 | Cls, Disc and cup segmentation, Fovea localization, Glaucoma grading, Loc, Seg |
@@ -3320,10 +3359,30 @@
 | [ERS](../../dataset-cards/r-c571b0bedd3b87ea.md) [↗](https://cvlab.eti.pg.gda.pl/publications/endoscopy-dataset) | 2022 | Cls, Finding classification, Seg |
 | [SUN-SEG](../../dataset-cards/r-e6337a77b6c1d7f0.md) [↗](https://github.com/GewelsJI/VPS) | 2022 | Seg, Video polyp segmentation |
 
-## Segmentation (1)
+## Segmentation (21)
 
 | Dataset | Year | Task |
 |---|---|---|
+| [CT-ORG](../../dataset-cards/r-d7d4ddf2002ff168.md) [↗](https://www.cancerimagingarchive.net/collection/ct-org/) | 2020 | Seg, Segmentation |
+| [AbdomenAtlas](../../dataset-cards/r-b5f5bdc092e283a5.md) [↗](https://www.zongweiz.com/dataset) | 2024 | Seg, Segmentation |
+| [AMOS22](../../dataset-cards/r-ef8eca9ffb5a4bed.md) [↗](https://amos22.grand-challenge.org/) | 2022 | Seg, Segmentation |
+| [WORD](../../dataset-cards/r-60777b866ace05e7.md) [↗](https://github.com/HiLab-git/WORD) | 2021 | Seg, Segmentation |
+| [RAOS](../../dataset-cards/r-20822f2ed9f03764.md) [↗](https://github.com/Luoxd1996/RAOS) | 2024 | Seg, Segmentation |
+| [SLIVER07](../../dataset-cards/r-c6cbe037bd6a787b.md) [↗](https://sliver07.grand-challenge.org/) | 2007 | Seg, Segmentation |
+| [Pancreas-CT](../../dataset-cards/r-1da80a4b0c3ec020.md) [↗](https://www.cancerimagingarchive.net/collection/pancreas-ct/) | 2015 | Seg, Segmentation |
+| [CHAOS CT](../../dataset-cards/r-d7fee76dbd7c5f42.md) [↗](https://chaos.grand-challenge.org/) | 2019 | Seg, Segmentation |
+| [KiTS21](../../dataset-cards/r-59fa5fa3abf1cb2f.md) [↗](https://github.com/neheller/kits21) | 2021 | Seg, Segmentation |
+| [KiTS23](../../dataset-cards/r-763546dd3733edab.md) [↗](https://kits-challenge.org/kits23/) | 2023 | Seg, Segmentation |
+| [KiPA22](../../dataset-cards/r-887105efbf0ae4c8.md) [↗](https://kipa22.grand-challenge.org/) | 2022 | Seg, Segmentation |
+| [AbdomenCT-1K](../../dataset-cards/r-f42afee4a8243029.md) [↗](https://github.com/JunMa11/AbdomenCT-1K) | 2021 | Seg, Segmentation |
+| [MSD03-Liver](../../dataset-cards/r-b1390c95a282393b.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg, Segmentation |
+| [MSD07-Pancreas](../../dataset-cards/r-a3f65060c57e1860.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg, Segmentation |
+| [MSD08-HepaticVessel](../../dataset-cards/r-eabf170b18932411.md) [↗](http://medicaldecathlon.com/dataaws/) | 2018 | Seg, Segmentation |
+| [MSD09-Spleen](../../dataset-cards/r-e020c88026b4f715.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg, Segmentation |
+| [MSD10-Colon](../../dataset-cards/r-9c830a93834f354b.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg, Segmentation |
+| [CTPelvic1K](../../dataset-cards/r-2dda9da1b6531312.md) [↗](https://github.com/MIRACLE-Center/CTPelvic1K) | 2020 | Seg, Segmentation |
+| [BTCV Abdomen](../../dataset-cards/r-6cc77189496164a5.md) [↗](https://www.synapse.org/%5C#%21Synapse:syn3193805/wiki/217752) | 2015 | Seg, Segmentation |
+| [3D-IRCADb](../../dataset-cards/r-bb5703b9f30789a6.md) [↗](https://www.ircad.fr/research/data-sets/liver-segmentation-3d-ircadb-01/) | 2010 | Seg, Segmentation |
 | [AutoLaparo](../../dataset-cards/r-d950c1330bc2bce4.md) [↗](https://autolaparo.github.io/) | 2022 | Camera motion prediction, Phase recognition, Seg, Segmentation |
 
 ## Segmentation reproducibility (1)
@@ -3711,10 +3770,13 @@
 |---|---|---|
 | [Lung-PET-CT-Dx](../../dataset-cards/r-6c1d95b7682ca8aa.md) [↗](https://www.cancerimagingarchive.net/collection/lung-pet-ct-dx/) | 2020 | Cls, Det, Tumour localization |
 
-## Tumour segmentation (2)
+## Tumour segmentation (5)
 
 | Dataset | Year | Task |
 |---|---|---|
+| [FLARE23](../../dataset-cards/r-db76f69c2c6a55ce.md) [↗](https://codalab.lisn.upsaclay.fr/competitions/12239) | 2023 | Organ segmentation, Seg, Tumour segmentation |
+| [LiTS](../../dataset-cards/r-3cd268e9762c791b.md) [↗](https://competitions.codalab.org/competitions/17094) | 2017 | Liver segmentation, Seg, Tumour segmentation |
+| [KiTS19](../../dataset-cards/r-1515c2195ec2c03b.md) [↗](https://kits.lib.umn.edu/) | 2019 | Kidney segmentation, Seg, Tumour segmentation |
 | [MSD06-Lung](../../dataset-cards/r-219cbc57314c6bc7.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg, Tumour segmentation |
 | [RIDER-LungCT-Seg](../../dataset-cards/r-a1a4b9d7fc11b4bb.md) [↗](https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/) | 2020 | Seg, Tumour segmentation |
 
@@ -3840,12 +3902,13 @@
 |---|---|---|
 | [HNSCC-mIF-mIHC](../../dataset-cards/r-7b6d560041fbeafe.md) [↗](https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/) | 2020 | Cell phenotyping, Lymphocyte quantification, Virtual staining |
 
-## Visual question answering (4)
+## Visual question answering (5)
 
 | Dataset | Year | Task |
 |---|---|---|
 | [PathologyVQA](../../dataset-cards/r-7f47348d590ed2d1.md) [↗](https://pathvqachallenge.grand-challenge.org) | 2020 | VQA, Visual question answering |
 | [ColonVQA](../../dataset-cards/r-4131746ec0011d7b.md) [↗](https://arxiv.org/abs/2512.03667) | 2025 | VQA, Visual question answering |
+| [AMOS-MM](../../dataset-cards/r-b7a00151d932b583.md) [↗](https://zenodo.org/records/10992155) | 2024 | Rec, Report generation, Visual question answering, syn |
 | [Chest ImaGenome v1.0.0](../../dataset-cards/r-54a291876ddcaac6.md) [↗](https://physionet.org/content/chest-imagenome/1.0.0/) | 2021 | Anatomy localization, Attribute prediction, Temporal comparison, Visual question answering |
 | [MIMIC-Ext-MIMIC-CXR-VQA](../../dataset-cards/r-35be90875c607d30.md) [↗](https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/) | 2024 | Visual question answering |
 
@@ -3893,5 +3956,5 @@
 
 | Dataset | Year | Task |
 |---|---|---|
-| [AMOS-MM](../../dataset-cards/r-b7a00151d932b583.md) [↗](https://doi.org/10.5281/zenodo.10992155) | 2024 | Rec, syn |
+| [AMOS-MM](../../dataset-cards/r-b7a00151d932b583.md) [↗](https://zenodo.org/records/10992155) | 2024 | Rec, Report generation, Visual question answering, syn |
 

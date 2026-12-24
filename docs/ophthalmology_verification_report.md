@@ -56,6 +56,11 @@ Read counts at the stated level. A participant may contribute two eyes, repeated
 | subsequent_tasks | 6 |
 | access_type | 16 |
 | licence | 17 |
+| dataset_name | 0 |
+| representation | 1 |
+| supervision | 0 |
+| target_capabilities | 0 |
+| sample_representation | 0 |
 
 ## Review register
 

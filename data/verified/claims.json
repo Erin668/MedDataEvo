@@ -24070,5 +24070,2680 @@
       "original_data_source": "Radiotherapy planning cohort shared by StructSeg tasks 3 and 4"
     },
     "evidence_description": "Documented original data source = Radiotherapy planning cohort shared by StructSeg tasks 3 and 4"
+  },
+  {
+    "evidence_id": "ev-e06dc6168e8f44c6",
+    "verification_scope": "release",
+    "target_id": "r-6cc77189496164a5",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2103.10504",
+    "source_title": "BTCV Abdomen — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT"
+      ],
+      "anatomical_region": [
+        "Abdomen"
+      ],
+      "input_structure": "Abdomen CT volume",
+      "output_structure": "13 organ masks",
+      "annotation_type": [
+        "13 organ masks"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Segmentation"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT'], anatomical region = ['Abdomen'], input structure = Abdomen CT volume, output structure = 13 organ masks, annotation type = ['13 organ masks'], annotation granularity = Voxel, original tasks = ['Segmentation']"
+  },
+  {
+    "evidence_id": "ev-6441a91487e857cf",
+    "verification_scope": "release",
+    "target_id": "r-3cd268e9762c791b",
+    "verified_at": "2026-12-23",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10631490/",
+    "source_title": "LiTS — pmc.ncbi.nlm.nih.gov",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT"
+      ],
+      "anatomical_region": [
+        "Liver"
+      ],
+      "input_structure": "Liver CT volume",
+      "output_structure": "Liver and lesion masks",
+      "annotation_type": [
+        "Liver and lesion masks"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Liver segmentation",
+        "Tumour segmentation"
+      ],
+      "number_of_volumes": 201,
+      "publication_year": 2022,
+      "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10631490/",
+      "disease": [
+        "Primary and secondary liver tumours"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT'], anatomical region = ['Liver'], input structure = Liver CT volume, output structure = Liver and lesion masks, annotation type = ['Liver and lesion masks'], annotation granularity = Voxel, original tasks = ['Liver segmentation', 'Tumour segmentation'], number of volumes = 201, publication year = 2022, paper url = https://pmc.ncbi.nlm.nih.gov/articles/PMC10631490/, disease = ['Primary and secondary liver tumours']"
+  },
+  {
+    "evidence_id": "ev-c7252eda90ff9d62",
+    "verification_scope": "release",
+    "target_id": "r-1515c2195ec2c03b",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/abs/1904.00445",
+    "source_title": "KiTS19 — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT"
+      ],
+      "anatomical_region": [
+        "Kidney"
+      ],
+      "input_structure": "Kidney CT volume",
+      "output_structure": "Kidney and tumour masks",
+      "annotation_type": [
+        "Kidney and tumour masks"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Kidney segmentation",
+        "Tumour segmentation"
+      ],
+      "publication_year": 2019,
+      "paper_url": "https://arxiv.org/abs/1904.00445",
+      "disease": [
+        "Kidney tumours"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT'], anatomical region = ['Kidney'], input structure = Kidney CT volume, output structure = Kidney and tumour masks, annotation type = ['Kidney and tumour masks'], annotation granularity = Voxel, original tasks = ['Kidney segmentation', 'Tumour segmentation'], publication year = 2019, paper url = https://arxiv.org/abs/1904.00445, disease = ['Kidney tumours']"
+  },
+  {
+    "evidence_id": "ev-4b2c4fe4ac94b3de",
+    "verification_scope": "release",
+    "target_id": "r-1515c2195ec2c03b",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/abs/1904.00445",
+    "source_title": "KiTS19 — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "number_of_patients": 300,
+      "release_year": 2019
+    },
+    "evidence_description": "Documented number of patients = 300, release year = 2019"
+  },
+  {
+    "evidence_id": "ev-ccdd0b88adc7e3c6",
+    "verification_scope": "release",
+    "target_id": "r-59fa5fa3abf1cb2f",
+    "verified_at": "2026-12-23",
+    "source_url": "https://github.com/neheller/kits21",
+    "source_title": "KiTS21 — github.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT"
+      ],
+      "anatomical_region": [
+        "Kidney"
+      ],
+      "input_structure": "Kidney CT volume",
+      "output_structure": "Multiple delineations per instance",
+      "annotation_type": [
+        "Multiple delineations per instance"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Segmentation"
+      ],
+      "disease": [
+        "Kidney tumours"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT'], anatomical region = ['Kidney'], input structure = Kidney CT volume, output structure = Multiple delineations per instance, annotation type = ['Multiple delineations per instance'], annotation granularity = Voxel, original tasks = ['Segmentation'], disease = ['Kidney tumours']"
+  },
+  {
+    "evidence_id": "ev-9361ca1b80b4b25f",
+    "verification_scope": "release",
+    "target_id": "r-763546dd3733edab",
+    "verified_at": "2026-12-23",
+    "source_url": "https://kits-challenge.org/kits23/",
+    "source_title": "KiTS23 — kits-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT"
+      ],
+      "anatomical_region": [
+        "Kidney"
+      ],
+      "input_structure": "Kidney CT volume",
+      "output_structure": "Kidney, tumour and cyst labels",
+      "annotation_type": [
+        "Kidney, tumour and cyst labels"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Segmentation"
+      ],
+      "disease": [
+        "Kidney tumours"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT'], anatomical region = ['Kidney'], input structure = Kidney CT volume, output structure = Kidney, tumour and cyst labels, annotation type = ['Kidney, tumour and cyst labels'], annotation granularity = Voxel, original tasks = ['Segmentation'], disease = ['Kidney tumours']"
+  },
+  {
+    "evidence_id": "ev-a24cd588bf2ada97",
+    "verification_scope": "release",
+    "target_id": "r-763546dd3733edab",
+    "verified_at": "2026-12-23",
+    "source_url": "https://kits-challenge.org/kits23/",
+    "source_title": "KiTS23 — kits-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY-NC-SA 4.0"
+    },
+    "evidence_description": "Documented licence = CC BY-NC-SA 4.0"
+  },
+  {
+    "evidence_id": "ev-3637dff13553946d",
+    "verification_scope": "release",
+    "target_id": "r-b1390c95a282393b",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2106.05735",
+    "source_title": "MSD03-Liver — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT"
+      ],
+      "anatomical_region": [
+        "Liver"
+      ],
+      "input_structure": "Liver CT volume",
+      "output_structure": "Liver and tumour masks",
+      "annotation_type": [
+        "Liver and tumour masks"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Segmentation"
+      ],
+      "number_of_volumes": 201,
+      "publication_year": 2021,
+      "paper_url": "https://arxiv.org/pdf/2106.05735"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT'], anatomical region = ['Liver'], input structure = Liver CT volume, output structure = Liver and tumour masks, annotation type = ['Liver and tumour masks'], annotation granularity = Voxel, original tasks = ['Segmentation'], number of volumes = 201, publication year = 2021, paper url = https://arxiv.org/pdf/2106.05735"
+  },
+  {
+    "evidence_id": "ev-719fe37d48ecf6b9",
+    "verification_scope": "release",
+    "target_id": "r-b1390c95a282393b",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2106.05735",
+    "source_title": "MSD03-Liver — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY-SA 4.0",
+      "access_type": "Public with attribution and share alike"
+    },
+    "evidence_description": "Documented licence = CC BY-SA 4.0, access type = Public with attribution and share alike"
+  },
+  {
+    "evidence_id": "ev-d2c975c334607b11",
+    "verification_scope": "release",
+    "target_id": "r-a3f65060c57e1860",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2106.05735",
+    "source_title": "MSD07-Pancreas — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT"
+      ],
+      "anatomical_region": [
+        "Pancreas"
+      ],
+      "input_structure": "Pancreas CT volume",
+      "output_structure": "Pancreas and mass masks",
+      "annotation_type": [
+        "Pancreas and mass masks"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Segmentation"
+      ],
+      "number_of_volumes": 420,
+      "publication_year": 2021,
+      "paper_url": "https://arxiv.org/pdf/2106.05735"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT'], anatomical region = ['Pancreas'], input structure = Pancreas CT volume, output structure = Pancreas and mass masks, annotation type = ['Pancreas and mass masks'], annotation granularity = Voxel, original tasks = ['Segmentation'], number of volumes = 420, publication year = 2021, paper url = https://arxiv.org/pdf/2106.05735"
+  },
+  {
+    "evidence_id": "ev-9f0b40a7c12984d6",
+    "verification_scope": "release",
+    "target_id": "r-a3f65060c57e1860",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2106.05735",
+    "source_title": "MSD07-Pancreas — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY-SA 4.0",
+      "access_type": "Public with attribution and share alike"
+    },
+    "evidence_description": "Documented licence = CC BY-SA 4.0, access type = Public with attribution and share alike"
+  },
+  {
+    "evidence_id": "ev-39d44e051588062b",
+    "verification_scope": "release",
+    "target_id": "r-eabf170b18932411",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2106.05735",
+    "source_title": "MSD08-HepaticVessel — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT"
+      ],
+      "anatomical_region": [
+        "Liver"
+      ],
+      "input_structure": "Liver CT volume",
+      "output_structure": "Hepatic vessels and tumour masks",
+      "annotation_type": [
+        "Hepatic vessels and tumour masks"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Segmentation"
+      ],
+      "number_of_volumes": 443,
+      "publication_year": 2021,
+      "paper_url": "https://arxiv.org/pdf/2106.05735"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT'], anatomical region = ['Liver'], input structure = Liver CT volume, output structure = Hepatic vessels and tumour masks, annotation type = ['Hepatic vessels and tumour masks'], annotation granularity = Voxel, original tasks = ['Segmentation'], number of volumes = 443, publication year = 2021, paper url = https://arxiv.org/pdf/2106.05735"
+  },
+  {
+    "evidence_id": "ev-90ddbd7fb8de36c7",
+    "verification_scope": "release",
+    "target_id": "r-eabf170b18932411",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2106.05735",
+    "source_title": "MSD08-HepaticVessel — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY-SA 4.0",
+      "access_type": "Public with attribution and share alike"
+    },
+    "evidence_description": "Documented licence = CC BY-SA 4.0, access type = Public with attribution and share alike"
+  },
+  {
+    "evidence_id": "ev-fd2973c9d1f57bd8",
+    "verification_scope": "release",
+    "target_id": "r-e020c88026b4f715",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2106.05735",
+    "source_title": "MSD09-Spleen — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT"
+      ],
+      "anatomical_region": [
+        "Spleen"
+      ],
+      "input_structure": "Spleen CT volume",
+      "output_structure": "Spleen masks",
+      "annotation_type": [
+        "Spleen masks"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Segmentation"
+      ],
+      "number_of_volumes": 61,
+      "publication_year": 2021,
+      "paper_url": "https://arxiv.org/pdf/2106.05735"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT'], anatomical region = ['Spleen'], input structure = Spleen CT volume, output structure = Spleen masks, annotation type = ['Spleen masks'], annotation granularity = Voxel, original tasks = ['Segmentation'], number of volumes = 61, publication year = 2021, paper url = https://arxiv.org/pdf/2106.05735"
+  },
+  {
+    "evidence_id": "ev-70d5fad7a023d91b",
+    "verification_scope": "release",
+    "target_id": "r-e020c88026b4f715",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2106.05735",
+    "source_title": "MSD09-Spleen — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY-SA 4.0",
+      "access_type": "Public with attribution and share alike"
+    },
+    "evidence_description": "Documented licence = CC BY-SA 4.0, access type = Public with attribution and share alike"
+  },
+  {
+    "evidence_id": "ev-e9bb79202329da70",
+    "verification_scope": "release",
+    "target_id": "r-9c830a93834f354b",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2106.05735",
+    "source_title": "MSD10-Colon — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT"
+      ],
+      "anatomical_region": [
+        "Colon"
+      ],
+      "input_structure": "Colon CT volume",
+      "output_structure": "Primary colon tumour masks",
+      "annotation_type": [
+        "Primary colon tumour masks"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Segmentation"
+      ],
+      "number_of_volumes": 190,
+      "publication_year": 2021,
+      "paper_url": "https://arxiv.org/pdf/2106.05735"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT'], anatomical region = ['Colon'], input structure = Colon CT volume, output structure = Primary colon tumour masks, annotation type = ['Primary colon tumour masks'], annotation granularity = Voxel, original tasks = ['Segmentation'], number of volumes = 190, publication year = 2021, paper url = https://arxiv.org/pdf/2106.05735"
+  },
+  {
+    "evidence_id": "ev-99e3861c3f63c7f4",
+    "verification_scope": "release",
+    "target_id": "r-9c830a93834f354b",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2106.05735",
+    "source_title": "MSD10-Colon — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "licence": "CC BY-SA 4.0",
+      "access_type": "Public with attribution and share alike"
+    },
+    "evidence_description": "Documented licence = CC BY-SA 4.0, access type = Public with attribution and share alike"
+  },
+  {
+    "evidence_id": "ev-381b13c62e9a17bd",
+    "verification_scope": "release",
+    "target_id": "r-ef8eca9ffb5a4bed",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/abs/2206.08023",
+    "source_title": "AMOS22 — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT",
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Abdomen"
+      ],
+      "input_structure": "Abdomen CT/MRI volume",
+      "output_structure": "15 organ masks",
+      "annotation_type": [
+        "15 organ masks"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Segmentation"
+      ],
+      "publication_year": 2022,
+      "paper_url": "https://arxiv.org/abs/2206.08023"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT', 'MRI'], anatomical region = ['Abdomen'], input structure = Abdomen CT/MRI volume, output structure = 15 organ masks, annotation type = ['15 organ masks'], annotation granularity = Voxel, original tasks = ['Segmentation'], publication year = 2022, paper url = https://arxiv.org/abs/2206.08023"
+  },
+  {
+    "evidence_id": "ev-66f927657ac47252",
+    "verification_scope": "release",
+    "target_id": "r-b7a00151d932b583",
+    "verified_at": "2026-12-23",
+    "source_url": "https://zenodo.org/records/10992155",
+    "source_title": "AMOS-MM — zenodo.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "Medical imaging"
+      ],
+      "anatomical_region": [
+        "Abdomen"
+      ],
+      "input_structure": "Abdomen Medical imaging volume",
+      "output_structure": "Descriptions and question answers",
+      "annotation_type": [
+        "Descriptions and question answers"
+      ],
+      "annotation_granularity": "Case and region",
+      "original_tasks": [
+        "Report generation",
+        "Visual question answering"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['Medical imaging'], anatomical region = ['Abdomen'], input structure = Abdomen Medical imaging volume, output structure = Descriptions and question answers, annotation type = ['Descriptions and question answers'], annotation granularity = Case and region, original tasks = ['Report generation', 'Visual question answering']"
+  },
+  {
+    "evidence_id": "ev-0ee5948411c48da6",
+    "verification_scope": "release",
+    "target_id": "r-52a42cd843f3c584",
+    "verified_at": "2026-12-23",
+    "source_url": "https://github.com/JunMa11/FLARE/blob/main/README.md",
+    "source_title": "FLARE21 — github.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT"
+      ],
+      "anatomical_region": [
+        "Abdomen"
+      ],
+      "input_structure": "Abdomen CT volume",
+      "output_structure": "Four organ masks",
+      "annotation_type": [
+        "Four organ masks"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Organ segmentation"
+      ],
+      "number_of_volumes": 511
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT'], anatomical region = ['Abdomen'], input structure = Abdomen CT volume, output structure = Four organ masks, annotation type = ['Four organ masks'], annotation granularity = Voxel, original tasks = ['Organ segmentation'], number of volumes = 511"
+  },
+  {
+    "evidence_id": "ev-b3561d787e11c9ee",
+    "verification_scope": "release",
+    "target_id": "r-6d500f4558304150",
+    "verified_at": "2026-12-23",
+    "source_url": "https://github.com/JunMa11/FLARE/blob/main/README.md",
+    "source_title": "FLARE22 — github.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT"
+      ],
+      "anatomical_region": [
+        "Abdomen"
+      ],
+      "input_structure": "Abdomen CT volume",
+      "output_structure": "13 organ masks",
+      "annotation_type": [
+        "13 organ masks"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Organ segmentation"
+      ],
+      "number_of_volumes": 2300
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT'], anatomical region = ['Abdomen'], input structure = Abdomen CT volume, output structure = 13 organ masks, annotation type = ['13 organ masks'], annotation granularity = Voxel, original tasks = ['Organ segmentation'], number of volumes = 2300"
+  },
+  {
+    "evidence_id": "ev-06d5c16054101b0d",
+    "verification_scope": "release",
+    "target_id": "r-db76f69c2c6a55ce",
+    "verified_at": "2026-12-23",
+    "source_url": "https://github.com/JunMa11/FLARE/blob/main/README.md",
+    "source_title": "FLARE23 — github.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT"
+      ],
+      "anatomical_region": [
+        "Abdomen"
+      ],
+      "input_structure": "Abdomen CT volume",
+      "output_structure": "Organ and pan-cancer segmentation labels",
+      "annotation_type": [
+        "Organ and pan-cancer segmentation labels"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Organ segmentation",
+        "Tumour segmentation"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT'], anatomical region = ['Abdomen'], input structure = Abdomen CT volume, output structure = Organ and pan-cancer segmentation labels, annotation type = ['Organ and pan-cancer segmentation labels'], annotation granularity = Voxel, original tasks = ['Organ segmentation', 'Tumour segmentation']"
+  },
+  {
+    "evidence_id": "ev-0d3e2d8585aa8b69",
+    "verification_scope": "release",
+    "target_id": "r-b5f5bdc092e283a5",
+    "verified_at": "2026-12-23",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39116766/",
+    "source_title": "AbdomenAtlas — pubmed.ncbi.nlm.nih.gov",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT"
+      ],
+      "anatomical_region": [
+        "Abdomen"
+      ],
+      "input_structure": "Abdomen CT volume",
+      "output_structure": "Anatomical masks",
+      "annotation_type": [
+        "Anatomical masks"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Segmentation"
+      ],
+      "publication_year": 2024,
+      "paper_url": "https://pubmed.ncbi.nlm.nih.gov/39116766/"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT'], anatomical region = ['Abdomen'], input structure = Abdomen CT volume, output structure = Anatomical masks, annotation type = ['Anatomical masks'], annotation granularity = Voxel, original tasks = ['Segmentation'], publication year = 2024, paper url = https://pubmed.ncbi.nlm.nih.gov/39116766/"
+  },
+  {
+    "evidence_id": "ev-9797fd1c61d0aa7c",
+    "verification_scope": "release",
+    "target_id": "r-f42afee4a8243029",
+    "verified_at": "2026-12-23",
+    "source_url": "https://hdl.handle.net/10754/665793#page=7",
+    "source_title": "AbdomenCT-1K — hdl.handle.net",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT"
+      ],
+      "anatomical_region": [
+        "Abdomen"
+      ],
+      "input_structure": "Abdomen CT volume",
+      "output_structure": "Four organ masks",
+      "annotation_type": [
+        "Four organ masks"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Segmentation"
+      ],
+      "number_of_volumes": 1112
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT'], anatomical region = ['Abdomen'], input structure = Abdomen CT volume, output structure = Four organ masks, annotation type = ['Four organ masks'], annotation granularity = Voxel, original tasks = ['Segmentation'], number of volumes = 1112"
+  },
+  {
+    "evidence_id": "ev-554f7776ae9afe87",
+    "verification_scope": "release",
+    "target_id": "r-f42afee4a8243029",
+    "verified_at": "2026-12-23",
+    "source_url": "https://github.com/JunMa11/AbdomenCT-1K",
+    "source_title": "AbdomenCT-1K — github.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "access_type": "Data usage tracking form"
+    },
+    "evidence_description": "Documented access type = Data usage tracking form"
+  },
+  {
+    "evidence_id": "ev-80e31831a907834d",
+    "verification_scope": "release",
+    "target_id": "r-60777b866ace05e7",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/abs/2111.02403",
+    "source_title": "WORD — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT"
+      ],
+      "anatomical_region": [
+        "Abdomen"
+      ],
+      "input_structure": "Abdomen CT volume",
+      "output_structure": "16 organ masks",
+      "annotation_type": [
+        "16 organ masks"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Segmentation"
+      ],
+      "number_of_volumes": 150,
+      "publication_year": 2021,
+      "paper_url": "https://arxiv.org/abs/2111.02403"
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT'], anatomical region = ['Abdomen'], input structure = Abdomen CT volume, output structure = 16 organ masks, annotation type = ['16 organ masks'], annotation granularity = Voxel, original tasks = ['Segmentation'], number of volumes = 150, publication year = 2021, paper url = https://arxiv.org/abs/2111.02403"
+  },
+  {
+    "evidence_id": "ev-3da6e0252e3212d4",
+    "verification_scope": "release",
+    "target_id": "r-20822f2ed9f03764",
+    "verified_at": "2026-12-23",
+    "source_url": "https://github.com/Luoxd1996/RAOS",
+    "source_title": "RAOS — github.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT",
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Abdomen"
+      ],
+      "input_structure": "Abdomen CT/MRI volume",
+      "output_structure": "19 organ annotations",
+      "annotation_type": [
+        "19 organ annotations"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Segmentation"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT', 'MRI'], anatomical region = ['Abdomen'], input structure = Abdomen CT/MRI volume, output structure = 19 organ annotations, annotation type = ['19 organ annotations'], annotation granularity = Voxel, original tasks = ['Segmentation']"
+  },
+  {
+    "evidence_id": "ev-b978fce1c846212b",
+    "verification_scope": "release",
+    "target_id": "r-1da80a4b0c3ec020",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/pancreas-ct/",
+    "source_title": "Pancreas-CT — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT"
+      ],
+      "anatomical_region": [
+        "Pancreas"
+      ],
+      "input_structure": "Pancreas CT volume",
+      "output_structure": "Pancreatic masks",
+      "annotation_type": [
+        "Pancreatic masks"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Segmentation"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT'], anatomical region = ['Pancreas'], input structure = Pancreas CT volume, output structure = Pancreatic masks, annotation type = ['Pancreatic masks'], annotation granularity = Voxel, original tasks = ['Segmentation']"
+  },
+  {
+    "evidence_id": "ev-433496069120cf35",
+    "verification_scope": "release",
+    "target_id": "r-1da80a4b0c3ec020",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/pancreas-ct/",
+    "source_title": "Pancreas-CT — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2015,
+      "licence": "CC BY 3.0"
+    },
+    "evidence_description": "Documented release year = 2015, licence = CC BY 3.0"
+  },
+  {
+    "evidence_id": "ev-981d315efb885814",
+    "verification_scope": "release",
+    "target_id": "r-d7fee76dbd7c5f42",
+    "verified_at": "2026-12-23",
+    "source_url": "https://zenodo.org/records/3431873",
+    "source_title": "CHAOS CT — zenodo.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT"
+      ],
+      "anatomical_region": [
+        "Liver"
+      ],
+      "input_structure": "Liver CT volume",
+      "output_structure": "Liver mask",
+      "annotation_type": [
+        "Liver mask"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Segmentation"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT'], anatomical region = ['Liver'], input structure = Liver CT volume, output structure = Liver mask, annotation type = ['Liver mask'], annotation granularity = Voxel, original tasks = ['Segmentation']"
+  },
+  {
+    "evidence_id": "ev-3091707f8e433ac0",
+    "verification_scope": "release",
+    "target_id": "r-bb5703b9f30789a6",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.ircad.fr/research/data-sets/liver-segmentation-3d-ircadb-01/",
+    "source_title": "3D-IRCADb — www.ircad.fr",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT"
+      ],
+      "anatomical_region": [
+        "Liver"
+      ],
+      "input_structure": "Liver CT volume",
+      "output_structure": "Anatomical delineations",
+      "annotation_type": [
+        "Anatomical delineations"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Segmentation"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT'], anatomical region = ['Liver'], input structure = Liver CT volume, output structure = Anatomical delineations, annotation type = ['Anatomical delineations'], annotation granularity = Voxel, original tasks = ['Segmentation']"
+  },
+  {
+    "evidence_id": "ev-44920bb9936c0077",
+    "verification_scope": "release",
+    "target_id": "r-bb5703b9f30789a6",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.ircad.fr/research/data-sets/liver-segmentation-3d-ircadb-01/",
+    "source_title": "3D-IRCADb — www.ircad.fr",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "number_of_patients": 20
+    },
+    "evidence_description": "Documented number of patients = 20"
+  },
+  {
+    "evidence_id": "ev-061151c3023561cc",
+    "verification_scope": "release",
+    "target_id": "r-b1390c95a282393b",
+    "verified_at": "2026-12-23",
+    "source_url": "https://arxiv.org/pdf/2106.05735",
+    "source_title": "MSD03-Liver — arxiv.org",
+    "source_type": "publication",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "MSD describes a subset of LiTS patients. Exact scan identity is unresolved.",
+    "relationship": {
+      "target_release_id": "r-3cd268e9762c791b",
+      "relationship_type": "derived_from",
+      "newly_added_information": "MSD describes a subset of LiTS patients. Exact scan identity is unresolved."
+    }
+  },
+  {
+    "evidence_id": "ev-7abab577d162705d",
+    "verification_scope": "release",
+    "target_id": "r-b7a00151d932b583",
+    "verified_at": "2026-12-23",
+    "source_url": "https://zenodo.org/records/10992155",
+    "source_title": "AMOS-MM — zenodo.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "The organizers explicitly extend AMOS with language tasks.",
+    "relationship": {
+      "target_release_id": "r-ef8eca9ffb5a4bed",
+      "relationship_type": "derived_from",
+      "newly_added_information": "The organizers explicitly extend AMOS with language tasks."
+    }
+  },
+  {
+    "evidence_id": "ev-724825bd2eec51ae",
+    "verification_scope": "release",
+    "target_id": "r-59fa5fa3abf1cb2f",
+    "verified_at": "2026-12-23",
+    "source_url": "https://kits-challenge.org/kits23/",
+    "source_title": "KiTS21 — kits-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Training reuses all 300 KiTS19 identifiers.",
+    "relationship": {
+      "target_release_id": "r-1515c2195ec2c03b",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Training reuses all 300 KiTS19 identifiers."
+    }
+  },
+  {
+    "evidence_id": "ev-aabaa2ace05c3604",
+    "verification_scope": "release",
+    "target_id": "r-763546dd3733edab",
+    "verified_at": "2026-12-23",
+    "source_url": "https://kits-challenge.org/kits23/",
+    "source_title": "KiTS23 — kits-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Training includes the former 300 training cases.",
+    "relationship": {
+      "target_release_id": "r-59fa5fa3abf1cb2f",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Training includes the former 300 training cases."
+    }
+  },
+  {
+    "evidence_id": "ev-42612715102074ec",
+    "verification_scope": "release",
+    "target_id": "r-763546dd3733edab",
+    "verified_at": "2026-12-23",
+    "source_url": "https://kits-challenge.org/kits23/",
+    "source_title": "KiTS23 — kits-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Both earlier partitions recur in training.",
+    "relationship": {
+      "target_release_id": "r-1515c2195ec2c03b",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Both earlier partitions recur in training."
+    }
+  },
+  {
+    "evidence_id": "ev-0a4a52ad87404754",
+    "verification_scope": "release",
+    "target_id": "r-f42afee4a8243029",
+    "verified_at": "2026-12-23",
+    "source_url": "https://hdl.handle.net/10754/665793#page=7",
+    "source_title": "AbdomenCT-1K — hdl.handle.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Named source for four-organ reannotation.",
+    "relationship": {
+      "target_release_id": "r-3cd268e9762c791b",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Named source for four-organ reannotation."
+    }
+  },
+  {
+    "evidence_id": "ev-072da49eab566498",
+    "verification_scope": "release",
+    "target_id": "r-f42afee4a8243029",
+    "verified_at": "2026-12-23",
+    "source_url": "https://hdl.handle.net/10754/665793#page=7",
+    "source_title": "AbdomenCT-1K — hdl.handle.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Named source for four-organ reannotation.",
+    "relationship": {
+      "target_release_id": "r-1515c2195ec2c03b",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Named source for four-organ reannotation."
+    }
+  },
+  {
+    "evidence_id": "ev-99aea52fd62cf83e",
+    "verification_scope": "release",
+    "target_id": "r-f42afee4a8243029",
+    "verified_at": "2026-12-23",
+    "source_url": "https://hdl.handle.net/10754/665793#page=7",
+    "source_title": "AbdomenCT-1K — hdl.handle.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Named source for four-organ reannotation.",
+    "relationship": {
+      "target_release_id": "r-a3f65060c57e1860",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Named source for four-organ reannotation."
+    }
+  },
+  {
+    "evidence_id": "ev-5a962e229b13e8ce",
+    "verification_scope": "release",
+    "target_id": "r-f42afee4a8243029",
+    "verified_at": "2026-12-23",
+    "source_url": "https://hdl.handle.net/10754/665793#page=7",
+    "source_title": "AbdomenCT-1K — hdl.handle.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Named source for four-organ reannotation.",
+    "relationship": {
+      "target_release_id": "r-e020c88026b4f715",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Named source for four-organ reannotation."
+    }
+  },
+  {
+    "evidence_id": "ev-31f06072eb1c9fc2",
+    "verification_scope": "release",
+    "target_id": "r-f42afee4a8243029",
+    "verified_at": "2026-12-23",
+    "source_url": "https://hdl.handle.net/10754/665793#page=7",
+    "source_title": "AbdomenCT-1K — hdl.handle.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Named source for four-organ reannotation.",
+    "relationship": {
+      "target_release_id": "r-1da80a4b0c3ec020",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Named source for four-organ reannotation."
+    }
+  },
+  {
+    "evidence_id": "ev-f28e816baf72f041",
+    "verification_scope": "release",
+    "target_id": "r-52a42cd843f3c584",
+    "verified_at": "2026-12-23",
+    "source_url": "https://flare.grand-challenge.org/Data/",
+    "source_title": "FLARE21 — flare.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Named source of selected FLARE training data.",
+    "relationship": {
+      "target_release_id": "r-b1390c95a282393b",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Named source of selected FLARE training data."
+    }
+  },
+  {
+    "evidence_id": "ev-c48562bdd76b8d13",
+    "verification_scope": "release",
+    "target_id": "r-52a42cd843f3c584",
+    "verified_at": "2026-12-23",
+    "source_url": "https://flare.grand-challenge.org/Data/",
+    "source_title": "FLARE21 — flare.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Named source of selected FLARE training data.",
+    "relationship": {
+      "target_release_id": "r-a3f65060c57e1860",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Named source of selected FLARE training data."
+    }
+  },
+  {
+    "evidence_id": "ev-dba37f7080f543eb",
+    "verification_scope": "release",
+    "target_id": "r-52a42cd843f3c584",
+    "verified_at": "2026-12-23",
+    "source_url": "https://flare.grand-challenge.org/Data/",
+    "source_title": "FLARE21 — flare.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Named source of selected FLARE training data.",
+    "relationship": {
+      "target_release_id": "r-e020c88026b4f715",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Named source of selected FLARE training data."
+    }
+  },
+  {
+    "evidence_id": "ev-a09b2cf1629b6f0b",
+    "verification_scope": "release",
+    "target_id": "r-52a42cd843f3c584",
+    "verified_at": "2026-12-23",
+    "source_url": "https://flare.grand-challenge.org/Data/",
+    "source_title": "FLARE21 — flare.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "Named source of selected FLARE training data.",
+    "relationship": {
+      "target_release_id": "r-1da80a4b0c3ec020",
+      "relationship_type": "derived_from",
+      "newly_added_information": "Named source of selected FLARE training data."
+    }
+  },
+  {
+    "evidence_id": "ev-85849ac9814d9b70",
+    "verification_scope": "release",
+    "target_id": "r-d7d4ddf2002ff168",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/ct-org/",
+    "source_title": "CT-ORG — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT"
+      ],
+      "anatomical_region": [
+        "Abdomen",
+        "Chest"
+      ],
+      "input_structure": "Abdomen/Chest CT volume",
+      "output_structure": "Liver, kidneys, bladder, lungs and bones with brain on a subset",
+      "annotation_type": [
+        "Liver, kidneys, bladder, lungs and bones with brain on a subset"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Segmentation"
+      ],
+      "number_of_volumes": 140
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT'], anatomical region = ['Abdomen', 'Chest'], input structure = Abdomen/Chest CT volume, output structure = Liver, kidneys, bladder, lungs and bones with brain on a subset, annotation type = ['Liver, kidneys, bladder, lungs and bones with brain on a subset'], annotation granularity = Voxel, original tasks = ['Segmentation'], number of volumes = 140"
+  },
+  {
+    "evidence_id": "ev-081a391acbb8a663",
+    "verification_scope": "release",
+    "target_id": "r-d7d4ddf2002ff168",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/ct-org/",
+    "source_title": "CT-ORG — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2020,
+      "licence": "CC BY 3.0",
+      "access_type": "TCIA download"
+    },
+    "evidence_description": "Documented release year = 2020, licence = CC BY 3.0, access type = TCIA download"
+  },
+  {
+    "evidence_id": "ev-938ecee858382cb1",
+    "verification_scope": "release",
+    "target_id": "r-c6cbe037bd6a787b",
+    "verified_at": "2026-12-23",
+    "source_url": "https://sliver07.grand-challenge.org/",
+    "source_title": "SLIVER07 — sliver07.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT"
+      ],
+      "anatomical_region": [
+        "Liver"
+      ],
+      "input_structure": "Liver CT volume",
+      "output_structure": "Liver segmentation mask",
+      "annotation_type": [
+        "Liver segmentation mask"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Segmentation"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT'], anatomical region = ['Liver'], input structure = Liver CT volume, output structure = Liver segmentation mask, annotation type = ['Liver segmentation mask'], annotation granularity = Voxel, original tasks = ['Segmentation']"
+  },
+  {
+    "evidence_id": "ev-42c17257879052d2",
+    "verification_scope": "release",
+    "target_id": "r-5d0c7c8070ec09ca",
+    "verified_at": "2026-12-23",
+    "source_url": "https://learn2reg.grand-challenge.org/Datasets/",
+    "source_title": "Learn2Reg Abdomen CT-CT — learn2reg.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT"
+      ],
+      "anatomical_region": [
+        "Abdomen"
+      ],
+      "input_structure": "Abdomen CT volume",
+      "output_structure": "13 organ regions for alignment",
+      "annotation_type": [
+        "13 organ regions for alignment"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Image registration"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT'], anatomical region = ['Abdomen'], input structure = Abdomen CT volume, output structure = 13 organ regions for alignment, annotation type = ['13 organ regions for alignment'], annotation granularity = Voxel, original tasks = ['Image registration']"
+  },
+  {
+    "evidence_id": "ev-5a70325b0a52fb83",
+    "verification_scope": "release",
+    "target_id": "r-fc2996915736a0ad",
+    "verified_at": "2026-12-23",
+    "source_url": "https://learn2reg.grand-challenge.org/Datasets/",
+    "source_title": "Learn2Reg Abdomen MR-CT — learn2reg.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT",
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Abdomen"
+      ],
+      "input_structure": "Abdomen CT/MRI volume",
+      "output_structure": "Anatomical labels for alignment",
+      "annotation_type": [
+        "Anatomical labels for alignment"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Multimodal registration"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT', 'MRI'], anatomical region = ['Abdomen'], input structure = Abdomen CT/MRI volume, output structure = Anatomical labels for alignment, annotation type = ['Anatomical labels for alignment'], annotation granularity = Voxel, original tasks = ['Multimodal registration']"
+  },
+  {
+    "evidence_id": "ev-adc451bd13394f38",
+    "verification_scope": "release",
+    "target_id": "r-86a91275107f2d93",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/pancreatic-ct-cbct-seg/",
+    "source_title": "Pancreatic-CT-CBCT-SEG — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT",
+        "Cone-beam CT"
+      ],
+      "anatomical_region": [
+        "Pancreas"
+      ],
+      "input_structure": "Pancreas CT/Cone-beam CT volume",
+      "output_structure": "Organ contours",
+      "annotation_type": [
+        "Organ contours"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Deformable registration"
+      ],
+      "disease": [
+        "Pancreatic cancer"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT', 'Cone-beam CT'], anatomical region = ['Pancreas'], input structure = Pancreas CT/Cone-beam CT volume, output structure = Organ contours, annotation type = ['Organ contours'], annotation granularity = Voxel, original tasks = ['Deformable registration'], disease = ['Pancreatic cancer']"
+  },
+  {
+    "evidence_id": "ev-42cf2bd0eedcf7db",
+    "verification_scope": "release",
+    "target_id": "r-86a91275107f2d93",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/pancreatic-ct-cbct-seg/",
+    "source_title": "Pancreatic-CT-CBCT-SEG — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "number_of_patients": 40
+    },
+    "evidence_description": "Documented number of patients = 40"
+  },
+  {
+    "evidence_id": "ev-9362d1d1179aa26e",
+    "verification_scope": "release",
+    "target_id": "r-d7fee76dbd7c5f42",
+    "verified_at": "2026-12-23",
+    "source_url": "https://zenodo.org/records/3431873",
+    "source_title": "CHAOS CT — zenodo.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2019
+    },
+    "evidence_description": "Documented release year = 2019"
+  },
+  {
+    "evidence_id": "ev-1d20cee1f3c9d69b",
+    "verification_scope": "release",
+    "target_id": "r-763546dd3733edab",
+    "verified_at": "2026-12-23",
+    "source_url": "https://kits-challenge.org/kits23/",
+    "source_title": "KiTS23 — kits-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "release_year": 2023
+    },
+    "evidence_description": "Documented release year = 2023"
+  },
+  {
+    "evidence_id": "ev-b9d2239b3054d827",
+    "verification_scope": "release",
+    "target_id": "r-d7d4ddf2002ff168",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/ct-org/",
+    "source_title": "CT-ORG — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "CT-ORG reuses LiTS images with additional organ labels.",
+    "relationship": {
+      "target_release_id": "r-3cd268e9762c791b",
+      "relationship_type": "derived_from",
+      "newly_added_information": "CT-ORG reuses LiTS images with additional organ labels."
+    }
+  },
+  {
+    "evidence_id": "ev-f3bbfe8e63d10110",
+    "verification_scope": "release",
+    "target_id": "r-20822f2ed9f03764",
+    "verified_at": "2026-12-23",
+    "source_url": "https://github.com/Luoxd1996/RAOS",
+    "source_title": "RAOS — github.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "The authors extend a subset from 16 to 19 structures and supply a patient crosswalk.",
+    "relationship": {
+      "target_release_id": "r-60777b866ace05e7",
+      "relationship_type": "derived_from",
+      "newly_added_information": "The authors extend a subset from 16 to 19 structures and supply a patient crosswalk."
+    }
+  },
+  {
+    "evidence_id": "ev-bbcd6c0363a8048e",
+    "verification_scope": "release",
+    "target_id": "r-b5f5bdc092e283a5",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.zongweiz.com/dataset",
+    "source_title": "AbdomenAtlas — www.zongweiz.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://www.zongweiz.com/dataset"
+    },
+    "evidence_description": "Documented homepage url = https://www.zongweiz.com/dataset"
+  },
+  {
+    "evidence_id": "ev-8e0177bb47c7539b",
+    "verification_scope": "release",
+    "target_id": "r-b7a00151d932b583",
+    "verified_at": "2026-12-23",
+    "source_url": "https://zenodo.org/records/10992155",
+    "source_title": "AMOS-MM — zenodo.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://zenodo.org/records/10992155"
+    },
+    "evidence_description": "Documented homepage url = https://zenodo.org/records/10992155"
+  },
+  {
+    "evidence_id": "ev-88e9fc054b79d368",
+    "verification_scope": "release",
+    "target_id": "r-52a42cd843f3c584",
+    "verified_at": "2026-12-23",
+    "source_url": "https://flare.grand-challenge.org/Data/",
+    "source_title": "FLARE21 — flare.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://flare.grand-challenge.org/Data/"
+    },
+    "evidence_description": "Documented homepage url = https://flare.grand-challenge.org/Data/"
+  },
+  {
+    "evidence_id": "ev-0fdf26dc5f5dae58",
+    "verification_scope": "release",
+    "target_id": "r-6d500f4558304150",
+    "verified_at": "2026-12-23",
+    "source_url": "https://flare22.grand-challenge.org/Dataset/",
+    "source_title": "FLARE22 — flare22.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://flare22.grand-challenge.org/Dataset/"
+    },
+    "evidence_description": "Documented homepage url = https://flare22.grand-challenge.org/Dataset/"
+  },
+  {
+    "evidence_id": "ev-89af0e0afe801984",
+    "verification_scope": "release",
+    "target_id": "r-db76f69c2c6a55ce",
+    "verified_at": "2026-12-23",
+    "source_url": "https://codalab.lisn.upsaclay.fr/competitions/12239",
+    "source_title": "FLARE23 — codalab.lisn.upsaclay.fr",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://codalab.lisn.upsaclay.fr/competitions/12239"
+    },
+    "evidence_description": "Documented homepage url = https://codalab.lisn.upsaclay.fr/competitions/12239"
+  },
+  {
+    "evidence_id": "ev-4ca479bf26bb2aae",
+    "verification_scope": "release",
+    "target_id": "r-60777b866ace05e7",
+    "verified_at": "2026-12-23",
+    "source_url": "https://github.com/HiLab-git/WORD",
+    "source_title": "WORD — github.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://github.com/HiLab-git/WORD"
+    },
+    "evidence_description": "Documented homepage url = https://github.com/HiLab-git/WORD"
+  },
+  {
+    "evidence_id": "ev-254dd93966f6ca7a",
+    "verification_scope": "release",
+    "target_id": "r-20822f2ed9f03764",
+    "verified_at": "2026-12-23",
+    "source_url": "https://github.com/Luoxd1996/RAOS",
+    "source_title": "RAOS — github.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://github.com/Luoxd1996/RAOS"
+    },
+    "evidence_description": "Documented homepage url = https://github.com/Luoxd1996/RAOS"
+  },
+  {
+    "evidence_id": "ev-8b065df47c99ca98",
+    "verification_scope": "release",
+    "target_id": "r-c6cbe037bd6a787b",
+    "verified_at": "2026-12-23",
+    "source_url": "https://sliver07.grand-challenge.org/",
+    "source_title": "SLIVER07 — sliver07.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://sliver07.grand-challenge.org/"
+    },
+    "evidence_description": "Documented homepage url = https://sliver07.grand-challenge.org/"
+  },
+  {
+    "evidence_id": "ev-b11201699e14ec05",
+    "verification_scope": "release",
+    "target_id": "r-1da80a4b0c3ec020",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/pancreas-ct/",
+    "source_title": "Pancreas-CT — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/pancreas-ct/"
+    },
+    "evidence_description": "Documented homepage url = https://www.cancerimagingarchive.net/collection/pancreas-ct/"
+  },
+  {
+    "evidence_id": "ev-8eeae8e3fd5cb389",
+    "verification_scope": "release",
+    "target_id": "r-1515c2195ec2c03b",
+    "verified_at": "2026-12-23",
+    "source_url": "https://kits.lib.umn.edu/",
+    "source_title": "KiTS19 — kits.lib.umn.edu",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://kits.lib.umn.edu/"
+    },
+    "evidence_description": "Documented homepage url = https://kits.lib.umn.edu/"
+  },
+  {
+    "evidence_id": "ev-6769da9d0cb0fc66",
+    "verification_scope": "release",
+    "target_id": "r-59fa5fa3abf1cb2f",
+    "verified_at": "2026-12-23",
+    "source_url": "https://github.com/neheller/kits21",
+    "source_title": "KiTS21 — github.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://github.com/neheller/kits21"
+    },
+    "evidence_description": "Documented homepage url = https://github.com/neheller/kits21"
+  },
+  {
+    "evidence_id": "ev-cffd44fbcd14992c",
+    "verification_scope": "release",
+    "target_id": "r-763546dd3733edab",
+    "verified_at": "2026-12-23",
+    "source_url": "https://kits-challenge.org/kits23/",
+    "source_title": "KiTS23 — kits-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://kits-challenge.org/kits23/"
+    },
+    "evidence_description": "Documented homepage url = https://kits-challenge.org/kits23/"
+  },
+  {
+    "evidence_id": "ev-89089d7e87be37b1",
+    "verification_scope": "release",
+    "target_id": "r-f42afee4a8243029",
+    "verified_at": "2026-12-23",
+    "source_url": "https://github.com/JunMa11/AbdomenCT-1K",
+    "source_title": "AbdomenCT-1K — github.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://github.com/JunMa11/AbdomenCT-1K"
+    },
+    "evidence_description": "Documented homepage url = https://github.com/JunMa11/AbdomenCT-1K"
+  },
+  {
+    "evidence_id": "ev-13302d3a4f75c5d6",
+    "verification_scope": "release",
+    "target_id": "r-d7d4ddf2002ff168",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/ct-org/",
+    "source_title": "CT-ORG — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/ct-org/"
+    },
+    "evidence_description": "Documented homepage url = https://www.cancerimagingarchive.net/collection/ct-org/"
+  },
+  {
+    "evidence_id": "ev-964da827d8e7f863",
+    "verification_scope": "release",
+    "target_id": "r-5d0c7c8070ec09ca",
+    "verified_at": "2026-12-23",
+    "source_url": "https://learn2reg.grand-challenge.org/Datasets/",
+    "source_title": "Learn2Reg Abdomen CT-CT — learn2reg.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://learn2reg.grand-challenge.org/Datasets/"
+    },
+    "evidence_description": "Documented homepage url = https://learn2reg.grand-challenge.org/Datasets/"
+  },
+  {
+    "evidence_id": "ev-7c70537b0a6d8ddd",
+    "verification_scope": "release",
+    "target_id": "r-fc2996915736a0ad",
+    "verified_at": "2026-12-23",
+    "source_url": "https://learn2reg.grand-challenge.org/Datasets/",
+    "source_title": "Learn2Reg Abdomen MR-CT — learn2reg.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://learn2reg.grand-challenge.org/Datasets/"
+    },
+    "evidence_description": "Documented homepage url = https://learn2reg.grand-challenge.org/Datasets/"
+  },
+  {
+    "evidence_id": "ev-1658949d4301da71",
+    "verification_scope": "release",
+    "target_id": "r-86a91275107f2d93",
+    "verified_at": "2026-12-23",
+    "source_url": "https://www.cancerimagingarchive.net/collection/pancreatic-ct-cbct-seg/",
+    "source_title": "Pancreatic-CT-CBCT-SEG — www.cancerimagingarchive.net",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/pancreatic-ct-cbct-seg/"
+    },
+    "evidence_description": "Documented homepage url = https://www.cancerimagingarchive.net/collection/pancreatic-ct-cbct-seg/"
+  },
+  {
+    "evidence_id": "ev-e68348da97d7fe0a",
+    "verification_scope": "release",
+    "target_id": "r-887105efbf0ae4c8",
+    "verified_at": "2026-12-23",
+    "source_url": "https://kipa22.grand-challenge.org/",
+    "source_title": "KiPA22 — kipa22.grand-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT angiography"
+      ],
+      "anatomical_region": [
+        "Kidney"
+      ],
+      "input_structure": "Kidney CT angiography volume",
+      "output_structure": "Four renal structure masks",
+      "annotation_type": [
+        "Four renal structure masks"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Segmentation"
+      ],
+      "disease": [
+        "Renal cancer"
+      ]
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT angiography'], anatomical region = ['Kidney'], input structure = Kidney CT angiography volume, output structure = Four renal structure masks, annotation type = ['Four renal structure masks'], annotation granularity = Voxel, original tasks = ['Segmentation'], disease = ['Renal cancer']"
+  },
+  {
+    "evidence_id": "ev-22a3d383196a702f",
+    "verification_scope": "release",
+    "target_id": "r-2dda9da1b6531312",
+    "verified_at": "2026-12-23",
+    "source_url": "https://github.com/MIRACLE-Center/CTPelvic1K",
+    "source_title": "CTPelvic1K — github.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {
+      "medical_specialty": [
+        "Radiology"
+      ],
+      "imaging_modality": [
+        "CT"
+      ],
+      "anatomical_region": [
+        "Pelvis"
+      ],
+      "input_structure": "Pelvis CT volume",
+      "output_structure": "Pelvic bone masks",
+      "annotation_type": [
+        "Pelvic bone masks"
+      ],
+      "annotation_granularity": "Voxel",
+      "original_tasks": [
+        "Segmentation"
+      ],
+      "number_of_volumes": 1184
+    },
+    "evidence_description": "Documented medical specialty = ['Radiology'], imaging modality = ['CT'], anatomical region = ['Pelvis'], input structure = Pelvis CT volume, output structure = Pelvic bone masks, annotation type = ['Pelvic bone masks'], annotation granularity = Voxel, original tasks = ['Segmentation'], number of volumes = 1184"
+  },
+  {
+    "evidence_id": "ev-7a6f29cf51abd154",
+    "verification_scope": "release",
+    "target_id": "r-763546dd3733edab",
+    "verified_at": "2026-12-23",
+    "source_url": "https://kits-challenge.org/kits23/",
+    "source_title": "KiTS23 — kits-challenge.org",
+    "source_type": "official_documentation",
+    "verification_method": "Review of dataset documentation, paper or indexed source extract",
+    "verified_fields": {},
+    "evidence_description": "KiTS23 documents reuse of the KNIGHT training and test partitions.",
+    "relationship": {
+      "target_release_id": "r-7e88a6f48dca17c4",
+      "relationship_type": "derived_from",
+      "newly_added_information": "KiTS23 documents reuse of the KNIGHT training and test partitions."
+    }
+  },
+  {
+    "evidence_id": "phase2a-r-be073cdac7b1d809",
+    "verification_scope": "release",
+    "target_id": "r-be073cdac7b1d809",
+    "verified_at": "2026-12-24",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC 2016 Challenge",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "ISIC16"
+    },
+    "evidence_description": "ISIC16 denotes ISIC 2016 Challenge. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-bd2df1377d736f92",
+    "verification_scope": "release",
+    "target_id": "r-bd2df1377d736f92",
+    "verified_at": "2026-12-24",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC 2017 Challenge",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "ISIC17"
+    },
+    "evidence_description": "ISIC17 denotes ISIC 2017 Challenge. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-7e148077144fc00c",
+    "verification_scope": "release",
+    "target_id": "r-7e148077144fc00c",
+    "verified_at": "2026-12-24",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC 2018 Challenge",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "ISIC18"
+    },
+    "evidence_description": "ISIC18 denotes ISIC 2018 Challenge. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-5d23b94c459411cd",
+    "verification_scope": "release",
+    "target_id": "r-5d23b94c459411cd",
+    "verified_at": "2026-12-24",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC 2019 Challenge",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "ISIC19"
+    },
+    "evidence_description": "ISIC19 denotes ISIC 2019 Challenge. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-e4864bdc0c75448f",
+    "verification_scope": "release",
+    "target_id": "r-e4864bdc0c75448f",
+    "verified_at": "2026-12-24",
+    "source_url": "https://challenge.isic-archive.com/data/",
+    "source_type": "official_documentation",
+    "source_title": "ISIC 2020 Challenge",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "ISIC20"
+    },
+    "evidence_description": "ISIC20 denotes ISIC 2020 Challenge. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-30b635347767076e",
+    "verification_scope": "release",
+    "target_id": "r-30b635347767076e",
+    "verified_at": "2026-12-24",
+    "source_url": "https://derm.cs.sfu.ca/Welcome.html",
+    "source_type": "official_documentation",
+    "source_title": "7-point criteria evaluation Database",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "Derm7pt"
+    },
+    "evidence_description": "Derm7pt denotes 7-point criteria evaluation Database. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-687e96b78d9cd121",
+    "verification_scope": "release",
+    "target_id": "r-687e96b78d9cd121",
+    "verified_at": "2026-12-24",
+    "source_url": "https://data.mendeley.com/datasets/zr7vgbcyr2/1",
+    "source_type": "official_documentation",
+    "source_title": "PAD-UFES-20 version 1",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "PAD-UFES-20"
+    },
+    "evidence_description": "PAD-UFES-20 denotes PAD-UFES-20 version 1. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-4a346a7aefd67746",
+    "verification_scope": "release",
+    "target_id": "r-4a346a7aefd67746",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/catch/",
+    "source_type": "official_documentation",
+    "source_title": "CATCH",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "CATCH"
+    },
+    "evidence_description": "CATCH denotes CATCH. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-e7871498b90e77aa",
+    "verification_scope": "release",
+    "target_id": "r-e7871498b90e77aa",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30106392/",
+    "source_type": "publication",
+    "source_title": "HAM10000",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "HAM10000"
+    },
+    "evidence_description": "HAM10000 denotes HAM10000. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-1515c2195ec2c03b",
+    "verification_scope": "release",
+    "target_id": "r-1515c2195ec2c03b",
+    "verified_at": "2026-12-24",
+    "source_url": "https://kits-challenge.org/kits23/",
+    "source_type": "official_documentation",
+    "source_title": "KiTS 2019 Challenge",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "KiTS19"
+    },
+    "evidence_description": "KiTS19 denotes KiTS 2019 Challenge. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-59fa5fa3abf1cb2f",
+    "verification_scope": "release",
+    "target_id": "r-59fa5fa3abf1cb2f",
+    "verified_at": "2026-12-24",
+    "source_url": "https://kits-challenge.org/kits23/",
+    "source_type": "official_documentation",
+    "source_title": "KiTS 2021 Challenge",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "KiTS21"
+    },
+    "evidence_description": "KiTS21 denotes KiTS 2021 Challenge. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-763546dd3733edab",
+    "verification_scope": "release",
+    "target_id": "r-763546dd3733edab",
+    "verified_at": "2026-12-24",
+    "source_url": "https://kits-challenge.org/kits23/",
+    "source_type": "official_documentation",
+    "source_title": "KiTS 2023 Challenge",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "KiTS23"
+    },
+    "evidence_description": "KiTS23 denotes KiTS 2023 Challenge. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-52a42cd843f3c584",
+    "verification_scope": "release",
+    "target_id": "r-52a42cd843f3c584",
+    "verified_at": "2026-12-24",
+    "source_url": "https://github.com/JunMa11/FLARE",
+    "source_type": "official_documentation",
+    "source_title": "FLARE 2021 Challenge",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "FLARE21"
+    },
+    "evidence_description": "FLARE21 denotes FLARE 2021 Challenge. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-6d500f4558304150",
+    "verification_scope": "release",
+    "target_id": "r-6d500f4558304150",
+    "verified_at": "2026-12-24",
+    "source_url": "https://github.com/JunMa11/FLARE",
+    "source_type": "official_documentation",
+    "source_title": "FLARE 2022 Challenge",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "FLARE22"
+    },
+    "evidence_description": "FLARE22 denotes FLARE 2022 Challenge. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-db76f69c2c6a55ce",
+    "verification_scope": "release",
+    "target_id": "r-db76f69c2c6a55ce",
+    "verified_at": "2026-12-24",
+    "source_url": "https://github.com/JunMa11/FLARE",
+    "source_type": "official_documentation",
+    "source_title": "FLARE 2023 Challenge",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "FLARE23"
+    },
+    "evidence_description": "FLARE23 denotes FLARE 2023 Challenge. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-8a5741c21124e3ac",
+    "verification_scope": "release",
+    "target_id": "r-8a5741c21124e3ac",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lidc-idri/",
+    "source_type": "official_documentation",
+    "source_title": "LIDC-IDRI",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "LIDC-IDRI"
+    },
+    "evidence_description": "LIDC-IDRI denotes LIDC-IDRI. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-1da80a4b0c3ec020",
+    "verification_scope": "release",
+    "target_id": "r-1da80a4b0c3ec020",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/pancreas-ct/",
+    "source_type": "official_documentation",
+    "source_title": "Pancreas-CT",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "Pancreas-CT"
+    },
+    "evidence_description": "Pancreas-CT denotes Pancreas-CT. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-d7d4ddf2002ff168",
+    "verification_scope": "release",
+    "target_id": "r-d7d4ddf2002ff168",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/ct-org/",
+    "source_type": "official_documentation",
+    "source_title": "CT-ORG",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "CT-ORG"
+    },
+    "evidence_description": "CT-ORG denotes CT-ORG. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-447f19981448a332",
+    "verification_scope": "release",
+    "target_id": "r-447f19981448a332",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics/",
+    "source_type": "official_documentation",
+    "source_title": "NSCLC-Radiomics",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "NSCLC-Radiomics"
+    },
+    "evidence_description": "NSCLC-Radiomics denotes NSCLC-Radiomics. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-7edcccff57b9063e",
+    "verification_scope": "release",
+    "target_id": "r-7edcccff57b9063e",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics-genomics/",
+    "source_type": "official_documentation",
+    "source_title": "NSCLC-Radiomics-Genomics",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "NSCLC-Radiomics-Genomics"
+    },
+    "evidence_description": "NSCLC-Radiomics-Genomics denotes NSCLC-Radiomics-Genomics. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-95e667f0643b3761",
+    "verification_scope": "release",
+    "target_id": "r-95e667f0643b3761",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiogenomics/",
+    "source_type": "official_documentation",
+    "source_title": "NSCLC-Radiogenomics",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "NSCLC-Radiogenomics"
+    },
+    "evidence_description": "NSCLC-Radiogenomics denotes NSCLC-Radiogenomics. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-5bb73d4468524820",
+    "verification_scope": "release",
+    "target_id": "r-5bb73d4468524820",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics-interobserver1/",
+    "source_type": "official_documentation",
+    "source_title": "NSCLC-Radiomics-Interobserver1",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "NSCLC-Radiomics-Interobserver1"
+    },
+    "evidence_description": "NSCLC-Radiomics-Interobserver1 denotes NSCLC-Radiomics-Interobserver1. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-d0aef039628b45b7",
+    "verification_scope": "release",
+    "target_id": "r-d0aef039628b45b7",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/rider-lung-ct/",
+    "source_type": "official_documentation",
+    "source_title": "RIDER Lung CT",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "RIDER Lung CT"
+    },
+    "evidence_description": "RIDER Lung CT denotes RIDER Lung CT. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-878b7ea009f94896",
+    "verification_scope": "release",
+    "target_id": "r-878b7ea009f94896",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lctsc/",
+    "source_type": "official_documentation",
+    "source_title": "LCTSC",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "LCTSC"
+    },
+    "evidence_description": "LCTSC denotes LCTSC. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-2fb79ef7ab49c834",
+    "verification_scope": "release",
+    "target_id": "r-2fb79ef7ab49c834",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lungct-diagnosis/",
+    "source_type": "official_documentation",
+    "source_title": "LungCT-Diagnosis",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "LungCT-Diagnosis"
+    },
+    "evidence_description": "LungCT-Diagnosis denotes LungCT-Diagnosis. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-d00a4cba05706b4e",
+    "verification_scope": "release",
+    "target_id": "r-d00a4cba05706b4e",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/4d-lung/",
+    "source_type": "official_documentation",
+    "source_title": "4D-Lung",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "4D-Lung"
+    },
+    "evidence_description": "4D-Lung denotes 4D-Lung. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-6c1d95b7682ca8aa",
+    "verification_scope": "release",
+    "target_id": "r-6c1d95b7682ca8aa",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lung-pet-ct-dx/",
+    "source_type": "official_documentation",
+    "source_title": "Lung-PET-CT-Dx",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "Lung-PET-CT-Dx"
+    },
+    "evidence_description": "Lung-PET-CT-Dx denotes Lung-PET-CT-Dx. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-353c34ed8c9c6a91",
+    "verification_scope": "release",
+    "target_id": "r-353c34ed8c9c6a91",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/midrc-ricord-1a/",
+    "source_type": "official_documentation",
+    "source_title": "MIDRC-RICORD-1a",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "MIDRC-RICORD-1a"
+    },
+    "evidence_description": "MIDRC-RICORD-1a denotes MIDRC-RICORD-1a. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-r-51aaf51ad38d91bf",
+    "verification_scope": "release",
+    "target_id": "r-51aaf51ad38d91bf",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/",
+    "source_type": "official_documentation",
+    "source_title": "MIDRC-RICORD-1B",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "dataset_name": "MIDRC-RICORD-1B"
+    },
+    "evidence_description": "MIDRC-RICORD-1B denotes MIDRC-RICORD-1B. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision."
+  },
+  {
+    "evidence_id": "phase2a-f-kits-challenges",
+    "verification_scope": "family",
+    "target_id": "f-kits-challenges",
+    "verified_at": "2026-12-24",
+    "source_url": "https://kits-challenge.org/kits23/",
+    "source_type": "official_documentation",
+    "source_title": "KiTS challenge series",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "members": [
+        "d-92f4c0ae8fde1578",
+        "d-8704955ab8524972",
+        "d-57e9558f47d67cb7"
+      ]
+    },
+    "evidence_description": "The organizers explicitly list three challenge editions. Family membership makes no assertion about shared observations."
+  },
+  {
+    "evidence_id": "phase2a-f-flare-challenges",
+    "verification_scope": "family",
+    "target_id": "f-flare-challenges",
+    "verified_at": "2026-12-24",
+    "source_url": "https://github.com/JunMa11/FLARE",
+    "source_type": "official_documentation",
+    "source_title": "FLARE challenge series",
+    "verification_method": "Manual reconciliation of catalogue alias and cited collection or edition against the existing scoped evidence",
+    "verified_fields": {
+      "members": [
+        "d-f9945666610c5234",
+        "d-01be172c9f192e88",
+        "d-bc4d85fd524cb500"
+      ]
+    },
+    "evidence_description": "The organizers explicitly list three challenge editions. Family membership makes no assertion about shared observations."
+  },
+  {
+    "evidence_id": "axes-r-d7d4ddf2002ff168",
+    "target_id": "r-d7d4ddf2002ff168",
+    "verification_scope": "release",
+    "source_url": "https://www.cancerimagingarchive.net/collection/ct-org/",
+    "source_title": "CT-ORG study and segmentation protocol",
+    "source_type": "official_documentation",
+    "verification_method": "Human coding of documented image dimensions, mask supervision and benchmark objective against A, B and C definitions",
+    "verified_at": "2026-12-24",
+    "verified_fields": {
+      "representation": [
+        "A3"
+      ],
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ]
+    },
+    "evidence_description": "CT-ORG documents volumetric imaging with spatial segmentation targets. Liver, kidneys, bladder, lungs and bones with brain on a subset."
+  },
+  {
+    "evidence_id": "axes-r-ef8eca9ffb5a4bed",
+    "target_id": "r-ef8eca9ffb5a4bed",
+    "verification_scope": "release",
+    "source_url": "https://arxiv.org/abs/2206.08023",
+    "source_title": "AMOS22 study and segmentation protocol",
+    "source_type": "publication",
+    "verification_method": "Human coding of documented image dimensions, mask supervision and benchmark objective against A, B and C definitions",
+    "verified_at": "2026-12-24",
+    "verified_fields": {
+      "representation": [
+        "A3",
+        "A7"
+      ],
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ],
+      "dataset_name": "AMOS22"
+    },
+    "evidence_description": "AMOS22 documents volumetric imaging with spatial segmentation targets. 15 organ masks."
+  },
+  {
+    "evidence_id": "axes-r-52a42cd843f3c584",
+    "target_id": "r-52a42cd843f3c584",
+    "verification_scope": "release",
+    "source_url": "https://github.com/JunMa11/FLARE/blob/main/README.md",
+    "source_title": "FLARE21 study and segmentation protocol",
+    "source_type": "official_documentation",
+    "verification_method": "Human coding of documented image dimensions, mask supervision and benchmark objective against A, B and C definitions",
+    "verified_at": "2026-12-24",
+    "verified_fields": {
+      "representation": [
+        "A3"
+      ],
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ]
+    },
+    "evidence_description": "FLARE21 documents volumetric imaging with spatial segmentation targets. Four organ masks."
+  },
+  {
+    "evidence_id": "axes-r-6d500f4558304150",
+    "target_id": "r-6d500f4558304150",
+    "verification_scope": "release",
+    "source_url": "https://github.com/JunMa11/FLARE/blob/main/README.md",
+    "source_title": "FLARE22 study and segmentation protocol",
+    "source_type": "official_documentation",
+    "verification_method": "Human coding of documented image dimensions, mask supervision and benchmark objective against A, B and C definitions",
+    "verified_at": "2026-12-24",
+    "verified_fields": {
+      "representation": [
+        "A3"
+      ],
+      "supervision": [
+        "B4",
+        "B1"
+      ],
+      "target_capabilities": [
+        "C3"
+      ]
+    },
+    "evidence_description": "FLARE22 documents volumetric imaging with spatial segmentation targets. 13 organ masks. Includes unlabelled training exams."
+  },
+  {
+    "evidence_id": "axes-r-60777b866ace05e7",
+    "target_id": "r-60777b866ace05e7",
+    "verification_scope": "release",
+    "source_url": "https://arxiv.org/abs/2111.02403",
+    "source_title": "WORD study and segmentation protocol",
+    "source_type": "publication",
+    "verification_method": "Human coding of documented image dimensions, mask supervision and benchmark objective against A, B and C definitions",
+    "verified_at": "2026-12-24",
+    "verified_fields": {
+      "representation": [
+        "A3"
+      ],
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ],
+      "dataset_name": "WORD"
+    },
+    "evidence_description": "WORD documents volumetric imaging with spatial segmentation targets. 16 organ masks."
+  },
+  {
+    "evidence_id": "axes-r-3cd268e9762c791b",
+    "target_id": "r-3cd268e9762c791b",
+    "verification_scope": "release",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10631490/",
+    "source_title": "LiTS study and segmentation protocol",
+    "source_type": "publication",
+    "verification_method": "Human coding of documented image dimensions, mask supervision and benchmark objective against A, B and C definitions",
+    "verified_at": "2026-12-24",
+    "verified_fields": {
+      "representation": [
+        "A3"
+      ],
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ],
+      "dataset_name": "LiTS"
+    },
+    "evidence_description": "LiTS documents volumetric imaging with spatial segmentation targets. Liver and lesion masks."
+  },
+  {
+    "evidence_id": "axes-r-1da80a4b0c3ec020",
+    "target_id": "r-1da80a4b0c3ec020",
+    "verification_scope": "release",
+    "source_url": "https://www.cancerimagingarchive.net/collection/pancreas-ct/",
+    "source_title": "Pancreas-CT study and segmentation protocol",
+    "source_type": "official_documentation",
+    "verification_method": "Human coding of documented image dimensions, mask supervision and benchmark objective against A, B and C definitions",
+    "verified_at": "2026-12-24",
+    "verified_fields": {
+      "representation": [
+        "A3"
+      ],
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ]
+    },
+    "evidence_description": "Pancreas-CT documents volumetric imaging with spatial segmentation targets. Pancreatic masks."
+  },
+  {
+    "evidence_id": "axes-r-1515c2195ec2c03b",
+    "target_id": "r-1515c2195ec2c03b",
+    "verification_scope": "release",
+    "source_url": "https://arxiv.org/abs/1904.00445",
+    "source_title": "KiTS19 study and segmentation protocol",
+    "source_type": "publication",
+    "verification_method": "Human coding of documented image dimensions, mask supervision and benchmark objective against A, B and C definitions",
+    "verified_at": "2026-12-24",
+    "verified_fields": {
+      "representation": [
+        "A3"
+      ],
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ]
+    },
+    "evidence_description": "KiTS19 documents volumetric imaging with spatial segmentation targets. Kidney and tumour masks."
+  },
+  {
+    "evidence_id": "axes-r-763546dd3733edab",
+    "target_id": "r-763546dd3733edab",
+    "verification_scope": "release",
+    "source_url": "https://kits-challenge.org/kits23/",
+    "source_title": "KiTS23 study and segmentation protocol",
+    "source_type": "official_documentation",
+    "verification_method": "Human coding of documented image dimensions, mask supervision and benchmark objective against A, B and C definitions",
+    "verified_at": "2026-12-24",
+    "verified_fields": {
+      "representation": [
+        "A3"
+      ],
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ]
+    },
+    "evidence_description": "KiTS23 documents volumetric imaging with spatial segmentation targets. Kidney, tumour and cyst labels."
+  },
+  {
+    "evidence_id": "axes-r-f42afee4a8243029",
+    "target_id": "r-f42afee4a8243029",
+    "verification_scope": "release",
+    "source_url": "https://hdl.handle.net/10754/665793#page=7",
+    "source_title": "AbdomenCT-1K study and segmentation protocol",
+    "source_type": "publication",
+    "verification_method": "Human coding of documented image dimensions, mask supervision and benchmark objective against A, B and C definitions",
+    "verified_at": "2026-12-24",
+    "verified_fields": {
+      "representation": [
+        "A3"
+      ],
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ],
+      "dataset_name": "AbdomenCT-1K"
+    },
+    "evidence_description": "AbdomenCT-1K documents volumetric imaging with spatial segmentation targets. Four organ masks."
+  },
+  {
+    "evidence_id": "axes-r-b1390c95a282393b",
+    "target_id": "r-b1390c95a282393b",
+    "verification_scope": "release",
+    "source_url": "https://arxiv.org/pdf/2106.05735",
+    "source_title": "MSD03-Liver study and segmentation protocol",
+    "source_type": "publication",
+    "verification_method": "Human coding of documented image dimensions, mask supervision and benchmark objective against A, B and C definitions",
+    "verified_at": "2026-12-24",
+    "verified_fields": {
+      "representation": [
+        "A3"
+      ],
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ]
+    },
+    "evidence_description": "MSD03-Liver documents volumetric imaging with spatial segmentation targets. Liver and tumour masks."
+  },
+  {
+    "evidence_id": "axes-r-a3f65060c57e1860",
+    "target_id": "r-a3f65060c57e1860",
+    "verification_scope": "release",
+    "source_url": "https://arxiv.org/pdf/2106.05735",
+    "source_title": "MSD07-Pancreas study and segmentation protocol",
+    "source_type": "publication",
+    "verification_method": "Human coding of documented image dimensions, mask supervision and benchmark objective against A, B and C definitions",
+    "verified_at": "2026-12-24",
+    "verified_fields": {
+      "representation": [
+        "A3"
+      ],
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ]
+    },
+    "evidence_description": "MSD07-Pancreas documents volumetric imaging with spatial segmentation targets. Pancreas and mass masks."
+  },
+  {
+    "evidence_id": "axes-r-eabf170b18932411",
+    "target_id": "r-eabf170b18932411",
+    "verification_scope": "release",
+    "source_url": "https://arxiv.org/pdf/2106.05735",
+    "source_title": "MSD08-HepaticVessel study and segmentation protocol",
+    "source_type": "publication",
+    "verification_method": "Human coding of documented image dimensions, mask supervision and benchmark objective against A, B and C definitions",
+    "verified_at": "2026-12-24",
+    "verified_fields": {
+      "representation": [
+        "A3"
+      ],
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ]
+    },
+    "evidence_description": "MSD08-HepaticVessel documents volumetric imaging with spatial segmentation targets. Hepatic vessels and tumour masks."
+  },
+  {
+    "evidence_id": "axes-r-e020c88026b4f715",
+    "target_id": "r-e020c88026b4f715",
+    "verification_scope": "release",
+    "source_url": "https://arxiv.org/pdf/2106.05735",
+    "source_title": "MSD09-Spleen study and segmentation protocol",
+    "source_type": "publication",
+    "verification_method": "Human coding of documented image dimensions, mask supervision and benchmark objective against A, B and C definitions",
+    "verified_at": "2026-12-24",
+    "verified_fields": {
+      "representation": [
+        "A3"
+      ],
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ]
+    },
+    "evidence_description": "MSD09-Spleen documents volumetric imaging with spatial segmentation targets. Spleen masks."
+  },
+  {
+    "evidence_id": "axes-r-9c830a93834f354b",
+    "target_id": "r-9c830a93834f354b",
+    "verification_scope": "release",
+    "source_url": "https://arxiv.org/pdf/2106.05735",
+    "source_title": "MSD10-Colon study and segmentation protocol",
+    "source_type": "publication",
+    "verification_method": "Human coding of documented image dimensions, mask supervision and benchmark objective against A, B and C definitions",
+    "verified_at": "2026-12-24",
+    "verified_fields": {
+      "representation": [
+        "A3"
+      ],
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ]
+    },
+    "evidence_description": "MSD10-Colon documents volumetric imaging with spatial segmentation targets. Primary colon tumour masks."
+  },
+  {
+    "evidence_id": "phase2a-physio-r-7c17108a9049e653",
+    "verified_at": "2026-12-24",
+    "verification_scope": "release",
+    "target_id": "r-7c17108a9049e653",
+    "source_url": "https://physionet.org/content/mimic-cxr/2.0.0/",
+    "source_title": "MIMIC-CXR Database v2.0.0",
+    "source_type": "official_documentation",
+    "verification_method": "Read the versioned PhysioNet dataset description and file schema",
+    "verified_fields": {
+      "dataset_name": "MIMIC-CXR v2.0.0",
+      "representation": [
+        "A8"
+      ],
+      "supervision": [
+        "B8"
+      ],
+      "sample_representation": "One or more DICOM views + One radiology report"
+    },
+    "evidence_description": "MIMIC-CXR Database v2.0.0. One or more DICOM views + One radiology report"
+  },
+  {
+    "evidence_id": "phase2a-physio-r-61c7bb9c296df102",
+    "verified_at": "2026-12-24",
+    "verification_scope": "release",
+    "target_id": "r-61c7bb9c296df102",
+    "source_url": "https://physionet.org/content/mimic-cxr-jpg/2.0.0/",
+    "source_title": "MIMIC-CXR-JPG - chest radiographs with structured labels v2.0.0",
+    "source_type": "official_documentation",
+    "verification_method": "Read the versioned PhysioNet dataset description and file schema",
+    "verified_fields": {
+      "dataset_name": "MIMIC-CXR-JPG v2.0.0",
+      "representation": [
+        "A2"
+      ],
+      "supervision": [
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1"
+      ]
+    },
+    "evidence_description": "MIMIC-CXR-JPG - chest radiographs with structured labels v2.0.0. Fourteen report-derived labels"
+  },
+  {
+    "evidence_id": "phase2a-physio-r-54a291876ddcaac6",
+    "verified_at": "2026-12-24",
+    "verification_scope": "release",
+    "target_id": "r-54a291876ddcaac6",
+    "source_url": "https://physionet.org/content/chest-imagenome/1.0.0/",
+    "source_title": "Chest ImaGenome Dataset v1.0.0",
+    "source_type": "official_documentation",
+    "verification_method": "Read the versioned PhysioNet dataset description and file schema",
+    "verified_fields": {
+      "dataset_name": "Chest ImaGenome v1.0.0",
+      "representation": [
+        "A8"
+      ],
+      "supervision": [
+        "B6",
+        "B3"
+      ],
+      "target_capabilities": [
+        "C2",
+        "C13"
+      ]
+    },
+    "evidence_description": "Chest ImaGenome Dataset v1.0.0. Anatomy boxes/Relations/Comparison labels"
+  },
+  {
+    "evidence_id": "phase2a-physio-r-4192e9a062efd2f9",
+    "verified_at": "2026-12-24",
+    "verification_scope": "release",
+    "target_id": "r-4192e9a062efd2f9",
+    "source_url": "https://physionet.org/content/reflacx-xray-localization/1.0.0/",
+    "source_title": "REFLACX: Reports and eye-tracking data for localization of abnormalities in chest x-rays v1.0.0",
+    "source_type": "official_documentation",
+    "verification_method": "Read the versioned PhysioNet dataset description and file schema",
+    "verified_fields": {
+      "dataset_name": "REFLACX v1.0.0"
+    },
+    "evidence_description": "REFLACX: Reports and eye-tracking data for localization of abnormalities in chest x-rays v1.0.0. Anomaly ellipses/Gaze traces and transcript"
+  },
+  {
+    "evidence_id": "phase2a-physio-r-b871a602d150fc0d",
+    "verified_at": "2026-12-24",
+    "verification_scope": "release",
+    "target_id": "r-b871a602d150fc0d",
+    "source_url": "https://physionet.org/content/egd-cxr/1.0.0/",
+    "source_title": "Eye Gaze Data for Chest X-rays v1.0.0",
+    "source_type": "official_documentation",
+    "verification_method": "Read the versioned PhysioNet dataset description and file schema",
+    "verified_fields": {
+      "dataset_name": "Eye Gaze Data for Chest X-rays"
+    },
+    "evidence_description": "Eye Gaze Data for Chest X-rays v1.0.0. Clinical groups/Reader attention"
+  },
+  {
+    "evidence_id": "phase2a-physio-r-35be90875c607d30",
+    "verified_at": "2026-12-24",
+    "verification_scope": "release",
+    "target_id": "r-35be90875c607d30",
+    "source_url": "https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/",
+    "source_title": "MIMIC-Ext-MIMIC-CXR-VQA: A Complex, Diverse, And Large-Scale Visual Question Answering Dataset for Chest X-ray Images v1.0.0",
+    "source_type": "official_documentation",
+    "verification_method": "Read the versioned PhysioNet dataset description and file schema",
+    "verified_fields": {
+      "dataset_name": "MIMIC-Ext-MIMIC-CXR-VQA",
+      "representation": [
+        "A8"
+      ],
+      "supervision": [
+        "B10"
+      ],
+      "target_capabilities": [
+        "C10"
+      ],
+      "sample_representation": "Chest radiograph + Question + Answer"
+    },
+    "evidence_description": "MIMIC-Ext-MIMIC-CXR-VQA: A Complex, Diverse, And Large-Scale Visual Question Answering Dataset for Chest X-ray Images v1.0.0. Chest radiograph + Question + Answer"
+  },
+  {
+    "evidence_id": "phase2a-physio-r-e7e31222acb46487",
+    "verified_at": "2026-12-24",
+    "verification_scope": "release",
+    "target_id": "r-e7e31222acb46487",
+    "source_url": "https://physionet.org/content/cad-chest/1.0/",
+    "source_title": "CAD-Chest: Comprehensive Annotation of Diseases based on MIMIC-CXR Radiology Report v1.0",
+    "source_type": "official_documentation",
+    "verification_method": "Read the versioned PhysioNet dataset description and file schema",
+    "verified_fields": {
+      "dataset_name": "CAD-Chest v1.0"
+    },
+    "evidence_description": "CAD-Chest: Comprehensive Annotation of Diseases based on MIMIC-CXR Radiology Report v1.0. Disease uncertainty scores"
+  },
+  {
+    "evidence_id": "phase2a-physio-r-967b0c42455a0cc6",
+    "verified_at": "2026-12-24",
+    "verification_scope": "release",
+    "target_id": "r-967b0c42455a0cc6",
+    "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/",
+    "source_title": "CheXmask Database: a large-scale dataset of anatomical segmentation masks for chest x-ray images v1.0.0",
+    "source_type": "official_documentation",
+    "verification_method": "Read the versioned PhysioNet dataset description and file schema",
+    "verified_fields": {
+      "dataset_name": "CheXmask v1.0.0",
+      "representation": [
+        "A2"
+      ],
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ]
+    },
+    "evidence_description": "CheXmask Database: a large-scale dataset of anatomical segmentation masks for chest x-ray images v1.0.0. Run-length masks and quality scores"
+  },
+  {
+    "evidence_id": "phase2a-physio-r-46658e99671c7865",
+    "verified_at": "2026-12-24",
+    "verification_scope": "release",
+    "target_id": "r-46658e99671c7865",
+    "source_url": "https://physionet.org/content/ms-cxr/0.1/",
+    "source_title": "MS-CXR: Making the Most of Text Semantics to Improve Biomedical Vision-Language Processing v0.1",
+    "source_type": "official_documentation",
+    "verification_method": "Read the versioned PhysioNet dataset description and file schema",
+    "verified_fields": {
+      "dataset_name": "MS-CXR v0.1",
+      "representation": [
+        "A8"
+      ],
+      "supervision": [
+        "B3"
+      ],
+      "target_capabilities": [
+        "C2",
+        "C8"
+      ],
+      "sample_representation": "Chest radiograph + Finding sentence + Bounding box"
+    },
+    "evidence_description": "MS-CXR: Making the Most of Text Semantics to Improve Biomedical Vision-Language Processing v0.1. Chest radiograph + Finding sentence + Bounding box"
+  },
+  {
+    "evidence_id": "phase2a-physio-r-c3fa70e0084f34ae",
+    "verified_at": "2026-12-24",
+    "verification_scope": "release",
+    "target_id": "r-c3fa70e0084f34ae",
+    "source_url": "https://physionet.org/content/ms-cxr-t/1.0.0/",
+    "source_title": "MS-CXR-T: Learning to Exploit Temporal Structure for Biomedical Vision-Language Processing v1.0.0",
+    "source_type": "official_documentation",
+    "verification_method": "Read the versioned PhysioNet dataset description and file schema",
+    "verified_fields": {
+      "dataset_name": "MS-CXR-T v1.0.0",
+      "representation": [
+        "A11"
+      ],
+      "supervision": [
+        "B2"
+      ],
+      "target_capabilities": [
+        "C13"
+      ],
+      "sample_representation": "Prior frontal radiograph + Current frontal radiograph + Progression class | Sentence 1 + Sentence 2 + Paraphrase or contradiction"
+    },
+    "evidence_description": "MS-CXR-T: Learning to Exploit Temporal Structure for Biomedical Vision-Language Processing v1.0.0. Prior frontal radiograph + Current frontal radiograph + Progression class | Sentence 1 + Sentence 2 + Paraphrase or contradiction"
   }
 ]

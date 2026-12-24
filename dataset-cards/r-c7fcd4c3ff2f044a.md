@@ -61,6 +61,13 @@ Latest verified release field: 2026-12-23
 - [src-d75dc298d104efbc](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L11618)
 - [src-3f9d98071848f4eb](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1052)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: manual_review. Eligible analyses: none.
+
+- Diagnosis · Task output is not isolated in the verified claim · release task · ev-6e03eac769002864
+- Prognosis · Task output is not isolated in the verified claim · release task · ev-6e03eac769002864
+
 ## Chest CT screening
 
 Specialized Ct · partial · [1](https://som-shahlab.github.io/inspect-website/)
@@ -78,3 +85,12 @@ Task scope
 
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
+
+## Abdominal CT screening
+
+Excluded · Source not established
+
+Imported target outside abdominal CT.
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)

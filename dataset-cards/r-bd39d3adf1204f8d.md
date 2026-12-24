@@ -57,6 +57,10 @@ No verified edge recorded.
 - [src-e09c019ff83e4d1d](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L7570)
 - [src-ea3f108b460425f0](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L799)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
 ## Chest CT screening
 
 Mixed Collection · component_only · [1](https://pmc.ncbi.nlm.nih.gov/articles/PMC6052252/)
@@ -67,3 +71,14 @@ Lung nodules and other thoracic lesions occur among many sites.
 
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
+
+## Abdominal CT screening
+
+Mixed Collection · component_only · [1](https://pmc.ncbi.nlm.nih.gov/articles/PMC6052252/)
+
+CT component only. Abdominal series count unresolved.
+
+[Multiregion archive](https://pmc.ncbi.nlm.nih.gov/articles/PMC6052252/) — modality CT
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)

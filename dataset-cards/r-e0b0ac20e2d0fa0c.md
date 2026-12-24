@@ -65,6 +65,12 @@ Latest verified release field: 2026-12-23
 - [src-9fa8cbb3e6678bc1](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L1778)
 - [src-b52bbaa68e663407](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L314)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: manual_review. Eligible analyses: none.
+
+- COVID-19 assessment · Alternative inputs or conditional labels · release task · ev-8e9639bcc644e975
+
 ## Chest X-ray screening
 
 Chest Radiography · partial · [1](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230281)

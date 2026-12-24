@@ -61,6 +61,12 @@ Latest verified release field: 2026-12-22
 - [src-a088e62b5f1fee82](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L4050)
 - [src-2c5a94d376648136](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L495)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Immunohistochemical stain generation · H&E image + paired target image · 4873 pairs · ev-9bed21534aef7842
+
 ## Pathology screening
 
 Pathology · partial · [1](https://bci.grand-challenge.org/)

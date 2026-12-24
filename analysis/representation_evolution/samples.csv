@@ -9,6 +9,7 @@ release_year,sample_representation,release_count
 2018,Image + Seven-class diagnosis,1
 2018,Multi-sequence volume + Voxel mask,1
 2019,"Dermoscopic image + Diagnostic category with out-of-training option | Dermoscopic image + Age, sex and site + Diagnostic category with out-of-training option",1
+2019,One or more DICOM views + One radiology report,1
 2020,Dermoscopic image + Patient context + Malignant status,1
 2020,Foot photograph + Ulcer bounding boxes,1
 2020,Image + Question + Answer,1
@@ -18,4 +19,7 @@ release_year,sample_representation,release_count
 2021,Clinical photograph + Disease category,1
 2021,Colour lesion image + Class label and lesion mask,1
 2022,Canine histology slide + Tissue polygons,1
+2022,Chest radiograph + Finding sentence + Bounding box,1
+2023,Prior frontal radiograph + Current frontal radiograph + Progression class | Sentence 1 + Sentence 2 + Paraphrase or contradiction,1
 2023,Video + Surgical action triplets,1
+2024,Chest radiograph + Question + Answer,1

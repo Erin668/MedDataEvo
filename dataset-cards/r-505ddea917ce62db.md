@@ -63,6 +63,12 @@ Latest verified release field: 2026-12-22
 - [src-c1061dbadc1007d5](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L2594)
 - [src-46e83c82454a2cff](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L391)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Multi-label classification · Fundus photography image + diagnostic labels · release task · ev-c76ad854cc666a3a
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://odir2019.grand-challenge.org/dataset/)

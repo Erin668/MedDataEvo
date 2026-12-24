@@ -63,6 +63,12 @@ Latest verified release field: 2026-12-22
 - [src-e51d8cdaed170455](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L17154)
 - [src-a69908d79d1564a6](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1450)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Retinal segmentation · OCT image + manual and automated markings · release task · ev-096a7eb0d0301269
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://people.duke.edu/~sf59/Chiu_BOE_2014_dataset.htm) [2](https://people.duke.edu/~sf59/software.html)

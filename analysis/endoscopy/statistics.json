@@ -50,6 +50,11 @@
     "subsequent_tasks": 6,
     "access_type": 23,
     "licence": 13,
+    "dataset_name": 0,
+    "representation": 2,
+    "supervision": 1,
+    "target_capabilities": 1,
+    "sample_representation": 2,
     "number_of_qa_pairs": 1,
     "number_of_annotators": 4,
     "official_split": 12

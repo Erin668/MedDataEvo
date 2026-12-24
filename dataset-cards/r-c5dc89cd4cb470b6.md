@@ -61,6 +61,12 @@ Latest verified release field: 2026-12-23
 - [src-46394cbba1f9b499](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L1826)
 - [src-4039a24d7668d624](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L317)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Tuberculosis classification · Shenzhen Hospital chest radiograph + TB status · release task · ev-fa4b05cdde76bca7
+
 ## Chest X-ray screening
 
 Chest Radiography · partial · [1](https://lhncbc.nlm.nih.gov/LHC-publications/PDF/pub9356.pdf) [2](https://arxiv.org/abs/1803.01199) [3](https://arxiv.org/pdf/1803.01199)

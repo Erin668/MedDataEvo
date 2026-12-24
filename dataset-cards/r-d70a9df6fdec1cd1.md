@@ -61,6 +61,21 @@ Latest verified release field: 2026-12-22
 - [src-84cad58bc98580a0](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L3874)
 - [src-bfedffc0be8747ee](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L484)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Perineural invasion detection · Whole-slide image + invasion status · release task · ev-9f99f9e51314ada1
+
+## Abdominal CT screening
+
+Excluded · Source not established
+
+Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities.
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)
+
 ## Pathology screening
 
 Pathology · partial · [1](https://paip2021.grand-challenge.org/)

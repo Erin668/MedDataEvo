@@ -61,6 +61,12 @@ Latest verified release field: 2026-12-22
 - [src-ad46d44f54674961](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L16850)
 - [src-e0f998280c2330e3](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1431)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Mitochondrial segmentation · Electron microscopy image + instance masks · release task · ev-311f8802a2b4f30a
+
 ## Pathology screening
 
 Adjacent · partial · [1](https://mitoem.grand-challenge.org/)

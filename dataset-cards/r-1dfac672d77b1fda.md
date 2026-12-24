@@ -63,6 +63,21 @@ Latest verified release field: 2026-12-22
 - [src-5ac7a7c4792a37a2](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L17506)
 - [src-a610d36f474d6248](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1489)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Critical view of safety assessment · Videos + Binary safety criteria · release task · ev-0c349a0bb1d07fed
+
+## Abdominal CT screening
+
+Excluded · Source not established
+
+Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities.
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)
+
 ## Endoscopy screening
 
 Endoscopy · partial · [1](https://www.cvschallenge.org/the-challenge-2)

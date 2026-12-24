@@ -2,30 +2,31 @@
 
 [JSON](../../data/exports/evolution/all.json) · [GRAPHML](../../data/exports/evolution/all.graphml) · [SVG](../../assets/figures/evolution/all.svg) · [PDF](../../assets/figures/evolution/all.pdf) · [HTML](../../assets/figures/evolution/all.html)
 
-The 5 case studies contain 66 resources or task views, 68 confirmed relationships and 6 candidate overlaps. Clinical independence is assessed separately from supervision. A new label, a fresh reading and a new patient encounter have different meanings.
+The 6 case studies contain 87 resources or task views, 81 confirmed relationships and 6 candidate overlaps. Clinical independence is assessed separately from supervision. A new label, a fresh reading and a new patient encounter have different meanings.
 
 1. [MIMIC-CXR and its derivatives](mimic.md) · [JSON](../../data/exports/evolution/mimic.json) · [GRAPHML](../../data/exports/evolution/mimic.graphml) · [SVG](../../assets/figures/evolution/mimic.svg) · [PDF](../../assets/figures/evolution/mimic.pdf) · [HTML](../../assets/figures/evolution/mimic.html)
 2. [ISIC and HAM10000](isic.md) · [JSON](../../data/exports/evolution/isic.json) · [GRAPHML](../../data/exports/evolution/isic.graphml) · [SVG](../../assets/figures/evolution/isic.svg) · [PDF](../../assets/figures/evolution/isic.pdf) · [HTML](../../assets/figures/evolution/isic.html)
 3. [Cholec80 and surgical video](cholec.md) · [JSON](../../data/exports/evolution/cholec.json) · [GRAPHML](../../data/exports/evolution/cholec.graphml) · [SVG](../../assets/figures/evolution/cholec.svg) · [PDF](../../assets/figures/evolution/cholec.pdf) · [HTML](../../assets/figures/evolution/cholec.html)
 4. [Chest radiography across institutions](chest.md) · [JSON](../../data/exports/evolution/chest.json) · [GRAPHML](../../data/exports/evolution/chest.graphml) · [SVG](../../assets/figures/evolution/chest.svg) · [PDF](../../assets/figures/evolution/chest.pdf) · [HTML](../../assets/figures/evolution/chest.html)
 5. [Chest CT from acquisition to derived supervision](ct.md) · [JSON](../../data/exports/evolution/ct.json) · [GRAPHML](../../data/exports/evolution/ct.graphml) · [SVG](../../assets/figures/evolution/ct.svg) · [PDF](../../assets/figures/evolution/ct.pdf) · [HTML](../../assets/figures/evolution/ct.html)
+6. [Abdominal CT and the reuse of clinical observations](abdomen.md) · [JSON](../../data/exports/evolution/abdomen.json) · [GRAPHML](../../data/exports/evolution/abdomen.graphml) · [SVG](../../assets/figures/evolution/abdomen.svg) · [PDF](../../assets/figures/evolution/abdomen.pdf) · [HTML](../../assets/figures/evolution/abdomen.html)
 
 ## Frequency of transformations
 
-The denominator is **41 distinct transformed targets**. Each target contributes at most once per category across all confirmed incoming edges. A target can contribute to several categories. Counts exclude standalone sources, selection-only links, redundant membership, overlaps and hypotheses. Multiple task views can belong to a single release.
+The denominator is **49 distinct transformed targets**. Each target contributes at most once per category across all confirmed incoming edges. A target can contribute to several categories. Counts exclude standalone sources, selection-only links, redundant membership, overlaps and hypotheses. Multiple task views can belong to a single release.
 
-| Transformation | MIMIC (n=5) | ISIC (n=4) | CHOLEC (n=6) | CHEST (n=14) | CT (n=12) | Total | Share | Cases represented |
-|---|---|---|---|---|---|---|---|---|
-| Task reformulation | 4 | 1 | 5 | 10 | 8 | 28 | 68.3% | 5 |
-| Annotation enrichment | 4 | 0 | 6 | 11 | 6 | 27 | 65.9% | 4 |
-| Benchmark construction | 1 | 4 | 0 | 6 | 7 | 18 | 43.9% | 4 |
-| Dataset combination | 1 | 1 | 1 | 3 | 3 | 9 | 22.0% | 5 |
-| Re-annotation | 2 | 0 | 0 | 4 | 1 | 7 | 17.1% | 3 |
-| Multimodal integration | 3 | 1 | 0 | 3 | 0 | 7 | 17.1% | 3 |
-| Synthetic annotation generation | 3 | 0 | 0 | 3 | 1 | 7 | 17.1% | 3 |
-| Format conversion | 1 | 1 | 0 | 1 | 1 | 4 | 9.8% | 4 |
-| Dataset expansion | 0 | 1 | 1 | 0 | 1 | 3 | 7.3% | 3 |
-| New clinical data collection | 0 | 0 | 0 | 0 | 0 | 0 | 0.0% | 0 |
+| Transformation | MIMIC (n=5) | ISIC (n=4) | CHOLEC (n=6) | CHEST (n=14) | CT (n=12) | ABDOMEN (n=8) | Total | Share | Cases represented |
+|---|---|---|---|---|---|---|---|---|---|
+| Annotation enrichment | 4 | 0 | 6 | 11 | 6 | 5 | 32 | 65.3% | 5 |
+| Task reformulation | 4 | 1 | 5 | 10 | 8 | 1 | 29 | 59.2% | 6 |
+| Benchmark construction | 1 | 4 | 0 | 6 | 7 | 3 | 21 | 42.9% | 5 |
+| Dataset combination | 1 | 1 | 1 | 3 | 3 | 3 | 12 | 24.5% | 6 |
+| Re-annotation | 2 | 0 | 0 | 4 | 1 | 1 | 8 | 16.3% | 4 |
+| Multimodal integration | 3 | 1 | 0 | 3 | 0 | 1 | 8 | 16.3% | 4 |
+| Synthetic annotation generation | 3 | 0 | 0 | 3 | 1 | 0 | 7 | 14.3% | 3 |
+| Dataset expansion | 0 | 1 | 1 | 0 | 1 | 3 | 6 | 12.2% | 4 |
+| Format conversion | 1 | 1 | 0 | 1 | 1 | 0 | 4 | 8.2% | 4 |
+| New clinical data collection | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0.0% | 0 |
 
 Annotation enrichment and task reformulation occur most frequently in this sample. The [surgical case](cholec.md) illustrates their co-occurrence. A semantic mask changes the target of a workflow model and supplies information unavailable in a phase label. The [radiology case](mimic.md) shows that automated generation can coexist with richer supervision. In the [dermatology case](isic.md), a benchmark can reuse existing diagnoses or add clinical covariates without requiring new lesion acquisition.
 

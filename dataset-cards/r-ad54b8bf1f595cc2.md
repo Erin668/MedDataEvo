@@ -61,6 +61,13 @@ Latest verified release field: 2026-12-22
 - [src-913dadc7c955ab73](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L7346)
 - [src-ac62ae1a43b94da3](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L766)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Mitotic figure detection · Histology image + cell locations · release task · ev-f5c9b3c03acb02a4
+- Nuclear atypia grading · Histology image + atypia grade · release task · ev-f5c9b3c03acb02a4
+
 ## Pathology screening
 
 Pathology · partial · [1](https://mitos-atypia-14.grand-challenge.org/)

@@ -63,6 +63,10 @@ Latest verified release field: 2026-12-22
 - [src-c924df8b59799094](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L3554)
 - [src-63d4d3d264a69f8e](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L451)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://www.kaggle.com/api/v1/datasets/view/gracemariabinu/retinal-occlusion-dataset)

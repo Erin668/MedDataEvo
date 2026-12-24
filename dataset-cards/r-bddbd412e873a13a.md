@@ -65,6 +65,21 @@ Latest verified release field: 2026-12-22
 - [src-bb7aeb1426dfa4d2](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L18114)
 - [src-997940dd7d3a7756](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1527)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Anatomical segmentation · Images + Organ masks · release task · ev-890c298aed16adcb
+
+## Abdominal CT screening
+
+Excluded · Source not established
+
+Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities.
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)
+
 ## Endoscopy screening
 
 Endoscopy · partial · [1](https://www.nature.com/articles/s41597-022-01719-2) [2](https://doi.org/10.1038/s41597-022-01719-2) [3](https://api.datacite.org/dois/10.5281/zenodo.6958337)

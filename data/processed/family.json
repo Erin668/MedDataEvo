@@ -13,6 +13,28 @@
     "verification_status": "verified"
   },
   {
+    "family_id": "f-kits-challenges",
+    "name": "KiTS Challenge",
+    "members": [
+      "d-92f4c0ae8fde1578",
+      "d-8704955ab8524972",
+      "d-57e9558f47d67cb7"
+    ],
+    "evidence_id": "phase2a-f-kits-challenges",
+    "verification_status": "verified"
+  },
+  {
+    "family_id": "f-flare-challenges",
+    "name": "FLARE Challenge",
+    "members": [
+      "d-f9945666610c5234",
+      "d-01be172c9f192e88",
+      "d-bc4d85fd524cb500"
+    ],
+    "evidence_id": "phase2a-f-flare-challenges",
+    "verification_status": "verified"
+  },
+  {
     "family_id": "f-4017c8a1603ca217",
     "name": "Derm7pt",
     "members": [
@@ -3820,33 +3842,6 @@
     "evidence_id": null
   },
   {
-    "family_id": "f-f9945666610c5234",
-    "name": "FLARE21",
-    "members": [
-      "d-f9945666610c5234"
-    ],
-    "verification_status": "provisional",
-    "evidence_id": null
-  },
-  {
-    "family_id": "f-01be172c9f192e88",
-    "name": "FLARE22",
-    "members": [
-      "d-01be172c9f192e88"
-    ],
-    "verification_status": "provisional",
-    "evidence_id": null
-  },
-  {
-    "family_id": "f-bc4d85fd524cb500",
-    "name": "FLARE23",
-    "members": [
-      "d-bc4d85fd524cb500"
-    ],
-    "verification_status": "provisional",
-    "evidence_id": null
-  },
-  {
     "family_id": "f-a84fac2cee8192fc",
     "name": "WORD",
     "members": [
@@ -3905,33 +3900,6 @@
     "name": "CHAOS MRI",
     "members": [
       "d-0bdb4d71017adb91"
-    ],
-    "verification_status": "provisional",
-    "evidence_id": null
-  },
-  {
-    "family_id": "f-92f4c0ae8fde1578",
-    "name": "KiTS19",
-    "members": [
-      "d-92f4c0ae8fde1578"
-    ],
-    "verification_status": "provisional",
-    "evidence_id": null
-  },
-  {
-    "family_id": "f-8704955ab8524972",
-    "name": "KiTS21",
-    "members": [
-      "d-8704955ab8524972"
-    ],
-    "verification_status": "provisional",
-    "evidence_id": null
-  },
-  {
-    "family_id": "f-57e9558f47d67cb7",
-    "name": "KiTS23",
-    "members": [
-      "d-57e9558f47d67cb7"
     ],
     "verification_status": "provisional",
     "evidence_id": null

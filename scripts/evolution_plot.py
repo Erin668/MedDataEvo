@@ -34,7 +34,9 @@ def draw(doc, cases):
             "pdf.fonttype": 42,
         }
     ):
-        heights = [12.9 if c["id"] in ("chest", "ct") else 7.25 for c in cases]
+        heights = [
+            12.9 if c["id"] in ("chest", "ct", "abdomen") else 7.25 for c in cases
+        ]
         fig, axes = plt.subplots(
             len(cases),
             1,
@@ -65,9 +67,9 @@ def draw(doc, cases):
 def panel(ax, d, c):
     from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
 
-    ax.set_xlim(-0.63, 3.55 if c["id"] in ("isic", "chest", "ct") else 2.55)
-    top = -1 if c["id"] in ("chest", "ct") else 0
-    bottom = 4 if c["id"] in ("chest", "ct") else 2
+    ax.set_xlim(-0.63, 3.55 if c["id"] in ("isic", "chest", "ct", "abdomen") else 2.55)
+    top = -1 if c["id"] in ("chest", "ct", "abdomen") else 0
+    bottom = 4 if c["id"] in ("chest", "ct", "abdomen") else 2
     ax.set_ylim(bottom + 0.61, top - 1.03)
     ax.axis("off")
     ink = "#172e45"

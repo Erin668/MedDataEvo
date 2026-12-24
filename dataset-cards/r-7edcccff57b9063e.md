@@ -54,7 +54,7 @@ No verified edge recorded.
 
 ## Evidence
 
-Latest verified release field: 2026-12-23
+Latest verified release field: 2026-12-24
 
 [NSCLC-Radiomics-Genomics — www.cancerimagingarchive.net](https://www.cancerimagingarchive.net/collection/nsclc-radiomics-genomics/) — Documented medical specialty = &#91;'Radiology'&#93;, imaging modality = &#91;'Chest CT'&#93;, anatomical region = &#91;'Chest'&#93;, input structure = Preoperative CT and gene expression, output structure = Molecular profiles, annotation type = &#91;'Molecular profiles'&#93;, annotation granularity = Patient, original tasks = &#91;'Radiogenomic association'&#93;, number of patients = 89, disease = &#91;'Non-small cell lung cancer'&#93;, homepage url = https://www.cancerimagingarchive.net/collection/nsclc-radiomics-genomics/
 
@@ -64,8 +64,18 @@ Latest verified release field: 2026-12-23
 
 [NSCLC-Radiomics-Genomics — www.nature.com](https://www.nature.com/articles/ncomms5006) — Documented publication year = 2014, paper url = https://www.nature.com/articles/ncomms5006
 
+[NSCLC-Radiomics-Genomics](https://www.cancerimagingarchive.net/collection/nsclc-radiomics-genomics/) — NSCLC-Radiomics-Genomics denotes NSCLC-Radiomics-Genomics. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision.
+
 - [src-fc74330f382a4ade](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L9586)
 - [src-de8e64932ce99fd8](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L925)
+
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: representation, scale.
+
+Identity evidence: [NSCLC-Radiomics-Genomics](https://www.cancerimagingarchive.net/collection/nsclc-radiomics-genomics/).
+
+- Radiogenomic association · Preoperative CT and gene expression + Molecular profiles · release task · ev-41ea4f383233a062
 
 ## Chest CT screening
 
@@ -81,3 +91,12 @@ Task scope
 
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
+
+## Abdominal CT screening
+
+Excluded · Source not established
+
+Imported target outside abdominal CT.
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)

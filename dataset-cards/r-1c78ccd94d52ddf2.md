@@ -57,6 +57,10 @@ No verified edge recorded.
 - [src-f34a9130851fd20d](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L9426)
 - [src-aa2025e047dc22ba](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L915)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
 ## Chest CT screening
 
 Review Queue · unresolved · Source not established
@@ -65,6 +69,17 @@ Unconfirmed CT scope or release identity. Check original protocol and series met
 
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
+
+## Abdominal CT screening
+
+Mixed Collection · component_only · [1](https://www.cancerimagingarchive.net/collection/cptac-ccrcc/)
+
+Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.
+
+[Kidney](https://www.cancerimagingarchive.net/collection/cptac-ccrcc/) — modality CT
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)
 
 ## Pathology screening
 

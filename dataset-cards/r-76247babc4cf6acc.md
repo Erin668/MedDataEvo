@@ -76,6 +76,12 @@ Latest verified release field: 2026-12-23
 - [src-28c6687ce1b3560b](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L9826)
 - [src-8ef4b15043fe8e1b](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L940)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Segmentation reproducibility · Clinical and phantom CT + Repeated DICOM segmentations · release task · ev-61253de2ddf731f2
+
 ## Chest CT screening
 
 Specialized Ct · partial · [1](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) [2](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/)
@@ -101,3 +107,12 @@ Task scope
 - [derived_from](r-84e03e3e77f3bd17.md) — QIN lung input to the segmentation comparison [Source](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/)
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
+
+## Abdominal CT screening
+
+Excluded · Source not established
+
+Imported target outside abdominal CT.
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)

@@ -71,6 +71,12 @@ Latest verified release field: 2026-12-22
 - [src-0c64bf66ad570b8e](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L5954)
 - [src-38a026ed5e3720ce](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L640)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Polyp segmentation · Images + Polyp masks · release task · ev-5b10db30a5e27ab2
+
 ## Endoscopy screening
 
 Endoscopy · partial · [1](https://datasets.simula.no/kvasir-seg/) [2](https://doi.org/10.1007/978-3-030-37734-2_37)

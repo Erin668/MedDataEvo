@@ -61,6 +61,13 @@ Latest verified release field: 2026-12-22
 - [src-5d5780fb78bc7130](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L4514)
 - [src-d89b9789a5e30a49](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L524)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Mitotic figure detection · Whole-slide image + cell locations · release task · ev-c3a521725376be08
+- Proliferation assessment · Whole-slide image + proliferation score · release task · ev-c3a521725376be08
+
 ## Pathology screening
 
 Pathology · partial · [1](https://tupac.grand-challenge.org/TUPAC/)

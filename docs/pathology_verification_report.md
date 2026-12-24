@@ -62,6 +62,11 @@ BCNB numbering follows the organizer's ordered list of feasible tasks. The chall
 | subsequent_tasks | 4 |
 | access_type | 39 |
 | licence | 48 |
+| dataset_name | 1 |
+| representation | 1 |
+| supervision | 1 |
+| target_capabilities | 4 |
+| sample_representation | 2 |
 | number_of_qa_pairs | 1 |
 | number_of_annotators | 10 |
 | official_split | 13 |
@@ -200,7 +205,7 @@ Follow each card for task denominators and the JSONL for source-specific gaps. B
 | [TIL-WSI-TCGA](../dataset-cards/r-382cf8367373ec80.md) | pathology | partial | 14 | TCGA analysis maps. 5202 images and 4759 subjects in the cited table. | [1](https://www.cancerimagingarchive.net/analysis-result/til-wsi-tcga/) |
 | [C-NMC 2019](../dataset-cards/r-1eecd2a288b15686.md) | pathology | partial | 14 | Split descriptions total 15114 cell images, while the mixed-format archive row lists 15135. Public final test labels are withheld. No reconciled total. | [1](https://www.cancerimagingarchive.net/collection/c-nmc-2019/) |
 | [CPTAC-AML](../dataset-cards/r-680e2a575fcbc7e1.md) | pathology | partial | 9 | Imported 122 matches an older slide table. Retain latest table separately. | [1](https://www.cancerimagingarchive.net/collection/cptac-aml/) |
-| [CATCH](../dataset-cards/r-4a346a7aefd67746.md) | pathology | partial | 21 | Canine cases excluded from human patient counts. | [1](https://www.cancerimagingarchive.net/collection/catch/) [2](https://pubmed.ncbi.nlm.nih.gov/36167846/) |
+| [CATCH](../dataset-cards/r-4a346a7aefd67746.md) | pathology | partial | 22 | Canine cases excluded from human patient counts. | [1](https://www.cancerimagingarchive.net/collection/catch/) [2](https://pubmed.ncbi.nlm.nih.gov/36167846/) |
 | [NADT-Prostate](../dataset-cards/r-ef58ceea47509d16.md) | pathology | partial | 9 |  | [1](https://www.cancerimagingarchive.net/collection/nadt-prostate/) |
 | [HER2 tumor ROIs](../dataset-cards/r-c83a8a69df02243a.md) | pathology | partial | 15 | The study includes HER2-positive and negative samples. The two prediction objectives have different denominators. | [1](https://www.cancerimagingarchive.net/collection/her2-tumor-rois/) [2](https://doi.org/10.1038/s41379-021-00911-w) |
 | [CRC_FFPE-CODEX_CellNeighs](../dataset-cards/r-09521edbf19ba24b.md) | pathology | partial | 12 | 140 tissue regions and 35 patients in the study. Repository image count has a different denominator. | [1](https://www.cancerimagingarchive.net/collection/crc_ffpe-codex_cellneighs/) [2](https://doi.org/10.1016/j.cell.2020.07.005) |

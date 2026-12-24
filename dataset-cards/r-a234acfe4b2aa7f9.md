@@ -57,6 +57,10 @@ No verified edge recorded.
 - [src-a23bb34362e17a42](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L17426)
 - [src-5e79388624ce3ec3](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1484)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
 ## Endoscopy screening
 
 Excluded · [1](https://www.synapse.org/Synapse:syn54123724/wiki/626561) [2](https://repo-prod.prod.sagebase.org/repo/v1/entity/syn54123724/wiki/626578)

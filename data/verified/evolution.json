@@ -295,6 +295,98 @@
     "TW": {
       "title": "StructSeg GTV documentation",
       "url": "https://structseg2019.grand-challenge.org/"
+    },
+    "ZV": {
+      "title": "CT-ORG",
+      "url": "https://www.cancerimagingarchive.net/collection/ct-org/"
+    },
+    "ZW": {
+      "title": "RAOS",
+      "url": "https://github.com/Luoxd1996/RAOS"
+    },
+    "ZA": {
+      "title": "BTCV research subset",
+      "url": "https://arxiv.org/pdf/2103.10504"
+    },
+    "ZB": {
+      "title": "LiTS",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10631490/"
+    },
+    "ZC": {
+      "title": "MSD Liver",
+      "url": "https://arxiv.org/pdf/2106.05735"
+    },
+    "ZD": {
+      "title": "NIH Pancreas",
+      "url": "https://www.cancerimagingarchive.net/collection/pancreas-ct/"
+    },
+    "ZE": {
+      "title": "AbdomenCT-1K",
+      "url": "https://hdl.handle.net/10754/665793#page=7"
+    },
+    "ZF": {
+      "title": "FLARE21",
+      "url": "https://github.com/JunMa11/FLARE/blob/main/README.md"
+    },
+    "ZG": {
+      "title": "MSD Pancreas",
+      "url": "https://arxiv.org/pdf/2106.05735"
+    },
+    "ZH": {
+      "title": "MSD Spleen",
+      "url": "https://arxiv.org/pdf/2106.05735"
+    },
+    "ZI": {
+      "title": "KiTS19",
+      "url": "https://arxiv.org/abs/1904.00445"
+    },
+    "ZJ": {
+      "title": "KiTS21",
+      "url": "https://github.com/neheller/kits21"
+    },
+    "ZK": {
+      "title": "KiTS23",
+      "url": "https://kits-challenge.org/kits23/"
+    },
+    "ZL": {
+      "title": "AMOS",
+      "url": "https://arxiv.org/abs/2206.08023"
+    },
+    "ZM": {
+      "title": "AMOS-MM",
+      "url": "https://zenodo.org/records/10992155"
+    },
+    "ZN": {
+      "title": "AbdomenAtlas",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39116766/"
+    },
+    "ZP": {
+      "title": "FLARE22",
+      "url": "https://github.com/JunMa11/FLARE/blob/main/README.md"
+    },
+    "ZQ": {
+      "title": "FLARE23",
+      "url": "https://codalab.lisn.upsaclay.fr/competitions/12239"
+    },
+    "ZR": {
+      "title": "WORD",
+      "url": "https://arxiv.org/abs/2111.02403"
+    },
+    "ZS": {
+      "title": "MSD Vessels",
+      "url": "https://arxiv.org/pdf/2106.05735"
+    },
+    "ZT": {
+      "title": "MSD Colon",
+      "url": "https://arxiv.org/pdf/2106.05735"
+    },
+    "ZO": {
+      "title": "SuPreM distribution",
+      "url": "https://github.com/MrGiovanni/SuPreM"
+    },
+    "ZU": {
+      "title": "FLARE21 data sources",
+      "url": "https://flare.grand-challenge.org/Data/"
     }
   },
   "cases": [
@@ -434,6 +526,39 @@
         "Which cases survive the change to QIN version 3? Its archive documents the loss of one source subset [TE]."
       ],
       "history": "LIDC preserved variation across readers [TA]. The same source supported consensus-filtered detection [TB], interoperable representation [TC] and classification from a cropped field of view [TD]. These targets differ even when the anatomy is shared. QIN also used LIDC material alongside repeat acquisitions and phantom data to examine algorithm variability [TE].\n\nThe screening trial [TI] later supplied registration inputs [TJ]. PleThora [TL] retained Lung1 observations [TK] and introduced new anatomical targets. In contrast, the tuberculosis benchmark explicitly reports both repeat imaging and additional participants for typing [TN]. The expansion is documented, but acquisition specifically commissioned for the benchmark is not established."
+    },
+    {
+      "id": "abdomen",
+      "title": "Abdominal CT and the reuse of clinical observations",
+      "members": [
+        "abd474",
+        "abd485",
+        "abd547",
+        "abd487",
+        "abd496",
+        "abd488",
+        "abd495",
+        "abd481",
+        "abd498",
+        "abd500",
+        "abd491",
+        "abd492",
+        "abd493",
+        "abd479",
+        "abd480",
+        "abd476",
+        "abd482",
+        "abd483",
+        "abd484",
+        "abd499",
+        "abd501"
+      ],
+      "history": "The Decathlon documents patient overlap with LiTS [ZC]. AbdomenCT-1K added organ contours to a pool drawn from several earlier tasks [ZE]. FLARE evaluated the cost of inference as well as segmentation quality [ZF]. The KiTS identifier map [ZK] shows how an earlier test partition became available for training. AMOS-MM expands the question from anatomical delineation to language grounded in imaging [ZM].",
+      "questions": [
+        "Which exact scans are shared by the two liver releases [ZB] [ZC]?",
+        "How do the 20,460 volumes in the publication map to the 9,262 in distribution 1.1 [ZN] [ZO]?",
+        "Which AMOS identifiers persist in the expanded challenge [ZL] [ZM]?"
+      ]
     }
   ],
   "nodes": [
@@ -1777,6 +1902,428 @@
         3,
         -1
       ]
+    },
+    {
+      "id": "abd474",
+      "name": "CT-ORG",
+      "year": 2020,
+      "event": "Study or challenge edition",
+      "origin": "Abdomen imaging",
+      "sample": "Abdomen/Chest CT volume",
+      "supervision": "Liver, kidneys, bladder, lungs and bones with brain on a subset",
+      "objective": "Segmentation",
+      "capability": "Liver, kidneys, bladder, lungs and bones with brain on a subset",
+      "observations": "Mixed coverage. Some images originate in LiTS.",
+      "references": [
+        "ZV"
+      ],
+      "inventory_release": "r-d7d4ddf2002ff168",
+      "position": [
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "abd485",
+      "name": "RAOS",
+      "year": 2024,
+      "event": "Study or challenge edition",
+      "origin": "Abdomen imaging",
+      "sample": "Abdomen CT/MRI volume",
+      "supervision": "19 organ annotations",
+      "objective": "Segmentation",
+      "capability": "19 organ annotations",
+      "observations": "413 Clinical CT component",
+      "references": [
+        "ZW"
+      ],
+      "inventory_release": "r-20822f2ed9f03764",
+      "position": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "abd547",
+      "name": "BTCV research subset",
+      "year": 2021,
+      "event": "Study or challenge edition",
+      "origin": "Abdomen imaging",
+      "sample": "Abdomen CT volume",
+      "supervision": "13 organ masks",
+      "objective": "Segmentation",
+      "capability": "13 organ masks",
+      "observations": "UNETR documents a 30-subject research subset. Synapse did not expose a full manifest. Original catalogue URL retained for version checks.",
+      "references": [
+        "ZA"
+      ],
+      "inventory_release": "r-6cc77189496164a5",
+      "position": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "abd487",
+      "name": "LiTS",
+      "year": 2017,
+      "event": "Study or challenge edition",
+      "origin": "Liver imaging",
+      "sample": "Liver CT volume",
+      "supervision": "Liver and lesion masks",
+      "objective": "Liver segmentation, Tumour segmentation",
+      "capability": "Liver and lesion masks",
+      "observations": "Online publication 2022, print 2023. Seven sites. Both targets share scans. Original catalogue URL retained for version checks.",
+      "references": [
+        "ZB"
+      ],
+      "inventory_release": "r-3cd268e9762c791b",
+      "position": [
+        1,
+        -1
+      ]
+    },
+    {
+      "id": "abd496",
+      "name": "MSD Liver",
+      "year": 2021,
+      "event": "Study or challenge edition",
+      "origin": "Liver imaging",
+      "sample": "Liver CT volume",
+      "supervision": "Liver and tumour masks",
+      "objective": "Segmentation",
+      "capability": "Liver and tumour masks",
+      "observations": "Decathlon preprint. ",
+      "references": [
+        "ZC"
+      ],
+      "inventory_release": "r-b1390c95a282393b",
+      "position": [
+        2,
+        -1
+      ]
+    },
+    {
+      "id": "abd488",
+      "name": "NIH Pancreas",
+      "year": 2015,
+      "event": "Archive v1",
+      "origin": "Pancreas imaging",
+      "sample": "Pancreas CT volume",
+      "supervision": "Pancreatic masks",
+      "objective": "Segmentation",
+      "capability": "Pancreatic masks",
+      "observations": "Crops 25 and 70 duplicate case 2. Archive summary and current files differ.",
+      "references": [
+        "ZD"
+      ],
+      "inventory_release": "r-1da80a4b0c3ec020",
+      "position": [
+        3,
+        -1
+      ]
+    },
+    {
+      "id": "abd495",
+      "name": "AbdomenCT-1K",
+      "year": 2020,
+      "event": "Study or challenge edition",
+      "origin": "Abdomen imaging",
+      "sample": "Abdomen CT volume",
+      "supervision": "Four organ masks",
+      "objective": "Segmentation",
+      "capability": "Four organ masks",
+      "observations": "201 LiTS, 300 KiTS, 61 MSD spleen, 420 MSD pancreas, 80 NIH, 50 Nanjing",
+      "references": [
+        "ZE"
+      ],
+      "inventory_release": "r-f42afee4a8243029",
+      "position": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "abd481",
+      "name": "FLARE21",
+      "year": 2021,
+      "event": "Study or challenge edition",
+      "origin": "Abdomen imaging",
+      "sample": "Abdomen CT volume",
+      "supervision": "Four organ masks",
+      "objective": "Organ segmentation",
+      "capability": "Four organ masks",
+      "observations": "511 volumes",
+      "references": [
+        "ZF",
+        "ZU"
+      ],
+      "inventory_release": "r-52a42cd843f3c584",
+      "position": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "abd498",
+      "name": "MSD Pancreas",
+      "year": 2021,
+      "event": "Study or challenge edition",
+      "origin": "Pancreas imaging",
+      "sample": "Pancreas CT volume",
+      "supervision": "Pancreas and mass masks",
+      "objective": "Segmentation",
+      "capability": "Pancreas and mass masks",
+      "observations": "Decathlon preprint. The published split 282 + 139 differs from the stated 420 volumes. Reconciliation pending.",
+      "references": [
+        "ZG"
+      ],
+      "inventory_release": "r-a3f65060c57e1860",
+      "position": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "abd500",
+      "name": "MSD Spleen",
+      "year": 2021,
+      "event": "Study or challenge edition",
+      "origin": "Spleen imaging",
+      "sample": "Spleen CT volume",
+      "supervision": "Spleen masks",
+      "objective": "Segmentation",
+      "capability": "Spleen masks",
+      "observations": "Decathlon preprint. ",
+      "references": [
+        "ZH"
+      ],
+      "inventory_release": "r-e020c88026b4f715",
+      "position": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "abd491",
+      "name": "KiTS19",
+      "year": 2019,
+      "event": "Study or challenge edition",
+      "origin": "Kidney imaging",
+      "sample": "Kidney CT volume",
+      "supervision": "Kidney and tumour masks",
+      "objective": "Kidney segmentation, Tumour segmentation",
+      "capability": "Kidney and tumour masks",
+      "observations": "210 Public development, 90 Held out",
+      "references": [
+        "ZI"
+      ],
+      "inventory_release": "r-1515c2195ec2c03b",
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "abd492",
+      "name": "KiTS21",
+      "year": 2021,
+      "event": "Study or challenge edition",
+      "origin": "Kidney imaging",
+      "sample": "Kidney CT volume",
+      "supervision": "Multiple delineations per instance",
+      "objective": "Segmentation",
+      "capability": "Multiple delineations per instance",
+      "observations": "300 Training IDs 00000 through 00299",
+      "references": [
+        "ZJ"
+      ],
+      "inventory_release": "r-59fa5fa3abf1cb2f",
+      "position": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "abd493",
+      "name": "KiTS23",
+      "year": 2023,
+      "event": "Study or challenge edition",
+      "origin": "Kidney imaging",
+      "sample": "Kidney CT volume",
+      "supervision": "Kidney, tumour and cyst labels",
+      "objective": "Segmentation",
+      "capability": "Kidney, tumour and cyst labels",
+      "observations": "599 Full challenge, 489 Training, 110 Test",
+      "references": [
+        "ZK"
+      ],
+      "inventory_release": "r-763546dd3733edab",
+      "position": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "abd479",
+      "name": "AMOS",
+      "year": 2022,
+      "event": "Study or challenge edition",
+      "origin": "Abdomen imaging",
+      "sample": "Abdomen CT/MRI volume",
+      "supervision": "15 organ masks",
+      "objective": "Segmentation",
+      "capability": "15 organ masks",
+      "observations": " Original catalogue URL retained for version checks.",
+      "references": [
+        "ZL"
+      ],
+      "inventory_release": "r-ef8eca9ffb5a4bed",
+      "position": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "abd480",
+      "name": "AMOS-MM",
+      "year": 2024,
+      "event": "Study or challenge edition",
+      "origin": "Abdomen imaging",
+      "sample": "Abdomen Medical imaging volume",
+      "supervision": "Descriptions and question answers",
+      "objective": "Report generation, Visual question answering",
+      "capability": "Descriptions and question answers",
+      "observations": "Challenge design. The complete modality breakdown and released payload require confirmation.",
+      "references": [
+        "ZM"
+      ],
+      "inventory_release": "r-b7a00151d932b583",
+      "position": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "abd476",
+      "name": "AbdomenAtlas",
+      "year": 2024,
+      "event": "Study or challenge edition",
+      "origin": "Abdomen imaging",
+      "sample": "Abdomen CT volume",
+      "supervision": "Anatomical masks",
+      "objective": "Segmentation",
+      "capability": "Anatomical masks",
+      "observations": "Unversioned import. Paper and public distribution use different denominators.",
+      "references": [
+        "ZN",
+        "ZO"
+      ],
+      "inventory_release": "r-b5f5bdc092e283a5",
+      "position": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "abd482",
+      "name": "FLARE22",
+      "year": 2022,
+      "event": "Study or challenge edition",
+      "origin": "Abdomen imaging",
+      "sample": "Abdomen CT volume",
+      "supervision": "13 organ masks",
+      "objective": "Organ segmentation",
+      "capability": "13 organ masks",
+      "observations": "50 Labelled training, 2000 Unlabelled training",
+      "references": [
+        "ZP"
+      ],
+      "inventory_release": "r-6d500f4558304150",
+      "position": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "abd483",
+      "name": "FLARE23",
+      "year": 2023,
+      "event": "Study or challenge edition",
+      "origin": "Abdomen imaging",
+      "sample": "Abdomen CT volume",
+      "supervision": "Organ and pan-cancer segmentation labels",
+      "objective": "Organ segmentation, Tumour segmentation",
+      "capability": "Organ and pan-cancer segmentation labels",
+      "observations": "4000 Training, 2200 Partial labels, 1800 Unlabelled",
+      "references": [
+        "ZQ"
+      ],
+      "inventory_release": "r-db76f69c2c6a55ce",
+      "position": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "abd484",
+      "name": "WORD",
+      "year": 2021,
+      "event": "Study or challenge edition",
+      "origin": "Abdomen imaging",
+      "sample": "Abdomen CT volume",
+      "supervision": "16 organ masks",
+      "objective": "Segmentation",
+      "capability": "16 organ masks",
+      "observations": "30495 Across 150 volumes",
+      "references": [
+        "ZR"
+      ],
+      "inventory_release": "r-60777b866ace05e7",
+      "position": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "abd499",
+      "name": "MSD Vessels",
+      "year": 2021,
+      "event": "Study or challenge edition",
+      "origin": "Liver imaging",
+      "sample": "Liver CT volume",
+      "supervision": "Hepatic vessels and tumour masks",
+      "objective": "Segmentation",
+      "capability": "Hepatic vessels and tumour masks",
+      "observations": "Decathlon preprint. ",
+      "references": [
+        "ZS"
+      ],
+      "inventory_release": "r-eabf170b18932411",
+      "position": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "abd501",
+      "name": "MSD Colon",
+      "year": 2021,
+      "event": "Study or challenge edition",
+      "origin": "Colon imaging",
+      "sample": "Colon CT volume",
+      "supervision": "Primary colon tumour masks",
+      "objective": "Segmentation",
+      "capability": "Primary colon tumour masks",
+      "observations": "Decathlon preprint. ",
+      "references": [
+        "ZT"
+      ],
+      "inventory_release": "r-9c830a93834f354b",
+      "position": [
+        2,
+        4
+      ]
     }
   ],
   "edges": [
@@ -2922,6 +3469,203 @@
         "TN"
       ],
       "evidence": "The organizers explicitly describe additional patients and scans for typing and a severity task."
+    },
+    {
+      "id": "E75",
+      "source": "abd487",
+      "target": "abd474",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Dataset combination"
+      ],
+      "references": [
+        "ZV"
+      ],
+      "evidence": "CT-ORG identifies LiTS as a source for additional organ masks."
+    },
+    {
+      "id": "E76",
+      "source": "abd484",
+      "target": "abd485",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Dataset expansion"
+      ],
+      "references": [
+        "ZW"
+      ],
+      "evidence": "The overlap list identifies WORD cases extended from 16 to 19 structures."
+    },
+    {
+      "id": "E77",
+      "source": "abd487",
+      "target": "abd496",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Benchmark construction"
+      ],
+      "references": [
+        "ZC"
+      ],
+      "evidence": "The authors identify a subset of LiTS patients. The full scan intersection is unknown."
+    },
+    {
+      "id": "E78",
+      "source": "abd491",
+      "target": "abd492",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Re-annotation",
+        "Annotation enrichment"
+      ],
+      "references": [
+        "ZK",
+        "ZJ"
+      ],
+      "evidence": "Cases 0 through 299 become training data with multiple delineations [ZJ]."
+    },
+    {
+      "id": "E79",
+      "source": "abd492",
+      "target": "abd493",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Dataset expansion",
+        "Benchmark construction"
+      ],
+      "references": [
+        "ZK"
+      ],
+      "evidence": "Training retains cases 0 through 299. Additional cases extend the benchmark."
+    },
+    {
+      "id": "E80",
+      "source": "abd479",
+      "target": "abd480",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Dataset expansion",
+        "Annotation enrichment",
+        "Task reformulation",
+        "Multimodal integration"
+      ],
+      "references": [
+        "ZM"
+      ],
+      "evidence": "The challenge adds reporting and question answering to the AMOS programme."
+    },
+    {
+      "id": "E81",
+      "source": "abd487",
+      "target": "abd495",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Dataset combination"
+      ],
+      "references": [
+        "ZE"
+      ],
+      "evidence": "The authors name this source in the four-organ pool."
+    },
+    {
+      "id": "E82",
+      "source": "abd491",
+      "target": "abd495",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Dataset combination"
+      ],
+      "references": [
+        "ZE"
+      ],
+      "evidence": "The authors name this source in the four-organ pool."
+    },
+    {
+      "id": "E83",
+      "source": "abd498",
+      "target": "abd495",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Dataset combination"
+      ],
+      "references": [
+        "ZE"
+      ],
+      "evidence": "The authors name this source in the four-organ pool."
+    },
+    {
+      "id": "E84",
+      "source": "abd500",
+      "target": "abd495",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Dataset combination"
+      ],
+      "references": [
+        "ZE"
+      ],
+      "evidence": "The authors name this source in the four-organ pool."
+    },
+    {
+      "id": "E85",
+      "source": "abd496",
+      "target": "abd481",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Dataset combination",
+        "Benchmark construction"
+      ],
+      "references": [
+        "ZU"
+      ],
+      "evidence": "The challenge lists this source among its adapted datasets."
+    },
+    {
+      "id": "E86",
+      "source": "abd488",
+      "target": "abd481",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Dataset combination",
+        "Benchmark construction"
+      ],
+      "references": [
+        "ZU"
+      ],
+      "evidence": "The challenge lists this source among its adapted datasets."
+    },
+    {
+      "id": "E87",
+      "source": "abd500",
+      "target": "abd481",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Dataset combination",
+        "Benchmark construction"
+      ],
+      "references": [
+        "ZU"
+      ],
+      "evidence": "The challenge lists this source among its adapted datasets."
     }
   ]
 }

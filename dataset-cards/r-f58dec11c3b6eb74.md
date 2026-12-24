@@ -63,6 +63,12 @@ Latest verified release field: 2026-12-23
 - [src-9e6c2e38f1e77786](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L8482)
 - [src-57eb4d66838c3b64](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L856)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Organ at risk segmentation · Radiotherapy planning CT + Organ at risk contours · 50 shared training patients, 10 test patients per task · ev-d1f95662087d6c1f
+
 ## Chest CT screening
 
 Thoracic Ct · partial · [1](https://structseg2019.grand-challenge.org/)
@@ -82,3 +88,12 @@ Task scope
 
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
+
+## Abdominal CT screening
+
+Excluded · Source not established
+
+Imported target outside abdominal CT.
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)

@@ -67,6 +67,10 @@ Latest verified release field: 2026-12-22
 - [src-90e6f104937a0bd5](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L4002)
 - [src-f553abcc573b4912](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L492)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: none.
+
 ## Dermatology review
 
 Dermofit Image Library. Standardized skin lesion photography. No verified patient count or precise first release date. The inventory workshop URL is not the owner catalogue. The imported workshop URL cannot establish the release date.

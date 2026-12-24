@@ -67,6 +67,13 @@ Latest verified release field: 2026-12-22
 - [src-74f8677e1d209ea6](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L3698)
 - [src-6e36b86145e03620](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L473)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Nucleus classification · Histology image + cell classes · release task · ev-ed23f97b95ead2ba
+- Nucleus segmentation · Histology image + instance masks · release task · ev-ed23f97b95ead2ba
+
 ## Pathology screening
 
 Pathology · partial · [1](https://monusac-2020.grand-challenge.org/) [2](https://doi.org/10.1109/tmi.2021.3085712) [3](https://monusac-2020.grand-challenge.org/Data/)

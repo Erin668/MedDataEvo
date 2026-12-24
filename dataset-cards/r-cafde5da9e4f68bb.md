@@ -61,6 +61,21 @@ Latest verified release field: 2026-12-22
 - [src-d1ef6c7b47b72539](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L4242)
 - [src-213c4c0aa68e2240](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L507)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Tissue classification · Histology image + five classes · release task · ev-53d5f8fa4191d16b
+
+## Abdominal CT screening
+
+Excluded · Source not established
+
+Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities.
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)
+
 ## Pathology screening
 
 Pathology · partial · [1](https://arxiv.org/abs/1912.12142)

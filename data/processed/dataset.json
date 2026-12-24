@@ -3471,7 +3471,7 @@
   {
     "dataset_id": "d-f9945666610c5234",
     "dataset_name": "FLARE21",
-    "dataset_family_id": "f-f9945666610c5234",
+    "dataset_family_id": "f-flare-challenges",
     "releases": [
       "r-52a42cd843f3c584"
     ]
@@ -3479,7 +3479,7 @@
   {
     "dataset_id": "d-01be172c9f192e88",
     "dataset_name": "FLARE22",
-    "dataset_family_id": "f-01be172c9f192e88",
+    "dataset_family_id": "f-flare-challenges",
     "releases": [
       "r-6d500f4558304150"
     ]
@@ -3487,7 +3487,7 @@
   {
     "dataset_id": "d-bc4d85fd524cb500",
     "dataset_name": "FLARE23",
-    "dataset_family_id": "f-bc4d85fd524cb500",
+    "dataset_family_id": "f-flare-challenges",
     "releases": [
       "r-db76f69c2c6a55ce"
     ]
@@ -3551,7 +3551,7 @@
   {
     "dataset_id": "d-92f4c0ae8fde1578",
     "dataset_name": "KiTS19",
-    "dataset_family_id": "f-92f4c0ae8fde1578",
+    "dataset_family_id": "f-kits-challenges",
     "releases": [
       "r-1515c2195ec2c03b"
     ]
@@ -3559,7 +3559,7 @@
   {
     "dataset_id": "d-8704955ab8524972",
     "dataset_name": "KiTS21",
-    "dataset_family_id": "f-8704955ab8524972",
+    "dataset_family_id": "f-kits-challenges",
     "releases": [
       "r-59fa5fa3abf1cb2f"
     ]
@@ -3567,7 +3567,7 @@
   {
     "dataset_id": "d-57e9558f47d67cb7",
     "dataset_name": "KiTS23",
-    "dataset_family_id": "f-57e9558f47d67cb7",
+    "dataset_family_id": "f-kits-challenges",
     "releases": [
       "r-763546dd3733edab"
     ]

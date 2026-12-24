@@ -61,6 +61,12 @@ Latest verified release field: 2026-12-22
 - [src-b882948200779a0a](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L6914)
 - [src-26c3f41cef2149bd](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L713)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Blood cell detection · Microscopy image + bounding boxes · release task · ev-cf0ba5404f1f4900
+
 ## Pathology screening
 
 Pathology · partial · [1](https://github.com/MahmudulAlam/Complete-Blood-Cell-Count-Dataset)

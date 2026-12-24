@@ -57,7 +57,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 
 ## Evidence
 
-Latest verified release field: 2026-12-22
+Latest verified release field: 2026-12-24
 
 [ISIC16 &#124; Annual download table](https://challenge.isic-archive.com/data/) — Annual download table. Ground truth files, metadata, shared inputs and terms are scoped by track. See task-specific sources in the dermatology ledger for protocols.
 
@@ -65,8 +65,16 @@ Latest verified release field: 2026-12-22
 
 [ISIC16 &#124; Comparison of segmentation datasets and source overlap in IMA++ figure 5](https://arxiv.org/pdf/2512.21472) — Comparison of segmentation datasets and source overlap in IMA++ figure 5
 
+[ISIC 2016 Challenge](https://challenge.isic-archive.com/data/) — ISIC16 denotes ISIC 2016 Challenge. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision.
+
 - [src-21e4ab6009cf6d9e](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L34)
 - [src-17601576d78ca9e4](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L153)
+
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: representation, supervision, objective, reuse.
+
+Identity evidence: [ISIC16](https://challenge.isic-archive.com/data/).
 
 ## Dermatology review
 

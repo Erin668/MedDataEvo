@@ -61,6 +61,12 @@ Latest verified release field: 2026-12-22
 - [src-2b4fb4d6307474b0](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L4178)
 - [src-4550cbe23c0f5e82](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L503)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Lymphocyte detection · Immunohistochemistry image + cell locations · release task · ev-cd7e9cbe326e1e14
+
 ## Pathology screening
 
 Pathology · partial · [1](https://lyon19.grand-challenge.org/Data/)

@@ -15041,12 +15041,30 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-911998b59d86bb95",
+    "release_id": "r-d7d4ddf2002ff168",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/ct-org/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-3a7fde734657ffbd",
     "release_id": "r-60105cd9528d2c64",
     "subset_id": null,
     "objective": "Organs at risk segmentation",
     "status": "original",
     "source": "https://arxiv.org/abs/1912.05950",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-327ae06988b45c81",
+    "release_id": "r-b5f5bdc092e283a5",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39116766/",
     "subset_ids": []
   },
   {
@@ -15068,12 +15086,237 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-20da805b5b4d025c",
+    "release_id": "r-ef8eca9ffb5a4bed",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2206.08023",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-888f0bd3d966f84f",
+    "release_id": "r-b7a00151d932b583",
+    "subset_id": null,
+    "objective": "Report generation",
+    "status": "original",
+    "source": "https://zenodo.org/records/10992155",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b7467fb81a217c40",
+    "release_id": "r-b7a00151d932b583",
+    "subset_id": null,
+    "objective": "Visual question answering",
+    "status": "original",
+    "source": "https://zenodo.org/records/10992155",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-88a7caad5d92c957",
+    "release_id": "r-52a42cd843f3c584",
+    "subset_id": null,
+    "objective": "Organ segmentation",
+    "status": "original",
+    "source": "https://github.com/JunMa11/FLARE/blob/main/README.md",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-265a1c703f0dbc12",
+    "release_id": "r-6d500f4558304150",
+    "subset_id": null,
+    "objective": "Organ segmentation",
+    "status": "original",
+    "source": "https://github.com/JunMa11/FLARE/blob/main/README.md",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-818a90b6235c87b3",
+    "release_id": "r-db76f69c2c6a55ce",
+    "subset_id": null,
+    "objective": "Organ segmentation",
+    "status": "original",
+    "source": "https://github.com/JunMa11/FLARE/blob/main/README.md",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3baed8567aeaa895",
+    "release_id": "r-db76f69c2c6a55ce",
+    "subset_id": null,
+    "objective": "Tumour segmentation",
+    "status": "original",
+    "source": "https://github.com/JunMa11/FLARE/blob/main/README.md",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2f11bcdf6495b310",
+    "release_id": "r-60777b866ace05e7",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2111.02403",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-a40eb8667bae47da",
+    "release_id": "r-20822f2ed9f03764",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://github.com/Luoxd1996/RAOS",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-4d47a67bac263c72",
+    "release_id": "r-c6cbe037bd6a787b",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://sliver07.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-558e37fc3f81fbf8",
+    "release_id": "r-3cd268e9762c791b",
+    "subset_id": null,
+    "objective": "Liver segmentation",
+    "status": "original",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10631490/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-aa3dc32bc767ddd0",
+    "release_id": "r-3cd268e9762c791b",
+    "subset_id": null,
+    "objective": "Tumour segmentation",
+    "status": "original",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10631490/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3e2ff1530ae7e39e",
+    "release_id": "r-1da80a4b0c3ec020",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/pancreas-ct/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-69e1987631c1d292",
+    "release_id": "r-d7fee76dbd7c5f42",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://zenodo.org/records/3431873",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2a2cfbe3a69c62ac",
+    "release_id": "r-1515c2195ec2c03b",
+    "subset_id": null,
+    "objective": "Kidney segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/1904.00445",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ba77466907c805c3",
+    "release_id": "r-1515c2195ec2c03b",
+    "subset_id": null,
+    "objective": "Tumour segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/1904.00445",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f3a2a374288bb771",
+    "release_id": "r-59fa5fa3abf1cb2f",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://github.com/neheller/kits21",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1ae88fe0a9118a1a",
+    "release_id": "r-763546dd3733edab",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://kits-challenge.org/kits23/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-5ef0e5883ae3de01",
+    "release_id": "r-887105efbf0ae4c8",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://kipa22.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-7b5adec94fd2221a",
+    "release_id": "r-f42afee4a8243029",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://hdl.handle.net/10754/665793#page=7",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-238bb0591aa54f1b",
+    "release_id": "r-b1390c95a282393b",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/2106.05735",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-1d70d948ee229d94",
     "release_id": "r-219cbc57314c6bc7",
     "subset_id": null,
     "objective": "Tumour segmentation",
     "status": "original",
     "source": "https://www.nature.com/articles/s41467-022-30695-9",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ed8c3bffa9966fa4",
+    "release_id": "r-a3f65060c57e1860",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/2106.05735",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-682cd6216ee56b96",
+    "release_id": "r-eabf170b18932411",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/2106.05735",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-45cac4515dcfd16d",
+    "release_id": "r-e020c88026b4f715",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/2106.05735",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-784158fc2b2095ae",
+    "release_id": "r-9c830a93834f354b",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/2106.05735",
     "subset_ids": []
   },
   {
@@ -15293,12 +15536,39 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-571a373ea7e7d44a",
+    "release_id": "r-5d0c7c8070ec09ca",
+    "subset_id": null,
+    "objective": "Image registration",
+    "status": "original",
+    "source": "https://learn2reg.grand-challenge.org/Datasets/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-6105fbbc115ca273",
+    "release_id": "r-fc2996915736a0ad",
+    "subset_id": null,
+    "objective": "Multimodal registration",
+    "status": "original",
+    "source": "https://learn2reg.grand-challenge.org/Datasets/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-0f153c7180aa98cb",
     "release_id": "r-b64cf4098595c5b5",
     "subset_id": null,
     "objective": "Lung registration",
     "status": "original",
     "source": "https://empire10.grand-challenge.org/Details/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-534a57d2bbf3c2fb",
+    "release_id": "r-2dda9da1b6531312",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://github.com/MIRACLE-Center/CTPelvic1K",
     "subset_ids": []
   },
   {
@@ -15317,6 +15587,15 @@
     "objective": "Fracture detection",
     "status": "original",
     "source": "https://ribfrac.grand-challenge.org/overview/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2118e448f943ed35",
+    "release_id": "r-6cc77189496164a5",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/2103.10504",
     "subset_ids": []
   },
   {
@@ -15671,6 +15950,15 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-6e3df5b0f65fb5ca",
+    "release_id": "r-bb5703b9f30789a6",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://www.ircad.fr/research/data-sets/liver-segmentation-3d-ircadb-01/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-b30b12d46290efdc",
     "release_id": "r-b08acb9e8046f102",
     "subset_id": null,
@@ -15760,6 +16048,15 @@
     "objective": "Cross-modality registration",
     "status": "original",
     "source": "https://learn2reg.grand-challenge.org/oncoreg/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b19247e03a9d283d",
+    "release_id": "r-86a91275107f2d93",
+    "subset_id": null,
+    "objective": "Deformable registration",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/pancreatic-ct-cbct-seg/",
     "subset_ids": []
   },
   {

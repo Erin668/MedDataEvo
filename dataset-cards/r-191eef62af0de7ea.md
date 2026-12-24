@@ -61,6 +61,13 @@ Latest verified release field: 2026-12-22
 - [src-33715abeac02c79c](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L17042)
 - [src-2f0f6a4bf6abe117](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1443)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Fluid detection · OCT volume + fluid presence · release task · ev-458e8ddf90a4dde0
+- Fluid segmentation · OCT volume + voxel masks · release task · ev-458e8ddf90a4dde0
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://optima.meduniwien.ac.at/wp-content/uploads/2021/12/2019_HBogunovic_RETOUCH_IEEETransactions_preprint.pdf)

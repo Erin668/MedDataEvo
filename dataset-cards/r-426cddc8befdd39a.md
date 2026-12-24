@@ -63,6 +63,12 @@ Latest verified release field: 2026-12-22
 - [src-6d4a5334cd21ff7e](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L7474)
 - [src-960900d5f7062ea1](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L774)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Peripheral blood cell classification · Microscopy image + eight classes · release task · ev-69873b8084194173
+
 ## Pathology screening
 
 Pathology · partial · [1](https://api.datacite.org/dois/10.17632/snkd93bnjr.1) [2](https://doi.org/10.1016/j.dib.2020.105474)

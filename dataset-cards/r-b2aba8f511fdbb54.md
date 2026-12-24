@@ -67,6 +67,12 @@ Latest verified release field: 2026-12-23
 - [src-9b2791e6003b6b80](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L8530)
 - [src-e9f8e42421f8117b](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L859)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Image registration · Paired screening lung CT + Displacement field · release task · ev-d2482328fe11eea1
+
 ## Chest X-ray screening
 
 Excluded · Source not established
@@ -92,3 +98,12 @@ Task scope
 - [derived_from](r-50a88ba855f11a9a.md) — NLST CT registration benchmark [Source](https://learn2reg.grand-challenge.org/learn2reg-2022/)
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
+
+## Abdominal CT screening
+
+Excluded · Source not established
+
+Imported target outside abdominal CT.
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)

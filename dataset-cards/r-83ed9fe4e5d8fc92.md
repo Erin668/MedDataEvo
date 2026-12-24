@@ -57,6 +57,10 @@ No verified edge recorded.
 - [src-9eed514349e8d64b](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L10562)
 - [src-639d6adf40abd105](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L986)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
 ## Chest X-ray screening
 
 Phantom · component_only · [1](https://aapm.org/GrandChallenge/MATCH/)
@@ -76,3 +80,12 @@ Unconfirmed CT scope or release identity. Check original protocol and series met
 
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
+
+## Abdominal CT screening
+
+Excluded · Source not established
+
+Imported target outside abdominal CT.
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)

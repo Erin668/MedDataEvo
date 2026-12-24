@@ -65,6 +65,12 @@ Latest verified release field: 2026-12-22
 - [src-2f8a7d82854cd7f7](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L17122)
 - [src-7cdbb22629e473cc](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1448)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Layer segmentation · Spectral-domain OCT image + boundary traces · release task · ev-89235b9148156f42
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://people.duke.edu/~sf59/software.html) [2](https://doi.org/10.1016/j.ophtha.2013.07.013)

@@ -63,6 +63,21 @@ Latest verified release field: 2026-12-22
 - [src-98407d965b2fdf03](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L6178)
 - [src-6f1e63822ce497c5](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L654)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Barrett mucosa classification · Images + Mucosal classes · release task · ev-0ddca27c2405aaa6
+
+## Abdominal CT screening
+
+Excluded · Source not established
+
+Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities.
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)
+
 ## Endoscopy screening
 
 Endoscopy · partial · [1](https://aidasub-clebarrett.grand-challenge.org/home/)

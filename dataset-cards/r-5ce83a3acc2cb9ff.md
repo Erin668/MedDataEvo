@@ -57,6 +57,10 @@ No verified edge recorded.
 - [src-88245c0e4b5858ec](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L11074)
 - [src-763e65d5c323cd4e](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1018)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
 ## Chest CT screening
 
 Excluded · Source not established
@@ -65,6 +69,15 @@ Imported target or modality is outside dedicated thoracic CT. This does not excl
 
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
+
+## Abdominal CT screening
+
+Review Queue · unresolved · Source not established
+
+Abdominal CT series coverage, edition or primary evidence pending. See the original record.
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)
 
 ## Endoscopy screening
 

@@ -57,6 +57,10 @@ No verified edge recorded.
 - [src-188088574f1059a6](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L546)
 - [src-3bd0f605d39b60b0](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L198)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
 ## Ophthalmology screening
 
 Candidate · unresolved · [1](https://www.mdpi.com/2079-9292/13/18/3701)

@@ -61,6 +61,12 @@ Latest verified release field: 2026-12-22
 - [src-7cac227752a3f818](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L4610)
 - [src-7a204c189cbc7951](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L530)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Tumor-infiltrating lymphocyte scoring · Whole-slide image + slide score · release task · ev-c11f9d866d34d190
+
 ## Pathology screening
 
 Pathology · partial · [1](https://tiger.grand-challenge.org/Data/)

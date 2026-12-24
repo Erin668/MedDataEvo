@@ -69,6 +69,13 @@ Latest verified release field: 2026-12-23
 - [src-90c896cc31b50199](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L8066)
 - [src-3faa112c682d6ffd](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L830)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: manual_review. Eligible analyses: none.
+
+- False positive reduction · Alternative inputs or conditional labels · release task · ev-6c15dc67df1f123e
+- Nodule detection · Alternative inputs or conditional labels · release task · ev-6c15dc67df1f123e
+
 ## Chest CT screening
 
 Thoracic Ct · partial · [1](https://luna16.grand-challenge.org/Data/) [2](https://zenodo.org/records/3723295) [3](https://pubmed.ncbi.nlm.nih.gov/28732268/) [4](https://luna16.grand-challenge.org/program/)
@@ -91,3 +98,12 @@ Task scope
 - [derived_from](r-8a5741c21124e3ac.md) — Selection and reader agreement filtering for detection [Source](https://luna16.grand-challenge.org/Data/)
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
+
+## Abdominal CT screening
+
+Excluded · Source not established
+
+Imported target outside abdominal CT.
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)

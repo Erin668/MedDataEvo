@@ -46,6 +46,16 @@ class ChestRadiography(unittest.TestCase):
         self.assertEqual(len(set(r["release_id"] for r in self.rows)), len(self.rows))
 
     def test_provenance(self):
+        releases = {r["release_id"]: r for r in read("data/processed/release.json")}
+        import sys
+
+        sys.path.insert(0, str(Path("scripts").resolve()))
+        from curation import core
+
+        self.assertEqual(
+            sum(r["status"] == "fully_verified" for r in self.rows),
+            self.stats["fully_verified"],
+        )
         for r in self.rows:
             self.assertEqual(set(r["field_evidence"]), set(r["verified_fields"]))
             for urls in r["field_evidence"].values():
@@ -56,7 +66,16 @@ class ChestRadiography(unittest.TestCase):
                 self.assertIn(e["source_url"], r["source_urls"])
             for t in r["task_records"]:
                 self.assertTrue(t["task_id"])
-            if r["status"] != "partial":
+            if r["status"] == "fully_verified":
+                release = releases[r["release_id"]]
+                self.assertEqual(release["verification_status"], "verified")
+                for field in core:
+                    self.assertEqual(
+                        release["field_level_provenance"][field]["status"],
+                        "verified_present",
+                    )
+                    self.assertIn(field, r["verified_fields"])
+            elif r["status"] != "partial":
                 self.assertFalse(r["verified_fields"])
         self.assertEqual(
             Counter(r["status"] for r in self.rows)["partial"], self.stats["partial"]

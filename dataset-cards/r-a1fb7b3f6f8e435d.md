@@ -64,6 +64,13 @@ Latest verified release field: 2026-12-23
 
 - [src-a1fb7b3f6f8e435d](https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: manual_review. Eligible analyses: none.
+
+- Finding classification · Task output is not isolated in the verified claim · release task · ev-1564cf83f8dd1942
+- Normality assessment · Task output is not isolated in the verified claim · release task · ev-1564cf83f8dd1942
+
 ## Chest X-ray screening
 
 Linked Annotations · partial · [1](https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest)

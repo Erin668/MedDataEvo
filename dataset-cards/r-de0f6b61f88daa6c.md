@@ -73,6 +73,21 @@ Latest verified release field: 2026-12-22
 - [src-2836d6590ce9e7ba](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L6034)
 - [src-2ec01305a34d2b07](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L645)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Video polyp segmentation · Sequences + Polyp masks · release task · ev-3100e03eb6e5f324
+
+## Abdominal CT screening
+
+Excluded · Source not established
+
+Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities.
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)
+
 ## Endoscopy screening
 
 Endoscopy · partial · [1](https://github.com/GewelsJI/VPS/blob/main/docs/DATA_DESCRIPTION.md) [2](https://github.com/GewelsJI/VPS) [3](https://doi.org/10.1007/s11633-022-1371-y) [4](https://arxiv.org/pdf/2306.16741)

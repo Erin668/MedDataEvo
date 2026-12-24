@@ -61,6 +61,12 @@ Latest verified release field: 2026-12-23
 - [src-7ce1173547d3a50d](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L8322)
 - [src-40ae659d27957f8b](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L846)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Pulmonary artery segmentation · Chest CT + Pulmonary artery masks · release task · ev-a4b6a54345fcc327
+
 ## Chest CT screening
 
 Thoracic Ct · partial · [1](https://parse2022.grand-challenge.org/)
@@ -73,3 +79,12 @@ Task scope
 
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
+
+## Abdominal CT screening
+
+Excluded · Source not established
+
+Imported target outside abdominal CT.
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)

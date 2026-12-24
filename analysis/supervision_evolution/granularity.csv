@@ -3,11 +3,13 @@ release_year,annotation_granularity,release_count
 2003,Nodule,1
 2003,pixel,1
 2004,"vessel, image",1
+2007,Voxel,1
 2009,Airway branch,1
 2009,Lesion,1
 2009,Nodule,1
 2009,vessel,1
 2010,Image pair,1
+2010,Voxel,1
 2011,Lesion and reader,1
 2011,Voxel,1
 2011,image,2
@@ -42,6 +44,7 @@ release_year,annotation_granularity,release_count
 2015,Region,3
 2015,Tumour and algorithm,1
 2015,Tumour and patient,1
+2015,Voxel,2
 2015,lesion,1
 2015,vessel,1
 2016,Figure and subfigure,7
@@ -61,7 +64,7 @@ release_year,annotation_granularity,release_count
 2017,Patient,2
 2017,Pixel,1
 2017,"Pixel, Superpixel, Image",1
-2017,Voxel,3
+2017,Voxel,4
 2017,frame,1
 2017,pixel,1
 2017,volume,1
@@ -82,7 +85,7 @@ release_year,annotation_granularity,release_count
 2018,"Pixel, Image",1
 2018,Reader annotation,1
 2018,"Study, image and region",1
-2018,Voxel,3
+2018,Voxel,8
 2018,eye,1
 2018,"pixel, image, landmark",1
 2018,volume,1
@@ -101,7 +104,7 @@ release_year,annotation_granularity,release_count
 2019,Tile,1
 2019,Tumor bed and individual cell,1
 2019,Tumour by reader,1
-2019,Voxel,3
+2019,Voxel,5
 2019,"angle, landmark",1
 2019,cell,1
 2019,image,2
@@ -130,7 +133,7 @@ release_year,annotation_granularity,release_count
 2020,"Slide, Image",1
 2020,Ulcer instance,1
 2020,Volume of interest,1
-2020,Voxel,3
+2020,Voxel,6
 2020,Voxel and examination,1
 2020,frame,1
 2020,image,4
@@ -157,6 +160,7 @@ release_year,annotation_granularity,release_count
 2021,Slice,1
 2021,Study,2
 2021,Vessel centerline and pixel,1
+2021,Voxel,6
 2021,cell,1
 2021,"clip, pixel",1
 2021,"landmark, pixel",1
@@ -184,7 +188,7 @@ release_year,annotation_granularity,release_count
 2022,Tissue region,1
 2022,Trajectory,1
 2022,Vessel,1
-2022,Voxel,2
+2022,Voxel,5
 2022,"eye, contour",1
 2022,image,1
 2022,pixel,1
@@ -206,9 +210,10 @@ release_year,annotation_granularity,release_count
 2023,Study,1
 2023,Temporal pair,1
 2023,Visual field and test location,1
-2023,Voxel,1
+2023,Voxel,3
 2023,Voxel and patient,2
 2023,contour,1
+2024,Case and region,1
 2024,Criterion,1
 2024,Image,2
 2024,Instance,1
@@ -219,6 +224,7 @@ release_year,annotation_granularity,release_count
 2024,Temporal hierarchy,1
 2024,Temporal segment,1
 2024,Volume and report,1
+2024,Voxel,2
 2025,Image,1
 2025,Longitudinal pair,1
 2025,Pixel and image,1

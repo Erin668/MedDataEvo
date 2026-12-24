@@ -57,6 +57,10 @@ No verified edge recorded.
 - [src-f9fc96877048db67](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L6290)
 - [src-a75b78f8b4a50763](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L661)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
 ## Endoscopy screening
 
 Uncertain · unresolved · [1](https://www.bioef.eus/es/actividad/necesitas-al-sistema-sanitario/) [2](https://pmc.ncbi.nlm.nih.gov/articles/PMC5549472/)

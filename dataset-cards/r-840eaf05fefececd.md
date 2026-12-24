@@ -67,6 +67,10 @@ Latest verified release field: 2026-12-22
 - [src-a3e7d3584c0d7426](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L243)
 - [src-8ce20a424bae3e3e](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L486)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
 ## Dermatology review
 
 DermaMNIST component of MedMNIST v1 only. Other components are outside the scope. The imported MedMNIST records describe the same benchmark in several categories. Never sum these rows.
@@ -106,6 +110,15 @@ LIDC crops, binary malignancy rating groups. The imported task or edition may di
 
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
+
+## Abdominal CT screening
+
+Excluded · Source not established
+
+Imported target outside abdominal CT.
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)
 
 ## Pathology screening
 

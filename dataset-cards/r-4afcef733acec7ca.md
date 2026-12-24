@@ -63,6 +63,15 @@ Latest verified release field: 2026-12-22
 - [src-4c95c69bcb311910](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L5506)
 - [src-d794841fb74c8c7a](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L599)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: manual_review. Eligible analyses: none.
+
+- Compound figure detection · Alternative inputs or conditional labels · release task · skin-929d4f846a7e691d
+- Figure separation · Alternative inputs or conditional labels · release task · skin-929d4f846a7e691d
+- Multi-label classification · Alternative inputs or conditional labels · release task · skin-929d4f846a7e691d
+- Subfigure classification · Alternative inputs or conditional labels · release task · skin-929d4f846a7e691d
+
 ## Dermatology review
 
 Medical track only. DVDM is a dermatology modality class, not a diagnosis. No skin-only count, rights or unambiguous mapping of the imported sample string to a subtask. Repeated mentions are not pooled.

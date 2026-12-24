@@ -71,6 +71,12 @@ Latest verified release field: 2026-12-23
 - [src-13855d08e7f875ca](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L11298)
 - [src-4127d0244d5b2da5](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1032)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Tumour segmentation · RIDER repeat CT + Gross tumour delineations · release task · ev-5ea3589503562ef6
+
 ## Chest CT screening
 
 Thoracic Ct · partial · [1](https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/)
@@ -84,3 +90,12 @@ Task scope
 - [derived_from](r-d0aef039628b45b7.md) — Tumour contours for a subset of repeat examinations [Source](https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/)
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
+
+## Abdominal CT screening
+
+Excluded · Source not established
+
+Imported target outside abdominal CT.
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)

@@ -57,6 +57,10 @@ No verified edge recorded.
 - [src-3102c30545b86758](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L16146)
 - [src-ec19dde315388f3c](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1361)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
 ## Chest CT screening
 
 Mixed Collection · component_only · [1](https://www.cancerimagingarchive.net/collection/rider-lung-pet-ct/)

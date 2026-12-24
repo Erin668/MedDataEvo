@@ -56,3 +56,18 @@ No verified edge recorded.
 
 - [src-805edab3debed3d3](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L16482)
 - [src-8f9a52ae3058fa51](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1395)
+
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Abdominal CT screening
+
+Mixed Collection · component_only · [1](https://www.cancerimagingarchive.net/collection/aren0533/)
+
+Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.
+
+[Kidney](https://www.cancerimagingarchive.net/collection/aren0533/) — modality CT
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)

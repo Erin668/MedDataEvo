@@ -61,6 +61,10 @@ Latest verified release field: 2026-12-22
 - [src-3f52c1b70f0248ff](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L14674)
 - [src-9886ff90c7d055ad](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1256)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
 ## Dermatology review
 
 Metastatic melanoma xenograft imaging. Twenty mouse subjects are not twenty patients. The archive distinguishes raw MR storage objects.
@@ -80,3 +84,12 @@ Metastatic melanoma xenograft imaging. Twenty mouse subjects are not twenty pati
 - [Source](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) TCIA describes abdominal MRI of a patient-derived melanoma model with pathologic assessment. {"animal_subjects": 20, "species": "Mouse", "data_citation_year": 2020, "updated": "2021-02-17"}
 
 - [Source](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) Version 1 appeared in May 2020. Version 2 contains MR and structured report objects. The row year also matches the update, so the edition remains ambiguous. {"first_release_year": 2020, "v2_dicom_objects": 3509, "v2_studies": 115}
+
+## Abdominal CT screening
+
+Excluded · Source not established
+
+Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities.
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)

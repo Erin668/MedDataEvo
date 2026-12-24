@@ -1,0 +1,4842 @@
+{
+  "records": [
+    {
+      "name": "LoDoPaB-CT",
+      "release_id": "r-99cdef724c252d70",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "5K+ CT Images on Fractured Limbs",
+      "release_id": "r-bd48fc063ed5acdd",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "AREN0534",
+      "release_id": "r-d20aaa8a77c846fb",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "CT Medical Images",
+      "release_id": "r-f34efaccf2c980c2",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "National Lung Screening Trial",
+      "release_id": "r-afa77b7c4bf75464",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "RSNA Intracranial Hemorrhage Detection",
+      "release_id": "r-db1ba9faf4d3cd1e",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "CT diagnosis of COVID-19",
+      "release_id": "r-e0333e0869de0ca5",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "COVID-19-CT SCAN IMAGES",
+      "release_id": "r-7faef6782fbf8ea3",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "COVID_CT_COVID-CT",
+      "release_id": "r-b9034c7a90151142",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "Chest CT-Scan images Dataset",
+      "release_id": "r-87c483768385699a",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "Cranium Image Dataset",
+      "release_id": "r-7581588e800ea91c",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "SARS-COV-2 Ct-Scan Dataset",
+      "release_id": "r-386fcc33e6d39bf3",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "MedMNIST",
+      "release_id": "r-840eaf05fefececd",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "The Visible Human Project",
+      "release_id": "r-2c9f7a9b14af0301",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "ImageCLEF 2016",
+      "release_id": "r-7f07cbbfb3b510e5",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "RadImageNet (Subset: CT)",
+      "release_id": "r-abe4a01d37dc2021",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "Brain CT Images with ICH Masks",
+      "release_id": "r-785d5b32e224b3bf",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "CMB-CRC",
+      "release_id": "r-4bd021462dd58f28",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "CMB-GEC",
+      "release_id": "r-af79519cc860fb3b",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "CMB-MEL",
+      "release_id": "r-167cb56dc94cf9e4",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "CMB-MML",
+      "release_id": "r-b4a7eed192755573",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "CMB-PCA",
+      "release_id": "r-e3d4ba085a4bda58",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "CPTAC-LSCC_CT_PET",
+      "release_id": "r-fcf818872593857b",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "Finding and Measuring Lungs in CT Data",
+      "release_id": "r-dabdc1ebc081c34c",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "Head CT Image Data",
+      "release_id": "r-36e4464d1f6e9445",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "LDCTIQAC2023",
+      "release_id": "r-0a76dcf008e2a501",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "APOLLO-5",
+      "release_id": "r-730708513544dd78",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "Lung-Fused-CT-Pathology",
+      "release_id": "r-057c487810ce7aec",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "CMB-LCA",
+      "release_id": "r-15aa74b94a2a0db9",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "RIDER Phantom PET-CT",
+      "release_id": "r-0c81dabfb1e4b733",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "AHOD0831",
+      "release_id": "r-a8a4010dc5e48328",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "Prostate-MRI",
+      "release_id": "r-195938c1d3c3e000",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "AREN0532",
+      "release_id": "r-349e13f8c8cdc005",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "ImageCLEF 2016 (Duplicate)",
+      "release_id": "r-ee13fa1cbc9fd28d",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "QUBIQ2020",
+      "release_id": "r-67919da98c8e0cde",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "QUBIQ2021_2D_CT",
+      "release_id": "r-ce7d1f57ab105fbf",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "CMB-CRC",
+      "release_id": "r-163b5e01970b507f",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "PENGWIN2024-Task2",
+      "release_id": "r-b65b28d0056daddc",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "AREN0534",
+      "release_id": "r-2615d0a3415fedf1",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "CMB-CRC",
+      "release_id": "r-198c5fda736ec9e0",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "Prostate Fused-MRI-Pathology",
+      "release_id": "r-8d4db1d2ec8698dc",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "RadImageNet (Subset: MR)",
+      "release_id": "r-a01c1f8b7cc339c0",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "QUBIQ2020",
+      "release_id": "r-ed109dbb871d2ebb",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "QUBIQ2021_2D_MR",
+      "release_id": "r-ccce6d0387bfca90",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "DigestPath19",
+      "release_id": "r-f0f241275a6ee0ec",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "ANHIR",
+      "release_id": "r-d5e01803e55bb5f8",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "CoNIC2022",
+      "release_id": "r-bd0c4f252e0f15b8",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "PAIP2021",
+      "release_id": "r-d70a9df6fdec1cd1",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "HuBMAP",
+      "release_id": "r-11bf79460ed4145c",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "NuCLS",
+      "release_id": "r-86e10afb29d0e89e",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "PAIP2020",
+      "release_id": "r-557e38ac7804b407",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "CoNSeP",
+      "release_id": "r-84503767a2cab2cc",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "LC25000",
+      "release_id": "r-cafde5da9e4f68bb",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "CRC100K",
+      "release_id": "r-7d8ba9a4bee1099f",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "warwick",
+      "release_id": "r-bc851226e8f6ed4b",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "CRAG",
+      "release_id": "r-512999406907024a",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "Lung and Colon Histopathology",
+      "release_id": "r-77dcbced177eae83",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "Colorectal Histology MNIST",
+      "release_id": "r-ad678f3ead81b105",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "PAIP 2023",
+      "release_id": "r-f6673bc60a63464f",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "OCELOT2023",
+      "release_id": "r-790ccf3948ef4b6c",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "PAIP2023",
+      "release_id": "r-ee0e4f5f82ac27ee",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "CPTAC-COAD",
+      "release_id": "r-e5ae432d93705d9f",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "CODEX imaging of HCC",
+      "release_id": "r-29706bfebe04ba57",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "RadImageNet (Subset: US)",
+      "release_id": "r-9717cd8e0f96c60f",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "CLUST15",
+      "release_id": "r-a8dd5ec59a4c5db5",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "Kavsir",
+      "release_id": "r-c82c7fa161c9ba89",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "EndoSlam",
+      "release_id": "r-19c8d782618aa93f",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "EAD19",
+      "release_id": "r-44a5eb65131fc8d3",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "EndoCV2020-Sub Challenge1",
+      "release_id": "r-28d3d9ed143d19c7",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "EndoVis15",
+      "release_id": "r-51e520b784566061",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "Surgical tool detection challenge (m2cai16-tool)",
+      "release_id": "r-f48bf95b416d2c94",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "AIDA-E_1",
+      "release_id": "r-b2126b24d93f3931",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "AIDA-E_3",
+      "release_id": "r-d6cc06fcec0d697b",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "ISBI-AIDA-CECI",
+      "release_id": "r-9daca6413c6c1edc",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "SUN-SEG",
+      "release_id": "r-de0f6b61f88daa6c",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "HyperKvasir",
+      "release_id": "r-c9c5ceac9442f926",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "Gastrointestinal Image ANAlysis (GIANA)",
+      "release_id": "r-aeee670f784b73e2",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "EndoVis 2015 - APDCV",
+      "release_id": "r-b78022e807972b25",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "ISBI-AIDA-EMIBS",
+      "release_id": "r-bec6b82b47fd2e3b",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "ISBI-AIDA-GCICS",
+      "release_id": "r-7a59c432290a06ab",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "ColonINST",
+      "release_id": "r-c34a1b63e1e7e42d",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "ColonVQA",
+      "release_id": "r-4131746ec0011d7b",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "HuSHeM",
+      "release_id": "r-3e8fee1e1adcd93e",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "AREN0534",
+      "release_id": "r-a255d44a07358af5",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "CMB-CRC",
+      "release_id": "r-fbbf9511b177fe6a",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "TotalSegmentator",
+      "release_id": "r-6b292a5d2dc36e8d",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/37795137/"
+      ],
+      "note": "CT component only. Abdominal series count unresolved.",
+      "component": {
+        "scope": "Multiregion archive",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37795137/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "AutoPET",
+      "release_id": "r-a3cacf203dc6d7b9",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "AutoPET II",
+      "release_id": "r-b10ff5178a534a31",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "ULS23",
+      "release_id": "r-e5cd5b47690d0f89",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://uls23.grand-challenge.org/evaluation-procedure/"
+      ],
+      "note": "CT component only. Abdominal series count unresolved.",
+      "component": {
+        "scope": "Multiregion archive",
+        "url": "https://uls23.grand-challenge.org/evaluation-procedure/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "DeepLesion",
+      "release_id": "r-bd39d3adf1204f8d",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6052252/"
+      ],
+      "note": "CT component only. Abdominal series count unresolved.",
+      "component": {
+        "scope": "Multiregion archive",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6052252/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "CT-ORG",
+      "release_id": "r-d7d4ddf2002ff168",
+      "group": "abdominal CT",
+      "tasks": [
+        {
+          "objective": "Segmentation",
+          "annotation": "Liver, kidneys, bladder, lungs and bones with brain on a subset",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/ct-org/"
+        }
+      ],
+      "claims": [
+        "ev-85849ac9814d9b70",
+        "ev-081a391acbb8a663",
+        "ev-13302d3a4f75c5d6"
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/ct-org/"
+      ],
+      "note": "Mixed coverage. Some images originate in LiTS."
+    },
+    {
+      "name": "SegTHOR",
+      "release_id": "r-60105cd9528d2c64",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "AbdomenAtlas",
+      "release_id": "r-b5f5bdc092e283a5",
+      "group": "abdominal CT",
+      "tasks": [
+        {
+          "objective": "Segmentation",
+          "annotation": "Anatomical masks",
+          "scope": null,
+          "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/39116766/"
+        }
+      ],
+      "claims": [
+        "ev-0d3e2d8585aa8b69",
+        "ev-bbcd6c0363a8048e"
+      ],
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/39116766/",
+        "https://github.com/MrGiovanni/SuPreM",
+        "https://www.zongweiz.com/dataset"
+      ],
+      "note": "Unversioned import. Paper and public distribution use different denominators.",
+      "observations": [
+        {
+          "unit": "volumes",
+          "scope": "Paper cohort",
+          "count": 20460,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39116766/"
+        },
+        {
+          "unit": "masks",
+          "scope": "Approximate paper count",
+          "count": 673000,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39116766/"
+        },
+        {
+          "unit": "volumes",
+          "scope": "AbdomenAtlas 1.1",
+          "count": 9262,
+          "url": "https://github.com/MrGiovanni/SuPreM"
+        },
+        {
+          "unit": "classes",
+          "scope": "Anatomical labels in 1.1",
+          "count": 25,
+          "url": "https://github.com/MrGiovanni/SuPreM"
+        }
+      ]
+    },
+    {
+      "name": "CT-RATE",
+      "release_id": "r-b98240912f889a48",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "M3D",
+      "release_id": "r-5d79201f59ea149e",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "AMOS22",
+      "release_id": "r-ef8eca9ffb5a4bed",
+      "group": "multiple modalities",
+      "tasks": [
+        {
+          "objective": "Segmentation",
+          "annotation": "15 organ masks",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/abs/2206.08023"
+        }
+      ],
+      "claims": [
+        "ev-381b13c62e9a17bd"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2206.08023",
+        "https://zenodo.org/records/10992155"
+      ],
+      "note": "Original catalogue URL retained for version checks.",
+      "observations": [
+        {
+          "unit": "scans",
+          "scope": "CT",
+          "count": 500,
+          "url": "https://arxiv.org/abs/2206.08023"
+        },
+        {
+          "unit": "scans",
+          "scope": "MRI",
+          "count": 100,
+          "url": "https://arxiv.org/abs/2206.08023"
+        }
+      ],
+      "uses": [
+        {
+          "task": "The organizers explicitly extend AMOS with language tasks.",
+          "url": "https://zenodo.org/records/10992155"
+        }
+      ]
+    },
+    {
+      "name": "AMOS-MM",
+      "release_id": "r-b7a00151d932b583",
+      "group": "multiple modalities",
+      "tasks": [
+        {
+          "objective": "Report generation",
+          "annotation": "Descriptions and question answers",
+          "scope": null,
+          "evidence_url": "https://zenodo.org/records/10992155"
+        },
+        {
+          "objective": "Visual question answering",
+          "annotation": "Descriptions and question answers",
+          "scope": null,
+          "evidence_url": "https://zenodo.org/records/10992155"
+        }
+      ],
+      "claims": [
+        "ev-66f927657ac47252",
+        "ev-8e0177bb47c7539b"
+      ],
+      "sources": [
+        "https://zenodo.org/records/10992155"
+      ],
+      "note": "Challenge design. The complete modality breakdown and released payload require confirmation.",
+      "observations": [
+        {
+          "unit": "cases",
+          "scope": "Challenge design across partitions",
+          "count": 2300,
+          "url": "https://zenodo.org/records/10992155"
+        }
+      ]
+    },
+    {
+      "name": "FLARE21",
+      "release_id": "r-52a42cd843f3c584",
+      "group": "abdominal CT",
+      "tasks": [
+        {
+          "objective": "Organ segmentation",
+          "annotation": "Four organ masks",
+          "scope": null,
+          "evidence_url": "https://github.com/JunMa11/FLARE/blob/main/README.md"
+        }
+      ],
+      "claims": [
+        "ev-0ee5948411c48da6",
+        "ev-88e9fc054b79d368"
+      ],
+      "sources": [
+        "https://github.com/JunMa11/FLARE/blob/main/README.md",
+        "https://flare.grand-challenge.org/Data/"
+      ],
+      "note": ""
+    },
+    {
+      "name": "FLARE22",
+      "release_id": "r-6d500f4558304150",
+      "group": "abdominal CT",
+      "tasks": [
+        {
+          "objective": "Organ segmentation",
+          "annotation": "13 organ masks",
+          "scope": null,
+          "evidence_url": "https://github.com/JunMa11/FLARE/blob/main/README.md"
+        }
+      ],
+      "claims": [
+        "ev-b3561d787e11c9ee",
+        "ev-0fdf26dc5f5dae58"
+      ],
+      "sources": [
+        "https://github.com/JunMa11/FLARE/blob/main/README.md",
+        "https://flare22.grand-challenge.org/Dataset/"
+      ],
+      "note": "",
+      "observations": [
+        {
+          "unit": "cases",
+          "scope": "Labelled training",
+          "count": 50,
+          "url": "https://flare22.grand-challenge.org/Dataset/"
+        },
+        {
+          "unit": "cases",
+          "scope": "Unlabelled training",
+          "count": 2000,
+          "url": "https://flare22.grand-challenge.org/Dataset/"
+        }
+      ]
+    },
+    {
+      "name": "FLARE23",
+      "release_id": "r-db76f69c2c6a55ce",
+      "group": "abdominal CT",
+      "tasks": [
+        {
+          "objective": "Organ segmentation",
+          "annotation": "Organ and pan-cancer segmentation labels",
+          "scope": null,
+          "evidence_url": "https://github.com/JunMa11/FLARE/blob/main/README.md"
+        },
+        {
+          "objective": "Tumour segmentation",
+          "annotation": "Organ and pan-cancer segmentation labels",
+          "scope": null,
+          "evidence_url": "https://github.com/JunMa11/FLARE/blob/main/README.md"
+        }
+      ],
+      "claims": [
+        "ev-06d5c16054101b0d",
+        "ev-89af0e0afe801984"
+      ],
+      "sources": [
+        "https://github.com/JunMa11/FLARE/blob/main/README.md",
+        "https://codalab.lisn.upsaclay.fr/competitions/12239"
+      ],
+      "note": "",
+      "observations": [
+        {
+          "unit": "volumes",
+          "scope": "Training",
+          "count": 4000,
+          "url": "https://codalab.lisn.upsaclay.fr/competitions/12239"
+        },
+        {
+          "unit": "volumes",
+          "scope": "Partial labels",
+          "count": 2200,
+          "url": "https://codalab.lisn.upsaclay.fr/competitions/12239"
+        },
+        {
+          "unit": "volumes",
+          "scope": "Unlabelled",
+          "count": 1800,
+          "url": "https://codalab.lisn.upsaclay.fr/competitions/12239"
+        }
+      ]
+    },
+    {
+      "name": "WORD",
+      "release_id": "r-60777b866ace05e7",
+      "group": "abdominal CT",
+      "tasks": [
+        {
+          "objective": "Segmentation",
+          "annotation": "16 organ masks",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/abs/2111.02403"
+        }
+      ],
+      "claims": [
+        "ev-80e31831a907834d",
+        "ev-4ca479bf26bb2aae"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2111.02403",
+        "https://github.com/Luoxd1996/RAOS",
+        "https://github.com/HiLab-git/WORD"
+      ],
+      "note": "",
+      "observations": [
+        {
+          "unit": "slices",
+          "scope": "Across 150 volumes",
+          "count": 30495,
+          "url": "https://arxiv.org/abs/2111.02403"
+        }
+      ],
+      "uses": [
+        {
+          "task": "The authors extend a subset from 16 to 19 structures and supply a patient crosswalk.",
+          "url": "https://github.com/Luoxd1996/RAOS"
+        }
+      ]
+    },
+    {
+      "name": "RAOS",
+      "release_id": "r-20822f2ed9f03764",
+      "group": "multiple modalities",
+      "tasks": [
+        {
+          "objective": "Segmentation",
+          "annotation": "19 organ annotations",
+          "scope": null,
+          "evidence_url": "https://github.com/Luoxd1996/RAOS"
+        }
+      ],
+      "claims": [
+        "ev-3da6e0252e3212d4",
+        "ev-254dd93966f6ca7a"
+      ],
+      "sources": [
+        "https://github.com/Luoxd1996/RAOS"
+      ],
+      "note": "",
+      "observations": [
+        {
+          "unit": "scans",
+          "scope": "Clinical CT component",
+          "count": 413,
+          "url": "https://github.com/Luoxd1996/RAOS"
+        }
+      ]
+    },
+    {
+      "name": "SLIVER07",
+      "release_id": "r-c6cbe037bd6a787b",
+      "group": "abdominal CT",
+      "tasks": [
+        {
+          "objective": "Segmentation",
+          "annotation": "Liver segmentation mask",
+          "scope": null,
+          "evidence_url": "https://sliver07.grand-challenge.org/"
+        }
+      ],
+      "claims": [
+        "ev-938ecee858382cb1",
+        "ev-8b065df47c99ca98"
+      ],
+      "sources": [
+        "https://sliver07.grand-challenge.org/"
+      ],
+      "note": ""
+    },
+    {
+      "name": "LiTS",
+      "release_id": "r-3cd268e9762c791b",
+      "group": "abdominal CT",
+      "tasks": [
+        {
+          "objective": "Liver segmentation",
+          "annotation": "Liver and lesion masks",
+          "scope": null,
+          "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10631490/"
+        },
+        {
+          "objective": "Tumour segmentation",
+          "annotation": "Liver and lesion masks",
+          "scope": null,
+          "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10631490/"
+        }
+      ],
+      "claims": [
+        "ev-6441a91487e857cf"
+      ],
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10631490/",
+        "https://arxiv.org/pdf/2106.05735",
+        "https://hdl.handle.net/10754/665793#page=7",
+        "https://www.cancerimagingarchive.net/collection/ct-org/"
+      ],
+      "note": "Online publication 2022, print 2023. Seven sites. Both targets share scans. Original catalogue URL retained for version checks.",
+      "observations": [
+        {
+          "unit": "volumes",
+          "scope": "Training",
+          "count": 131,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10631490/"
+        },
+        {
+          "unit": "volumes",
+          "scope": "Test",
+          "count": 70,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10631490/"
+        }
+      ],
+      "uses": [
+        {
+          "task": "MSD describes a subset of LiTS patients. Exact scan identity is unresolved.",
+          "url": "https://arxiv.org/pdf/2106.05735"
+        },
+        {
+          "task": "Named source for four-organ reannotation.",
+          "url": "https://hdl.handle.net/10754/665793#page=7"
+        },
+        {
+          "task": "CT-ORG reuses LiTS images with additional organ labels.",
+          "url": "https://www.cancerimagingarchive.net/collection/ct-org/"
+        }
+      ]
+    },
+    {
+      "name": "Pancreas-CT",
+      "release_id": "r-1da80a4b0c3ec020",
+      "group": "abdominal CT",
+      "tasks": [
+        {
+          "objective": "Segmentation",
+          "annotation": "Pancreatic masks",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/pancreas-ct/"
+        }
+      ],
+      "claims": [
+        "ev-b978fce1c846212b",
+        "ev-433496069120cf35",
+        "ev-b11201699e14ec05"
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/pancreas-ct/",
+        "https://hdl.handle.net/10754/665793#page=7",
+        "https://flare.grand-challenge.org/Data/"
+      ],
+      "note": "Crops 25 and 70 duplicate case 2. Archive summary and current files differ.",
+      "observations": [
+        {
+          "unit": "scans",
+          "scope": "Original description",
+          "count": 82,
+          "url": "https://www.cancerimagingarchive.net/collection/pancreas-ct/"
+        },
+        {
+          "unit": "masks",
+          "scope": "Current segmentation table",
+          "count": 80,
+          "url": "https://www.cancerimagingarchive.net/collection/pancreas-ct/"
+        }
+      ],
+      "uses": [
+        {
+          "task": "Named source for four-organ reannotation.",
+          "url": "https://hdl.handle.net/10754/665793#page=7"
+        },
+        {
+          "task": "Named source of selected FLARE training data.",
+          "url": "https://flare.grand-challenge.org/Data/"
+        }
+      ]
+    },
+    {
+      "name": "CHAOS CT",
+      "release_id": "r-d7fee76dbd7c5f42",
+      "group": "abdominal CT",
+      "tasks": [
+        {
+          "objective": "Segmentation",
+          "annotation": "Liver mask",
+          "scope": null,
+          "evidence_url": "https://zenodo.org/records/3431873"
+        }
+      ],
+      "claims": [
+        "ev-981d315efb885814",
+        "ev-9362d1d1179aa26e"
+      ],
+      "sources": [
+        "https://zenodo.org/records/3431873"
+      ],
+      "note": "",
+      "observations": [
+        {
+          "unit": "cases",
+          "scope": "Training",
+          "count": 20,
+          "url": "https://zenodo.org/records/3431873"
+        },
+        {
+          "unit": "cases",
+          "scope": "Test",
+          "count": 20,
+          "url": "https://zenodo.org/records/3431873"
+        }
+      ]
+    },
+    {
+      "name": "CHAOS MRI",
+      "release_id": "r-282f0ace85b9372b",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "KiTS19",
+      "release_id": "r-1515c2195ec2c03b",
+      "group": "abdominal CT",
+      "tasks": [
+        {
+          "objective": "Kidney segmentation",
+          "annotation": "Kidney and tumour masks",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/abs/1904.00445"
+        },
+        {
+          "objective": "Tumour segmentation",
+          "annotation": "Kidney and tumour masks",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/abs/1904.00445"
+        }
+      ],
+      "claims": [
+        "ev-c7252eda90ff9d62",
+        "ev-4b2c4fe4ac94b3de",
+        "ev-8eeae8e3fd5cb389"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/1904.00445",
+        "https://kits.lib.umn.edu/",
+        "https://kits-challenge.org/kits23/",
+        "https://hdl.handle.net/10754/665793#page=7"
+      ],
+      "note": "",
+      "observations": [
+        {
+          "unit": "scans",
+          "scope": "Public development",
+          "count": 210,
+          "url": "https://kits.lib.umn.edu/"
+        },
+        {
+          "unit": "scans",
+          "scope": "Held out",
+          "count": 90,
+          "url": "https://kits.lib.umn.edu/"
+        }
+      ],
+      "uses": [
+        {
+          "task": "Training reuses all 300 KiTS19 identifiers.",
+          "url": "https://kits-challenge.org/kits23/"
+        },
+        {
+          "task": "Both earlier partitions recur in training.",
+          "url": "https://kits-challenge.org/kits23/"
+        },
+        {
+          "task": "Named source for four-organ reannotation.",
+          "url": "https://hdl.handle.net/10754/665793#page=7"
+        }
+      ]
+    },
+    {
+      "name": "KiTS21",
+      "release_id": "r-59fa5fa3abf1cb2f",
+      "group": "abdominal CT",
+      "tasks": [
+        {
+          "objective": "Segmentation",
+          "annotation": "Multiple delineations per instance",
+          "scope": null,
+          "evidence_url": "https://github.com/neheller/kits21"
+        }
+      ],
+      "claims": [
+        "ev-ccdd0b88adc7e3c6",
+        "ev-6769da9d0cb0fc66"
+      ],
+      "sources": [
+        "https://github.com/neheller/kits21",
+        "https://kits-challenge.org/kits23/"
+      ],
+      "note": "",
+      "observations": [
+        {
+          "unit": "cases",
+          "scope": "Training IDs 00000 through 00299",
+          "count": 300,
+          "url": "https://kits-challenge.org/kits23/"
+        }
+      ],
+      "uses": [
+        {
+          "task": "Training includes the former 300 training cases.",
+          "url": "https://kits-challenge.org/kits23/"
+        }
+      ]
+    },
+    {
+      "name": "KiTS23",
+      "release_id": "r-763546dd3733edab",
+      "group": "abdominal CT",
+      "tasks": [
+        {
+          "objective": "Segmentation",
+          "annotation": "Kidney, tumour and cyst labels",
+          "scope": null,
+          "evidence_url": "https://kits-challenge.org/kits23/"
+        }
+      ],
+      "claims": [
+        "ev-9361ca1b80b4b25f",
+        "ev-a24cd588bf2ada97",
+        "ev-1d20cee1f3c9d69b",
+        "ev-cffd44fbcd14992c"
+      ],
+      "sources": [
+        "https://kits-challenge.org/kits23/"
+      ],
+      "note": "",
+      "observations": [
+        {
+          "unit": "cases",
+          "scope": "Full challenge",
+          "count": 599,
+          "url": "https://kits-challenge.org/kits23/"
+        },
+        {
+          "unit": "cases",
+          "scope": "Training",
+          "count": 489,
+          "url": "https://kits-challenge.org/kits23/"
+        },
+        {
+          "unit": "cases",
+          "scope": "Test",
+          "count": 110,
+          "url": "https://kits-challenge.org/kits23/"
+        }
+      ]
+    },
+    {
+      "name": "KiPA22",
+      "release_id": "r-887105efbf0ae4c8",
+      "group": "multiple modalities",
+      "tasks": [
+        {
+          "objective": "Segmentation",
+          "annotation": "Four renal structure masks",
+          "scope": null,
+          "evidence_url": "https://kipa22.grand-challenge.org/"
+        }
+      ],
+      "claims": [
+        "ev-e68348da97d7fe0a"
+      ],
+      "sources": [
+        "https://kipa22.grand-challenge.org/"
+      ],
+      "note": ""
+    },
+    {
+      "name": "AbdomenCT-1K",
+      "release_id": "r-f42afee4a8243029",
+      "group": "abdominal CT",
+      "tasks": [
+        {
+          "objective": "Segmentation",
+          "annotation": "Four organ masks",
+          "scope": null,
+          "evidence_url": "https://hdl.handle.net/10754/665793#page=7"
+        }
+      ],
+      "claims": [
+        "ev-9797fd1c61d0aa7c",
+        "ev-554f7776ae9afe87",
+        "ev-89089d7e87be37b1"
+      ],
+      "sources": [
+        "https://hdl.handle.net/10754/665793#page=7",
+        "https://github.com/JunMa11/AbdomenCT-1K"
+      ],
+      "note": "",
+      "observations": [
+        {
+          "unit": "cases",
+          "scope": "LiTS",
+          "count": 201,
+          "url": "https://hdl.handle.net/10754/665793#page=7"
+        },
+        {
+          "unit": "cases",
+          "scope": "KiTS",
+          "count": 300,
+          "url": "https://hdl.handle.net/10754/665793#page=7"
+        },
+        {
+          "unit": "cases",
+          "scope": "MSD spleen",
+          "count": 61,
+          "url": "https://hdl.handle.net/10754/665793#page=7"
+        },
+        {
+          "unit": "cases",
+          "scope": "MSD pancreas",
+          "count": 420,
+          "url": "https://hdl.handle.net/10754/665793#page=7"
+        },
+        {
+          "unit": "cases",
+          "scope": "NIH",
+          "count": 80,
+          "url": "https://hdl.handle.net/10754/665793#page=7"
+        },
+        {
+          "unit": "cases",
+          "scope": "Nanjing",
+          "count": 50,
+          "url": "https://hdl.handle.net/10754/665793#page=7"
+        }
+      ]
+    },
+    {
+      "name": "MSD03-Liver",
+      "release_id": "r-b1390c95a282393b",
+      "group": "abdominal CT",
+      "tasks": [
+        {
+          "objective": "Segmentation",
+          "annotation": "Liver and tumour masks",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/pdf/2106.05735"
+        }
+      ],
+      "claims": [
+        "ev-3637dff13553946d",
+        "ev-719fe37d48ecf6b9"
+      ],
+      "sources": [
+        "https://arxiv.org/pdf/2106.05735",
+        "https://flare.grand-challenge.org/Data/",
+        "https://medicaldecathlon.com/index.html"
+      ],
+      "note": "Decathlon preprint.",
+      "uses": [
+        {
+          "task": "Named source of selected FLARE training data.",
+          "url": "https://flare.grand-challenge.org/Data/"
+        }
+      ]
+    },
+    {
+      "name": "MSD06-Lung",
+      "release_id": "r-219cbc57314c6bc7",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "MSD07-Pancreas",
+      "release_id": "r-a3f65060c57e1860",
+      "group": "abdominal CT",
+      "tasks": [
+        {
+          "objective": "Segmentation",
+          "annotation": "Pancreas and mass masks",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/pdf/2106.05735"
+        }
+      ],
+      "claims": [
+        "ev-d2c975c334607b11",
+        "ev-9f0b40a7c12984d6"
+      ],
+      "sources": [
+        "https://arxiv.org/pdf/2106.05735",
+        "https://hdl.handle.net/10754/665793#page=7",
+        "https://flare.grand-challenge.org/Data/",
+        "https://medicaldecathlon.com/index.html"
+      ],
+      "note": "Decathlon preprint. The published split 282 + 139 differs from the stated 420 volumes. Reconciliation pending.",
+      "uses": [
+        {
+          "task": "Named source for four-organ reannotation.",
+          "url": "https://hdl.handle.net/10754/665793#page=7"
+        },
+        {
+          "task": "Named source of selected FLARE training data.",
+          "url": "https://flare.grand-challenge.org/Data/"
+        }
+      ]
+    },
+    {
+      "name": "MSD08-HepaticVessel",
+      "release_id": "r-eabf170b18932411",
+      "group": "abdominal CT",
+      "tasks": [
+        {
+          "objective": "Segmentation",
+          "annotation": "Hepatic vessels and tumour masks",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/pdf/2106.05735"
+        }
+      ],
+      "claims": [
+        "ev-39d44e051588062b",
+        "ev-90ddbd7fb8de36c7"
+      ],
+      "sources": [
+        "https://arxiv.org/pdf/2106.05735",
+        "https://medicaldecathlon.com/index.html"
+      ],
+      "note": "Decathlon preprint."
+    },
+    {
+      "name": "MSD09-Spleen",
+      "release_id": "r-e020c88026b4f715",
+      "group": "abdominal CT",
+      "tasks": [
+        {
+          "objective": "Segmentation",
+          "annotation": "Spleen masks",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/pdf/2106.05735"
+        }
+      ],
+      "claims": [
+        "ev-fd2973c9d1f57bd8",
+        "ev-70d5fad7a023d91b"
+      ],
+      "sources": [
+        "https://arxiv.org/pdf/2106.05735",
+        "https://hdl.handle.net/10754/665793#page=7",
+        "https://flare.grand-challenge.org/Data/",
+        "https://medicaldecathlon.com/index.html"
+      ],
+      "note": "Decathlon preprint.",
+      "uses": [
+        {
+          "task": "Named source for four-organ reannotation.",
+          "url": "https://hdl.handle.net/10754/665793#page=7"
+        },
+        {
+          "task": "Named source of selected FLARE training data.",
+          "url": "https://flare.grand-challenge.org/Data/"
+        }
+      ]
+    },
+    {
+      "name": "MSD10-Colon",
+      "release_id": "r-9c830a93834f354b",
+      "group": "abdominal CT",
+      "tasks": [
+        {
+          "objective": "Segmentation",
+          "annotation": "Primary colon tumour masks",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/pdf/2106.05735"
+        }
+      ],
+      "claims": [
+        "ev-e9bb79202329da70",
+        "ev-99e3861c3f63c7f4"
+      ],
+      "sources": [
+        "https://arxiv.org/pdf/2106.05735",
+        "https://medicaldecathlon.com/index.html"
+      ],
+      "note": "Decathlon preprint."
+    },
+    {
+      "name": "EXACT09",
+      "release_id": "r-f37d3a0826ce36c9",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "LOLA11",
+      "release_id": "r-b8a76611beda89e3",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "LUNA16",
+      "release_id": "r-aa8a2bf4eadd8659",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "ATM'22",
+      "release_id": "r-faaeb3230649814f",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "AIIB23",
+      "release_id": "r-dd7548803f646b5d",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "BIMCV COVID-19+",
+      "release_id": "r-53266cf66bba7b0c",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "COVID-19-AR",
+      "release_id": "r-f4cc892abbdae0c5",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "CT Images in COVID-19",
+      "release_id": "r-3da189c62ae6b621",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "Chest CT Scans with COVID-19",
+      "release_id": "r-b27f1fce06641862",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "MIDRC-RICORD-1a",
+      "release_id": "r-353c34ed8c9c6a91",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "COVID-19-20 Lung CT Lesion Segmentation Challenge",
+      "release_id": "r-006efcb409431999",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "COVID-19-NY-SBU",
+      "release_id": "r-cd14f5102f5d741d",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "COVID19-CT-1000",
+      "release_id": "r-066a5688cdb34d0c",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "MIDRC-RICORD-1B",
+      "release_id": "r-51aaf51ad38d91bf",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "STOIC2021",
+      "release_id": "r-68cb56e8e37690d7",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "COVID-19 CT scans",
+      "release_id": "r-86e249431fb99a72",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "COV19-CT-DB",
+      "release_id": "r-e427311cdd12b72b",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "LNQ2023",
+      "release_id": "r-0c7957e51046899e",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "Parse2022",
+      "release_id": "r-f411dc72dbc9feb5",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "LNDb",
+      "release_id": "r-414bc10a7bb29c47",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "FUMPE",
+      "release_id": "r-f1c9d976761ee838",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "InSTANCE2022",
+      "release_id": "r-d72d68f9ce1c3d67",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "ISLES 2024",
+      "release_id": "r-5c8c4347796b47c7",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "HaN-Seg",
+      "release_id": "r-ebae820a7a185ce0",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "SegRap2023",
+      "release_id": "r-e4ae5ebf311540e0",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "PDDCA",
+      "release_id": "r-8f814eb935b6a20a",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "StructSeg2019 Task 1",
+      "release_id": "r-f15397500abe60db",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "StructSeg2019 Task 2",
+      "release_id": "r-f22ce5a1d69ef020",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "StructSeg2019 Task 3",
+      "release_id": "r-f58dec11c3b6eb74",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "StructSeg2019 Task 4",
+      "release_id": "r-0ba9ea65b0ef877a",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "Learn2Reg Lung CT",
+      "release_id": "r-c7a75507d7298935",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "Learn2Reg NLST",
+      "release_id": "r-b2aba8f511fdbb54",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "Learn2Reg Abdomen CT-CT",
+      "release_id": "r-5d0c7c8070ec09ca",
+      "group": "abdominal CT",
+      "tasks": [
+        {
+          "objective": "Image registration",
+          "annotation": "13 organ regions for alignment",
+          "scope": null,
+          "evidence_url": "https://learn2reg.grand-challenge.org/Datasets/"
+        }
+      ],
+      "claims": [
+        "ev-42c17257879052d2",
+        "ev-964da827d8e7f863"
+      ],
+      "sources": [
+        "https://learn2reg.grand-challenge.org/Datasets/"
+      ],
+      "note": "",
+      "observations": [
+        {
+          "unit": "cases",
+          "scope": "Training",
+          "count": 30,
+          "url": "https://learn2reg.grand-challenge.org/Datasets/"
+        },
+        {
+          "unit": "cases",
+          "scope": "Test",
+          "count": 20,
+          "url": "https://learn2reg.grand-challenge.org/Datasets/"
+        }
+      ]
+    },
+    {
+      "name": "Learn2Reg Abdomen MR-CT",
+      "release_id": "r-fc2996915736a0ad",
+      "group": "multiple modalities",
+      "tasks": [
+        {
+          "objective": "Multimodal registration",
+          "annotation": "Anatomical labels for alignment",
+          "scope": null,
+          "evidence_url": "https://learn2reg.grand-challenge.org/Datasets/"
+        }
+      ],
+      "claims": [
+        "ev-5a70325b0a52fb83",
+        "ev-7c70537b0a6d8ddd"
+      ],
+      "sources": [
+        "https://learn2reg.grand-challenge.org/Datasets/"
+      ],
+      "note": "",
+      "observations": [
+        {
+          "unit": "pairs",
+          "scope": "CT and MR pairs",
+          "count": 16,
+          "url": "https://learn2reg.grand-challenge.org/Datasets/"
+        },
+        {
+          "unit": "scans",
+          "scope": "Unpaired CT or MR",
+          "count": 90,
+          "url": "https://learn2reg.grand-challenge.org/Datasets/"
+        }
+      ]
+    },
+    {
+      "name": "Continuous Registration",
+      "release_id": "r-451fc2e7f9d23c4c",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "Continuous Registration DIRLAB",
+      "release_id": "r-6087dfcc0fd030da",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "Continuous Registration EMPIRE",
+      "release_id": "r-b64cf4098595c5b5",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "HECKTOR 2020",
+      "release_id": "r-d9657b32fc80c686",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "HECKTOR 2021",
+      "release_id": "r-9530a5ba125e7156",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "HECKTOR 2022",
+      "release_id": "r-687a98250bf59de3",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "VerSe19",
+      "release_id": "r-773655dec54155ee",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "VerSe20",
+      "release_id": "r-8d8071dc4668d604",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "CTSpine1K",
+      "release_id": "r-d55b5e4f42a5c339",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "CTPelvic1K",
+      "release_id": "r-2dda9da1b6531312",
+      "group": "abdominal CT",
+      "tasks": [
+        {
+          "objective": "Segmentation",
+          "annotation": "Pelvic bone masks",
+          "scope": null,
+          "evidence_url": "https://github.com/MIRACLE-Center/CTPelvic1K"
+        }
+      ],
+      "claims": [
+        "ev-22a3d383196a702f"
+      ],
+      "sources": [
+        "https://github.com/MIRACLE-Center/CTPelvic1K"
+      ],
+      "note": ""
+    },
+    {
+      "name": "RibFrac2020",
+      "release_id": "r-4b08a3322ca45e44",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "BTCV Abdomen",
+      "release_id": "r-6cc77189496164a5",
+      "group": "abdominal CT",
+      "tasks": [
+        {
+          "objective": "Segmentation",
+          "annotation": "13 organ masks",
+          "scope": null,
+          "evidence_url": "https://arxiv.org/pdf/2103.10504"
+        }
+      ],
+      "claims": [
+        "ev-e06dc6168e8f44c6"
+      ],
+      "sources": [
+        "https://arxiv.org/pdf/2103.10504"
+      ],
+      "note": "UNETR documents a 30-subject research subset. Synapse did not expose a full manifest. Original catalogue URL retained for version checks.",
+      "observations": [
+        {
+          "unit": "subjects",
+          "scope": "UNETR evaluation pool",
+          "count": 30,
+          "url": "https://arxiv.org/pdf/2103.10504"
+        }
+      ]
+    },
+    {
+      "name": "BTCV Cervical",
+      "release_id": "r-d80501602e975ade",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "ACRIN-HNSCC-FDG-PET-CT (ACRIN 6685)",
+      "release_id": "r-4c306c8c8a6a402d",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "ACRIN-DSC-MR-Brain (ACRIN 6677)",
+      "release_id": "r-8e2097b0c78e9cec",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "ACRIN-FLT-Breast (ACRIN 6688)",
+      "release_id": "r-8d18216e69775a26",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "ACRIN-FMISO-Brain (ACRIN 6684)",
+      "release_id": "r-0fcd11c5d786320b",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "ACRIN-NSCLC-FDG-PET (ACRIN 6668)",
+      "release_id": "r-3d1c7df26234a722",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "AREN0532",
+      "release_id": "r-b35bf08c5b1e5a39",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "AREN0532-Tumor-Annotations",
+      "release_id": "r-1d31da6c43d6fdaf",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "AREN0533",
+      "release_id": "r-e52e1c38b1adabd9",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/aren0533/"
+      ],
+      "note": "Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.",
+      "component": {
+        "scope": "Kidney",
+        "url": "https://www.cancerimagingarchive.net/collection/aren0533/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "AREN0533-Tumor-Annotations",
+      "release_id": "r-6c984447b57c2d0d",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=140312904"
+      ],
+      "note": "CT component only. Abdominal series count unresolved.",
+      "component": {
+        "scope": "Multiregion archive",
+        "url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=140312904",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "AREN0534",
+      "release_id": "r-95f54161830a7920",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/aren0534/"
+      ],
+      "note": "Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.",
+      "component": {
+        "scope": "Kidney",
+        "url": "https://www.cancerimagingarchive.net/collection/aren0534/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "AHOD0831",
+      "release_id": "r-93c95405f4c3e6a5",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "AHOD0831-Tumor-Annotations",
+      "release_id": "r-f9c500ce2f9d3a53",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "HNSCC-3DCT-RT",
+      "release_id": "r-e80a7d5201d857e8",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "HNSCC",
+      "release_id": "r-3dc523c7de3981eb",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "CT COLONOGRAPHY",
+      "release_id": "r-b2294bee1df89c43",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/ct-colonography/"
+      ],
+      "note": "Collection or subset denominator only.",
+      "component": {
+        "scope": "Colonography cases",
+        "url": "https://www.cancerimagingarchive.net/collection/ct-colonography/",
+        "subjects": 825
+      }
+    },
+    {
+      "name": "CT-Lymph-Nodes",
+      "release_id": "r-7d6aaca8528040f8",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/ct-lymph-nodes/"
+      ],
+      "note": "Collection or subset denominator only.",
+      "component": {
+        "scope": "Abdominal lymph node patients with 595 nodes",
+        "url": "https://www.cancerimagingarchive.net/collection/ct-lymph-nodes/",
+        "subjects": 86
+      }
+    },
+    {
+      "name": "CC-Radiomics-Phantom",
+      "release_id": "r-b697c8c18f5870a0",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "CC-Radiomics-Phantom-2",
+      "release_id": "r-4f3a854ebfd05241",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "CC-Radiomics-Phantom-3",
+      "release_id": "r-d2aa315535191c74",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "CC-Tumor Heterogeneity",
+      "release_id": "r-1255935a6875ff8c",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cc-tumor-heterogeneity/"
+      ],
+      "note": "Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.",
+      "component": {
+        "scope": "Uterine Cervix",
+        "url": "https://www.cancerimagingarchive.net/collection/cc-tumor-heterogeneity/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "TCGA-BLCA",
+      "release_id": "r-b194c424cec92d28",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-blca/"
+      ],
+      "note": "Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.",
+      "component": {
+        "scope": "Urinary Bladder",
+        "url": "https://www.cancerimagingarchive.net/collection/tcga-blca/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "TCGA-COAD",
+      "release_id": "r-c2f3af5d26ef9b6d",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-coad/"
+      ],
+      "note": "Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.",
+      "component": {
+        "scope": "Colon",
+        "url": "https://www.cancerimagingarchive.net/collection/tcga-coad/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "TCGA-ESCA",
+      "release_id": "r-1d9e2bb51ece5688",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "TCGA-GBM",
+      "release_id": "r-6a5c5043b2dacf21",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "TCGA-HNSC",
+      "release_id": "r-dca180e1733864c7",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "TCGA-KICH",
+      "release_id": "r-8b6a5f904d4f27a3",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "TCGA-KIRC",
+      "release_id": "r-ab0a4dfc81ddce1b",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-kirc/"
+      ],
+      "note": "Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.",
+      "component": {
+        "scope": "Kidney",
+        "url": "https://www.cancerimagingarchive.net/collection/tcga-kirc/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "TCGA-KIRC-Radiogenomics",
+      "release_id": "r-5659ea92f43d6f44",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "TCGA-KIRP",
+      "release_id": "r-a3510377c80d8bd8",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "TCGA-LGG",
+      "release_id": "r-b2a7d156d7b0a104",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "TCGA-LIHC",
+      "release_id": "r-221efd96868c0a34",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-lihc/"
+      ],
+      "note": "Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.",
+      "component": {
+        "scope": "Liver",
+        "url": "https://www.cancerimagingarchive.net/collection/tcga-lihc/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "TCGA-LUAD",
+      "release_id": "r-510b207fdc689aa3",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "TCGA-LUSC",
+      "release_id": "r-d122e2fc2f5b0dbf",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "TCGA-OV",
+      "release_id": "r-e33296b9a1d4905c",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-ov/"
+      ],
+      "note": "Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.",
+      "component": {
+        "scope": "Ovary",
+        "url": "https://www.cancerimagingarchive.net/collection/tcga-ov/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "TCGA-OV-Radiogenomics",
+      "release_id": "r-259663a5a1fab273",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "TCGA-OV-Proteogenomics",
+      "release_id": "r-e13b804d7115f94e",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "TCGA-PRAD",
+      "release_id": "r-971fe3345c44050f",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "TCGA-READ",
+      "release_id": "r-ec08ecdb28afb55e",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-read/"
+      ],
+      "note": "Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.",
+      "component": {
+        "scope": "Rectum",
+        "url": "https://www.cancerimagingarchive.net/collection/tcga-read/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "TCGA-SARC",
+      "release_id": "r-e02ca84db8c3e968",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-sarc/"
+      ],
+      "note": "Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.",
+      "component": {
+        "scope": "Leg, Chest, Abdomen, Pelvis, and Thoracic Region of Vertebral Column",
+        "url": "https://www.cancerimagingarchive.net/collection/tcga-sarc/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "TCGA-UCEC",
+      "release_id": "r-a3831c8078bdcc2f",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-ucec/"
+      ],
+      "note": "Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.",
+      "component": {
+        "scope": "Uterus",
+        "url": "https://www.cancerimagingarchive.net/collection/tcga-ucec/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "CPTAC-CCRCC",
+      "release_id": "r-1c78ccd94d52ddf2",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-ccrcc/"
+      ],
+      "note": "Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.",
+      "component": {
+        "scope": "Kidney",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-ccrcc/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "CPTAC-CM",
+      "release_id": "r-3b20e0f4d0edd60c",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "CPTAC-GBM",
+      "release_id": "r-37e8d76849d14b98",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "CPTAC-HNSCC",
+      "release_id": "r-59ddd759ca809952",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "CPTAC-LSCC",
+      "release_id": "r-ae4a89eeb373ae47",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "CPTAC-LUAD",
+      "release_id": "r-f1f14f9dd0d63675",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "CPTAC-PDA",
+      "release_id": "r-f7e0ebb3377cd778",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-pda/"
+      ],
+      "note": "Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.",
+      "component": {
+        "scope": "Pancreas",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-pda/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "CPTAC-SAR",
+      "release_id": "r-f8083c5ac2414ce8",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-sar/"
+      ],
+      "note": "Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.",
+      "component": {
+        "scope": "Abdomen, Arm, Urinary Bladder, Chest, Craniocervical Region, Kidney, Leg, Retroperitoneal Space, Stomach, Uterus, Neck, and Head",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-sar/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "CPTAC-UCEC",
+      "release_id": "r-ed0c109614fa9e19",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-ucec/"
+      ],
+      "note": "Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.",
+      "component": {
+        "scope": "Uterus",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-ucec/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "NSCLC-Radiomics",
+      "release_id": "r-447f19981448a332",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "NSCLC-Radiomics-Genomics",
+      "release_id": "r-7edcccff57b9063e",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "NSCLC-Radiogenomics",
+      "release_id": "r-95e667f0643b3761",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "NSCLC-Cetuximab (RTOG-0617)",
+      "release_id": "r-14c9c65a241ac841",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "NSCLC-Radiomics-Interobserver1",
+      "release_id": "r-5bb73d4468524820",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "CMB-CRC",
+      "release_id": "r-5b5dadb3f0165dd4",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "CMB-GEC",
+      "release_id": "r-79901dc929ab8554",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "CMB-LCA",
+      "release_id": "r-f396338e698ca0f4",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "CMB-MEL",
+      "release_id": "r-3864d07a1bcfb66d",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "CMB-MML",
+      "release_id": "r-8c0fc47a4848b9d3",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "CMB-PCA",
+      "release_id": "r-a19f0806c5ae12f7",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "Crowds-Cure-2017",
+      "release_id": "r-b0b60a6024c15f93",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "Crowds-Cure-2018",
+      "release_id": "r-3215c28a79ae3ce5",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "QIN-Breast",
+      "release_id": "r-01c915f2d244c340",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "QIN-HEADNECK",
+      "release_id": "r-3e159f855289ad80",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "QIN LUNG CT",
+      "release_id": "r-84e03e3e77f3bd17",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "QIN-LungCT-Seg",
+      "release_id": "r-76247babc4cf6acc",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "QIBA CT-1C",
+      "release_id": "r-f0f57b6a75a10d89",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "QIBA-VolCT-1B",
+      "release_id": "r-2db0f233aaebeb6e",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "QIBA-CT-Liver-Phantom",
+      "release_id": "r-d4c202e72c6c430f",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "Multi-Modality Vertebra Recognition",
+      "release_id": "r-1983b26f00e62b94",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "xVertSeg",
+      "release_id": "r-b6fd74b97d7f0404",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "Computational Methods and Clinical Applications for Spine Imaging",
+      "release_id": "r-7aa648ba7cd3ca58",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "ACNS0332",
+      "release_id": "r-b8dc0a5e7afe0a13",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "AHEP0731",
+      "release_id": "r-6130dcd45188bec1",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=80969909"
+      ],
+      "note": "Hepatic response assessment and chest CT have different roles. Abdominal CT count unresolved.",
+      "component": {
+        "scope": "Liver trial",
+        "url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=80969909",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "Anti-PD-1 Lung",
+      "release_id": "r-b8b37ca19edb31c9",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "Anti-PD-1 Immunotherapy Melanoma",
+      "release_id": "r-cc0433994b86efce",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "BREAST-DIAGNOSIS",
+      "release_id": "r-2efe81be39f275ac",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "CALGB50303",
+      "release_id": "r-a548a18f0f45f2a8",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/calgb50303/"
+      ],
+      "note": "CT component only. Abdominal series count unresolved.",
+      "component": {
+        "scope": "Multiregion archive",
+        "url": "https://www.cancerimagingarchive.net/collection/calgb50303/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "ELCAP Public Lung Image Database",
+      "release_id": "r-ee4b3e148be98538",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "GLIS-RT",
+      "release_id": "r-48ea85f66cb5bcda",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "HEAR-EU",
+      "release_id": "r-ab75fd5539bdc4b6",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "Head-Neck Cetuximab (RTOG 0522)",
+      "release_id": "r-3d3be8ed6ecb947c",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "Head-Neck-PET-CT",
+      "release_id": "r-0adba3a7e1fc4fe3",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "Head-Neck-Radiomics-HN1",
+      "release_id": "r-1688fb207b566570",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "LCTSC",
+      "release_id": "r-878b7ea009f94896",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "LDCT-and-Projection-data",
+      "release_id": "r-b29df58c2b366b3a",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/ldct-and-projection-data/"
+      ],
+      "note": "CT component only. Abdominal series count unresolved.",
+      "component": {
+        "scope": "Multiregion archive",
+        "url": "https://www.cancerimagingarchive.net/collection/ldct-and-projection-data/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "LIDC-IDRI",
+      "release_id": "r-8a5741c21124e3ac",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "Lung-PET-CT-Dx",
+      "release_id": "r-6c1d95b7682ca8aa",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "LungCT-Diagnosis",
+      "release_id": "r-2fb79ef7ab49c834",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "National Lung Screening Trial (NLST)",
+      "release_id": "r-50a88ba855f11a9a",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "OPC-Radiomics",
+      "release_id": "r-e2d75f149dfd061c",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "Parkinson",
+      "release_id": "r-2bdac9228108093b",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "Pediatric-CT-SEG",
+      "release_id": "r-670ac49a91da2b9a",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/pediatric-ct-seg/"
+      ],
+      "note": "Collection or subset denominator only.",
+      "component": {
+        "scope": "Paediatric exams with variable coverage",
+        "url": "https://www.cancerimagingarchive.net/collection/pediatric-ct-seg/",
+        "subjects": 359
+      }
+    },
+    {
+      "name": "Public Lung Database To Address Drug Response",
+      "release_id": "r-d33a1f0e914c05f3",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "QIDW",
+      "release_id": "r-2c95ca8c45d9b1f2",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "RIDER Lung PET-CT",
+      "release_id": "r-527207dd22f5dd18",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "SMIR Full Body CT",
+      "release_id": "r-7ce8e97c58d69289",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "SPIE-AAPM Lung CT Challenge",
+      "release_id": "r-685b2ecb96b7e33f",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "Vestibular-Schwannoma-SEG",
+      "release_id": "r-9b5edf094f7fc3c9",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "MM-WHS",
+      "release_id": "r-2d4bba301c0b4930",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "Soft-tissue-Sarcoma",
+      "release_id": "r-9e7e02b935d72421",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "Seg Soft Tissue",
+      "release_id": "r-90dfb9a3bfe30662",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "Left Atrial Wall Thickness Challenge",
+      "release_id": "r-c43a71c33c1feb01",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "MELA22",
+      "release_id": "r-25027fcf0e8a32a3",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "Head and Neck Auto Segmentation Challenge",
+      "release_id": "r-9473ba5d2d58c8f1",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "RSNA STR Pulmonary Embolism Detection",
+      "release_id": "r-078c97b6bb456e6f",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "KNIGHT",
+      "release_id": "r-7e88a6f48dca17c4",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://kits-challenge.org/kits23/"
+      ],
+      "note": "Case IDs 0–299 and 400–499 are listed for the prior classification challenge.",
+      "component": {
+        "scope": "KNIGHT cases in KiTS23",
+        "url": "https://kits-challenge.org/kits23/",
+        "modality": "CT"
+      },
+      "uses": [
+        {
+          "task": "Renal segmentation",
+          "url": "https://kits-challenge.org/kits23/"
+        }
+      ]
+    },
+    {
+      "name": "Data Science Bowl 2017",
+      "release_id": "r-8482643510da8f1a",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "OSIC Pulmonary Fibrosis Progression",
+      "release_id": "r-85c66bd231e96b00",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "The Visible Human Project",
+      "release_id": "r-85a57a0b4b7f6f5e",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "ABCs",
+      "release_id": "r-927139589ba35f8f",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "MATCH",
+      "release_id": "r-83ed9fe4e5d8fc92",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "CTVIE19",
+      "release_id": "r-f0e5be5653fe3387",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "ImageCLEFtuberculosis 2018",
+      "release_id": "r-a5cdc9c4fbff2dfb",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "ImageCLEF 2017 Tuberculosis",
+      "release_id": "r-fec7082b862c58ea",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "fastPET-LD",
+      "release_id": "r-82bfb95bb32139bf",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "Low Dose CT",
+      "release_id": "r-0a46cf79534eb47a",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.aapm.org/GrandChallenge/LowDoseCT/"
+      ],
+      "note": "CT component only. Abdominal series count unresolved.",
+      "component": {
+        "scope": "Multiregion archive",
+        "url": "https://www.aapm.org/GrandChallenge/LowDoseCT/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "LUMIC",
+      "release_id": "r-85a0ad1a8de30978",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "CAD-PE",
+      "release_id": "r-c0f6fa7d5c6953f5",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "ANODE09",
+      "release_id": "r-ffb93a09738080d5",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "VESSEL12",
+      "release_id": "r-bf70571a68939fe5",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "RIDER Lung CT",
+      "release_id": "r-d0aef039628b45b7",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "OpenKBP",
+      "release_id": "r-1e3f559f8652bad9",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "CT-vs-PET-Ventilation-Imaging",
+      "release_id": "r-27b95d9757fd7766",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "HCC-TACE-Seg",
+      "release_id": "r-9152a541a7e4d66c",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/hcc-tace-seg/"
+      ],
+      "note": "Collection or subset denominator only.",
+      "component": {
+        "scope": "HCC collection",
+        "url": "https://www.cancerimagingarchive.net/collection/hcc-tace-seg/",
+        "subjects": 105
+      }
+    },
+    {
+      "name": "MOOD 2022-abdominal",
+      "release_id": "r-045475719e0bd5d6",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "StageII-Colorectal-CT",
+      "release_id": "r-001f1335f19c6b9b",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/stageii-colorectal-ct/"
+      ],
+      "note": "Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.",
+      "component": {
+        "scope": "Abdomen and Pelvis",
+        "url": "https://www.cancerimagingarchive.net/collection/stageii-colorectal-ct/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "Pseudo-PHI-DICOM-Data",
+      "release_id": "r-23fb0f88611320e3",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "4D-Lung",
+      "release_id": "r-d00a4cba05706b4e",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "Lung Phantom",
+      "release_id": "r-1c6750e115da7040",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "NaF PROSTATE",
+      "release_id": "r-a2fb1584b843e5b9",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "EndoVis 2022 - P2ILF 3D-CT",
+      "release_id": "r-07804dc01f2f694a",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "Finding and Measuring Lungs in CT Data",
+      "release_id": "r-69f5221a9804907a",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "SynthRAD2023",
+      "release_id": "r-111f0b8127c2faae",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "IACTA-EST2023",
+      "release_id": "r-f915d2c62f7e2b34",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "ISBI2023 challenge - APIS",
+      "release_id": "r-b6f2ae337c43f421",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "AUTO-RTP",
+      "release_id": "r-7c20afd97f750965",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "Subsolid Nodules",
+      "release_id": "r-18e7f0e3d8fa8811",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "DICOM-LIDC-IDRI-Nodules",
+      "release_id": "r-2825936c3afc2d8d",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "Burdenko-GBM-Progression",
+      "release_id": "r-fafb9593620f594b",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "PDMR-833975-119-R",
+      "release_id": "r-e361943d4550e667",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "APOLLO-5-LSCC",
+      "release_id": "r-46b9566d71216e02",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "APOLLO-5-LUAD",
+      "release_id": "r-f21539a62582b323",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "APOLLO-5-ESCA",
+      "release_id": "r-5ce83a3acc2cb9ff",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "APOLLO-5-PAAD",
+      "release_id": "r-b1656b3cc1b65240",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "APOLLO-5-THYM",
+      "release_id": "r-26ed0e62dc382622",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "Lung-Fused-CT-Pathology",
+      "release_id": "r-32677c53f7409ecf",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "LUAD-CT-Survival",
+      "release_id": "r-beab487b7d6899b7",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "ARAR0331",
+      "release_id": "r-c4cf8686993e9741",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "GammaKnife-Hippocampal",
+      "release_id": "r-eda586547cf9d474",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "A091105",
+      "release_id": "r-5413b998166ca935",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "Colorectal-Liver-Metastases",
+      "release_id": "r-d35398359f07932e",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/colorectal-liver-metastases/"
+      ],
+      "note": "Collection or subset denominator only.",
+      "component": {
+        "scope": "Resection cohort",
+        "url": "https://www.cancerimagingarchive.net/collection/colorectal-liver-metastases/",
+        "subjects": 197
+      }
+    },
+    {
+      "name": "Head-Neck-CT-Atlas",
+      "release_id": "r-2f59b57d07fa5cac",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "NRG-1308 (RTOG 1308)",
+      "release_id": "r-6256412425c2ba66",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "Phantom FDA",
+      "release_id": "r-e45769e832f18385",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "CTpred-Sunitinib-panNET",
+      "release_id": "r-740b8cf886450f31",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/ctpred-sunitinib-pannet/"
+      ],
+      "note": "Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.",
+      "component": {
+        "scope": "Pancreas",
+        "url": "https://www.cancerimagingarchive.net/collection/ctpred-sunitinib-pannet/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "CALGB50303-Tumor-Annotations",
+      "release_id": "r-9a1f90f7f7929e15",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "RIDER-LungCT-Seg",
+      "release_id": "r-a1a4b9d7fc11b4bb",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "Radiomic-Feature-Standards",
+      "release_id": "r-6d9bbbcaf22562b8",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "PleThora",
+      "release_id": "r-d97284088c252bac",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "MRI-DIR",
+      "release_id": "r-0025d0284741ee16",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "Ivy Glioblastoma Atlas Project (IvyGAP)",
+      "release_id": "r-c58ab1db3647428d",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "RIDER Pilot",
+      "release_id": "r-32f0f8fa6abd80d2",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "RADCURE",
+      "release_id": "r-d3b86bab52d3cd31",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "Adrenal-ACC-Ki67-Seg",
+      "release_id": "r-49c0a19219d6db2c",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/adrenal-acc-ki67-seg/"
+      ],
+      "note": "Collection or subset denominator only.",
+      "component": {
+        "scope": "Adrenal carcinoma collection",
+        "url": "https://www.cancerimagingarchive.net/collection/adrenal-acc-ki67-seg/",
+        "subjects": 53
+      }
+    },
+    {
+      "name": "Prostate-Anatomical-Edge-Cases",
+      "release_id": "r-c5d8c393e7b282ee",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "3D-IRCADb",
+      "release_id": "r-bb5703b9f30789a6",
+      "group": "abdominal CT",
+      "tasks": [
+        {
+          "objective": "Segmentation",
+          "annotation": "Anatomical delineations",
+          "scope": null,
+          "evidence_url": "https://www.ircad.fr/research/data-sets/liver-segmentation-3d-ircadb-01/"
+        }
+      ],
+      "claims": [
+        "ev-3091707f8e433ac0",
+        "ev-44920bb9936c0077"
+      ],
+      "sources": [
+        "https://www.ircad.fr/research/data-sets/liver-segmentation-3d-ircadb-01/"
+      ],
+      "note": ""
+    },
+    {
+      "name": "SEG.A. 2023",
+      "release_id": "r-8af6914ecf9db3a3",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "P2ILF",
+      "release_id": "r-87c011dab5120934",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "SynthStrip",
+      "release_id": "r-35f259590b1343d5",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "MOOD",
+      "release_id": "r-caf8a5ce94094588",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "PENGWIN2024-Task1",
+      "release_id": "r-33c8710eb8eae591",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "TriALS2024-Task1",
+      "release_id": "r-f87f6c170592baf1",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "TriALS2024-Task2",
+      "release_id": "r-bd8c60ee65aff283",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "National Lung Screening Trial (NLST) 2D-Pathology",
+      "release_id": "r-a9e61c2f00389070",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "QUBIQ2021 3D CT",
+      "release_id": "r-1dc7c831f17623d6",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "orCaScore",
+      "release_id": "r-b08acb9e8046f102",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "INSPECT",
+      "release_id": "r-c7fcd4c3ff2f044a",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "BIMCV-R",
+      "release_id": "r-ba61cb0b55f85ba8",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "Mandibular-CT-Dataset",
+      "release_id": "r-6968c74c5f6d6a19",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "Semi-TeethSeg",
+      "release_id": "r-754acd2a8d7df740",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported target outside abdominal CT."
+    },
+    {
+      "name": "TotalSegmentator MRI",
+      "release_id": "r-99c7e9ee666fa0f8",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "PDMR-BL0293-F563",
+      "release_id": "r-72e40299169ccae7",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "PDMR-292921-168-R",
+      "release_id": "r-109c007fd4a46ba9",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "PDMR-997537-175-T",
+      "release_id": "r-a536097a687762c3",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "PDMR-425362-245-T",
+      "release_id": "r-2bafd39c2f0c44e9",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "PDMR-521955-158-R4",
+      "release_id": "r-33b65991a1368e4a",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "ATLAS2023",
+      "release_id": "r-b8e8cadb8d798d95",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "LLD-MMR2023",
+      "release_id": "r-937b0a9f38500af6",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "WBMR-NF",
+      "release_id": "r-e068f224f354ea28",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "SPPIN2023",
+      "release_id": "r-7e0b814778641873",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "AutoPET",
+      "release_id": "r-e47c2942894a9957",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "AutoPET II",
+      "release_id": "r-1a06c5a65bc64b39",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "AREN0532",
+      "release_id": "r-cd3cec5451c2eb9c",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "AREN0534",
+      "release_id": "r-a1b4de780e456816",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/aren0534/"
+      ],
+      "note": "Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.",
+      "component": {
+        "scope": "Kidney",
+        "url": "https://www.cancerimagingarchive.net/collection/aren0534/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "AHOD0831-Tumor-Annotations",
+      "release_id": "r-f5ee7e4b893717ae",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "TCGA-KIRP",
+      "release_id": "r-3c9adf4288697be3",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "TCGA-LIHC",
+      "release_id": "r-32c933172111f8f1",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/tcga-lihc/"
+      ],
+      "note": "Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.",
+      "component": {
+        "scope": "Liver",
+        "url": "https://www.cancerimagingarchive.net/collection/tcga-lihc/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "CPTAC-PDA",
+      "release_id": "r-1e07f92ff325135c",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-pda/"
+      ],
+      "note": "Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.",
+      "component": {
+        "scope": "Pancreas",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-pda/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "CPTAC-SAR",
+      "release_id": "r-a3839fd6b60e006c",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-sar/"
+      ],
+      "note": "Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.",
+      "component": {
+        "scope": "Abdomen, Arm, Urinary Bladder, Chest, Craniocervical Region, Kidney, Leg, Retroperitoneal Space, Stomach, Uterus, Neck, and Head",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-sar/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "CMB-CRC",
+      "release_id": "r-905f9c59450109bf",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "AHEP0731",
+      "release_id": "r-0bfd0a510c5a10f2",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=80969909"
+      ],
+      "note": "Hepatic response assessment and chest CT have different roles. Abdominal CT count unresolved.",
+      "component": {
+        "scope": "Liver trial",
+        "url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=80969909",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "CALGB50303",
+      "release_id": "r-b901d7bc56b1cf0b",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "fastPET-LD",
+      "release_id": "r-70eac69a2b93196d",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "PDMR-833975-119-R",
+      "release_id": "r-fdb38d31f434a80b",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "AREN0532",
+      "release_id": "r-5b486f2c2a6a299f",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "AREN0533",
+      "release_id": "r-6d2dc417cbc2ae15",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/aren0533/"
+      ],
+      "note": "Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.",
+      "component": {
+        "scope": "Kidney",
+        "url": "https://www.cancerimagingarchive.net/collection/aren0533/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "AREN0533-Tumor-Annotations",
+      "release_id": "r-e2b8a096b1c48337",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "AREN0534",
+      "release_id": "r-507ddf0dc86c739f",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/aren0534/"
+      ],
+      "note": "Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.",
+      "component": {
+        "scope": "Kidney",
+        "url": "https://www.cancerimagingarchive.net/collection/aren0534/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "CPTAC-PDA",
+      "release_id": "r-1ae1ebc12cda026b",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-pda/"
+      ],
+      "note": "Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.",
+      "component": {
+        "scope": "Pancreas",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-pda/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "CPTAC-SAR",
+      "release_id": "r-704135b7ac9e2642",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/cptac-sar/"
+      ],
+      "note": "Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.",
+      "component": {
+        "scope": "Abdomen, Arm, Urinary Bladder, Chest, Craniocervical Region, Kidney, Leg, Retroperitoneal Space, Stomach, Uterus, Neck, and Head",
+        "url": "https://www.cancerimagingarchive.net/collection/cptac-sar/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "CMB-CRC",
+      "release_id": "r-fbb7d88e92c2f7c5",
+      "group": "review queue",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Abdominal CT series coverage, edition or primary evidence pending. See the original record."
+    },
+    {
+      "name": "AHEP0731",
+      "release_id": "r-7a2cf7c09b17d2f8",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=80969909"
+      ],
+      "note": "Hepatic response assessment and chest CT have different roles. Abdominal CT count unresolved.",
+      "component": {
+        "scope": "Liver trial",
+        "url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=80969909",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "Pancreatic-CT-CBCT-SEG",
+      "release_id": "r-86a91275107f2d93",
+      "group": "multiple modalities",
+      "tasks": [
+        {
+          "objective": "Deformable registration",
+          "annotation": "Organ contours",
+          "scope": null,
+          "evidence_url": "https://www.cancerimagingarchive.net/collection/pancreatic-ct-cbct-seg/"
+        }
+      ],
+      "claims": [
+        "ev-adc451bd13394f38",
+        "ev-42cf2bd0eedcf7db",
+        "ev-1658949d4301da71"
+      ],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/pancreatic-ct-cbct-seg/"
+      ],
+      "note": ""
+    },
+    {
+      "name": "Pelvic-Reference-Data",
+      "release_id": "r-20a4ee931932fdaa",
+      "group": "mixed collection",
+      "tasks": [],
+      "claims": [],
+      "sources": [
+        "https://www.cancerimagingarchive.net/collection/pelvic-reference-data/"
+      ],
+      "note": "Archive lists CT and this location. Joint series coverage and subject counts remain unresolved.",
+      "component": {
+        "scope": "Pelvis, Prostate Gland, and Anus",
+        "url": "https://www.cancerimagingarchive.net/collection/pelvic-reference-data/",
+        "modality": "CT"
+      }
+    },
+    {
+      "name": "CholecT50",
+      "release_id": "r-cec623fed2d14156",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "CholecTriplet 2021",
+      "release_id": "r-144e662f40a21850",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "EndoVis 2018-SWAS",
+      "release_id": "r-43d123c191533689",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "EndoVis 2019-SWSA",
+      "release_id": "r-7d8fc51f4ad2fb2d",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "m2cai16-tool",
+      "release_id": "r-9b0c18e520fc7586",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "Cholec80",
+      "release_id": "r-7852b0f4972c46f4",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "SAGES-CVS",
+      "release_id": "r-1dfac672d77b1fda",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "m2cai16-workflow",
+      "release_id": "r-a9ee1166ebe0125e",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "CholecTriplet2022",
+      "release_id": "r-66dc631c6da0520e",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "m2cai16-tool-locations",
+      "release_id": "r-df123fcd0c52257a",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "GIANA",
+      "release_id": "r-23779951aa9c8b86",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "EndoVis 2022-SimCol-to-3D",
+      "release_id": "r-4cbbc19a4c7732e4",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "KBD",
+      "release_id": "r-250067903134ed08",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "ROBUST-MIS",
+      "release_id": "r-7b9e63e09d0ea6d6",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "EndoVis22-P2ILF",
+      "release_id": "r-c467c9a9ec48af07",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "SegCol",
+      "release_id": "r-572ec375676f0fed",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "EndoVis23-SurgToolLoc",
+      "release_id": "r-14f048f697840995",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "EndoVis18-RSS",
+      "release_id": "r-6ee2093879bd48a7",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "PhaKIR",
+      "release_id": "r-7198f7b10296369b",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "SurgVU",
+      "release_id": "r-7c090ba3d1b185fb",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "CholecSeg8k",
+      "release_id": "r-63b8064da6b410a6",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "CholecInstanceSeg",
+      "release_id": "r-137eb5483194e203",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "Endoscapes2023",
+      "release_id": "r-736bae8333ef7e3a",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "The Dresden Surgical Anatomy Dataset",
+      "release_id": "r-bddbd412e873a13a",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "HiSWA-RLLS",
+      "release_id": "r-5cbca508a6fb72dc",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "HyperKvasir",
+      "release_id": "r-99f7fa16c868f353",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    },
+    {
+      "name": "SUN-SEG",
+      "release_id": "r-e6337a77b6c1d7f0",
+      "group": "excluded",
+      "tasks": [],
+      "claims": [],
+      "sources": [],
+      "note": "Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities."
+    }
+  ],
+  "edges": [
+    {
+      "from_release": "r-b1390c95a282393b",
+      "to_release": "r-3cd268e9762c791b",
+      "relation": "derived_from",
+      "description": "MSD describes a subset of LiTS patients. Exact scan identity is unresolved.",
+      "source_url": "https://arxiv.org/pdf/2106.05735"
+    },
+    {
+      "from_release": "r-b7a00151d932b583",
+      "to_release": "r-ef8eca9ffb5a4bed",
+      "relation": "derived_from",
+      "description": "The organizers explicitly extend AMOS with language tasks.",
+      "source_url": "https://zenodo.org/records/10992155"
+    },
+    {
+      "from_release": "r-59fa5fa3abf1cb2f",
+      "to_release": "r-1515c2195ec2c03b",
+      "relation": "derived_from",
+      "description": "Training reuses all 300 KiTS19 identifiers.",
+      "source_url": "https://kits-challenge.org/kits23/"
+    },
+    {
+      "from_release": "r-763546dd3733edab",
+      "to_release": "r-59fa5fa3abf1cb2f",
+      "relation": "derived_from",
+      "description": "Training includes the former 300 training cases.",
+      "source_url": "https://kits-challenge.org/kits23/"
+    },
+    {
+      "from_release": "r-763546dd3733edab",
+      "to_release": "r-1515c2195ec2c03b",
+      "relation": "derived_from",
+      "description": "Both earlier partitions recur in training.",
+      "source_url": "https://kits-challenge.org/kits23/"
+    },
+    {
+      "from_release": "r-f42afee4a8243029",
+      "to_release": "r-3cd268e9762c791b",
+      "relation": "derived_from",
+      "description": "Named source for four-organ reannotation.",
+      "source_url": "https://hdl.handle.net/10754/665793#page=7"
+    },
+    {
+      "from_release": "r-f42afee4a8243029",
+      "to_release": "r-1515c2195ec2c03b",
+      "relation": "derived_from",
+      "description": "Named source for four-organ reannotation.",
+      "source_url": "https://hdl.handle.net/10754/665793#page=7"
+    },
+    {
+      "from_release": "r-f42afee4a8243029",
+      "to_release": "r-a3f65060c57e1860",
+      "relation": "derived_from",
+      "description": "Named source for four-organ reannotation.",
+      "source_url": "https://hdl.handle.net/10754/665793#page=7"
+    },
+    {
+      "from_release": "r-f42afee4a8243029",
+      "to_release": "r-e020c88026b4f715",
+      "relation": "derived_from",
+      "description": "Named source for four-organ reannotation.",
+      "source_url": "https://hdl.handle.net/10754/665793#page=7"
+    },
+    {
+      "from_release": "r-f42afee4a8243029",
+      "to_release": "r-1da80a4b0c3ec020",
+      "relation": "derived_from",
+      "description": "Named source for four-organ reannotation.",
+      "source_url": "https://hdl.handle.net/10754/665793#page=7"
+    },
+    {
+      "from_release": "r-52a42cd843f3c584",
+      "to_release": "r-b1390c95a282393b",
+      "relation": "derived_from",
+      "description": "Named source of selected FLARE training data.",
+      "source_url": "https://flare.grand-challenge.org/Data/"
+    },
+    {
+      "from_release": "r-52a42cd843f3c584",
+      "to_release": "r-a3f65060c57e1860",
+      "relation": "derived_from",
+      "description": "Named source of selected FLARE training data.",
+      "source_url": "https://flare.grand-challenge.org/Data/"
+    },
+    {
+      "from_release": "r-52a42cd843f3c584",
+      "to_release": "r-e020c88026b4f715",
+      "relation": "derived_from",
+      "description": "Named source of selected FLARE training data.",
+      "source_url": "https://flare.grand-challenge.org/Data/"
+    },
+    {
+      "from_release": "r-52a42cd843f3c584",
+      "to_release": "r-1da80a4b0c3ec020",
+      "relation": "derived_from",
+      "description": "Named source of selected FLARE training data.",
+      "source_url": "https://flare.grand-challenge.org/Data/"
+    },
+    {
+      "from_release": "r-d7d4ddf2002ff168",
+      "to_release": "r-3cd268e9762c791b",
+      "relation": "derived_from",
+      "description": "CT-ORG reuses LiTS images with additional organ labels.",
+      "source_url": "https://www.cancerimagingarchive.net/collection/ct-org/"
+    },
+    {
+      "from_release": "r-20822f2ed9f03764",
+      "to_release": "r-60777b866ace05e7",
+      "relation": "derived_from",
+      "description": "The authors extend a subset from 16 to 19 structures and supply a patient crosswalk.",
+      "source_url": "https://github.com/Luoxd1996/RAOS"
+    },
+    {
+      "from_release": "r-fc2996915736a0ad",
+      "to_release": "r-d7fee76dbd7c5f42",
+      "relation": "related view",
+      "description": "CHAOS contributes to multimodal registration. CT and MRI membership require a crosswalk.",
+      "source_url": "https://learn2reg.grand-challenge.org/Datasets/"
+    },
+    {
+      "from_release": "r-763546dd3733edab",
+      "to_release": "r-7e88a6f48dca17c4",
+      "relation": "derived_from",
+      "description": "KiTS23 documents reuse of the KNIGHT training and test partitions.",
+      "source_url": "https://kits-challenge.org/kits23/"
+    }
+  ]
+}

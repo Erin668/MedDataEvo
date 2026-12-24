@@ -57,6 +57,10 @@ No verified edge recorded.
 - [src-e855e134b3a16834](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L2354)
 - [src-22eb5c6b8fcf1665](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L363)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
 ## Chest X-ray screening
 
 Uncertain · unresolved · [1](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93258420)

@@ -65,6 +65,12 @@ Latest verified release field: 2026-12-22
 - [src-af2504f7da995f47](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L5074)
 - [src-92fdc33873b7d134](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L559)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Stain normalization · Microscopy image + reference appearance · release task · ev-2552b7e5c3e45655
+
 ## Pathology screening
 
 Pathology · partial · [1](https://www.cancerimagingarchive.net/collection/sn-am/) [2](https://doi.org/10.1016/j.media.2020.101788)

@@ -70,6 +70,12 @@ Latest verified release field: 2026-12-23
 - [src-393fb62d187c2611](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L1266)
 - [src-4a28318c60fa1d72](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L282)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Multi-label classification · Frontal radiograph + Report-mined disease indicators · release task · ev-be3ab4e5e9d48d3d
+
 ## Chest X-ray screening
 
 Chest Radiography · partial · [1](https://www.kaggle.com/nih-chest-xrays/data) [2](https://github.com/Deepwise-AILab/ChestX-Det-Dataset) [3](https://arxiv.org/pdf/2010.14925) [4](https://data.mendeley.com/datasets/jctsfj2sfn/1) [5](https://node21.grand-challenge.org/Data/) [6](https://arxiv.org/pdf/2010.03975) [7](https://arxiv.org/abs/1711.05225) [8](https://www.nature.com/articles/s41597-021-01066-8) [9](https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest)

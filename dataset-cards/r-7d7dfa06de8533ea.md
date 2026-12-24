@@ -61,6 +61,12 @@ Latest verified release field: 2026-12-22
 - [src-1612a21c0d95f638](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L3442)
 - [src-60dc5936e20aea6f](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L444)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Glaucoma screening · Fundus photography image + image label · release task · ev-a675efbc105d1ef3
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://github.com/smilell/AG-CNN)

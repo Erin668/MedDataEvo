@@ -10,5 +10,25 @@
       "d-18fc32591089f4e7"
     ],
     "evidence_id": "ev-isic-series"
+  },
+  {
+    "family_id": "f-kits-challenges",
+    "name": "KiTS Challenge",
+    "members": [
+      "d-92f4c0ae8fde1578",
+      "d-8704955ab8524972",
+      "d-57e9558f47d67cb7"
+    ],
+    "evidence_id": "phase2a-f-kits-challenges"
+  },
+  {
+    "family_id": "f-flare-challenges",
+    "name": "FLARE Challenge",
+    "members": [
+      "d-f9945666610c5234",
+      "d-01be172c9f192e88",
+      "d-bc4d85fd524cb500"
+    ],
+    "evidence_id": "phase2a-f-flare-challenges"
   }
 ]

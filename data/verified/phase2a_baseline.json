@@ -1,0 +1,27 @@
+{
+  "releases": 1143,
+  "families": 1009,
+  "verified_families": 1,
+  "partial": 460,
+  "verified": 0,
+  "eligible": 397,
+  "fields": {
+    "access_type": 149,
+    "dataset_name": 1,
+    "homepage_url": 171,
+    "input_structure": 452,
+    "licence": 135,
+    "original_tasks": 420,
+    "output_structure": 418,
+    "release_year": 131,
+    "representation": 21,
+    "sample_representation": 21,
+    "supervision": 28,
+    "target_capabilities": 29
+  },
+  "identities": [
+    "r-0b045b0aa82c8765"
+  ],
+  "outstanding_issues": 919,
+  "missing_core": 1143
+}

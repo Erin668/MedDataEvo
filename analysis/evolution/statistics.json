@@ -291,21 +291,74 @@
       ]
     }
   },
-  "all": {
-    "nodes": 66,
-    "confirmed": 68,
-    "suspected": 6,
-    "transformations": 41,
+  "abdomen": {
+    "nodes": 21,
+    "confirmed": 13,
+    "suspected": 0,
+    "transformations": 8,
     "counts": {
       "New clinical data collection": 0,
       "Dataset expansion": 3,
-      "Re-annotation": 7,
-      "Annotation enrichment": 27,
-      "Task reformulation": 28,
-      "Multimodal integration": 7,
+      "Re-annotation": 1,
+      "Annotation enrichment": 5,
+      "Task reformulation": 1,
+      "Multimodal integration": 1,
+      "Synthetic annotation generation": 0,
+      "Dataset combination": 3,
+      "Benchmark construction": 3,
+      "Format conversion": 0
+    },
+    "events": {
+      "abd474": [
+        "Annotation enrichment",
+        "Dataset combination"
+      ],
+      "abd496": [
+        "Benchmark construction"
+      ],
+      "abd495": [
+        "Annotation enrichment",
+        "Dataset combination"
+      ],
+      "abd481": [
+        "Benchmark construction",
+        "Dataset combination"
+      ],
+      "abd492": [
+        "Annotation enrichment",
+        "Re-annotation"
+      ],
+      "abd493": [
+        "Benchmark construction",
+        "Dataset expansion"
+      ],
+      "abd480": [
+        "Annotation enrichment",
+        "Dataset expansion",
+        "Multimodal integration",
+        "Task reformulation"
+      ],
+      "abd485": [
+        "Annotation enrichment",
+        "Dataset expansion"
+      ]
+    }
+  },
+  "all": {
+    "nodes": 87,
+    "confirmed": 81,
+    "suspected": 6,
+    "transformations": 49,
+    "counts": {
+      "New clinical data collection": 0,
+      "Dataset expansion": 6,
+      "Re-annotation": 8,
+      "Annotation enrichment": 32,
+      "Task reformulation": 29,
+      "Multimodal integration": 8,
       "Synthetic annotation generation": 7,
-      "Dataset combination": 9,
-      "Benchmark construction": 18,
+      "Dataset combination": 12,
+      "Benchmark construction": 21,
       "Format conversion": 4
     },
     "events": {
@@ -500,6 +553,39 @@
         "Benchmark construction",
         "Dataset expansion",
         "Task reformulation"
+      ],
+      "abd474": [
+        "Annotation enrichment",
+        "Dataset combination"
+      ],
+      "abd496": [
+        "Benchmark construction"
+      ],
+      "abd495": [
+        "Annotation enrichment",
+        "Dataset combination"
+      ],
+      "abd481": [
+        "Benchmark construction",
+        "Dataset combination"
+      ],
+      "abd492": [
+        "Annotation enrichment",
+        "Re-annotation"
+      ],
+      "abd493": [
+        "Benchmark construction",
+        "Dataset expansion"
+      ],
+      "abd480": [
+        "Annotation enrichment",
+        "Dataset expansion",
+        "Multimodal integration",
+        "Task reformulation"
+      ],
+      "abd485": [
+        "Annotation enrichment",
+        "Dataset expansion"
       ]
     }
   }

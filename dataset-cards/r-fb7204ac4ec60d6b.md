@@ -61,6 +61,12 @@ Latest verified release field: 2026-12-22
 - [src-c6276f36eb6d464d](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L3090)
 - [src-c9793acdc2723970](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L422)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Arteriovenous ratio estimation · Fundus photography image + image ratio · release task · ev-9c8cc189e4f70a0c
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://eye.medicine.uiowa.edu/inspire-datasets)

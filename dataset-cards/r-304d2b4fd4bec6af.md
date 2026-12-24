@@ -61,6 +61,12 @@ Latest verified release field: 2026-12-22
 - [src-06e8d8b8675ca64d](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L626)
 - [src-6cfa456f6a1e317a](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L216)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Attribute recognition · Infrared eye photography image + lighting conditions · release task · ev-f055ea6ab3f1e6cb
+
 ## Ophthalmology screening
 
 Adjacent · partial · [1](https://mrl.cs.vsb.cz/eyedataset.html)

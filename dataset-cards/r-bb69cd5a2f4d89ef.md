@@ -69,6 +69,12 @@ Latest verified release field: 2026-12-22
 - [src-0f918ce3c5af6823](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L6930)
 - [src-ad71bfbe2f73d6b1](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L714)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Breast tissue localization · Whole-slide image + region contours · 30 whole slides · ev-e2074632219983da
+
 ## Pathology screening
 
 Pathology · partial · [1](https://iciar2018-challenge.grand-challenge.org/Dataset/) [2](https://doi.org/10.1016/j.media.2019.05.010) [3](https://www.sciencedirect.com/science/article/pii/S1361841518307941)

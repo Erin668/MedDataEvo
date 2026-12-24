@@ -61,6 +61,12 @@ Latest verified release field: 2026-12-22
 - [src-866703ce8fc902b9](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L3490)
 - [src-86688cd94f76aeee](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L447)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Vessel segmentation · Fundus photography image + pixel masks · release task · ev-575cbb0286f477ba
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://www.nature.com/articles/s41597-022-01564-3)

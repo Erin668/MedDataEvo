@@ -61,6 +61,12 @@ Latest verified release field: 2026-12-22
 - [src-66475574e0aea914](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L258)
 - [src-5bb6fcdce928a247](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L180)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Retinal disease classification · Retinal OCT image + Four classes · Train, validation and test folders · ev-c481ce9cdb64d25b
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://www.kaggle.com/api/v1/datasets/view/paultimothymooney/kermany2018) [2](https://data.mendeley.com/datasets/rscbjbr9sj/3)

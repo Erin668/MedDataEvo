@@ -69,6 +69,12 @@ Latest verified release field: 2026-12-22
 - [src-755a7794d9c226ba](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L18370)
 - [src-256dfbddab847c9f](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1543)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Finding classification · Frames + Finding labels · release task · ev-cb3acac657e04799
+
 ## Endoscopy screening
 
 Endoscopy · partial · [1](https://cvlab.eti.pg.gda.pl/en/publications/endoscopy-dataset)

@@ -65,6 +65,14 @@ Latest verified release field: 2026-12-23
 - [src-04ec639941476005](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L10594)
 - [src-fa9111867355158f](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L988)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Drug resistance prediction · Chest CT + Resistance · release task · ev-a8be816595c27956
+- Severity scoring · Chest CT + Severity · release task · ev-a8be816595c27956
+- Tuberculosis typing · Chest CT + TB type · release task · ev-a8be816595c27956
+
 ## Chest CT screening
 
 Thoracic Ct · partial · [1](https://www.imageclef.org/2018/tuberculosis)
@@ -80,3 +88,12 @@ Task scope
 - [derived_from](r-fec7082b862c58ea.md) — TB typing expansion including repeated patients [Source](https://www.imageclef.org/2018/tuberculosis)
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
+
+## Abdominal CT screening
+
+Excluded · Source not established
+
+Imported target outside abdominal CT.
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)

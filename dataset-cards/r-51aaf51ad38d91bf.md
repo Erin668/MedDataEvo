@@ -54,7 +54,7 @@ No verified edge recorded.
 
 ## Evidence
 
-Latest verified release field: 2026-12-23
+Latest verified release field: 2026-12-24
 
 [MIDRC-RICORD-1B — www.cancerimagingarchive.net](https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/) — Documented medical specialty = &#91;'Radiology'&#93;, imaging modality = &#91;'Chest CT'&#93;, anatomical region = &#91;'Chest'&#93;, input structure = Negative thoracic CT, output structure = COVID-negative status, annotation type = &#91;'COVID-negative status'&#93;, annotation granularity = Examination, original tasks = &#91;'Negative control evaluation'&#93;, number of patients = 117, number of volumes = 120, homepage url = https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/
 
@@ -62,8 +62,18 @@ Latest verified release field: 2026-12-23
 
 [MIDRC-RICORD-1B — www.cancerimagingarchive.net](https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/) — Documented licence = CC BY-NC 4.0, access type = TCIA download under stated file licence
 
+[MIDRC-RICORD-1B](https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/) — MIDRC-RICORD-1B denotes MIDRC-RICORD-1B. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision.
+
 - [src-0be46f6a4349454d](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L8242)
 - [src-a63fc4ffcf10de9c](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L841)
+
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: representation, scale.
+
+Identity evidence: [MIDRC-RICORD-1B](https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/).
+
+- Negative control evaluation · Negative thoracic CT + COVID-negative status · release task · ev-e43fb944ea9c052e
 
 ## Chest CT screening
 
@@ -79,3 +89,12 @@ Task scope
 
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
+
+## Abdominal CT screening
+
+Excluded · Source not established
+
+Imported target outside abdominal CT.
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)

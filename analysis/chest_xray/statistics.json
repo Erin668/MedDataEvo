@@ -27,8 +27,8 @@
     "phantom": 1,
     "excluded": 23
   },
-  "fully_verified": 0,
-  "partial": 44,
+  "fully_verified": 3,
+  "partial": 41,
   "component_only": 18,
   "unresolved": 21,
   "excluded": 23,
@@ -58,6 +58,11 @@
     "subsequent_tasks": 4,
     "access_type": 17,
     "licence": 15,
+    "dataset_name": 10,
+    "representation": 7,
+    "supervision": 7,
+    "target_capabilities": 6,
+    "sample_representation": 4,
     "number_of_qa_pairs": 0,
     "number_of_annotators": 6,
     "official_split": 2

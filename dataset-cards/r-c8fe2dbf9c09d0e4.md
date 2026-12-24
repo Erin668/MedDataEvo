@@ -61,6 +61,13 @@ Latest verified release field: 2026-12-22
 - [src-3b1e2aad71efa586](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L18002)
 - [src-44ca38763ab21666](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1520)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: mixed. Eligible analyses: none.
+
+- Anatomy and instrument segmentation · Temporal sampling unit requires confirmation · 2256 frames from 30 videos · ev-611f163d8245118e
+- Phase recognition · Ophthalmic surgical video sequence + phase labels · 56 videos · ev-611f163d8245118e
+
 ## Endoscopy screening
 
 Excluded · [1](https://github.com/Negin-Ghamsarian/Cataract-1K) [2](https://github.com/Negin-Ghamsarian/Cataract-1K/blob/main/README.md)

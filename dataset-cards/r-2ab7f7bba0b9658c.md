@@ -72,6 +72,12 @@ Latest verified release field: 2026-12-23
 - [src-0c80f81d781e6015](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L1362)
 - [src-c14dd89115cdb628](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L288)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Three-class classification · PA image with metadata + COVID-19, pneumonia or normal · release task · ev-14310fa74da92024
+
 ## Chest X-ray screening
 
 Chest Radiography · partial · [1](https://data.mendeley.com/datasets/jctsfj2sfn/1)

@@ -1149,6 +1149,363 @@
       <data key="d18">[3, -1]</data>
       <data key="d19">["https://www.imageclef.org/2018/tuberculosis"]</data>
     </node>
+    <node id="abd474">
+      <data key="d5">abdomen</data>
+      <data key="d6">abd474</data>
+      <data key="d7">CT-ORG</data>
+      <data key="d8">2020</data>
+      <data key="d9">Study or challenge edition</data>
+      <data key="d10">Abdomen imaging</data>
+      <data key="d11">Abdomen/Chest CT volume</data>
+      <data key="d12">Liver, kidneys, bladder, lungs and bones with brain on a subset</data>
+      <data key="d13">Segmentation</data>
+      <data key="d14">Liver, kidneys, bladder, lungs and bones with brain on a subset</data>
+      <data key="d15">Mixed coverage. Some images originate in LiTS.</data>
+      <data key="d16">["ZV"]</data>
+      <data key="d17">r-d7d4ddf2002ff168</data>
+      <data key="d18">[0, -1]</data>
+      <data key="d19">["https://www.cancerimagingarchive.net/collection/ct-org/"]</data>
+    </node>
+    <node id="abd485">
+      <data key="d5">abdomen</data>
+      <data key="d6">abd485</data>
+      <data key="d7">RAOS</data>
+      <data key="d8">2024</data>
+      <data key="d9">Study or challenge edition</data>
+      <data key="d10">Abdomen imaging</data>
+      <data key="d11">Abdomen CT/MRI volume</data>
+      <data key="d12">19 organ annotations</data>
+      <data key="d13">Segmentation</data>
+      <data key="d14">19 organ annotations</data>
+      <data key="d15">413 Clinical CT component</data>
+      <data key="d16">["ZW"]</data>
+      <data key="d17">r-20822f2ed9f03764</data>
+      <data key="d18">[3, 4]</data>
+      <data key="d19">["https://github.com/Luoxd1996/RAOS"]</data>
+    </node>
+    <node id="abd547">
+      <data key="d5">abdomen</data>
+      <data key="d6">abd547</data>
+      <data key="d7">BTCV research subset</data>
+      <data key="d8">2021</data>
+      <data key="d9">Study or challenge edition</data>
+      <data key="d10">Abdomen imaging</data>
+      <data key="d11">Abdomen CT volume</data>
+      <data key="d12">13 organ masks</data>
+      <data key="d13">Segmentation</data>
+      <data key="d14">13 organ masks</data>
+      <data key="d15">UNETR documents a 30-subject research subset. Synapse did not expose a full manifest. Original catalogue URL retained for version checks.</data>
+      <data key="d16">["ZA"]</data>
+      <data key="d17">r-6cc77189496164a5</data>
+      <data key="d18">[0, 3]</data>
+      <data key="d19">["https://arxiv.org/pdf/2103.10504"]</data>
+    </node>
+    <node id="abd487">
+      <data key="d5">abdomen</data>
+      <data key="d6">abd487</data>
+      <data key="d7">LiTS</data>
+      <data key="d8">2017</data>
+      <data key="d9">Study or challenge edition</data>
+      <data key="d10">Liver imaging</data>
+      <data key="d11">Liver CT volume</data>
+      <data key="d12">Liver and lesion masks</data>
+      <data key="d13">Liver segmentation, Tumour segmentation</data>
+      <data key="d14">Liver and lesion masks</data>
+      <data key="d15">Online publication 2022, print 2023. Seven sites. Both targets share scans. Original catalogue URL retained for version checks.</data>
+      <data key="d16">["ZB"]</data>
+      <data key="d17">r-3cd268e9762c791b</data>
+      <data key="d18">[1, -1]</data>
+      <data key="d19">["https://pmc.ncbi.nlm.nih.gov/articles/PMC10631490/"]</data>
+    </node>
+    <node id="abd496">
+      <data key="d5">abdomen</data>
+      <data key="d6">abd496</data>
+      <data key="d7">MSD Liver</data>
+      <data key="d8">2021</data>
+      <data key="d9">Study or challenge edition</data>
+      <data key="d10">Liver imaging</data>
+      <data key="d11">Liver CT volume</data>
+      <data key="d12">Liver and tumour masks</data>
+      <data key="d13">Segmentation</data>
+      <data key="d14">Liver and tumour masks</data>
+      <data key="d15">Decathlon preprint. </data>
+      <data key="d16">["ZC"]</data>
+      <data key="d17">r-b1390c95a282393b</data>
+      <data key="d18">[2, -1]</data>
+      <data key="d19">["https://arxiv.org/pdf/2106.05735"]</data>
+    </node>
+    <node id="abd488">
+      <data key="d5">abdomen</data>
+      <data key="d6">abd488</data>
+      <data key="d7">NIH Pancreas</data>
+      <data key="d8">2015</data>
+      <data key="d9">Archive v1</data>
+      <data key="d10">Pancreas imaging</data>
+      <data key="d11">Pancreas CT volume</data>
+      <data key="d12">Pancreatic masks</data>
+      <data key="d13">Segmentation</data>
+      <data key="d14">Pancreatic masks</data>
+      <data key="d15">Crops 25 and 70 duplicate case 2. Archive summary and current files differ.</data>
+      <data key="d16">["ZD"]</data>
+      <data key="d17">r-1da80a4b0c3ec020</data>
+      <data key="d18">[3, -1]</data>
+      <data key="d19">["https://www.cancerimagingarchive.net/collection/pancreas-ct/"]</data>
+    </node>
+    <node id="abd495">
+      <data key="d5">abdomen</data>
+      <data key="d6">abd495</data>
+      <data key="d7">AbdomenCT-1K</data>
+      <data key="d8">2020</data>
+      <data key="d9">Study or challenge edition</data>
+      <data key="d10">Abdomen imaging</data>
+      <data key="d11">Abdomen CT volume</data>
+      <data key="d12">Four organ masks</data>
+      <data key="d13">Segmentation</data>
+      <data key="d14">Four organ masks</data>
+      <data key="d15">201 LiTS, 300 KiTS, 61 MSD spleen, 420 MSD pancreas, 80 NIH, 50 Nanjing</data>
+      <data key="d16">["ZE"]</data>
+      <data key="d17">r-f42afee4a8243029</data>
+      <data key="d18">[1, 0]</data>
+      <data key="d19">["https://hdl.handle.net/10754/665793#page=7"]</data>
+    </node>
+    <node id="abd481">
+      <data key="d5">abdomen</data>
+      <data key="d6">abd481</data>
+      <data key="d7">FLARE21</data>
+      <data key="d8">2021</data>
+      <data key="d9">Study or challenge edition</data>
+      <data key="d10">Abdomen imaging</data>
+      <data key="d11">Abdomen CT volume</data>
+      <data key="d12">Four organ masks</data>
+      <data key="d13">Organ segmentation</data>
+      <data key="d14">Four organ masks</data>
+      <data key="d15">511 volumes</data>
+      <data key="d16">["ZF", "ZU"]</data>
+      <data key="d17">r-52a42cd843f3c584</data>
+      <data key="d18">[2, 0]</data>
+      <data key="d19">["https://github.com/JunMa11/FLARE/blob/main/README.md", "https://flare.grand-challenge.org/Data/"]</data>
+    </node>
+    <node id="abd498">
+      <data key="d5">abdomen</data>
+      <data key="d6">abd498</data>
+      <data key="d7">MSD Pancreas</data>
+      <data key="d8">2021</data>
+      <data key="d9">Study or challenge edition</data>
+      <data key="d10">Pancreas imaging</data>
+      <data key="d11">Pancreas CT volume</data>
+      <data key="d12">Pancreas and mass masks</data>
+      <data key="d13">Segmentation</data>
+      <data key="d14">Pancreas and mass masks</data>
+      <data key="d15">Decathlon preprint. The published split 282 + 139 differs from the stated 420 volumes. Reconciliation pending.</data>
+      <data key="d16">["ZG"]</data>
+      <data key="d17">r-a3f65060c57e1860</data>
+      <data key="d18">[1, 1]</data>
+      <data key="d19">["https://arxiv.org/pdf/2106.05735"]</data>
+    </node>
+    <node id="abd500">
+      <data key="d5">abdomen</data>
+      <data key="d6">abd500</data>
+      <data key="d7">MSD Spleen</data>
+      <data key="d8">2021</data>
+      <data key="d9">Study or challenge edition</data>
+      <data key="d10">Spleen imaging</data>
+      <data key="d11">Spleen CT volume</data>
+      <data key="d12">Spleen masks</data>
+      <data key="d13">Segmentation</data>
+      <data key="d14">Spleen masks</data>
+      <data key="d15">Decathlon preprint. </data>
+      <data key="d16">["ZH"]</data>
+      <data key="d17">r-e020c88026b4f715</data>
+      <data key="d18">[2, 1]</data>
+      <data key="d19">["https://arxiv.org/pdf/2106.05735"]</data>
+    </node>
+    <node id="abd491">
+      <data key="d5">abdomen</data>
+      <data key="d6">abd491</data>
+      <data key="d7">KiTS19</data>
+      <data key="d8">2019</data>
+      <data key="d9">Study or challenge edition</data>
+      <data key="d10">Kidney imaging</data>
+      <data key="d11">Kidney CT volume</data>
+      <data key="d12">Kidney and tumour masks</data>
+      <data key="d13">Kidney segmentation, Tumour segmentation</data>
+      <data key="d14">Kidney and tumour masks</data>
+      <data key="d15">210 Public development, 90 Held out</data>
+      <data key="d16">["ZI"]</data>
+      <data key="d17">r-1515c2195ec2c03b</data>
+      <data key="d18">[0, 0]</data>
+      <data key="d19">["https://arxiv.org/abs/1904.00445"]</data>
+    </node>
+    <node id="abd492">
+      <data key="d5">abdomen</data>
+      <data key="d6">abd492</data>
+      <data key="d7">KiTS21</data>
+      <data key="d8">2021</data>
+      <data key="d9">Study or challenge edition</data>
+      <data key="d10">Kidney imaging</data>
+      <data key="d11">Kidney CT volume</data>
+      <data key="d12">Multiple delineations per instance</data>
+      <data key="d13">Segmentation</data>
+      <data key="d14">Multiple delineations per instance</data>
+      <data key="d15">300 Training IDs 00000 through 00299</data>
+      <data key="d16">["ZJ"]</data>
+      <data key="d17">r-59fa5fa3abf1cb2f</data>
+      <data key="d18">[0, 1]</data>
+      <data key="d19">["https://github.com/neheller/kits21"]</data>
+    </node>
+    <node id="abd493">
+      <data key="d5">abdomen</data>
+      <data key="d6">abd493</data>
+      <data key="d7">KiTS23</data>
+      <data key="d8">2023</data>
+      <data key="d9">Study or challenge edition</data>
+      <data key="d10">Kidney imaging</data>
+      <data key="d11">Kidney CT volume</data>
+      <data key="d12">Kidney, tumour and cyst labels</data>
+      <data key="d13">Segmentation</data>
+      <data key="d14">Kidney, tumour and cyst labels</data>
+      <data key="d15">599 Full challenge, 489 Training, 110 Test</data>
+      <data key="d16">["ZK"]</data>
+      <data key="d17">r-763546dd3733edab</data>
+      <data key="d18">[0, 2]</data>
+      <data key="d19">["https://kits-challenge.org/kits23/"]</data>
+    </node>
+    <node id="abd479">
+      <data key="d5">abdomen</data>
+      <data key="d6">abd479</data>
+      <data key="d7">AMOS</data>
+      <data key="d8">2022</data>
+      <data key="d9">Study or challenge edition</data>
+      <data key="d10">Abdomen imaging</data>
+      <data key="d11">Abdomen CT/MRI volume</data>
+      <data key="d12">15 organ masks</data>
+      <data key="d13">Segmentation</data>
+      <data key="d14">15 organ masks</data>
+      <data key="d15"> Original catalogue URL retained for version checks.</data>
+      <data key="d16">["ZL"]</data>
+      <data key="d17">r-ef8eca9ffb5a4bed</data>
+      <data key="d18">[1, 2]</data>
+      <data key="d19">["https://arxiv.org/abs/2206.08023"]</data>
+    </node>
+    <node id="abd480">
+      <data key="d5">abdomen</data>
+      <data key="d6">abd480</data>
+      <data key="d7">AMOS-MM</data>
+      <data key="d8">2024</data>
+      <data key="d9">Study or challenge edition</data>
+      <data key="d10">Abdomen imaging</data>
+      <data key="d11">Abdomen Medical imaging volume</data>
+      <data key="d12">Descriptions and question answers</data>
+      <data key="d13">Report generation, Visual question answering</data>
+      <data key="d14">Descriptions and question answers</data>
+      <data key="d15">Challenge design. The complete modality breakdown and released payload require confirmation.</data>
+      <data key="d16">["ZM"]</data>
+      <data key="d17">r-b7a00151d932b583</data>
+      <data key="d18">[2, 2]</data>
+      <data key="d19">["https://zenodo.org/records/10992155"]</data>
+    </node>
+    <node id="abd476">
+      <data key="d5">abdomen</data>
+      <data key="d6">abd476</data>
+      <data key="d7">AbdomenAtlas</data>
+      <data key="d8">2024</data>
+      <data key="d9">Study or challenge edition</data>
+      <data key="d10">Abdomen imaging</data>
+      <data key="d11">Abdomen CT volume</data>
+      <data key="d12">Anatomical masks</data>
+      <data key="d13">Segmentation</data>
+      <data key="d14">Anatomical masks</data>
+      <data key="d15">Unversioned import. Paper and public distribution use different denominators.</data>
+      <data key="d16">["ZN", "ZO"]</data>
+      <data key="d17">r-b5f5bdc092e283a5</data>
+      <data key="d18">[3, 2]</data>
+      <data key="d19">["https://pubmed.ncbi.nlm.nih.gov/39116766/", "https://github.com/MrGiovanni/SuPreM"]</data>
+    </node>
+    <node id="abd482">
+      <data key="d5">abdomen</data>
+      <data key="d6">abd482</data>
+      <data key="d7">FLARE22</data>
+      <data key="d8">2022</data>
+      <data key="d9">Study or challenge edition</data>
+      <data key="d10">Abdomen imaging</data>
+      <data key="d11">Abdomen CT volume</data>
+      <data key="d12">13 organ masks</data>
+      <data key="d13">Organ segmentation</data>
+      <data key="d14">13 organ masks</data>
+      <data key="d15">50 Labelled training, 2000 Unlabelled training</data>
+      <data key="d16">["ZP"]</data>
+      <data key="d17">r-6d500f4558304150</data>
+      <data key="d18">[1, 3]</data>
+      <data key="d19">["https://github.com/JunMa11/FLARE/blob/main/README.md"]</data>
+    </node>
+    <node id="abd483">
+      <data key="d5">abdomen</data>
+      <data key="d6">abd483</data>
+      <data key="d7">FLARE23</data>
+      <data key="d8">2023</data>
+      <data key="d9">Study or challenge edition</data>
+      <data key="d10">Abdomen imaging</data>
+      <data key="d11">Abdomen CT volume</data>
+      <data key="d12">Organ and pan-cancer segmentation labels</data>
+      <data key="d13">Organ segmentation, Tumour segmentation</data>
+      <data key="d14">Organ and pan-cancer segmentation labels</data>
+      <data key="d15">4000 Training, 2200 Partial labels, 1800 Unlabelled</data>
+      <data key="d16">["ZQ"]</data>
+      <data key="d17">r-db76f69c2c6a55ce</data>
+      <data key="d18">[2, 3]</data>
+      <data key="d19">["https://codalab.lisn.upsaclay.fr/competitions/12239"]</data>
+    </node>
+    <node id="abd484">
+      <data key="d5">abdomen</data>
+      <data key="d6">abd484</data>
+      <data key="d7">WORD</data>
+      <data key="d8">2021</data>
+      <data key="d9">Study or challenge edition</data>
+      <data key="d10">Abdomen imaging</data>
+      <data key="d11">Abdomen CT volume</data>
+      <data key="d12">16 organ masks</data>
+      <data key="d13">Segmentation</data>
+      <data key="d14">16 organ masks</data>
+      <data key="d15">30495 Across 150 volumes</data>
+      <data key="d16">["ZR"]</data>
+      <data key="d17">r-60777b866ace05e7</data>
+      <data key="d18">[3, 3]</data>
+      <data key="d19">["https://arxiv.org/abs/2111.02403"]</data>
+    </node>
+    <node id="abd499">
+      <data key="d5">abdomen</data>
+      <data key="d6">abd499</data>
+      <data key="d7">MSD Vessels</data>
+      <data key="d8">2021</data>
+      <data key="d9">Study or challenge edition</data>
+      <data key="d10">Liver imaging</data>
+      <data key="d11">Liver CT volume</data>
+      <data key="d12">Hepatic vessels and tumour masks</data>
+      <data key="d13">Segmentation</data>
+      <data key="d14">Hepatic vessels and tumour masks</data>
+      <data key="d15">Decathlon preprint. </data>
+      <data key="d16">["ZS"]</data>
+      <data key="d17">r-eabf170b18932411</data>
+      <data key="d18">[1, 4]</data>
+      <data key="d19">["https://arxiv.org/pdf/2106.05735"]</data>
+    </node>
+    <node id="abd501">
+      <data key="d5">abdomen</data>
+      <data key="d6">abd501</data>
+      <data key="d7">MSD Colon</data>
+      <data key="d8">2021</data>
+      <data key="d9">Study or challenge edition</data>
+      <data key="d10">Colon imaging</data>
+      <data key="d11">Colon CT volume</data>
+      <data key="d12">Primary colon tumour masks</data>
+      <data key="d13">Segmentation</data>
+      <data key="d14">Primary colon tumour masks</data>
+      <data key="d15">Decathlon preprint. </data>
+      <data key="d16">["ZT"]</data>
+      <data key="d17">r-9c830a93834f354b</data>
+      <data key="d18">[2, 4]</data>
+      <data key="d19">["https://arxiv.org/pdf/2106.05735"]</data>
+    </node>
     <edge source="cx" target="jpg">
       <data key="d20">True</data>
       <data key="d21">mimic</data>
@@ -2119,10 +2476,179 @@
       <data key="d28">The organizers explicitly describe additional patients and scans for typing and a severity task.</data>
       <data key="d30">["https://www.imageclef.org/2018/tuberculosis"]</data>
     </edge>
+    <edge source="abd487" target="abd474">
+      <data key="d20">True</data>
+      <data key="d21">abdomen</data>
+      <data key="d22">E75</data>
+      <data key="d23">abd487</data>
+      <data key="d24">abd474</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Dataset combination"]</data>
+      <data key="d29">["ZV"]</data>
+      <data key="d28">CT-ORG identifies LiTS as a source for additional organ masks.</data>
+      <data key="d30">["https://www.cancerimagingarchive.net/collection/ct-org/"]</data>
+    </edge>
+    <edge source="abd487" target="abd496">
+      <data key="d20">True</data>
+      <data key="d21">abdomen</data>
+      <data key="d22">E77</data>
+      <data key="d23">abd487</data>
+      <data key="d24">abd496</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Benchmark construction"]</data>
+      <data key="d29">["ZC"]</data>
+      <data key="d28">The authors identify a subset of LiTS patients. The full scan intersection is unknown.</data>
+      <data key="d30">["https://arxiv.org/pdf/2106.05735"]</data>
+    </edge>
+    <edge source="abd487" target="abd495">
+      <data key="d20">True</data>
+      <data key="d21">abdomen</data>
+      <data key="d22">E81</data>
+      <data key="d23">abd487</data>
+      <data key="d24">abd495</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Dataset combination"]</data>
+      <data key="d29">["ZE"]</data>
+      <data key="d28">The authors name this source in the four-organ pool.</data>
+      <data key="d30">["https://hdl.handle.net/10754/665793#page=7"]</data>
+    </edge>
+    <edge source="abd496" target="abd481">
+      <data key="d20">True</data>
+      <data key="d21">abdomen</data>
+      <data key="d22">E85</data>
+      <data key="d23">abd496</data>
+      <data key="d24">abd481</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Dataset combination", "Benchmark construction"]</data>
+      <data key="d29">["ZU"]</data>
+      <data key="d28">The challenge lists this source among its adapted datasets.</data>
+      <data key="d30">["https://flare.grand-challenge.org/Data/"]</data>
+    </edge>
+    <edge source="abd488" target="abd481">
+      <data key="d20">True</data>
+      <data key="d21">abdomen</data>
+      <data key="d22">E86</data>
+      <data key="d23">abd488</data>
+      <data key="d24">abd481</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Dataset combination", "Benchmark construction"]</data>
+      <data key="d29">["ZU"]</data>
+      <data key="d28">The challenge lists this source among its adapted datasets.</data>
+      <data key="d30">["https://flare.grand-challenge.org/Data/"]</data>
+    </edge>
+    <edge source="abd498" target="abd495">
+      <data key="d20">True</data>
+      <data key="d21">abdomen</data>
+      <data key="d22">E83</data>
+      <data key="d23">abd498</data>
+      <data key="d24">abd495</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Dataset combination"]</data>
+      <data key="d29">["ZE"]</data>
+      <data key="d28">The authors name this source in the four-organ pool.</data>
+      <data key="d30">["https://hdl.handle.net/10754/665793#page=7"]</data>
+    </edge>
+    <edge source="abd500" target="abd495">
+      <data key="d20">True</data>
+      <data key="d21">abdomen</data>
+      <data key="d22">E84</data>
+      <data key="d23">abd500</data>
+      <data key="d24">abd495</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Dataset combination"]</data>
+      <data key="d29">["ZE"]</data>
+      <data key="d28">The authors name this source in the four-organ pool.</data>
+      <data key="d30">["https://hdl.handle.net/10754/665793#page=7"]</data>
+    </edge>
+    <edge source="abd500" target="abd481">
+      <data key="d20">True</data>
+      <data key="d21">abdomen</data>
+      <data key="d22">E87</data>
+      <data key="d23">abd500</data>
+      <data key="d24">abd481</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Dataset combination", "Benchmark construction"]</data>
+      <data key="d29">["ZU"]</data>
+      <data key="d28">The challenge lists this source among its adapted datasets.</data>
+      <data key="d30">["https://flare.grand-challenge.org/Data/"]</data>
+    </edge>
+    <edge source="abd491" target="abd492">
+      <data key="d20">True</data>
+      <data key="d21">abdomen</data>
+      <data key="d22">E78</data>
+      <data key="d23">abd491</data>
+      <data key="d24">abd492</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Re-annotation", "Annotation enrichment"]</data>
+      <data key="d29">["ZK", "ZJ"]</data>
+      <data key="d28">Cases 0 through 299 become training data with multiple delineations [ZJ].</data>
+      <data key="d30">["https://kits-challenge.org/kits23/", "https://github.com/neheller/kits21"]</data>
+    </edge>
+    <edge source="abd491" target="abd495">
+      <data key="d20">True</data>
+      <data key="d21">abdomen</data>
+      <data key="d22">E82</data>
+      <data key="d23">abd491</data>
+      <data key="d24">abd495</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Dataset combination"]</data>
+      <data key="d29">["ZE"]</data>
+      <data key="d28">The authors name this source in the four-organ pool.</data>
+      <data key="d30">["https://hdl.handle.net/10754/665793#page=7"]</data>
+    </edge>
+    <edge source="abd492" target="abd493">
+      <data key="d20">True</data>
+      <data key="d21">abdomen</data>
+      <data key="d22">E79</data>
+      <data key="d23">abd492</data>
+      <data key="d24">abd493</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Dataset expansion", "Benchmark construction"]</data>
+      <data key="d29">["ZK"]</data>
+      <data key="d28">Training retains cases 0 through 299. Additional cases extend the benchmark.</data>
+      <data key="d30">["https://kits-challenge.org/kits23/"]</data>
+    </edge>
+    <edge source="abd479" target="abd480">
+      <data key="d20">True</data>
+      <data key="d21">abdomen</data>
+      <data key="d22">E80</data>
+      <data key="d23">abd479</data>
+      <data key="d24">abd480</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Dataset expansion", "Annotation enrichment", "Task reformulation", "Multimodal integration"]</data>
+      <data key="d29">["ZM"]</data>
+      <data key="d28">The challenge adds reporting and question answering to the AMOS programme.</data>
+      <data key="d30">["https://zenodo.org/records/10992155"]</data>
+    </edge>
+    <edge source="abd484" target="abd485">
+      <data key="d20">True</data>
+      <data key="d21">abdomen</data>
+      <data key="d22">E76</data>
+      <data key="d23">abd484</data>
+      <data key="d24">abd485</data>
+      <data key="d25">derivation</data>
+      <data key="d26">confirmed</data>
+      <data key="d27">["Annotation enrichment", "Dataset expansion"]</data>
+      <data key="d29">["ZW"]</data>
+      <data key="d28">The overlap list identifies WORD cases extended from 16 to 19 structures.</data>
+      <data key="d30">["https://github.com/Luoxd1996/RAOS"]</data>
+    </edge>
     <data key="d0">True</data>
     <data key="d1">all</data>
     <data key="d2">data/verified/evolution.json</data>
     <data key="d3">{"New clinical data collection": "Newly acquired patient imaging or procedures documented for a derivative. Reader studies count separately from acquisition.", "Dataset expansion": "Additional observations relative to a specified parent, including previously recorded material.", "Re-annotation": "A fresh reading of an existing clinical observation, including independently dictated interpretations.", "Annotation enrichment": "Additional target information or finer granularity on observations, including a new localization layer.", "Task reformulation": "A different prediction target or prediction unit. A change in input alone is insufficient.", "Multimodal integration": "A distinct linked signal such as gaze, audio or clinical covariates is introduced.", "Synthetic annotation generation": "Software generates labels, relations or questions. Generated pixels are not implied.", "Dataset combination": "Several documented source collections or partitions are assembled for the target.", "Benchmark construction": "An explicit evaluation protocol or challenge track is constructed.", "Format conversion": "Re-encoding or resizing existing observations into a standardized image representation."}</data>
-    <data key="d4">{"2016-test": {"title": "ISIC classification manifest 2016-test", "url": "https://isic-archive.s3.amazonaws.com/challenges/2016/ISBI2016_ISIC_Part3_Test_GroundTruth.csv", "sha256": "8f7718bfe5ed110e0235b0d9afc40fe89e52610c5687cc9cd7dd0c23352b82ce"}, "2016-train": {"title": "ISIC classification manifest 2016-train", "url": "https://isic-archive.s3.amazonaws.com/challenges/2016/ISBI2016_ISIC_Part3_Training_GroundTruth.csv", "sha256": "0ffadd63b7cec650cddfbe5df54d1d3167453fe6004c2bbf05824184b0c4d405"}, "2017-test": {"title": "ISIC classification manifest 2017-test", "url": "https://isic-archive.s3.amazonaws.com/challenges/2017/ISIC-2017_Test_v2_Part3_GroundTruth.csv", "sha256": "06ec5a85a29fb6b99d691a7d8c3f53fb2fe69d39d4d0c25f54503c8c279066ec"}, "2017-train": {"title": "ISIC classification manifest 2017-train", "url": "https://isic-archive.s3.amazonaws.com/challenges/2017/ISIC-2017_Training_Part3_GroundTruth.csv", "sha256": "b3ae90972e0a072083d3aa4a972b19aedcfa2b0216875bfe5e5691fd15fe9db3"}, "2017-validation": {"title": "ISIC classification manifest 2017-validation", "url": "https://isic-archive.s3.amazonaws.com/challenges/2017/ISIC-2017_Validation_Part3_GroundTruth.csv", "sha256": "161117bf8d8ca600163df88e9b06981313ddc08273d5109486ac9fc81869f413"}, "2018-test": {"title": "ISIC classification manifest 2018-test", "url": "https://isic-archive.s3.amazonaws.com/challenges/2018/ISIC2018_Task3_Test_Supplement.csv", "sha256": "a64317b08f64f29daadde9431cb6cb64215ffa6ce31106243d076a8199b87428"}, "2018-train": {"title": "ISIC classification manifest 2018-train", "url": "https://isic-archive.s3.amazonaws.com/challenges/2018/ISIC2018_Task3_Training_LesionGroupings.csv", "sha256": "b0352393dc54843e39a7c108781c54cc8a0ef282240330ac239a88c46ea0cc0f"}, "2019-test": {"title": "ISIC classification manifest 2019-test", "url": "https://isic-archive.s3.amazonaws.com/challenges/2019/ISIC_2019_Test_GroundTruth.csv", "sha256": "2efa18419283a388080c97a02d2341de4fcb7fd696cf8d966f1534eed90155fe"}, "2019-train": {"title": "ISIC classification manifest 2019-train", "url": "https://isic-archive.s3.amazonaws.com/challenges/2019/ISIC_2019_Training_GroundTruth.csv", "sha256": "aa88e9638fe4df9ef330dc4ba22fa4bd475c44af692fffb870c73091ab25cdcd"}, "A": {"title": "Codella et al., ISIC 2018, sections 2.1&#8211;2.3 and reference 11", "url": "https://arxiv.org/pdf/1902.03368"}, "B": {"title": "Combalia et al., BCN20000, original abstract", "url": "https://arxiv.org/abs/1908.02288"}, "C": {"title": "MIMIC-CXR 2.0.0, Abstract and Methods", "url": "https://physionet.org/content/mimic-cxr/2.0.0/"}, "CA": {"title": "CLiP data descriptor, methods and source", "url": "https://www.nature.com/articles/s41597-021-01066-8"}, "CB": {"title": "NIH expert labels, adjudication and PA subset", "url": "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest"}, "CC": {"title": "Stanford AIMI, CheXlocalize annotation sets", "url": "https://aimi.stanford.edu/datasets/chexlocalize"}, "CD": {"title": "CheXlocalize authors, validation and test provenance", "url": "https://github.com/rajpurkarlab/cheXlocalize"}, "CE": {"title": "MS-CXR 0.1, annotation workflow", "url": "https://physionet.org/content/ms-cxr/0.1/"}, "CF": {"title": "MS-CXR-T 1.0.0, temporal benchmarks", "url": "https://physionet.org/content/ms-cxr-t/1.0.0/"}, "D": {"title": "ISIC challenge downloads, task counts and attribution", "url": "https://challenge.isic-archive.com/data/"}, "E": {"title": "Eye Gaze Data 1.0, Abstract and cohort selection", "url": "https://physionet.org/content/egd-cxr/1.0.0/"}, "F": {"title": "CAMMA, Cholec80 and triplet data descriptions and release history", "url": "https://camma.unistra.fr/datasets/"}, "G": {"title": "Hong et al., CholecSeg8k, abstract", "url": "https://arxiv.org/abs/2012.12453"}, "H": {"title": "Tschandl et al., HAM10000, Methods and reference diagnoses", "url": "https://arxiv.org/pdf/1803.10417"}, "I": {"title": "Chest ImaGenome 1.0, Methods and gold standard", "url": "https://physionet.org/content/chest-imagenome/1.0.0/"}, "J": {"title": "MIMIC-CXR-JPG 2.0.0, Methods and Data description", "url": "https://physionet.org/content/mimic-cxr-jpg/2.0.0/"}, "L": {"title": "Yang et al., MedMNIST Classification Decathlon, DermaMNIST and Table 1", "url": "https://arxiv.org/pdf/2010.14925"}, "M": {"title": "MIMIC-IV 2.2, Methods (clinical database context only)", "url": "https://physionet.org/content/mimiciv/2.2/"}, "N": {"title": "ISIC 2019, training classes and outlier evaluation", "url": "https://challenge.isic-archive.com/landing/2019/"}, "NA": {"title": "Wang et al., original eight-label cohort", "url": "https://arxiv.org/pdf/1705.02315"}, "NB": {"title": "NIH distribution, data card", "url": "https://www.kaggle.com/nih-chest-xrays/data"}, "NC": {"title": "Rajpurkar et al., CheXNet training set", "url": "https://arxiv.org/abs/1711.05225"}, "ND": {"title": "Secondary account of the NIH update", "url": "https://arxiv.org/pdf/2010.03975"}, "NE": {"title": "ChestX-Det authors, annotations", "url": "https://github.com/Deepwise-AILab/ChestX-Det-Dataset"}, "NF": {"title": "Lian et al., ChestX-Det preprint", "url": "https://arxiv.org/abs/2104.10326"}, "NG": {"title": "RSNA, challenge dataset description", "url": "https://www.rsna.org/education/ai-resources-and-training/-/media/Files/RSNA/Education/AI%20resources%20and%20training/AI%20image%20challenge/RSNA-2018-Pneumonia-Detection-Challenge-Dataset-Description.ashx?hash=8331DDFA52AA5EE9C3C99B5983BB680D7BD2ABBF&amp;la=en"}, "NH": {"title": "NODE21 organizers, public training sources", "url": "https://node21.grand-challenge.org/Data/"}, "NI": {"title": "NODE21 challenge analysis", "url": "https://arxiv.org/abs/2401.02192"}, "NJ": {"title": "Bustos et al., PadChest preprint", "url": "https://arxiv.org/abs/1901.07441"}, "NK": {"title": "PadChest construction and final labeled set", "url": "https://arxiv.org/pdf/1901.07441"}, "NL": {"title": "PadChest-GR authors, abstract", "url": "https://arxiv.org/abs/2411.05085"}, "NM": {"title": "Irvin et al., CheXpert", "url": "https://arxiv.org/pdf/1901.07031"}, "NN": {"title": "CheXpert Plus, sections 3.1&#8211;3.6", "url": "https://arxiv.org/pdf/2405.19538"}, "NO": {"title": "CheXmask 1.0.0, source list and methods", "url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/"}, "NP": {"title": "VinDr-CXR, dataset description", "url": "https://physionet.org/content/vindr-cxr/1.0.0/"}, "NQ": {"title": "CXR-LT version history and tasks", "url": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/"}, "NR": {"title": "ProgEmu, ICG-CXR assembly", "url": "https://arxiv.org/pdf/2503.23149"}, "NS": {"title": "CheXmask 0.1, source list and licence", "url": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/"}, "O": {"title": "Twinanda et al., EndoNet, Cholec80 acquisition and annotation", "url": "https://arxiv.org/pdf/1602.03012"}, "P": {"title": "ISIC 2019 investigators, training population (indexed Methods excerpt)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9295694/"}, "R": {"title": "REFLACX 1.0, Methods and sampling criteria", "url": "https://physionet.org/content/reflacx-xray-localization/1.0.0/"}, "S": {"title": "Codella et al., ISIC 2017, challenge design", "url": "https://arxiv.org/pdf/1710.05006"}, "T": {"title": "CAMMA, CholecT50 composition and spatial annotations", "url": "https://github.com/CAMMA-public/cholect50"}, "TA": {"title": "LIDC-IDRI documentation", "url": "https://www.cancerimagingarchive.net/collection/lidc-idri/"}, "TB": {"title": "LUNA16 documentation", "url": "https://luna16.grand-challenge.org/Data/"}, "TC": {"title": "DICOM-LIDC documentation", "url": "https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/"}, "TD": {"title": "NoduleMNIST3D documentation", "url": "https://www.nature.com/articles/s41597-022-01721-8"}, "TE": {"title": "QIN-LungCT-Seg documentation", "url": "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/"}, "TF": {"title": "RIDER Lung CT documentation", "url": "https://www.cancerimagingarchive.net/collection/rider-lung-ct/"}, "TG": {"title": "RIDER LungCT-Seg documentation", "url": "https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/"}, "TH": {"title": "QIN Lung CT documentation", "url": "https://www.cancerimagingarchive.net/collection/qin-lung-ct/"}, "TI": {"title": "NLST documentation", "url": "https://www.cancerimagingarchive.net/collection/nlst/"}, "TJ": {"title": "Learn2Reg NLST documentation", "url": "https://learn2reg.grand-challenge.org/learn2reg-2022/"}, "TK": {"title": "Lung1 documentation", "url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics/"}, "TL": {"title": "PleThora documentation", "url": "https://www.cancerimagingarchive.net/analysis-result/plethora/"}, "TM": {"title": "ImageCLEF TB 17 documentation", "url": "https://www.imageclef.org/2017/tuberculosis"}, "TN": {"title": "ImageCLEF TB 18 documentation", "url": "https://www.imageclef.org/2018/tuberculosis"}, "TO": {"title": "LUNA16 paper", "url": "https://pubmed.ncbi.nlm.nih.gov/28732268/"}, "TP": {"title": "NLST paper", "url": "https://pubmed.ncbi.nlm.nih.gov/21714641/"}, "TQ": {"title": "OncoReg NLST documentation", "url": "https://learn2reg.grand-challenge.org/oncoreg/"}, "TR": {"title": "LoDoPaB-CT documentation", "url": "https://www.nature.com/articles/s41597-021-00893-z"}, "TS": {"title": "Feature Standards documentation", "url": "https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/"}, "TT": {"title": "LUAD-CT-Survival documentation", "url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406"}, "TU": {"title": "LungCT-Diagnosis documentation", "url": "https://www.cancerimagingarchive.net/collection/lungct-diagnosis/"}, "TV": {"title": "StructSeg OAR documentation", "url": "https://structseg2019.grand-challenge.org/"}, "TW": {"title": "StructSeg GTV documentation", "url": "https://structseg2019.grand-challenge.org/"}, "U": {"title": "CAMMA, Endoscapes overview and subset definitions", "url": "https://github.com/CAMMA-public/Endoscapes"}, "V": {"title": "MIMIC-Ext-MIMIC-CXR-VQA 1.0, Abstract and Methods", "url": "https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/"}, "X": {"title": "CAMMA, split overlap matrix and video IDs", "url": "https://github.com/CAMMA-public/camma_dataset_overlaps"}, "Y": {"title": "Rotemberg et al., SIIM-ISIC 2020, Abstract and Background", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7843971/"}, "Z": {"title": "CholecInstanceSeg authors, dataset partitions and citation", "url": "https://github.com/cai4cai/cholec_instance_seg"}}</data>
+    <data key="d4">{"2016-test": {"title": "ISIC classification manifest 2016-test", "url": "https://isic-archive.s3.amazonaws.com/challenges/2016/ISBI2016_ISIC_Part3_Test_GroundTruth.csv", "sha256": "8f7718bfe5ed110e0235b0d9afc40fe89e52610c5687cc9cd7dd0c23352b82ce"}, "2016-train": {"title": "ISIC classification manifest 2016-train", "url": "https://isic-archive.s3.amazonaws.com/challenges/2016/ISBI2016_ISIC_Part3_Training_GroundTruth.csv", "sha256": "0ffadd63b7cec650cddfbe5df54d1d3167453fe6004c2bbf05824184b0c4d405"}, "2017-test": {"title": "ISIC classification manifest 2017-test", "url": "https://isic-archive.s3.amazonaws.com/challenges/2017/ISIC-2017_Test_v2_Part3_GroundTruth.csv", "sha256": "06ec5a85a29fb6b99d691a7d8c3f53fb2fe69d39d4d0c25f54503c8c279066ec"}, "2017-train": {"title": "ISIC classification manifest 2017-train", "url": "https://isic-archive.s3.amazonaws.com/challenges/2017/ISIC-2017_Training_Part3_GroundTruth.csv", "sha256": "b3ae90972e0a072083d3aa4a972b19aedcfa2b0216875bfe5e5691fd15fe9db3"}, "2017-validation": {"title": "ISIC classification manifest 2017-validation", "url": "https://isic-archive.s3.amazonaws.com/challenges/2017/ISIC-2017_Validation_Part3_GroundTruth.csv", "sha256": "161117bf8d8ca600163df88e9b06981313ddc08273d5109486ac9fc81869f413"}, "2018-test": {"title": "ISIC classification manifest 2018-test", "url": "https://isic-archive.s3.amazonaws.com/challenges/2018/ISIC2018_Task3_Test_Supplement.csv", "sha256": "a64317b08f64f29daadde9431cb6cb64215ffa6ce31106243d076a8199b87428"}, "2018-train": {"title": "ISIC classification manifest 2018-train", "url": "https://isic-archive.s3.amazonaws.com/challenges/2018/ISIC2018_Task3_Training_LesionGroupings.csv", "sha256": "b0352393dc54843e39a7c108781c54cc8a0ef282240330ac239a88c46ea0cc0f"}, "2019-test": {"title": "ISIC classification manifest 2019-test", "url": "https://isic-archive.s3.amazonaws.com/challenges/2019/ISIC_2019_Test_GroundTruth.csv", "sha256": "2efa18419283a388080c97a02d2341de4fcb7fd696cf8d966f1534eed90155fe"}, "2019-train": {"title": "ISIC classification manifest 2019-train", "url": "https://isic-archive.s3.amazonaws.com/challenges/2019/ISIC_2019_Training_GroundTruth.csv", "sha256": "aa88e9638fe4df9ef330dc4ba22fa4bd475c44af692fffb870c73091ab25cdcd"}, "A": {"title": "Codella et al., ISIC 2018, sections 2.1&#8211;2.3 and reference 11", "url": "https://arxiv.org/pdf/1902.03368"}, "B": {"title": "Combalia et al., BCN20000, original abstract", "url": "https://arxiv.org/abs/1908.02288"}, "C": {"title": "MIMIC-CXR 2.0.0, Abstract and Methods", "url": "https://physionet.org/content/mimic-cxr/2.0.0/"}, "CA": {"title": "CLiP data descriptor, methods and source", "url": "https://www.nature.com/articles/s41597-021-01066-8"}, "CB": {"title": "NIH expert labels, adjudication and PA subset", "url": "https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest"}, "CC": {"title": "Stanford AIMI, CheXlocalize annotation sets", "url": "https://aimi.stanford.edu/datasets/chexlocalize"}, "CD": {"title": "CheXlocalize authors, validation and test provenance", "url": "https://github.com/rajpurkarlab/cheXlocalize"}, "CE": {"title": "MS-CXR 0.1, annotation workflow", "url": "https://physionet.org/content/ms-cxr/0.1/"}, "CF": {"title": "MS-CXR-T 1.0.0, temporal benchmarks", "url": "https://physionet.org/content/ms-cxr-t/1.0.0/"}, "D": {"title": "ISIC challenge downloads, task counts and attribution", "url": "https://challenge.isic-archive.com/data/"}, "E": {"title": "Eye Gaze Data 1.0, Abstract and cohort selection", "url": "https://physionet.org/content/egd-cxr/1.0.0/"}, "F": {"title": "CAMMA, Cholec80 and triplet data descriptions and release history", "url": "https://camma.unistra.fr/datasets/"}, "G": {"title": "Hong et al., CholecSeg8k, abstract", "url": "https://arxiv.org/abs/2012.12453"}, "H": {"title": "Tschandl et al., HAM10000, Methods and reference diagnoses", "url": "https://arxiv.org/pdf/1803.10417"}, "I": {"title": "Chest ImaGenome 1.0, Methods and gold standard", "url": "https://physionet.org/content/chest-imagenome/1.0.0/"}, "J": {"title": "MIMIC-CXR-JPG 2.0.0, Methods and Data description", "url": "https://physionet.org/content/mimic-cxr-jpg/2.0.0/"}, "L": {"title": "Yang et al., MedMNIST Classification Decathlon, DermaMNIST and Table 1", "url": "https://arxiv.org/pdf/2010.14925"}, "M": {"title": "MIMIC-IV 2.2, Methods (clinical database context only)", "url": "https://physionet.org/content/mimiciv/2.2/"}, "N": {"title": "ISIC 2019, training classes and outlier evaluation", "url": "https://challenge.isic-archive.com/landing/2019/"}, "NA": {"title": "Wang et al., original eight-label cohort", "url": "https://arxiv.org/pdf/1705.02315"}, "NB": {"title": "NIH distribution, data card", "url": "https://www.kaggle.com/nih-chest-xrays/data"}, "NC": {"title": "Rajpurkar et al., CheXNet training set", "url": "https://arxiv.org/abs/1711.05225"}, "ND": {"title": "Secondary account of the NIH update", "url": "https://arxiv.org/pdf/2010.03975"}, "NE": {"title": "ChestX-Det authors, annotations", "url": "https://github.com/Deepwise-AILab/ChestX-Det-Dataset"}, "NF": {"title": "Lian et al., ChestX-Det preprint", "url": "https://arxiv.org/abs/2104.10326"}, "NG": {"title": "RSNA, challenge dataset description", "url": "https://www.rsna.org/education/ai-resources-and-training/-/media/Files/RSNA/Education/AI%20resources%20and%20training/AI%20image%20challenge/RSNA-2018-Pneumonia-Detection-Challenge-Dataset-Description.ashx?hash=8331DDFA52AA5EE9C3C99B5983BB680D7BD2ABBF&amp;la=en"}, "NH": {"title": "NODE21 organizers, public training sources", "url": "https://node21.grand-challenge.org/Data/"}, "NI": {"title": "NODE21 challenge analysis", "url": "https://arxiv.org/abs/2401.02192"}, "NJ": {"title": "Bustos et al., PadChest preprint", "url": "https://arxiv.org/abs/1901.07441"}, "NK": {"title": "PadChest construction and final labeled set", "url": "https://arxiv.org/pdf/1901.07441"}, "NL": {"title": "PadChest-GR authors, abstract", "url": "https://arxiv.org/abs/2411.05085"}, "NM": {"title": "Irvin et al., CheXpert", "url": "https://arxiv.org/pdf/1901.07031"}, "NN": {"title": "CheXpert Plus, sections 3.1&#8211;3.6", "url": "https://arxiv.org/pdf/2405.19538"}, "NO": {"title": "CheXmask 1.0.0, source list and methods", "url": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/"}, "NP": {"title": "VinDr-CXR, dataset description", "url": "https://physionet.org/content/vindr-cxr/1.0.0/"}, "NQ": {"title": "CXR-LT version history and tasks", "url": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/"}, "NR": {"title": "ProgEmu, ICG-CXR assembly", "url": "https://arxiv.org/pdf/2503.23149"}, "NS": {"title": "CheXmask 0.1, source list and licence", "url": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/"}, "O": {"title": "Twinanda et al., EndoNet, Cholec80 acquisition and annotation", "url": "https://arxiv.org/pdf/1602.03012"}, "P": {"title": "ISIC 2019 investigators, training population (indexed Methods excerpt)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9295694/"}, "R": {"title": "REFLACX 1.0, Methods and sampling criteria", "url": "https://physionet.org/content/reflacx-xray-localization/1.0.0/"}, "S": {"title": "Codella et al., ISIC 2017, challenge design", "url": "https://arxiv.org/pdf/1710.05006"}, "T": {"title": "CAMMA, CholecT50 composition and spatial annotations", "url": "https://github.com/CAMMA-public/cholect50"}, "TA": {"title": "LIDC-IDRI documentation", "url": "https://www.cancerimagingarchive.net/collection/lidc-idri/"}, "TB": {"title": "LUNA16 documentation", "url": "https://luna16.grand-challenge.org/Data/"}, "TC": {"title": "DICOM-LIDC documentation", "url": "https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/"}, "TD": {"title": "NoduleMNIST3D documentation", "url": "https://www.nature.com/articles/s41597-022-01721-8"}, "TE": {"title": "QIN-LungCT-Seg documentation", "url": "https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/"}, "TF": {"title": "RIDER Lung CT documentation", "url": "https://www.cancerimagingarchive.net/collection/rider-lung-ct/"}, "TG": {"title": "RIDER LungCT-Seg documentation", "url": "https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/"}, "TH": {"title": "QIN Lung CT documentation", "url": "https://www.cancerimagingarchive.net/collection/qin-lung-ct/"}, "TI": {"title": "NLST documentation", "url": "https://www.cancerimagingarchive.net/collection/nlst/"}, "TJ": {"title": "Learn2Reg NLST documentation", "url": "https://learn2reg.grand-challenge.org/learn2reg-2022/"}, "TK": {"title": "Lung1 documentation", "url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics/"}, "TL": {"title": "PleThora documentation", "url": "https://www.cancerimagingarchive.net/analysis-result/plethora/"}, "TM": {"title": "ImageCLEF TB 17 documentation", "url": "https://www.imageclef.org/2017/tuberculosis"}, "TN": {"title": "ImageCLEF TB 18 documentation", "url": "https://www.imageclef.org/2018/tuberculosis"}, "TO": {"title": "LUNA16 paper", "url": "https://pubmed.ncbi.nlm.nih.gov/28732268/"}, "TP": {"title": "NLST paper", "url": "https://pubmed.ncbi.nlm.nih.gov/21714641/"}, "TQ": {"title": "OncoReg NLST documentation", "url": "https://learn2reg.grand-challenge.org/oncoreg/"}, "TR": {"title": "LoDoPaB-CT documentation", "url": "https://www.nature.com/articles/s41597-021-00893-z"}, "TS": {"title": "Feature Standards documentation", "url": "https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/"}, "TT": {"title": "LUAD-CT-Survival documentation", "url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406"}, "TU": {"title": "LungCT-Diagnosis documentation", "url": "https://www.cancerimagingarchive.net/collection/lungct-diagnosis/"}, "TV": {"title": "StructSeg OAR documentation", "url": "https://structseg2019.grand-challenge.org/"}, "TW": {"title": "StructSeg GTV documentation", "url": "https://structseg2019.grand-challenge.org/"}, "U": {"title": "CAMMA, Endoscapes overview and subset definitions", "url": "https://github.com/CAMMA-public/Endoscapes"}, "V": {"title": "MIMIC-Ext-MIMIC-CXR-VQA 1.0, Abstract and Methods", "url": "https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/"}, "X": {"title": "CAMMA, split overlap matrix and video IDs", "url": "https://github.com/CAMMA-public/camma_dataset_overlaps"}, "Y": {"title": "Rotemberg et al., SIIM-ISIC 2020, Abstract and Background", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7843971/"}, "Z": {"title": "CholecInstanceSeg authors, dataset partitions and citation", "url": "https://github.com/cai4cai/cholec_instance_seg"}, "ZA": {"title": "BTCV research subset", "url": "https://arxiv.org/pdf/2103.10504"}, "ZB": {"title": "LiTS", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10631490/"}, "ZC": {"title": "MSD Liver", "url": "https://arxiv.org/pdf/2106.05735"}, "ZD": {"title": "NIH Pancreas", "url": "https://www.cancerimagingarchive.net/collection/pancreas-ct/"}, "ZE": {"title": "AbdomenCT-1K", "url": "https://hdl.handle.net/10754/665793#page=7"}, "ZF": {"title": "FLARE21", "url": "https://github.com/JunMa11/FLARE/blob/main/README.md"}, "ZG": {"title": "MSD Pancreas", "url": "https://arxiv.org/pdf/2106.05735"}, "ZH": {"title": "MSD Spleen", "url": "https://arxiv.org/pdf/2106.05735"}, "ZI": {"title": "KiTS19", "url": "https://arxiv.org/abs/1904.00445"}, "ZJ": {"title": "KiTS21", "url": "https://github.com/neheller/kits21"}, "ZK": {"title": "KiTS23", "url": "https://kits-challenge.org/kits23/"}, "ZL": {"title": "AMOS", "url": "https://arxiv.org/abs/2206.08023"}, "ZM": {"title": "AMOS-MM", "url": "https://zenodo.org/records/10992155"}, "ZN": {"title": "AbdomenAtlas", "url": "https://pubmed.ncbi.nlm.nih.gov/39116766/"}, "ZO": {"title": "SuPreM distribution", "url": "https://github.com/MrGiovanni/SuPreM"}, "ZP": {"title": "FLARE22", "url": "https://github.com/JunMa11/FLARE/blob/main/README.md"}, "ZQ": {"title": "FLARE23", "url": "https://codalab.lisn.upsaclay.fr/competitions/12239"}, "ZR": {"title": "WORD", "url": "https://arxiv.org/abs/2111.02403"}, "ZS": {"title": "MSD Vessels", "url": "https://arxiv.org/pdf/2106.05735"}, "ZT": {"title": "MSD Colon", "url": "https://arxiv.org/pdf/2106.05735"}, "ZU": {"title": "FLARE21 data sources", "url": "https://flare.grand-challenge.org/Data/"}, "ZV": {"title": "CT-ORG", "url": "https://www.cancerimagingarchive.net/collection/ct-org/"}, "ZW": {"title": "RAOS", "url": "https://github.com/Luoxd1996/RAOS"}}</data>
   </graph>
 </graphml>

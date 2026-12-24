@@ -61,6 +61,12 @@ Latest verified release field: 2026-12-22
 - [src-31f11e86bf85d77f](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L562)
 - [src-43245482943f7e62](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L212)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Artery and vein segmentation · Infrared reflectance imaging image + pixel masks · release task · ev-aa1fa5ed915cf90a
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://ravir.grand-challenge.org/)

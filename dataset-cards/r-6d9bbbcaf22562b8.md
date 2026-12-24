@@ -72,6 +72,12 @@ Latest verified release field: 2026-12-23
 - [src-71930d1e3145a215](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L11314)
 - [src-df1632d4b2ee9c09](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1033)
 
+## Analysis readiness
+
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+
+- Radiomic feature agreement · LIDC scans and digital reference objects + Cross-software feature measurements · release task · ev-26679be63bc0f906
+
 ## Chest CT screening
 
 Specialized Ct · partial · [1](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/)
@@ -90,3 +96,12 @@ Task scope
 - [derived_from](r-8a5741c21124e3ac.md) — Ten LIDC scans in feature standardization [Source](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/)
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
+
+## Abdominal CT screening
+
+Excluded · Source not established
+
+Imported target outside abdominal CT.
+
+
+[Methods and open questions](../docs/abdominal_ct_verification_report.md)
