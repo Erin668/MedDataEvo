@@ -71,6 +71,14 @@ Latest verified release field: 2026-12-22
 
 Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, release_year, supervision, target_capabilities.
+
+- Nerve tortuosity grading (derived): In vivo confocal microscopy image → image grade
+
 ## Pathology screening
 
 Excluded · [1](https://pubmed.ncbi.nlm.nih.gov/21775658/)

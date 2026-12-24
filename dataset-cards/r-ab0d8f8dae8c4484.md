@@ -75,6 +75,14 @@ MRI · field evidence. Decathlon heart data originated in LASC 2013. [Methods](.
 
 - [Test](https://arxiv.org/pdf/2106.05735) — 10 volumes
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · B · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: release_year.
+
+- Segmentation (direct): Single-phase cardiac MR volume → Left atrial mask
+
 ## Brain MRI screening
 
 Excluded · Source not established

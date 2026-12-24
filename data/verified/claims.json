@@ -43039,5 +43039,1683 @@
       ],
       "original_data_source": "Sites G and R"
     }
+  },
+  {
+    "evidence_id": "p3a-r-71eadc71f7a28d0d-1",
+    "verification_scope": "release",
+    "target_id": "r-71eadc71f7a28d0d",
+    "source_url": "https://cl-detection2023.grand-challenge.org/",
+    "source_title": "CL-Detection2023 — Training release on 1 May. Lateral cephalometric point localisation.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed organizer or archive documentation",
+    "evidence_description": "Training release on 1 May. Lateral cephalometric point localisation.",
+    "verified_fields": {
+      "release_year": 2023,
+      "supervision": [
+        "B5"
+      ],
+      "target_capabilities": [
+        "C2"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-08556ee7794836d9-1",
+    "verification_scope": "release",
+    "target_id": "r-08556ee7794836d9",
+    "source_url": "https://arcade.grand-challenge.org/arcade/",
+    "source_title": "ARCADE — Training cases released on 29 May. Coronary angiography masks.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed organizer or archive documentation",
+    "evidence_description": "Training cases released on 29 May. Coronary angiography masks.",
+    "verified_fields": {
+      "release_year": 2023,
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-d72d68f9ce1c3d67-1",
+    "verification_scope": "release",
+    "target_id": "r-d72d68f9ce1c3d67",
+    "source_url": "https://instance.grand-challenge.org/Instance2022/",
+    "source_title": "InSTANCE2022 — Training release announced 6 April.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed organizer or archive documentation",
+    "evidence_description": "Training release announced 6 April.",
+    "verified_fields": {
+      "release_year": 2022
+    }
+  },
+  {
+    "evidence_id": "p3a-r-773655dec54155ee-1",
+    "verification_scope": "release",
+    "target_id": "r-773655dec54155ee",
+    "source_url": "https://verse2019.grand-challenge.org/",
+    "source_title": "VerSe19 — Training phase one on 16 May.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed organizer or archive documentation",
+    "evidence_description": "Training phase one on 16 May.",
+    "verified_fields": {
+      "release_year": 2019
+    }
+  },
+  {
+    "evidence_id": "p3a-r-8d8071dc4668d604-1",
+    "verification_scope": "release",
+    "target_id": "r-8d8071dc4668d604",
+    "source_url": "https://verse2020.grand-challenge.org/",
+    "source_title": "VerSe20 — Training release dated 15 May.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed organizer or archive documentation",
+    "evidence_description": "Training release dated 15 May.",
+    "verified_fields": {
+      "release_year": 2020
+    }
+  },
+  {
+    "evidence_id": "p3a-r-1e3f559f8652bad9-1",
+    "verification_scope": "release",
+    "target_id": "r-1e3f559f8652bad9",
+    "source_url": "https://www.aapm.org/GrandChallenge/OpenKBP/",
+    "source_title": "OpenKBP — Training and validation available on 21 February.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed organizer or archive documentation",
+    "evidence_description": "Training and validation available on 21 February.",
+    "verified_fields": {
+      "release_year": 2020
+    }
+  },
+  {
+    "evidence_id": "p3a-r-e438129205a3f103-1",
+    "verification_scope": "release",
+    "target_id": "r-e438129205a3f103",
+    "source_url": "https://xpress.grand-challenge.org/",
+    "source_title": "XPRESS2023 — Training voxel labels released on 6 February.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed organizer or archive documentation",
+    "evidence_description": "Training voxel labels released on 6 February.",
+    "verified_fields": {
+      "release_year": 2023,
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-9c7eee18898d4104-1",
+    "verification_scope": "release",
+    "target_id": "r-9c7eee18898d4104",
+    "source_url": "https://a-afma.grand-challenge.org/",
+    "source_title": "A-AFMA — Training release announced on 7 December. Detection and localisation are separate tasks.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed organizer or archive documentation",
+    "evidence_description": "Training release announced on 7 December. Detection and localisation are separate tasks.",
+    "verified_fields": {
+      "release_year": 2020,
+      "target_capabilities": [
+        "C2"
+      ],
+      "output_structure": "Amniotic fluid and maternal bladder detection or measurement landmarks"
+    }
+  },
+  {
+    "evidence_id": "p3a-r-0a46cf79534eb47a-1",
+    "verification_scope": "release",
+    "target_id": "r-0a46cf79534eb47a",
+    "source_url": "https://www.aapm.org/GrandChallenge/LowDoseCT/",
+    "source_title": "Low Dose CT — Training patient cases available on 18 January. Lesion marks were provided for training.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed organizer or archive documentation",
+    "evidence_description": "Training patient cases available on 18 January. Lesion marks were provided for training.",
+    "verified_fields": {
+      "release_year": 2016,
+      "dataset_name": "Low Dose CT",
+      "input_structure": "Low-dose CT",
+      "output_structure": "Lesion locations in training cases",
+      "original_tasks": [
+        "Lesion detection",
+        "Image reconstruction"
+      ],
+      "target_capabilities": [
+        "C2",
+        "C4"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-85a0ad1a8de30978-1",
+    "verification_scope": "release",
+    "target_id": "r-85a0ad1a8de30978",
+    "source_url": "https://lumic.grand-challenge.org/",
+    "source_title": "LUMIC — Training release on 28 March precedes the March 2019 announcement of the broader dataset",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed organizer or archive documentation",
+    "evidence_description": "Training release on 28 March precedes the March 2019 announcement of the broader dataset.",
+    "verified_fields": {
+      "release_year": 2018,
+      "dataset_name": "LUMIC",
+      "input_structure": "Digital phantom lung CT",
+      "original_tasks": [
+        "Image registration"
+      ],
+      "target_capabilities": [
+        "C4"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-87c011dab5120934-1",
+    "verification_scope": "release",
+    "target_id": "r-87c011dab5120934",
+    "source_url": "https://p2ilf.grand-challenge.org/",
+    "source_title": "P2ILF — Training data available to participants by request on 13 June.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed organizer or archive documentation",
+    "evidence_description": "Training data available to participants by request on 13 June.",
+    "verified_fields": {
+      "release_year": 2022,
+      "dataset_name": "P2ILF",
+      "original_tasks": [
+        "Landmark detection",
+        "Registration"
+      ],
+      "target_capabilities": [
+        "C2",
+        "C4"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-bd39d3adf1204f8d-1",
+    "verification_scope": "release",
+    "target_id": "r-bd39d3adf1204f8d",
+    "source_url": "https://www.nih.gov/news-events/news-releases/nih-clinical-center-releases-dataset-32000-ct-images",
+    "source_title": "DeepLesion — NIH release announcement dated 20 July.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "NIH release announcement dated 20 July.",
+    "verified_fields": {
+      "release_year": 2018
+    }
+  },
+  {
+    "evidence_id": "p3a-r-6b292a5d2dc36e8d-1",
+    "verification_scope": "release",
+    "target_id": "r-6b292a5d2dc36e8d",
+    "source_url": "https://zenodo.org/records/6802614",
+    "source_title": "TotalSegmentator — Public archive version 1.0, 6 July, 104 structures.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "Public archive version 1.0, 6 July, 104 structures.",
+    "verified_fields": {
+      "release_year": 2022
+    }
+  },
+  {
+    "evidence_id": "p3a-r-3cd268e9762c791b-1",
+    "verification_scope": "release",
+    "target_id": "r-3cd268e9762c791b",
+    "source_url": "https://competitions.codalab.org/competitions/17094",
+    "source_title": "LiTS — First training batch dated 1 December 2016, before the 2017 event.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "First training batch dated 1 December 2016, before the 2017 event.",
+    "verified_fields": {
+      "release_year": 2016
+    }
+  },
+  {
+    "evidence_id": "p3a-r-ef8eca9ffb5a4bed-1",
+    "verification_scope": "release",
+    "target_id": "r-ef8eca9ffb5a4bed",
+    "source_url": "https://amos22.grand-challenge.org/",
+    "source_title": "AMOS22 — Download announced 1 May 2022.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "Download announced 1 May 2022.",
+    "verified_fields": {
+      "release_year": 2022
+    }
+  },
+  {
+    "evidence_id": "p3a-r-df4a906863a65695-1",
+    "verification_scope": "release",
+    "target_id": "r-df4a906863a65695",
+    "source_url": "https://promise12.grand-challenge.org/Details/",
+    "source_title": "PROMISE12 — Training download available from 19 April.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "Training download available from 19 April.",
+    "verified_fields": {
+      "release_year": 2012
+    }
+  },
+  {
+    "evidence_id": "p3a-r-63c7051904b8ae3d-1",
+    "verification_scope": "release",
+    "target_id": "r-63c7051904b8ae3d",
+    "source_url": "https://www.creatis.insa-lyon.fr/Challenge/acdc/contest.html",
+    "source_title": "ACDC — Organizer schedule for registered training access from 22 March.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "Organizer schedule for registered training access from 22 March.",
+    "verified_fields": {
+      "release_year": 2017
+    }
+  },
+  {
+    "evidence_id": "p3a-r-6eb63a0c48cb918d-1",
+    "verification_scope": "release",
+    "target_id": "r-6eb63a0c48cb918d",
+    "source_url": "https://zenodo.org/records/7153326",
+    "source_title": "ISLES 2022 — Public training deposit dated May 2022. No inference about an earlier private revision.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "Public training deposit dated May 2022. No inference about an earlier private revision.",
+    "verified_fields": {
+      "release_year": 2022
+    }
+  },
+  {
+    "evidence_id": "p3a-r-e4ae5ebf311540e0-1",
+    "verification_scope": "release",
+    "target_id": "r-e4ae5ebf311540e0",
+    "source_url": "https://segrap2023.grand-challenge.org/segrap2023/",
+    "source_title": "SegRap2023 — Revised training date 22 April.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "Revised training date 22 April.",
+    "verified_fields": {
+      "release_year": 2023
+    }
+  },
+  {
+    "evidence_id": "p3a-r-52a42cd843f3c584-1",
+    "verification_scope": "release",
+    "target_id": "r-52a42cd843f3c584",
+    "source_url": "https://flare.grand-challenge.org/FLARE21/",
+    "source_title": "FLARE21 — Organizer training release schedule, 2021 edition.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "Organizer training release schedule, 2021 edition.",
+    "verified_fields": {
+      "release_year": 2021
+    }
+  },
+  {
+    "evidence_id": "p3a-r-6d500f4558304150-1",
+    "verification_scope": "release",
+    "target_id": "r-6d500f4558304150",
+    "source_url": "https://flare22.grand-challenge.org/Home/",
+    "source_title": "FLARE22 — Training release schedule, 2022 edition.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "Training release schedule, 2022 edition.",
+    "verified_fields": {
+      "release_year": 2022
+    }
+  },
+  {
+    "evidence_id": "p3a-r-ebae820a7a185ce0-1",
+    "verification_scope": "release",
+    "target_id": "r-ebae820a7a185ce0",
+    "source_url": "https://zenodo.org/records/7442914",
+    "source_title": "HaN-Seg — Public version 1.0 dated 5 January.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "Public version 1.0 dated 5 January.",
+    "verified_fields": {
+      "release_year": 2023
+    }
+  },
+  {
+    "evidence_id": "p3a-r-33c8710eb8eae591-1",
+    "verification_scope": "release",
+    "target_id": "r-33c8710eb8eae591",
+    "source_url": "https://zenodo.org/records/10927452",
+    "source_title": "PENGWIN2024-Task1 — Public CT task archive dated 2024. Excludes the simulated projection task.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "Public CT task archive dated 2024. Excludes the simulated projection task.",
+    "verified_fields": {
+      "release_year": 2024
+    }
+  },
+  {
+    "evidence_id": "p3a-r-a3cacf203dc6d7b9-1",
+    "verification_scope": "release",
+    "target_id": "r-a3cacf203dc6d7b9",
+    "source_url": "https://autopet.grand-challenge.org/Timeline/",
+    "source_title": "AutoPET — First autoPET organizer training release calendar.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "First autoPET organizer training release calendar.",
+    "verified_fields": {
+      "release_year": 2022
+    }
+  },
+  {
+    "evidence_id": "p3a-r-e47c2942894a9957-1",
+    "verification_scope": "release",
+    "target_id": "r-e47c2942894a9957",
+    "source_url": "https://autopet.grand-challenge.org/Timeline/",
+    "source_title": "AutoPET — First autoPET organizer training release calendar.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "First autoPET organizer training release calendar.",
+    "verified_fields": {
+      "release_year": 2022
+    }
+  },
+  {
+    "evidence_id": "p3a-r-b10ff5178a534a31-1",
+    "verification_scope": "release",
+    "target_id": "r-b10ff5178a534a31",
+    "source_url": "https://autopet-ii.grand-challenge.org/timeline/",
+    "source_title": "AutoPET II — Second autoPET training data announcement.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "Second autoPET training data announcement.",
+    "verified_fields": {
+      "release_year": 2023
+    }
+  },
+  {
+    "evidence_id": "p3a-r-1a06c5a65bc64b39-1",
+    "verification_scope": "release",
+    "target_id": "r-1a06c5a65bc64b39",
+    "source_url": "https://autopet-ii.grand-challenge.org/timeline/",
+    "source_title": "AutoPET II — Second autoPET training data announcement.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "Second autoPET training data announcement.",
+    "verified_fields": {
+      "release_year": 2023
+    }
+  },
+  {
+    "evidence_id": "p3a-r-687a98250bf59de3-1",
+    "verification_scope": "release",
+    "target_id": "r-687a98250bf59de3",
+    "source_url": "https://hecktor.grand-challenge.org/Timeline/",
+    "source_title": "HECKTOR 2022 — Updated training release date 7 June.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "Updated training release date 7 June.",
+    "verified_fields": {
+      "release_year": 2022
+    }
+  },
+  {
+    "evidence_id": "p3a-r-23f8c143af497173-1",
+    "verification_scope": "release",
+    "target_id": "r-23f8c143af497173",
+    "source_url": "https://hecktor.grand-challenge.org/Timeline/",
+    "source_title": "HECKTOR 2022 — Updated training release date 7 June.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "Updated training release date 7 June.",
+    "verified_fields": {
+      "release_year": 2022
+    }
+  },
+  {
+    "evidence_id": "p3a-r-51271cf519f4dd14-1",
+    "verification_scope": "release",
+    "target_id": "r-51271cf519f4dd14",
+    "source_url": "https://www.med.upenn.edu/cbica/brats2018.html",
+    "source_title": "BraTS 2018 — Edition-specific organizer timeline records training availability.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "Edition-specific organizer timeline records training availability.",
+    "verified_fields": {
+      "release_year": 2018
+    }
+  },
+  {
+    "evidence_id": "p3a-r-320c5602722fcaf1-1",
+    "verification_scope": "release",
+    "target_id": "r-320c5602722fcaf1",
+    "source_url": "https://www.med.upenn.edu/cbica/brats-2019/",
+    "source_title": "BraTS 2019 — Edition-specific organizer timeline records training availability.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "Edition-specific organizer timeline records training availability.",
+    "verified_fields": {
+      "release_year": 2019
+    }
+  },
+  {
+    "evidence_id": "p3a-r-feee7d07a204cbf0-1",
+    "verification_scope": "release",
+    "target_id": "r-feee7d07a204cbf0",
+    "source_url": "https://www.med.upenn.edu/cbica/brats2020/",
+    "source_title": "BraTS 2020 — Edition-specific organizer timeline records training availability.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "Edition-specific organizer timeline records training availability.",
+    "verified_fields": {
+      "release_year": 2020
+    }
+  },
+  {
+    "evidence_id": "p3a-r-70132a8bbaa7b2fc-1",
+    "verification_scope": "release",
+    "target_id": "r-70132a8bbaa7b2fc",
+    "source_url": "https://www.cs.rug.nl/~imaging/databases/melanoma_naevi/index.html",
+    "source_title": "MED-NODE — Resource name checked against the source describing the original cohort or challenge.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "Resource name checked against the source describing the original cohort or challenge.",
+    "verified_fields": {
+      "dataset_name": "MED-NODE"
+    }
+  },
+  {
+    "evidence_id": "p3a-r-18f7f6bc494e0a35-1",
+    "verification_scope": "release",
+    "target_id": "r-18f7f6bc494e0a35",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/24110966/",
+    "source_title": "PH2 — Resource name checked against the source describing the original cohort or challenge.",
+    "source_type": "publication",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "Resource name checked against the source describing the original cohort or challenge.",
+    "verified_fields": {
+      "dataset_name": "PH2"
+    }
+  },
+  {
+    "evidence_id": "p3a-r-298e2764196826f8-1",
+    "verification_scope": "release",
+    "target_id": "r-298e2764196826f8",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8320006/",
+    "source_title": "DFUC 2020 — Resource name checked against the source describing the original cohort or challenge.",
+    "source_type": "publication",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence skin-a8aa45b4b9f005ba",
+    "evidence_description": "Resource name checked against the source describing the original cohort or challenge.",
+    "verified_fields": {
+      "dataset_name": "DFUC 2020"
+    }
+  },
+  {
+    "evidence_id": "p3a-r-c2be547a7a5f499e-1",
+    "verification_scope": "release",
+    "target_id": "r-c2be547a7a5f499e",
+    "source_url": "https://midog.deepmicroscopy.org/2022/the-dataset",
+    "source_title": "MIDOG2022 — Resource name checked against the source describing the original cohort or challenge.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "Resource name checked against the source describing the original cohort or challenge.",
+    "verified_fields": {
+      "dataset_name": "MIDOG2022"
+    }
+  },
+  {
+    "evidence_id": "p3a-r-cec623fed2d14156-1",
+    "verification_scope": "release",
+    "target_id": "r-cec623fed2d14156",
+    "source_url": "https://github.com/CAMMA-public/cholect50/blob/master/README.md?plain=1",
+    "source_title": "CholecT50 — Resource name checked against the source describing the original cohort or challenge.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "Resource name checked against the source describing the original cohort or challenge.",
+    "verified_fields": {
+      "dataset_name": "CholecT50"
+    }
+  },
+  {
+    "evidence_id": "p3a-r-db1ba9faf4d3cd1e-1",
+    "verification_scope": "release",
+    "target_id": "r-db1ba9faf4d3cd1e",
+    "source_url": "https://mira.rsna.org/dataset/1",
+    "source_title": "RSNA Intracranial Hemorrhage Detection — Acute haemorrhage presence and subtype classification. No spatial annotation asserted.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence ev-e92e92f25f5b4e54",
+    "evidence_description": "Acute haemorrhage presence and subtype classification. No spatial annotation asserted.",
+    "verified_fields": {
+      "supervision": [
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-367769178ec35f3b-1",
+    "verification_scope": "release",
+    "target_id": "r-367769178ec35f3b",
+    "source_url": "http://vision.seecs.edu.pk/CEPHA29/",
+    "source_title": "ISBI2023 CEPHA29 — Cephalometric landmark localisation.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence ev-49c021b216640aa1",
+    "evidence_description": "Cephalometric landmark localisation.",
+    "verified_fields": {
+      "supervision": [
+        "B5"
+      ],
+      "target_capabilities": [
+        "C2"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-4e5f070dbde02dce-1",
+    "verification_scope": "release",
+    "target_id": "r-4e5f070dbde02dce",
+    "source_url": "https://physionet.org/content/vindr-mammo/1.0.0/",
+    "source_title": "VinDr-Mammo — Breast assessment categories and finding boxes have distinct scopes.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence ev-b5bab41c88bd7c3e",
+    "evidence_description": "Breast assessment categories and finding boxes have distinct scopes.",
+    "verified_fields": {
+      "supervision": [
+        "B2",
+        "B3"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-f04d4215a0a0db6a-1",
+    "verification_scope": "release",
+    "target_id": "r-f04d4215a0a0db6a",
+    "source_url": "https://physionet.org/content/vindr-pcxr/1.0.0/",
+    "source_title": "VinDr-PCXR — Local finding boxes and separate disease labels.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence ev-37279f95db2a5637",
+    "evidence_description": "Local finding boxes and separate disease labels.",
+    "verified_fields": {
+      "supervision": [
+        "B3",
+        "B2"
+      ],
+      "target_capabilities": [
+        "C2",
+        "C1"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-b27f1fce06641862-1",
+    "verification_scope": "release",
+    "target_id": "r-b27f1fce06641862",
+    "source_url": "https://www.kaggle.com/api/v1/datasets/view/soham1024/chest-ct-scans-with-covid19",
+    "source_title": "Chest CT Scans with COVID-19 — Binary masks apply only to the annotated subset.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence ev-7beb6c44d16411e6",
+    "evidence_description": "Binary masks apply only to the annotated subset.",
+    "verified_fields": {
+      "supervision": [
+        "B4"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-447f19981448a332-1",
+    "verification_scope": "release",
+    "target_id": "r-447f19981448a332",
+    "source_url": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics/",
+    "source_title": "NSCLC-Radiomics — Clinical outcomes are available in addition to delineations.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence ev-2b85b4dfb784407a",
+    "evidence_description": "Clinical outcomes are available in addition to delineations.",
+    "verified_fields": {
+      "supervision": [
+        "B16"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-878b7ea009f94896-1",
+    "verification_scope": "release",
+    "target_id": "r-878b7ea009f94896",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lctsc/",
+    "source_title": "LCTSC — Thoracic organ segmentation. Contour format alone does not establish voxel masks.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence ev-b0362d8aa96a7e3f",
+    "evidence_description": "Thoracic organ segmentation. Contour format alone does not establish voxel masks.",
+    "verified_fields": {
+      "target_capabilities": [
+        "C3"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-6c1d95b7682ca8aa-1",
+    "verification_scope": "release",
+    "target_id": "r-6c1d95b7682ca8aa",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lung-pet-ct-dx/",
+    "source_title": "Lung-PET-CT-Dx — Tumour localisation via XML bounding boxes.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence ev-358d188575e54dcf",
+    "evidence_description": "Tumour localisation via XML bounding boxes.",
+    "verified_fields": {
+      "supervision": [
+        "B3"
+      ],
+      "target_capabilities": [
+        "C2"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-685b2ecb96b7e33f-1",
+    "verification_scope": "release",
+    "target_id": "r-685b2ecb96b7e33f",
+    "source_url": "https://www.cancerimagingarchive.net/collection/spie-aapm-lung-ct-challenge/",
+    "source_title": "SPIE-AAPM Lung CT Challenge — Nodule malignancy classification using benign or malignant reference labels.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence ev-9227113449d65c07",
+    "evidence_description": "Nodule malignancy classification using benign or malignant reference labels.",
+    "verified_fields": {
+      "supervision": [
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-a1a4b9d7fc11b4bb-1",
+    "verification_scope": "release",
+    "target_id": "r-a1a4b9d7fc11b4bb",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/",
+    "source_title": "RIDER-LungCT-Seg — Tumour segmentation. Automatic delineation is distinct from clinician annotation.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence ev-5ea3589503562ef6",
+    "evidence_description": "Tumour segmentation. Automatic delineation is distinct from clinician annotation.",
+    "verified_fields": {
+      "target_capabilities": [
+        "C3"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-d97284088c252bac-1",
+    "verification_scope": "release",
+    "target_id": "r-d97284088c252bac",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/plethora/",
+    "source_title": "PleThora — Voxel masks for cavity and effusion segmentation.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence ev-e403b78f80f6b3bb",
+    "evidence_description": "Voxel masks for cavity and effusion segmentation.",
+    "verified_fields": {
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-825eefe3c2cf6d50-1",
+    "verification_scope": "release",
+    "target_id": "r-825eefe3c2cf6d50",
+    "source_url": "https://tdsc-abus2023.grand-challenge.org/",
+    "source_title": "TDSC-ABUS2023 — Separate tumour classification and voxel segmentation targets.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence ev-0fb17e36f06cf99c",
+    "evidence_description": "Separate tumour classification and voxel segmentation targets.",
+    "verified_fields": {
+      "supervision": [
+        "B2",
+        "B4"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-cec623fed2d14156-2",
+    "verification_scope": "release",
+    "target_id": "r-cec623fed2d14156",
+    "source_url": "https://github.com/CAMMA-public/cholect50",
+    "source_title": "CholecT50 — Frame-level action triplet recognition. No interval boundaries assumed.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence ev-46c63f6cb8bcaaed",
+    "evidence_description": "Frame-level action triplet recognition. No interval boundaries assumed.",
+    "verified_fields": {
+      "supervision": [
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-c2a340d9cc1a2f41-1",
+    "verification_scope": "release",
+    "target_id": "r-c2a340d9cc1a2f41",
+    "source_url": "https://www.kaggle.com/api/v1/datasets/view/salmansajid05/oral-diseases",
+    "source_title": "Oral_Diseases — Original description explicitly supports classification by dental condition.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence ev-bfde33c061105729",
+    "evidence_description": "Original description explicitly supports classification by dental condition.",
+    "verified_fields": {
+      "target_capabilities": [
+        "C1"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-8a5741c21124e3ac-1",
+    "verification_scope": "release",
+    "target_id": "r-8a5741c21124e3ac",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lidc-idri/",
+    "source_title": "LIDC-IDRI — Nodule detection supported by reader marks.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence ev-3048b95024d1c712",
+    "evidence_description": "Nodule detection supported by reader marks.",
+    "verified_fields": {
+      "target_capabilities": [
+        "C2"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-32677c53f7409ecf-1",
+    "verification_scope": "release",
+    "target_id": "r-32677c53f7409ecf",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/",
+    "source_title": "Lung-Fused-CT-Pathology — Lesion segmentation objective.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence ev-8ac23ad87c6ddba4",
+    "evidence_description": "Lesion segmentation objective.",
+    "verified_fields": {
+      "target_capabilities": [
+        "C3"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-51271cf519f4dd14-2",
+    "verification_scope": "release",
+    "target_id": "r-51271cf519f4dd14",
+    "source_url": "https://www.med.upenn.edu/cbica/brats2018/data.html",
+    "source_title": "BraTS 2018 — Distinct segmentation and survival prediction targets. Survival is conditional on case e",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence ev-33e43d76d0350a69",
+    "evidence_description": "Distinct segmentation and survival prediction targets. Survival is conditional on case eligibility.",
+    "verified_fields": {
+      "supervision": [
+        "B4",
+        "B16"
+      ],
+      "target_capabilities": [
+        "C3",
+        "C18"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-320c5602722fcaf1-2",
+    "verification_scope": "release",
+    "target_id": "r-320c5602722fcaf1",
+    "source_url": "https://www.med.upenn.edu/cbica/brats2019/data.html",
+    "source_title": "BraTS 2019 — Distinct segmentation and survival prediction targets. Survival is conditional on case e",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence ev-e25e14ebc71d9e0c",
+    "evidence_description": "Distinct segmentation and survival prediction targets. Survival is conditional on case eligibility.",
+    "verified_fields": {
+      "supervision": [
+        "B4",
+        "B16"
+      ],
+      "target_capabilities": [
+        "C3",
+        "C18"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-feee7d07a204cbf0-2",
+    "verification_scope": "release",
+    "target_id": "r-feee7d07a204cbf0",
+    "source_url": "https://www.med.upenn.edu/cbica/brats2020/data.html",
+    "source_title": "BraTS 2020 — Distinct segmentation and survival prediction targets. Survival is conditional on case e",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence ev-e6dfefb6da1c0e86",
+    "evidence_description": "Distinct segmentation and survival prediction targets. Survival is conditional on case eligibility.",
+    "verified_fields": {
+      "supervision": [
+        "B4",
+        "B16"
+      ],
+      "target_capabilities": [
+        "C3",
+        "C18"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-687a98250bf59de3-2",
+    "verification_scope": "release",
+    "target_id": "r-687a98250bf59de3",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/37195050/",
+    "source_title": "HECKTOR 2022 — Distinct segmentation and survival prediction targets. Survival is conditional on case e",
+    "source_type": "publication",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence ev-d418adf4a11d67b7",
+    "evidence_description": "Distinct segmentation and survival prediction targets. Survival is conditional on case eligibility.",
+    "verified_fields": {
+      "supervision": [
+        "B4",
+        "B16"
+      ],
+      "target_capabilities": [
+        "C3",
+        "C18"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-23f8c143af497173-2",
+    "verification_scope": "release",
+    "target_id": "r-23f8c143af497173",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/37195050/",
+    "source_title": "HECKTOR 2022 — Distinct segmentation and survival prediction targets. Survival is conditional on case e",
+    "source_type": "publication",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence ev-b97b207bbdea642d",
+    "evidence_description": "Distinct segmentation and survival prediction targets. Survival is conditional on case eligibility.",
+    "verified_fields": {
+      "supervision": [
+        "B4",
+        "B16"
+      ],
+      "target_capabilities": [
+        "C3",
+        "C18"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-fb71d41480f6484f-1",
+    "verification_scope": "release",
+    "target_id": "r-fb71d41480f6484f",
+    "source_url": "https://medfm2023.grand-challenge.org/",
+    "source_title": "MedFM2023 — Medical image classification by few-shot prompting.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed organizer or archive documentation",
+    "evidence_description": "Medical image classification by few-shot prompting.",
+    "verified_fields": {
+      "target_capabilities": [
+        "C1"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-d7d4ddf2002ff168-1",
+    "verification_scope": "release",
+    "target_id": "r-d7d4ddf2002ff168",
+    "source_url": "https://www.cancerimagingarchive.net/collection/ct-org/",
+    "source_title": "CT-ORG — The common five-organ CT target excludes the optional brain annotation.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "The common five-organ CT target excludes the optional brain annotation.",
+    "verified_fields": {
+      "sample_representation": "CT volume + lung, bones, liver, kidneys and bladder segmentations"
+    }
+  },
+  {
+    "evidence_id": "p3a-r-1515c2195ec2c03b-1",
+    "verification_scope": "release",
+    "target_id": "r-1515c2195ec2c03b",
+    "source_url": "https://arxiv.org/abs/1904.00445",
+    "source_title": "KiTS19 — Separate semantic targets on contrast-enhanced kidney CT.",
+    "source_type": "publication",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "Separate semantic targets on contrast-enhanced kidney CT.",
+    "verified_fields": {
+      "sample_representation": "Kidney CT + kidney and tumour semantic segmentation"
+    }
+  },
+  {
+    "evidence_id": "p3a-r-ef8eca9ffb5a4bed-2",
+    "verification_scope": "release",
+    "target_id": "r-ef8eca9ffb5a4bed",
+    "source_url": "https://arxiv.org/abs/2206.08023",
+    "source_title": "AMOS22 — One annotated abdominal CT or MRI volume and its 15-organ reference. Modalities are alte",
+    "source_type": "publication",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence ev-381b13c62e9a17bd",
+    "evidence_description": "One annotated abdominal CT or MRI volume and its 15-organ reference. Modalities are alternatives, not paired inputs.",
+    "verified_fields": {
+      "sample_representation": "One abdominal volume (CT or MRI) + organ reference masks"
+    }
+  },
+  {
+    "evidence_id": "p3a-r-3cd268e9762c791b-2",
+    "verification_scope": "release",
+    "target_id": "r-3cd268e9762c791b",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10631490/",
+    "source_title": "LiTS — Liver CT and separate liver and lesion segmentation targets.",
+    "source_type": "publication",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence ev-6441a91487e857cf",
+    "evidence_description": "Liver CT and separate liver and lesion segmentation targets.",
+    "verified_fields": {
+      "sample_representation": "CT + liver and lesion masks"
+    }
+  },
+  {
+    "evidence_id": "p3a-r-6d500f4558304150-2",
+    "verification_scope": "release",
+    "target_id": "r-6d500f4558304150",
+    "source_url": "https://github.com/JunMa11/FLARE/blob/main/README.md",
+    "source_title": "FLARE22 — Labelled training subset only. Unlabelled scans do not carry the 13-organ target.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence ev-b3561d787e11c9ee",
+    "evidence_description": "Labelled training subset only. Unlabelled scans do not carry the 13-organ target.",
+    "verified_fields": {
+      "sample_representation": "Labelled abdominal CT + 13 organ masks"
+    }
+  },
+  {
+    "evidence_id": "p3a-r-4192e9a062efd2f9-1",
+    "verification_scope": "release",
+    "target_id": "r-4192e9a062efd2f9",
+    "source_url": "https://physionet.org/content/reflacx-xray-localization/1.0.0/",
+    "source_title": "REFLACX v1.0.0 — Regional ellipse localisation is a detection objective. Reader attention is a separate s",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence ev-349968aab996f1f0",
+    "evidence_description": "Regional ellipse localisation is a detection objective. Reader attention is a separate stream.",
+    "verified_fields": {
+      "target_capabilities": [
+        "C2"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-b871a602d150fc0d-1",
+    "verification_scope": "release",
+    "target_id": "r-b871a602d150fc0d",
+    "source_url": "https://physionet.org/content/egd-cxr/1.0.0/",
+    "source_title": "Eye Gaze Data for Chest X-rays — Case-level clinical group discrimination. No reasoning annotation is implied.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Manual adjudication of the cited original output description and preserved field evidence ev-afcfb35cc1b5f1b4",
+    "evidence_description": "Case-level clinical group discrimination. No reasoning annotation is implied.",
+    "verified_fields": {
+      "supervision": [
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-2ab7f7bba0b9658c-1",
+    "verification_scope": "release",
+    "target_id": "r-2ab7f7bba0b9658c",
+    "source_url": "https://data.mendeley.com/datasets/jctsfj2sfn/1",
+    "source_title": "Chest X-ray PA Dataset — Three radiographic categories in the PA release.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Checked primary record identity and adjudicated existing task and annotation descriptions against ev-14310fa74da92024",
+    "evidence_description": "Three radiographic categories in the PA release.",
+    "verified_fields": {
+      "dataset_name": "Chest X-ray PA Dataset",
+      "supervision": [
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-e0b0ac20e2d0fa0c-1",
+    "verification_scope": "release",
+    "target_id": "r-e0b0ac20e2d0fa0c",
+    "source_url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230281",
+    "source_title": "MIDRC-RICORD-1c — TCIA identifies the RICORD-1c collection.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Checked primary record identity and adjudicated existing task and annotation descriptions against ev-8e9639bcc644e975",
+    "evidence_description": "TCIA identifies the RICORD-1c collection.",
+    "verified_fields": {
+      "dataset_name": "MIDRC-RICORD-1c"
+    }
+  },
+  {
+    "evidence_id": "p3a-r-c85457b5a9611bca-1",
+    "verification_scope": "release",
+    "target_id": "r-c85457b5a9611bca",
+    "source_url": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/",
+    "source_title": "CheXmask — Anatomical masks for radiograph segmentation.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Checked primary record identity and adjudicated existing task and annotation descriptions against ev-1d5075aec76e215a",
+    "evidence_description": "Anatomical masks for radiograph segmentation.",
+    "verified_fields": {
+      "dataset_name": "CheXmask",
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-d4e257d968768d11-1",
+    "verification_scope": "release",
+    "target_id": "r-d4e257d968768d11",
+    "source_url": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/",
+    "source_title": "CXR-LT — Long-tailed multi-label classification. Expert and mined labels must remain separate.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Checked primary record identity and adjudicated existing task and annotation descriptions against ev-2dcb94022ef956fe",
+    "evidence_description": "Long-tailed multi-label classification. Expert and mined labels must remain separate.",
+    "verified_fields": {
+      "dataset_name": "CXR-LT",
+      "supervision": [
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-2b64ad84ab4f4303-1",
+    "verification_scope": "release",
+    "target_id": "r-2b64ad84ab4f4303",
+    "source_url": "https://www.cancerimagingarchive.net/collection/sln-breast/",
+    "source_title": "SLN-Breast — Slide-level metastatic status.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Checked primary record identity and adjudicated existing task and annotation descriptions against ev-8633da668df7752f",
+    "evidence_description": "Slide-level metastatic status.",
+    "verified_fields": {
+      "dataset_name": "SLN-Breast",
+      "supervision": [
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-65546ddf961991cf-1",
+    "verification_scope": "release",
+    "target_id": "r-65546ddf961991cf",
+    "source_url": "https://www.cancerimagingarchive.net/collection/bone-marrow-cytomorphology_mll_helmholtz_fraunhofer/",
+    "source_title": "Bone Marrow Cytomorphology — Expert cell classes in marrow microscopy.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Checked primary record identity and adjudicated existing task and annotation descriptions against ev-0b393c48996c1250",
+    "evidence_description": "Expert cell classes in marrow microscopy.",
+    "verified_fields": {
+      "dataset_name": "Bone Marrow Cytomorphology",
+      "supervision": [
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-7b6d560041fbeafe-1",
+    "verification_scope": "release",
+    "target_id": "r-7b6d560041fbeafe",
+    "source_url": "https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/",
+    "source_title": "HNSCC-mIF-mIHC — Phenotype labels and distinct virtual staining task.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Checked primary record identity and adjudicated existing task and annotation descriptions against ev-f01e95ee71bca288",
+    "evidence_description": "Phenotype labels and distinct virtual staining task.",
+    "verified_fields": {
+      "dataset_name": "HNSCC-mIF-mIHC",
+      "supervision": [
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1",
+        "C16"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-b8cb4ba17b9bfab1-1",
+    "verification_scope": "release",
+    "target_id": "r-b8cb4ba17b9bfab1",
+    "source_url": "https://www.cancerimagingarchive.net/collection/sn-am/",
+    "source_title": "SN-AM — Stain appearance reference, not a diagnostic label.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Checked primary record identity and adjudicated existing task and annotation descriptions against ev-2552b7e5c3e45655",
+    "evidence_description": "Stain appearance reference, not a diagnostic label.",
+    "verified_fields": {
+      "dataset_name": "SN-AM"
+    }
+  },
+  {
+    "evidence_id": "p3a-r-88de31bfcf033761-1",
+    "verification_scope": "release",
+    "target_id": "r-88de31bfcf033761",
+    "source_url": "https://www.cancerimagingarchive.net/collection/ovarian-bevacizumab-response/",
+    "source_title": "Ovarian Bevacizumab Response — Treatment response is a patient outcome.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Checked primary record identity and adjudicated existing task and annotation descriptions against ev-c57f4f41d07de31d",
+    "evidence_description": "Treatment response is a patient outcome.",
+    "verified_fields": {
+      "dataset_name": "Ovarian Bevacizumab Response",
+      "supervision": [
+        "B16"
+      ],
+      "target_capabilities": [
+        "C18"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-2f8a0007762a3123-1",
+    "verification_scope": "release",
+    "target_id": "r-2f8a0007762a3123",
+    "source_url": "https://www.cancerimagingarchive.net/collection/hungarian-colorectal-screening/",
+    "source_title": "Hungarian-Colorectal-Screening — Slide diagnosis codes.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Checked primary record identity and adjudicated existing task and annotation descriptions against ev-4adb42460979bbb8",
+    "evidence_description": "Slide diagnosis codes.",
+    "verified_fields": {
+      "dataset_name": "Hungarian-Colorectal-Screening",
+      "supervision": [
+        "B2"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-32f32c78c7ac643d-1",
+    "verification_scope": "release",
+    "target_id": "r-32f32c78c7ac643d",
+    "source_url": "https://www.cancerimagingarchive.net/collection/dlbcl-morphology/",
+    "source_title": "DLBCL-Morphology — Archive reports multiple granularities.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Checked primary record identity and adjudicated existing task and annotation descriptions against ev-344de3fd8b262fb7",
+    "evidence_description": "Archive reports multiple granularities.",
+    "verified_fields": {
+      "dataset_name": "DLBCL-Morphology"
+    }
+  },
+  {
+    "evidence_id": "p3a-r-372c4fc48c9e073b-1",
+    "verification_scope": "release",
+    "target_id": "r-372c4fc48c9e073b",
+    "source_url": "https://www.cancerimagingarchive.net/collection/aml-cytomorphology_lmu/",
+    "source_title": "AML-Cytomorphology_LMU — Cell morphology classification.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Checked primary record identity and adjudicated existing task and annotation descriptions against ev-63070c474a80127f",
+    "evidence_description": "Cell morphology classification.",
+    "verified_fields": {
+      "dataset_name": "AML-Cytomorphology_LMU",
+      "supervision": [
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-6d883cd58fdd86c4-1",
+    "verification_scope": "release",
+    "target_id": "r-6d883cd58fdd86c4",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/pan-cancer-nuclei-seg/",
+    "source_title": "Pan-Cancer-Nuclei-Seg — Nuclear segmentation. No raster encoding assumed.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Checked primary record identity and adjudicated existing task and annotation descriptions against skin-54468bf27ffbafdc",
+    "evidence_description": "Nuclear segmentation. No raster encoding assumed.",
+    "verified_fields": {
+      "dataset_name": "Pan-Cancer-Nuclei-Seg",
+      "target_capabilities": [
+        "C3"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-382cf8367373ec80-1",
+    "verification_scope": "release",
+    "target_id": "r-382cf8367373ec80",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/til-wsi-tcga/",
+    "source_title": "TIL-WSI-TCGA — Convolutional network maps rather than independent reader labels.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Checked primary record identity and adjudicated existing task and annotation descriptions against skin-1fa39856493a777b",
+    "evidence_description": "Convolutional network maps rather than independent reader labels.",
+    "verified_fields": {
+      "dataset_name": "TIL-WSI-TCGA"
+    }
+  },
+  {
+    "evidence_id": "p3a-r-1eecd2a288b15686-1",
+    "verification_scope": "release",
+    "target_id": "r-1eecd2a288b15686",
+    "source_url": "https://www.cancerimagingarchive.net/collection/c-nmc-2019/",
+    "source_title": "C-NMC 2019 — Binary blast classification.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Checked primary record identity and adjudicated existing task and annotation descriptions against ev-6cef4e0e71a2ef2c",
+    "evidence_description": "Binary blast classification.",
+    "verified_fields": {
+      "dataset_name": "C-NMC 2019",
+      "supervision": [
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-c83a8a69df02243a-1",
+    "verification_scope": "release",
+    "target_id": "r-c83a8a69df02243a",
+    "source_url": "https://www.cancerimagingarchive.net/collection/her2-tumor-rois/",
+    "source_title": "HER2 tumor ROIs — HER2 status and response have different endpoints.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Checked primary record identity and adjudicated existing task and annotation descriptions against ev-fb76cd7b4b840a3e",
+    "evidence_description": "HER2 status and response have different endpoints.",
+    "verified_fields": {
+      "dataset_name": "HER2 tumor ROIs",
+      "supervision": [
+        "B2",
+        "B16"
+      ],
+      "target_capabilities": [
+        "C1",
+        "C18"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-a93b43a614cd22d2-1",
+    "verification_scope": "release",
+    "target_id": "r-a93b43a614cd22d2",
+    "source_url": "https://www.cancerimagingarchive.net/collection/post-nat-brca/",
+    "source_title": "Post-NAT-BRCA — Cell classification distinguished from tumour-bed cellularity assessment.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Checked primary record identity and adjudicated existing task and annotation descriptions against ev-0a46396e1de986f3",
+    "evidence_description": "Cell classification distinguished from tumour-bed cellularity assessment.",
+    "verified_fields": {
+      "dataset_name": "Post-NAT-BRCA",
+      "supervision": [
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-b3a154d79f330577-1",
+    "verification_scope": "release",
+    "target_id": "r-b3a154d79f330577",
+    "source_url": "https://www.cancerimagingarchive.net/collection/osteosarcoma-tumor-assessment/",
+    "source_title": "Osteosarcoma Tumor Assessment — Tile tissue classes.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Checked primary record identity and adjudicated existing task and annotation descriptions against ev-107f949e80d561d2",
+    "evidence_description": "Tile tissue classes.",
+    "verified_fields": {
+      "dataset_name": "Osteosarcoma Tumor Assessment",
+      "supervision": [
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-169647254adaf6ab-1",
+    "verification_scope": "release",
+    "target_id": "r-169647254adaf6ab",
+    "source_url": "https://arxiv.org/abs/2007.05201",
+    "source_title": "ROSE — Vessel segmentation with a pixel-mask component.",
+    "source_type": "publication",
+    "verified_at": "2026-12-24",
+    "verification_method": "Checked primary record identity and adjudicated existing task and annotation descriptions against ev-712bd3052c2da496",
+    "evidence_description": "Vessel segmentation with a pixel-mask component.",
+    "verified_fields": {
+      "dataset_name": "ROSE",
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-5acc218b1843cb36-1",
+    "verification_scope": "release",
+    "target_id": "r-5acc218b1843cb36",
+    "source_url": "https://physionet.org/content/vindr-cxr/1.0.0/",
+    "source_title": "VinDr-CXR — Finding localisation and global labels are separate targets.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Checked primary record identity and adjudicated existing task and annotation descriptions against ev-89f4e55cbacbb2ff",
+    "evidence_description": "Finding localisation and global labels are separate targets.",
+    "verified_fields": {
+      "dataset_name": "VinDr-CXR",
+      "supervision": [
+        "B3",
+        "B2"
+      ],
+      "target_capabilities": [
+        "C2",
+        "C1"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-d7fee76dbd7c5f42-1",
+    "verification_scope": "release",
+    "target_id": "r-d7fee76dbd7c5f42",
+    "source_url": "https://zenodo.org/records/3431873",
+    "source_title": "CHAOS CT — The CT component has a liver target. No transfer of MR targets.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Checked primary record identity and adjudicated existing task and annotation descriptions against ev-981d315efb885814",
+    "evidence_description": "The CT component has a liver target. No transfer of MR targets.",
+    "verified_fields": {
+      "dataset_name": "CHAOS CT",
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-beab487b7d6899b7-1",
+    "verification_scope": "release",
+    "target_id": "r-beab487b7d6899b7",
+    "source_url": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406",
+    "source_title": "LUAD-CT-Survival — Survival categories defined from follow-up.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Checked primary record identity and adjudicated existing task and annotation descriptions against ev-0b12014a72d52678",
+    "evidence_description": "Survival categories defined from follow-up.",
+    "verified_fields": {
+      "dataset_name": "LUAD-CT-Survival",
+      "supervision": [
+        "B16"
+      ],
+      "target_capabilities": [
+        "C1"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-d335075043b2e87f-1",
+    "verification_scope": "release",
+    "target_id": "r-d335075043b2e87f",
+    "source_url": "https://huggingface.co/datasets/drdreets/PitVis-2023",
+    "source_title": "EndoVis23-PitVis — Surgical steps and instruments are recognised separately.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Checked primary record identity and adjudicated existing task and annotation descriptions against ev-fd707f3d42551e20",
+    "evidence_description": "Surgical steps and instruments are recognised separately.",
+    "verified_fields": {
+      "dataset_name": "EndoVis23-PitVis",
+      "supervision": [
+        "B2"
+      ],
+      "target_capabilities": [
+        "C1"
+      ]
+    }
+  },
+  {
+    "evidence_id": "p3a-r-db1ba9faf4d3cd1e-2",
+    "verification_scope": "release",
+    "target_id": "r-db1ba9faf4d3cd1e",
+    "source_url": "https://www.rsna.org/news/2019/september/2019-ai-challenge-launch",
+    "source_title": "RSNA Intracranial Hemorrhage Detection — RSNA launch notice confirms the first data wave on September 3.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "RSNA launch notice confirms the first data wave on September 3.",
+    "verified_fields": {
+      "release_year": 2019
+    }
+  },
+  {
+    "evidence_id": "p3a-r-98a679bfa4622ca8-1",
+    "verification_scope": "release",
+    "target_id": "r-98a679bfa4622ca8",
+    "source_url": "https://zenodo.org/records/4269852",
+    "source_title": "BreastMNIST — Version 1.0 of MedMNIST lists the BreastMNIST archive on November 12.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "Version 1.0 of MedMNIST lists the BreastMNIST archive on November 12.",
+    "verified_fields": {
+      "release_year": 2020
+    }
+  },
+  {
+    "evidence_id": "p3a-r-282f0ace85b9372b-1",
+    "verification_scope": "release",
+    "target_id": "r-282f0ace85b9372b",
+    "source_url": "https://zenodo.org/records/3362845",
+    "source_title": "CHAOS MRI — Version 1 includes MRI and CT from different patients. Only the MRI view is evaluated he",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "Version 1 includes MRI and CT from different patients. Only the MRI view is evaluated here.",
+    "verified_fields": {
+      "release_year": 2019
+    }
+  },
+  {
+    "evidence_id": "p3a-r-b8e8cadb8d798d95-1",
+    "verification_scope": "release",
+    "target_id": "r-b8e8cadb8d798d95",
+    "source_url": "https://atlas-challenge.u-bourgogne.fr/",
+    "source_title": "ATLAS2023 — Organiser calendar dates training cases to 21 April.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "Organiser calendar dates training cases to 21 April.",
+    "verified_fields": {
+      "release_year": 2023
+    }
+  },
+  {
+    "evidence_id": "p3a-r-7e58c60285f01493-1",
+    "verification_scope": "release",
+    "target_id": "r-7e58c60285f01493",
+    "source_url": "https://toothfairy.grand-challenge.org/important-dates/",
+    "source_title": "ToothFairy2023 — Training data release dated 30 March.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Reviewed indexed excerpt of primary record",
+    "evidence_description": "Training data release dated 30 March.",
+    "verified_fields": {
+      "release_year": 2023
+    }
+  },
+  {
+    "evidence_id": "p3a-r-05fc48d989be3528-1",
+    "verification_scope": "release",
+    "target_id": "r-05fc48d989be3528",
+    "source_url": "https://zmiclab.github.io/projects/lascarqs22/",
+    "source_title": "LAScarQS 2022 — Official training availability calendar: April 1 2022.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Inspected challenge timeline",
+    "evidence_description": "Official training availability calendar: April 1 2022.",
+    "verified_fields": {
+      "release_year": 2022
+    }
+  },
+  {
+    "evidence_id": "p3a-r-f53493f8a61f993b-1",
+    "verification_scope": "release",
+    "target_id": "r-f53493f8a61f993b",
+    "source_url": "https://www.zmic.org.cn/care_2024/track2/",
+    "source_title": "LAScarQS++ 2024 — Official training availability calendar: May 10 2024.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Inspected challenge timeline",
+    "evidence_description": "Official training availability calendar: May 10 2024.",
+    "verified_fields": {
+      "release_year": 2024
+    }
+  },
+  {
+    "evidence_id": "p3a-r-bdb79f4b1df9d5ec-1",
+    "verification_scope": "release",
+    "target_id": "r-bdb79f4b1df9d5ec",
+    "source_url": "https://www.zmic.org.cn/care_2024/track4/",
+    "source_title": "MyoPS++ 2024 — Official training availability calendar: May 10 2024.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Inspected challenge timeline",
+    "evidence_description": "Official training availability calendar: May 10 2024.",
+    "verified_fields": {
+      "release_year": 2024
+    }
+  },
+  {
+    "evidence_id": "p3a-r-5bbc88a1762b69a3-1",
+    "verification_scope": "release",
+    "target_id": "r-5bbc88a1762b69a3",
+    "source_url": "https://www.zmic.org.cn/care_2024/track5/",
+    "source_title": "WHS++ 2024 — Official training availability calendar: May 10 2024.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Inspected challenge timeline",
+    "evidence_description": "Official training availability calendar: May 10 2024.",
+    "verified_fields": {
+      "release_year": 2024
+    }
+  },
+  {
+    "evidence_id": "p3a-r-80db79fc9a5cabbb-1",
+    "verification_scope": "release",
+    "target_id": "r-80db79fc9a5cabbb",
+    "source_url": "https://www.na-mic.org/wiki/2009_prostate_segmentation_challenge_MICCAI",
+    "source_title": "PROMISE09 — Official training availability calendar: June 2009.",
+    "source_type": "official_documentation",
+    "verified_at": "2026-12-24",
+    "verification_method": "Inspected challenge timeline",
+    "evidence_description": "Official training availability calendar: June 2009.",
+    "verified_fields": {
+      "release_year": 2009
+    }
+  },
+  {
+    "source_url": "https://physionet.org/content/mimic-cxr/2.0.0/",
+    "source_type": "official_documentation",
+    "source_title": "MIMIC-CXR v2.0.0 — physionet.org",
+    "target_id": "r-7c17108a9049e653",
+    "verification_scope": "release",
+    "verified_at": "2026-12-24",
+    "evidence_id": "p3a-collection-r-7c17108a9049e653",
+    "evidence_description": "Clinical record sampling window at the source hospital. The PhysioNet methods report emergency department selection and imaging during 2011–2016.",
+    "verification_method": "Read acquisition interval in primary data description",
+    "verified_fields": {
+      "data_collection_period": "2011–2016"
+    }
+  },
+  {
+    "source_url": "https://www.kaggle.com/api/v1/datasets/view/soham1024/chest-ct-scans-with-covid19",
+    "source_type": "official_documentation",
+    "source_title": "Chest CT Scans with COVID-19 study or documentation",
+    "target_id": "r-b27f1fce06641862",
+    "verification_scope": "release",
+    "verified_at": "2026-12-24",
+    "evidence_id": "p3a-collection-r-b27f1fce06641862",
+    "evidence_description": "The uploader identifies a Moscow hospital CT acquisition interval, distinct from upload date.",
+    "verification_method": "Read acquisition interval in primary data description",
+    "verified_fields": {
+      "data_collection_period": "2020-03-01 to 2020-04-25"
+    }
   }
 ]

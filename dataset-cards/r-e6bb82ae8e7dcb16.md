@@ -78,6 +78,16 @@ Latest verified release field: 2026-12-22
 
 Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, release_year, supervision, target_capabilities.
+
+- Nucleus classification (derived): Histology image → cell classes
+
+- Nucleus segmentation (derived): Histology image → instance masks
+
 ## Pathology screening
 
 Pathology · partial · [1](https://monusac-2020.grand-challenge.org/) [2](https://doi.org/10.1109/tmi.2021.3085712) [3](https://monusac-2020.grand-challenge.org/Data/)

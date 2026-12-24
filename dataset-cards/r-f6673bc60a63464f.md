@@ -72,6 +72,16 @@ Latest verified release field: 2026-12-22
 
 Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, release_year, sample_representation or complete task bindings, supervision, target_capabilities.
+
+- Colon transfer evaluation (unknown): Task output is not isolated in the verified claim
+
+- Pancreatic tumor cellularity estimation (unknown): Task output is not isolated in the verified claim
+
 ## Abdominal CT screening
 
 Excluded · Source not established

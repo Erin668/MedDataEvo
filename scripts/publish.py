@@ -365,7 +365,7 @@ def publish(t, s):
                 )
                 + "\n"
             )
-        pages[f"browse/by-{dim}/README.md"] = body
+        pages[f"browse/by-{dim}/README.md"] = body + "\n[Historical eligibility](../../docs/phase3a_audit.md) · [Coverage by stratum](../../data/exports/three_axis_coverage.csv)\n"
     cur.reconcile_pages(
         pages, "data/processed/generated.json", read("data/verified/redirects.json")
     )
@@ -456,7 +456,7 @@ def publish(t, s):
     cov = read("data/processed/coverage.json")
     write(
         "docs/coverage.md",
-        "# Release field coverage\n\nCount and percentage of all candidate releases. [Phase 2A audit](phase2a_audit.md) · [Eligibility by analysis](analysis_readiness.md)\n\n"
+        "# Release field coverage\n\n[Phase 3A audit](phase3a_audit.md) · [Selection effects](analysis_selection_bias.md)\n\nCount and percentage of all candidate releases. [Phase 2A audit](phase2a_audit.md) · [Eligibility by analysis](analysis_readiness.md)\n\n"
         + table(
             ["Field", *next(iter(cov.values())).keys()],
             [

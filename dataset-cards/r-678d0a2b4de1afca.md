@@ -72,3 +72,11 @@ Identity evidence: [HC18](https://zenodo.org/records/1327317).
 ## Global screening
 
 Ultrasound · field evidence. Challenge page specifies the head circumference measurement plane. [Methods](../docs/phase2_verification.md)
+
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · C · Core eligibility 100. First documented availability: unresolved.
+
+Open core requirements: supervision, target_capabilities.
+
+- Head circumference measurement (direct): 2D fetal ultrasound and pixel size → Head circumference

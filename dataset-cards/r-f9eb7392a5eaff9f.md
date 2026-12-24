@@ -71,6 +71,12 @@ Identity evidence: [PETfrog](https://raw.githubusercontent.com/OpenNeuroDatasets
 
 PET · field evidence. OpenNeuro dataset description. PETfrog. Version matched to accession. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: input_structure, original_tasks, output_structure, release_year, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Brain MRI screening
 
 Component · component_only · [1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/)

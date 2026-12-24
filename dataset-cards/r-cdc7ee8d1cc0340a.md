@@ -73,6 +73,12 @@ MRI · field evidence. NLM describes public-domain cross-sections from two cadav
 
 - [VHP across views](https://www.nlm.nih.gov/research/visible/visible_human.html) — 2 cadavers
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: original_tasks, output_structure, release_year, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Brain MRI screening
 
 Component · component_only · [1](https://www.nlm.nih.gov/research/visible/mri.html)

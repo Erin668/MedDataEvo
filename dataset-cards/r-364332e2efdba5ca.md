@@ -65,6 +65,12 @@ No verified edge recorded.
 
 MRI · component only. Paediatric track only. Other tracks require separate sources. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, input_structure, original_tasks, output_structure, release_year, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Brain MRI screening
 
 Component · component_only · [1](https://arxiv.org/pdf/2305.17033) [2](https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/)

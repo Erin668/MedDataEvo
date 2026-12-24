@@ -158,7 +158,7 @@
 | [CRC100K](../../dataset-cards/r-7d8ba9a4bee1099f.md) [↗](https://opendatalab.org.cn/CRC100K/download) | 2018 | Cls |
 | [Colorectal Histology MNIST](../../dataset-cards/r-ad678f3ead81b105.md) [↗](https://zenodo.org/record/53169) | 2016 | Cls |
 | [CATCH](../../dataset-cards/r-4a346a7aefd67746.md) [↗](https://www.cancerimagingarchive.net/collection/catch/) | 2022 | Seg |
-| [BreastMNIST](../../dataset-cards/r-98a679bfa4622ca8.md) [↗](https://medmnist.com/) | 2021 | Cls |
+| [BreastMNIST](../../dataset-cards/r-98a679bfa4622ca8.md) [↗](https://medmnist.com/) | 2020 | Cls |
 | [HyperKvasir](../../dataset-cards/r-c9c5ceac9442f926.md) [↗](https://datasets.simula.no/hyper-kvasir/) | 2020 | Cls, Caption, Loc |
 | [CMMD](../../dataset-cards/r-e00a868eff831b82.md) [↗](https://www.cancerimagingarchive.net/collection/cmmd/) | 2021 | Seg, Cls |
 | [CDD-CESM](../../dataset-cards/r-71859d7434630942.md) [↗](https://www.cancerimagingarchive.net/collection/cdd-cesm/) | 2021 | Seg, Cls |
@@ -948,7 +948,7 @@
 | [WORD](../../dataset-cards/r-60777b866ace05e7.md) [↗](https://github.com/HiLab-git/WORD) | 2021 | Seg |
 | [RAOS](../../dataset-cards/r-20822f2ed9f03764.md) [↗](https://github.com/Luoxd1996/RAOS) | 2024 | Seg |
 | [SLIVER07](../../dataset-cards/r-c6cbe037bd6a787b.md) [↗](https://sliver07.grand-challenge.org/) | 2007 | Seg |
-| [LiTS](../../dataset-cards/r-3cd268e9762c791b.md) [↗](https://competitions.codalab.org/competitions/17094) | 2017 | Seg |
+| [LiTS](../../dataset-cards/r-3cd268e9762c791b.md) [↗](https://competitions.codalab.org/competitions/17094) | 2016 | Seg |
 | [CHAOS CT](../../dataset-cards/r-d7fee76dbd7c5f42.md) [↗](https://chaos.grand-challenge.org/) | 2019 | Seg |
 | [CHAOS MRI](../../dataset-cards/r-282f0ace85b9372b.md) [↗](https://chaos.grand-challenge.org/) | 2019 | Seg |
 | [KiTS19](../../dataset-cards/r-1515c2195ec2c03b.md) [↗](https://kits.lib.umn.edu/) | 2019 | Seg |
@@ -1360,3 +1360,5 @@
 | [NIH PA expert test labels](../../dataset-cards/r-a1fb7b3f6f8e435d.md) [↗](https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest) | Unknown | Unknown |
 | [CheXlocalize](../../dataset-cards/r-19de5cc05fe484a2.md) [↗](https://aimi.stanford.edu/datasets/chexlocalize) | Unknown | Unknown |
 
+
+[Historical eligibility](../../docs/phase3a_audit.md) · [Coverage by stratum](../../data/exports/three_axis_coverage.csv)

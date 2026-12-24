@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-db1ba9faf4d3cd1e | inferred |
 | Dataset family id | f-777aefb330e16733 | inferred |
-| Release year | 2019 | inferred |
+| Release year | 2019 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -40,13 +40,13 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Licence | Unknown | unknown |
 | Paper url | https://pubs.rsna.org/doi/10.1148/ryai.2020190211 | verified_present |
 | Verification status | partial | inferred |
-| Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
+| Review notes | Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
 
 - Two-dimensional medical images (inferred)
-- Other or unknown supervision (inferred)
-- Detection and localisation (inferred)
+- Image-level or sample-level labels (verified_present)
+- Classification and recognition (verified_present)
 
 ## Lineage
 
@@ -58,18 +58,32 @@ Latest verified release field: 2026-12-24
 
 [RSNA Intracranial Hemorrhage Detection study or documentation](https://mira.rsna.org/dataset/1) — RSNA resource lists the data publication and describes volunteer radiologist annotations.
 
+[RSNA Intracranial Hemorrhage Detection — Acute haemorrhage presence and subtype classification. No spatial annotation asserted.](https://mira.rsna.org/dataset/1) — Acute haemorrhage presence and subtype classification. No spatial annotation asserted.
+
+[RSNA Intracranial Hemorrhage Detection — RSNA launch notice confirms the first data wave on September 3.](https://www.rsna.org/news/2019/september/2019-ai-challenge-launch) — RSNA launch notice confirms the first data wave on September 3.
+
 - [src-e0738e44749776f6](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L738)
 - [src-0b407bfb22fb8c1f](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L236)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: representation, supervision, objective.
 
 Identity evidence: [RSNA Intracranial Hemorrhage Detection](https://mira.rsna.org/dataset/1).
 
 ## Global screening
 
 CT and X-ray · field evidence. RSNA resource lists the data publication and describes volunteer radiologist annotations. [Methods](../docs/phase2_verification.md)
+
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · A · Core eligibility 111. First documented availability: 2019.
+
+All three primary criteria met.
+
+- Classification (derived): Brain CT → Haemorrhage subtype
+
+- Detection (derived): Brain CT → Acute haemorrhage presence
 
 ## Chest CT screening
 

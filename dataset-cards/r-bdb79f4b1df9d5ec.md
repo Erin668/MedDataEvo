@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-bdb79f4b1df9d5ec | inferred |
 | Dataset family id | f-5f60983b5c76674d | inferred |
-| Release year | 2024 | inferred |
+| Release year | 2024 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -58,12 +58,14 @@ Latest verified release field: 2026-12-24
 
 [MyoPS++ 2024 study or documentation](https://www.zmic.org.cn/care_2024/track4/) — Seven-centre track with variable sequence availability.
 
+[MyoPS++ 2024 — Official training availability calendar: May 10 2024.](https://www.zmic.org.cn/care_2024/track4/) — Official training availability calendar: May 10 2024.
+
 - [src-1c525e7a5a3e600c](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L11794)
 - [src-750f71ba4d2a9c3f](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1076)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: representation, supervision, objective.
 
 Identity evidence: [MyoPS++ 2024](https://www.zmic.org.cn/care_2024/track4/).
 
@@ -76,6 +78,14 @@ MRI · field evidence. Seven-centre track with variable sequence availability. [
 - [Two sequences](https://www.zmic.org.cn/care_2024/track4/) — 24 patients
 
 - [LGE only](https://www.zmic.org.cn/care_2024/track4/) — 81 patients
+
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · A · Core eligibility 111. First documented availability: 2024.
+
+All three primary criteria met.
+
+- Segmentation (direct): Variable combinations of LGE, T2 and bSSFP → Myocardial pathology masks
 
 ## Brain MRI screening
 

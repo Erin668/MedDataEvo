@@ -71,6 +71,12 @@ Latest verified release field: 2026-12-24
 
 MRI · field evidence. OpenNeuro dataset description. A longitudinal neuroimaging dataset on language processing in children ages 5, 7, and 9 years old. Version matched to accession. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, input_structure, original_tasks, output_structure, release_year, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Brain MRI screening
 
 Brain Mri · partial · [1](https://openneuro.org/datasets/ds003604/)

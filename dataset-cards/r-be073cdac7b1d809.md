@@ -80,6 +80,22 @@ Identity evidence: [ISIC16](https://challenge.isic-archive.com/data/).
 
 Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · A · Core eligibility 111. First documented availability: unresolved.
+
+All three primary criteria met.
+
+- Dermoscopic feature localization (direct): Dermoscopic image + Superpixels → Globule and streak indicators
+
+- Dermoscopic feature segmentation (direct): Dermoscopic image → Globule and streak masks
+
+- Disease classification (direct): Dermoscopic image → Malignancy label
+
+- Lesion segmentation (direct): Dermoscopic image → Binary lesion mask
+
+- Mask-assisted disease classification (direct): Dermoscopic image + Lesion mask → Malignancy label
+
 ## Dermatology review
 
 ISIC 2016 challenge. Counts are partition-specific. No verified unique patient count across all splits. Year of publication denotes the named public report, which may be a preprint. The release year is the challenge edition.

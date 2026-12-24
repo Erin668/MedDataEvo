@@ -80,6 +80,16 @@ Latest verified release field: 2026-12-23
 
 CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, release_year, sample_representation or complete task bindings, supervision, target_capabilities.
+
+- False positive reduction (unknown): Alternative inputs or conditional labels
+
+- Nodule detection (unknown): Alternative inputs or conditional labels
+
 ## Chest CT screening
 
 Thoracic Ct · partial · [1](https://luna16.grand-challenge.org/Data/) [2](https://zenodo.org/records/3723295) [3](https://pubmed.ncbi.nlm.nih.gov/28732268/) [4](https://luna16.grand-challenge.org/program/)

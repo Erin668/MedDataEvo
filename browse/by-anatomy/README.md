@@ -485,7 +485,7 @@
 | [HER2 tumor ROIs](../../dataset-cards/r-c83a8a69df02243a.md) [↗](https://www.cancerimagingarchive.net/collection/her2-tumor-rois/) | 2022 | Seg |
 | [Post-NAT-BRCA](../../dataset-cards/r-a93b43a614cd22d2.md) [↗](https://www.cancerimagingarchive.net/collection/post-nat-brca/) | 2019 | Cls |
 | [BUSI](../../dataset-cards/r-155385df26a7611e.md) [↗](https://scholar.cu.edu.eg/?q=afahmy/pages/dataset) | 2019 | Seg |
-| [BreastMNIST](../../dataset-cards/r-98a679bfa4622ca8.md) [↗](https://medmnist.com/) | 2021 | Cls |
+| [BreastMNIST](../../dataset-cards/r-98a679bfa4622ca8.md) [↗](https://medmnist.com/) | 2020 | Cls |
 | [ICIAR 2018 (Microscopy)](../../dataset-cards/r-d916067d97d9f684.md) [↗](https://iciar2018-challenge.grand-challenge.org/Dataset/) | 2017 | Cls |
 | [The Digital Mammography DREAM Challenge](../../dataset-cards/r-6021f5c489fbebc5.md) [↗](https://www.synapse.org/Synapse:syn4224222/wiki/401743) | 2016 | Cls |
 | [CMMD](../../dataset-cards/r-e00a868eff831b82.md) [↗](https://www.cancerimagingarchive.net/collection/cmmd/) | 2021 | Seg, Cls |
@@ -1053,7 +1053,7 @@
 | [CODEX imaging of HCC](../../dataset-cards/r-29706bfebe04ba57.md) [↗](https://www.cancerimagingarchive.net/collection/codex-imaging-of-hcc/) | 2023 | NA |
 | [CLUST15](../../dataset-cards/r-a8dd5ec59a4c5db5.md) [↗](https://clust.ethz.ch/) | 2015 | Track |
 | [SLIVER07](../../dataset-cards/r-c6cbe037bd6a787b.md) [↗](https://sliver07.grand-challenge.org/) | 2007 | Seg |
-| [LiTS](../../dataset-cards/r-3cd268e9762c791b.md) [↗](https://competitions.codalab.org/competitions/17094) | 2017 | Seg |
+| [LiTS](../../dataset-cards/r-3cd268e9762c791b.md) [↗](https://competitions.codalab.org/competitions/17094) | 2016 | Seg |
 | [CHAOS CT](../../dataset-cards/r-d7fee76dbd7c5f42.md) [↗](https://chaos.grand-challenge.org/) | 2019 | Seg |
 | [MSD03-Liver](../../dataset-cards/r-b1390c95a282393b.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg |
 | [MSD08-HepaticVessel](../../dataset-cards/r-eabf170b18932411.md) [↗](http://medicaldecathlon.com/dataaws/) | 2018 | Seg |
@@ -1995,3 +1995,5 @@
 | [AutoPET](../../dataset-cards/r-e47c2942894a9957.md) [↗](https://autopet.grand-challenge.org/) | 2022 | Seg |
 | [AutoPET II](../../dataset-cards/r-1a06c5a65bc64b39.md) [↗](https://autopet-ii.grand-challenge.org/) | 2023 | Seg |
 
+
+[Historical eligibility](../../docs/phase3a_audit.md) · [Coverage by stratum](../../data/exports/three_axis_coverage.csv)

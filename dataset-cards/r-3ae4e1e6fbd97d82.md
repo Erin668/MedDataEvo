@@ -71,6 +71,14 @@ Identity evidence: [iSeg2017](https://iseg2017.web.unc.edu/).
 
 MRI · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · B · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: release_year.
+
+- Segmentation (direct): Infant MRI → Infant brain segmentation
+
 ## Brain MRI screening
 
 Brain Mri · partial · [1](https://iseg2017.web.unc.edu/)

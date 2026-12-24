@@ -73,6 +73,12 @@ Identity evidence: [Emotion Regulation Ageing Brain](https://raw.githubuserconte
 
 MRI · field evidence. OpenNeuro dataset description. Emotion regulation in the Ageing Brain, University of Reading, BBSRC. Version matched to accession. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: input_structure, original_tasks, output_structure, release_year, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Brain MRI screening
 
 Limited Evidence · partial · [1](https://github.com/OpenNeuroDatasets/ds002620) [2](https://raw.githubusercontent.com/OpenNeuroDatasets/ds002620/1.0.0/dataset_description.json)

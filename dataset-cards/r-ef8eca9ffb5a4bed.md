@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-ef8eca9ffb5a4bed | inferred |
 | Dataset family id | f-72b7b849a5bb9a43 | inferred |
-| Release year | 2022 | inferred |
+| Release year | 2022 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -27,7 +27,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of qa pairs | Unknown | unknown |
 | Input structure | Abdomen CT/MRI volume | verified_present |
 | Output structure | 15 organ masks | verified_present |
-| Sample representation | Unknown | unknown |
+| Sample representation | One abdominal volume (CT or MRI) + organ reference masks | verified_present |
 | Annotation type | 15 organ masks | verified_present |
 | Annotation granularity | Voxel | verified_present |
 | Reported label | True | reported |
@@ -62,20 +62,30 @@ Latest verified release field: 2026-12-24
 
 [AMOS22 study and segmentation protocol](https://arxiv.org/abs/2206.08023) — AMOS22 documents volumetric imaging with spatial segmentation targets. 15 organ masks.
 
+[AMOS22 — Download announced 1 May 2022.](https://amos22.grand-challenge.org/) — Download announced 1 May 2022.
+
+[AMOS22 — One annotated abdominal CT or MRI volume and its 15-organ reference. Modalities are alte](https://arxiv.org/abs/2206.08023) — One annotated abdominal CT or MRI volume and its 15-organ reference. Modalities are alternatives, not paired inputs.
+
 - [src-2109c7ea105a809f](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L7666)
 - [src-070019b37c65e533](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L805)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: manual_review. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: representation, supervision, objective, reuse.
 
 Identity evidence: [AMOS22](https://arxiv.org/abs/2206.08023).
-
-- Segmentation · Alternative inputs or conditional labels · release task · ev-381b13c62e9a17bd
 
 ## Global screening
 
 CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · A · Core eligibility 111. First documented availability: 2022.
+
+All three primary criteria met.
+
+- Segmentation (derived): Abdomen CT/MRI volume → 15 organ masks
 
 ## Chest CT screening
 

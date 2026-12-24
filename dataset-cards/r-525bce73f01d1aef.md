@@ -71,6 +71,14 @@ Identity evidence: [SKI10](https://ski10.grand-challenge.org/Home/).
 
 MRI · field evidence. SKI10 segmentation comparison. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · B · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: release_year.
+
+- Segmentation (direct): Knee MRI → Bone and cartilage masks
+
 ## Brain MRI screening
 
 Excluded · Source not established

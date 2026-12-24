@@ -85,6 +85,12 @@ MRI · field evidence. DICOM-GLIOMA-SEG archive. Human. The version 1 date, wher
 
 - [DCMQI Metadata (component)](https://www.cancerimagingarchive.net/analysis-result/dicom-glioma-seg/) — 102 subjects
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: original_tasks, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Brain MRI screening
 
 Brain Mri · partial · [1](https://www.cancerimagingarchive.net/analysis-result/dicom-glioma-seg/)

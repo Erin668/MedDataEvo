@@ -26,18 +26,18 @@
 | documented corrections | 1 |
 | families | 1005 |
 | releases | 1143 |
-| task assertions | 2141 |
+| task assertions | 2146 |
 | subsets | 2 |
 | verified edges | 112 |
-| fully verified | 3 |
-| partially verified | 950 |
+| fully verified | 4 |
+| partially verified | 952 |
 | provisional matches | 0 |
-| unresolved | 856 |
-| manual review | 1140 |
-| inferred labels | 2491 |
-| releases with inference | 1088 |
+| unresolved | 838 |
+| manual review | 1139 |
+| inferred labels | 2433 |
+| releases with inference | 1087 |
 | provisional families | 1002 |
-| release status counts | {'partial': 950, 'requires_manual_review': 142, 'unverified': 48, 'verified': 3} |
+| release status counts | {'partial': 952, 'requires_manual_review': 139, 'unverified': 48, 'verified': 4} |
 
 [Source matching](../data/review/reconciliation.json) · [Duplicate groups](../data/review/duplicates.json) · [Review queue](../data/review/queue.json)
 

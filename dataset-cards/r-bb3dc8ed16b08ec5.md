@@ -84,3 +84,9 @@ PET · field evidence. Version 2 adds primary neoplasm contours in both DICOM SE
 - [Images, Segmentations, and Radiation Therapy Structures (component)](https://www.cancerimagingarchive.net/collection/head-neck-radiomics-hn1/) — 137 subjects
 
 - [Clinical Data (component)](https://www.cancerimagingarchive.net/collection/head-neck-radiomics-hn1/) — 137 subjects
+
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: input_structure, original_tasks, output_structure, sample_representation or complete task bindings, supervision, target_capabilities.

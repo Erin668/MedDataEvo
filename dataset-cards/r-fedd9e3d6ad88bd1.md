@@ -65,6 +65,12 @@ No verified edge recorded.
 
 MRI · component only. Registration task documentation and identifier disagree on the apparent count. Recheck image manifest. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, input_structure, original_tasks, output_structure, release_year, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Brain MRI screening
 
 Component · component_only · [1](https://continuousregistration.grand-challenge.org/data/)

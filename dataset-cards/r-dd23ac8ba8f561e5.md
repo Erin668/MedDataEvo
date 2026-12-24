@@ -75,6 +75,14 @@ MRI · field evidence. Knee-level prediction at 6.5 years. Baseline includes cli
 
 - [Planned test set](https://knoap2020.grand-challenge.org/Home/) — 423 knees
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · B · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: release_year.
+
+- Outcome prediction (direct): Knee MRI, radiograph and clinical variables → Incident symptomatic radiographic osteoarthritis
+
 ## Chest X-ray screening
 
 Excluded · Source not established

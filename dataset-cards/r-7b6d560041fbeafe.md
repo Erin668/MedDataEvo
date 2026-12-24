@@ -40,13 +40,13 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Licence | CC BY 4.0 (pathology download) | verified_present |
 | Paper url | https://doi.org/10.1007/978-3-031-43987-2_68 | verified_present |
 | Verification status | partial | inferred |
-| Review notes | Possible column shift; Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
+| Review notes | Possible column shift; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
 
 - Two-dimensional medical images (inferred)
-- Other or unknown supervision (inferred)
-- Other or unknown objectives (inferred)
+- Image-level or sample-level labels (verified_present)
+- Classification and recognition, Image and video generation (verified_present)
 
 ## Lineage
 
@@ -54,7 +54,7 @@ No verified edge recorded.
 
 ## Evidence
 
-Latest verified release field: 2026-12-22
+Latest verified release field: 2026-12-24
 
 [HNSCC-mIF-mIHC — www.cancerimagingarchive.net](https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/) — The same sections were stained twice and registered. Tissue and cell observations share patient identity.
 
@@ -62,12 +62,16 @@ Latest verified release field: 2026-12-22
 
 [An AI-Ready Multiplex Staining Dataset for Reproducible and Accurate Characterization of Tumor Immune Microenvironment](https://doi.org/10.1007/978-3-031-43987-2_68) — Crossref published date of the associated paper. Separate from archive publication.
 
+[HNSCC-mIF-mIHC — Phenotype labels and distinct virtual staining task.](https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/) — Phenotype labels and distinct virtual staining task.
+
 - [src-233115a634529885](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L5058)
 - [src-39a8c283fced43ee](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L558)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: manual_review. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: manual_review. Eligible analyses: supervision, objective, scale.
+
+Identity evidence: [HNSCC-mIF-mIHC](https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/).
 
 - Cell phenotyping · Alternative inputs or conditional labels · release task · ev-f01e95ee71bca288
 - Lymphocyte quantification · Alternative inputs or conditional labels · release task · ev-f01e95ee71bca288
@@ -76,6 +80,18 @@ Latest verified release field: 2026-12-22
 ## Global screening
 
 Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · B · Core eligibility 011. First documented availability: unresolved.
+
+Open core requirements: sample_representation or complete task bindings.
+
+- Cell phenotyping (unknown): Alternative inputs or conditional labels
+
+- Lymphocyte quantification (unknown): Alternative inputs or conditional labels
+
+- Virtual staining (unknown): Alternative inputs or conditional labels
 
 ## Pathology screening
 

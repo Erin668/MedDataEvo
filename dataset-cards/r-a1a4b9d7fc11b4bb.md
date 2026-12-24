@@ -46,7 +46,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 
 - Three-dimensional medical volumes (inferred)
 - Other or unknown supervision (inferred)
-- Segmentation (inferred)
+- Segmentation (verified_present)
 
 ## Lineage
 
@@ -70,12 +70,14 @@ Latest verified release field: 2026-12-24
 
 [RIDER-LUNGCT-SEG - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/) — RIDER-LUNGCT-SEG archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities.
 
+[RIDER-LungCT-Seg — Tumour segmentation. Automatic delineation is distinct from clinician annotation.](https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/) — Tumour segmentation. Automatic delineation is distinct from clinician annotation.
+
 - [src-13855d08e7f875ca](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L11298)
 - [src-4127d0244d5b2da5](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1032)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: representation, scale, reuse.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: representation, objective, scale, reuse.
 
 Identity evidence: [RIDER-LungCT-Seg](https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/).
 
@@ -94,6 +96,14 @@ CT and X-ray · field evidence. RIDER-LUNGCT-SEG archive. Human. The version 1 d
 - [Gross Tumor Volume Segmentation - (component)](https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/) — 118 images
 
 - [Gross Tumor Volume Segmentation - (component)](https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/) — 31 subjects
+
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · B · Core eligibility 101. First documented availability: unresolved.
+
+Open core requirements: supervision.
+
+- Tumour segmentation (derived): RIDER repeat CT → Gross tumour delineations
 
 ## Chest CT screening
 

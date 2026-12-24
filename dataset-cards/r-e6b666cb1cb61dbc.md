@@ -71,6 +71,14 @@ Identity evidence: [BreakHis 400x](https://web.inf.ufpr.br/vri/databases/breast-
 
 Cross-specialty · field evidence. Magnification-specific view. Source total disagrees with the sum of the reported class counts. Do not distribute totals across views. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · B · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: release_year.
+
+- Classification (unknown): No unique binding
+
 ## Pathology screening
 
 Candidate · unresolved · [1](https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/)

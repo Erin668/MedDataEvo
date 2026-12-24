@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-feee7d07a204cbf0 | inferred |
 | Dataset family id | f-144730975163d164 | inferred |
-| Release year | 2020 | inferred |
+| Release year | 2020 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -40,13 +40,13 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
 | Verification status | partial | inferred |
-| Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
+| Review notes | Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
 
 - Three-dimensional medical volumes (inferred)
-- Other or unknown supervision (inferred)
-- Segmentation (inferred)
+- Pixel-level or voxel-level masks, Clinical outcomes and future observations (verified_present)
+- Segmentation, Future prediction (verified_present)
 
 ## Lineage
 
@@ -60,18 +60,34 @@ Latest verified release field: 2026-12-24
 
 [Multimodal Brain Tumor Segmentation Challenge 2020: Tasks &#124; CBICA &#124; Perelman School of Medicine at the University of Pennsylvania](https://www.med.upenn.edu/cbica/brats2020/tasks.html) — Uncertainty maps are model outputs evaluated against segmentation references. Survival eligibility is separate.
 
+[BraTS 2020 — Edition-specific organizer timeline records training availability.](https://www.med.upenn.edu/cbica/brats2020/) — Edition-specific organizer timeline records training availability.
+
+[BraTS 2020 — Distinct segmentation and survival prediction targets. Survival is conditional on case e](https://www.med.upenn.edu/cbica/brats2020/data.html) — Distinct segmentation and survival prediction targets. Survival is conditional on case eligibility.
+
 - [src-c914aeda09d79de2](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L12738)
 - [src-4700167d9411a468](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1135)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: representation, supervision, objective.
 
 Identity evidence: [BraTS 2020](https://www.med.upenn.edu/cbica/brats2020/data.html).
 
 ## Global screening
 
 MRI · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · A · Core eligibility 111. First documented availability: 2020.
+
+All three primary criteria met.
+
+- Overall survival prediction (derived): T1, T1Gd, T2 and FLAIR volumes → Survival in days
+
+- Segmentation uncertainty estimation (unknown): No unique binding
+
+- Tumour subregion segmentation (derived): T1, T1Gd, T2 and FLAIR volumes → Tumour masks
 
 ## Brain MRI screening
 

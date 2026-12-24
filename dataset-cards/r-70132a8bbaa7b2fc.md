@@ -54,7 +54,7 @@ No verified edge recorded.
 
 ## Evidence
 
-Latest verified release field: 2026-12-22
+Latest verified release field: 2026-12-24
 
 [MED-NODE &#124; Groningen describes 70 melanoma and 100 naevus images](https://www.cs.rug.nl/~imaging/databases/melanoma_naevi/) — Groningen describes 70 melanoma and 100 naevus images.
 
@@ -64,16 +64,28 @@ Latest verified release field: 2026-12-22
 
 [MED-NODE &#124; Download and paper citation on a page dated July 2015](https://www.cs.rug.nl/~imaging/databases/melanoma_naevi/) — Download and paper citation on a page dated July 2015. This is documented availability rather than the exact launch date.
 
+[MED-NODE — Resource name checked against the source describing the original cohort or challenge.](https://www.cs.rug.nl/~imaging/databases/melanoma_naevi/index.html) — Resource name checked against the source describing the original cohort or challenge.
+
 - [src-ddb011b57812eeb5](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L114)
 - [src-a3d63cc910bb862c](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L158)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: representation, supervision, objective, scale.
+
+Identity evidence: [MED-NODE](https://www.cs.rug.nl/~imaging/databases/melanoma_naevi/index.html).
 
 ## Global screening
 
 Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · A · Core eligibility 111. First documented availability: 2015.
+
+All three primary criteria met.
+
+- Diagnostic classification (derived): Non-dermoscopic photograph → Melanoma or naevus
 
 ## Dermatology review
 

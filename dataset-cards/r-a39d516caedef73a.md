@@ -71,6 +71,14 @@ Identity evidence: [Prostate MR Segmentation Dataset](https://liuquande.github.i
 
 MRI · field evidence. Six sources spanning three public datasets. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · B · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: release_year.
+
+- Segmentation (direct): T2 prostate MRI → Prostate mask
+
 ## Brain MRI screening
 
 Excluded · Source not established

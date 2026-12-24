@@ -73,6 +73,12 @@ Identity evidence: [Brain Correlates of Math Development](https://raw.githubuser
 
 MRI · field evidence. OpenNeuro dataset description. Brain Correlates of Math Development. Version matched to accession. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: original_tasks, output_structure, release_year, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Brain MRI screening
 
 Brain Mri · partial · [1](https://raw.githubusercontent.com/OpenNeuroDatasets/ds001486/master/README) [2](https://raw.githubusercontent.com/OpenNeuroDatasets/ds001486/1.3.1/dataset_description.json)

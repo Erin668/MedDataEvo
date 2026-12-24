@@ -40,12 +40,12 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Licence | PhysioNet Restricted Health Data License 1.5.0 | verified_present |
 | Paper url | Unknown | unknown |
 | Verification status | partial | inferred |
-| Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
+| Review notes | Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
 
 - Two-dimensional medical images (inferred)
-- Other or unknown supervision (inferred)
+- Image-level or sample-level labels, Bounding boxes (verified_present)
 - Classification and recognition, Detection and localisation (verified_present)
 
 ## Lineage
@@ -60,15 +60,27 @@ Latest verified release field: 2026-12-24
 
 [VinDr-Mammo study or documentation](https://www.physionet.org/content/vindr-mammo/1.0.0/) — PhysioNet access terms.
 
+[VinDr-Mammo — Breast assessment categories and finding boxes have distinct scopes.](https://physionet.org/content/vindr-mammo/1.0.0/) — Breast assessment categories and finding boxes have distinct scopes.
+
 - [src-65c2fe8799272725](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L7362)
 - [src-faff5ffd7c876e2c](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L767)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: representation, objective, scale.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: representation, supervision, objective, scale.
 
 Identity evidence: [VinDr-Mammo](https://physionet.org/content/vindr-mammo/1.0.0/).
 
 ## Global screening
 
 Other imaging · field evidence. PhysioNet access terms. [Methods](../docs/phase2_verification.md)
+
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · A · Core eligibility 111. First documented availability: 2022.
+
+All three primary criteria met.
+
+- Classification (derived): Four DICOM mammograms → Breast BI-RADS rating
+
+- Detection (derived): Four DICOM mammograms → Finding boxes

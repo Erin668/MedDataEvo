@@ -87,6 +87,12 @@ MRI · field evidence. PROSTATE-FUSED-MRI-PATHOLOGY archive. Human. The version 
 
 - [Fused Rad-Path Matlab Files (component)](https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/) — 15 subjects
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: input_structure, original_tasks, output_structure, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Brain MRI screening
 
 Excluded · Source not established

@@ -5,30 +5,30 @@ The local baseline includes the abdominal CT review on top of ffab7b2. It contai
 | Indicator | Before | After |
 |---|---|---|
 | access_type | 149 | 358 |
-| dataset_name | 1 | 496 |
+| dataset_name | 1 | 527 |
 | homepage_url | 171 | 544 |
-| input_structure | 452 | 633 |
+| input_structure | 452 | 635 |
 | licence | 135 | 370 |
-| original_tasks | 420 | 584 |
-| output_structure | 418 | 545 |
-| release_year | 131 | 393 |
+| original_tasks | 420 | 587 |
+| output_structure | 418 | 547 |
+| release_year | 131 | 435 |
 | representation | 21 | 46 |
-| sample_representation | 21 | 144 |
-| supervision | 28 | 129 |
-| target_capabilities | 29 | 144 |
-| Outstanding review issues | 919 | 856 |
+| sample_representation | 21 | 149 |
+| supervision | 28 | 167 |
+| target_capabilities | 29 | 189 |
+| Outstanding review issues | 919 | 838 |
 | Derived sample releases | 0 | 332 |
-| Fully verified | 0 | 3 |
-| Analysis ready | 1 | 155 |
+| Fully verified | 0 | 4 |
+| Analysis ready | 1 | 226 |
 | Verified families | 1 | 3 |
-| Unresolved identity | 1142 | 647 |
-| Missing direct core fields | 1143 | 1131 |
-| Below strict verification | 1143 | 1140 |
+| Unresolved identity | 1142 | 616 |
+| Missing direct core fields | 1143 | 1130 |
+| Below strict verification | 1143 | 1139 |
 
 
 ## Sample audit
 
-Of 404 eligible releases, 4 gained directly documented samples (1 with an additional unresolved task), 322 have complete derived task coverage, 10 have both derived and unresolved tasks and 68 require review throughout. The 416 derived task rows carry no additional observations.
+Of 401 eligible releases, 4 gained directly documented samples (1 with an additional unresolved task), 322 have complete derived task coverage, 10 have both derived and unresolved tasks and 65 require review throughout. The 416 derived task rows carry no additional observations.
 
 ## Direct core coverage
 
@@ -43,6 +43,7 @@ Of 404 eligible releases, 4 gained directly documented samples (1 with an additi
 | PAD-UFES-20 | partial | No complete count of non-missing clinical feature values. |
 | CATCH | partial | Animal subjects are excluded from human patient counts. |
 | HAM10000 | partial | Patient count and image-level correspondence across editions remain unknown. |
+| CT-ORG | verified | Check identity, dates, units, task scope and rights |
 | MIMIC-Ext-MIMIC-CXR-VQA | verified | Check identity, dates, units, task scope and rights |
 | MS-CXR v0.1 | verified | Check identity, dates, units, task scope and rights |
 | MS-CXR-T v1.0.0 | verified | Check identity, dates, units, task scope and rights |

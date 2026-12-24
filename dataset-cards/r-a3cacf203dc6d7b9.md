@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-a3cacf203dc6d7b9 | inferred |
 | Dataset family id | f-5f743ac75f64b0cd | inferred |
-| Release year | 2022 | inferred |
+| Release year | 2022 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -58,12 +58,14 @@ Latest verified release field: 2026-12-24
 
 [Description - autoPET - Grand Challenge](https://autopet.grand-challenge.org/) — Single-site training population. The same count recurs in both editions and both modality views.
 
+[AutoPET — First autoPET organizer training release calendar.](https://autopet.grand-challenge.org/Timeline/) — First autoPET organizer training release calendar.
+
 - [src-278657bc81be1dff](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L7522)
 - [src-976c5ed6480afe0a](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L796)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: representation, supervision, objective.
 
 Identity evidence: [AutoPET](https://autopet.grand-challenge.org/).
 
@@ -74,6 +76,14 @@ CT and X-ray · field evidence. Single-site training population. The same count 
 - [Training](https://autopet.grand-challenge.org/) — 1,014 studies
 
 - [Training](https://autopet.grand-challenge.org/) — 900 patients
+
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · A · Core eligibility 111. First documented availability: 2022.
+
+All three primary criteria met.
+
+- Segmentation (direct): Whole-body FDG PET/CT → Tumour lesion masks
 
 ## Chest CT screening
 

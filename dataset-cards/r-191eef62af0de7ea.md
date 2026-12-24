@@ -72,6 +72,16 @@ Latest verified release field: 2026-12-22
 
 Other imaging · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, release_year, supervision, target_capabilities.
+
+- Fluid detection (derived): OCT volume → fluid presence
+
+- Fluid segmentation (derived): OCT volume → voxel masks
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://optima.meduniwien.ac.at/wp-content/uploads/2021/12/2019_HBogunovic_RETOUCH_IEEETransactions_preprint.pdf)

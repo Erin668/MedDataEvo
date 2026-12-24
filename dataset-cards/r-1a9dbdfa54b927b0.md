@@ -75,6 +75,12 @@ Identity evidence: [ROD](https://www.kaggle.com/api/v1/datasets/view/gracemariab
 
 Cross-specialty · field evidence. Kaggle record Retinal Occlusion Dataset. Version 1 dates this distribution only. Terms describe the hosted files. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: input_structure, original_tasks, output_structure, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://www.kaggle.com/api/v1/datasets/view/gracemariabinu/retinal-occlusion-dataset)

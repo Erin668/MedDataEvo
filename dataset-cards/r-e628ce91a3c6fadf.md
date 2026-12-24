@@ -73,6 +73,12 @@ Identity evidence: [Caltech Conte Center](https://raw.githubusercontent.com/Open
 
 MRI · field evidence. OpenNeuro dataset description. Caltech Conte Center - A multimodal data resource for exploring social cognition and decision-making.. Version matched to accession. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: input_structure, original_tasks, output_structure, release_year, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Brain MRI screening
 
 Brain Mri · partial · [1](https://openneuro.org/datasets/ds003798/versions/1.0.5) [2](https://raw.githubusercontent.com/OpenNeuroDatasets/ds003798/1.0.5/dataset_description.json)

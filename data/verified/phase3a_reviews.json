@@ -1,0 +1,2355 @@
+{
+  "r-71eadc71f7a28d0d": {
+    "claims": [
+      "p3a-r-71eadc71f7a28d0d-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2023,
+        "evidence_id": "p3a-r-71eadc71f7a28d0d-1",
+        "scope": "Training release on 1 May. Lateral cephalometric point localisation."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-08556ee7794836d9": {
+    "claims": [
+      "p3a-r-08556ee7794836d9-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2023,
+        "evidence_id": "p3a-r-08556ee7794836d9-1",
+        "scope": "Training cases released on 29 May. Coronary angiography masks."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-d72d68f9ce1c3d67": {
+    "claims": [
+      "p3a-r-d72d68f9ce1c3d67-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2022,
+        "evidence_id": "p3a-r-d72d68f9ce1c3d67-1",
+        "scope": "Training release announced 6 April."
+      }
+    ],
+    "bindings": {},
+    "supervision_origin": {
+      "value": "Expert annotation",
+      "evidence_ids": [
+        "ev-3308251cf63cb0c7"
+      ]
+    }
+  },
+  "r-773655dec54155ee": {
+    "claims": [
+      "p3a-r-773655dec54155ee-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2019,
+        "evidence_id": "p3a-r-773655dec54155ee-1",
+        "scope": "Training phase one on 16 May."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-8d8071dc4668d604": {
+    "claims": [
+      "p3a-r-8d8071dc4668d604-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2020,
+        "evidence_id": "p3a-r-8d8071dc4668d604-1",
+        "scope": "Training release dated 15 May."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-1e3f559f8652bad9": {
+    "claims": [
+      "p3a-r-1e3f559f8652bad9-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2020,
+        "evidence_id": "p3a-r-1e3f559f8652bad9-1",
+        "scope": "Training and validation available on 21 February."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-e438129205a3f103": {
+    "claims": [
+      "p3a-r-e438129205a3f103-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2023,
+        "evidence_id": "p3a-r-e438129205a3f103-1",
+        "scope": "Training voxel labels released on 6 February."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-9c7eee18898d4104": {
+    "claims": [
+      "p3a-r-9c7eee18898d4104-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2020,
+        "evidence_id": "p3a-r-9c7eee18898d4104-1",
+        "scope": "Training release announced on 7 December. Detection and localisation are separate tasks."
+      }
+    ],
+    "bindings": {
+      "Detection": {
+        "input": "Ultrasound video",
+        "output": "Amniotic fluid and maternal bladder detections",
+        "scope": "Task-specific target",
+        "granularity": "Detection"
+      },
+      "Localization": {
+        "input": "Selected ultrasound frame",
+        "output": "Measurement landmarks",
+        "scope": "Task-specific target",
+        "granularity": "Landmark"
+      }
+    }
+  },
+  "r-0a46cf79534eb47a": {
+    "claims": [
+      "p3a-r-0a46cf79534eb47a-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2016,
+        "evidence_id": "p3a-r-0a46cf79534eb47a-1",
+        "scope": "Training patient cases available on 18 January. Lesion marks were provided for training."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-85a0ad1a8de30978": {
+    "claims": [
+      "p3a-r-85a0ad1a8de30978-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2018,
+        "evidence_id": "p3a-r-85a0ad1a8de30978-1",
+        "scope": "Training release on 28 March precedes the March 2019 announcement of the broader dataset."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-87c011dab5120934": {
+    "claims": [
+      "p3a-r-87c011dab5120934-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2022,
+        "evidence_id": "p3a-r-87c011dab5120934-1",
+        "scope": "Training data available to participants by request on 13 June."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-bd39d3adf1204f8d": {
+    "claims": [
+      "p3a-r-bd39d3adf1204f8d-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2018,
+        "evidence_id": "p3a-r-bd39d3adf1204f8d-1",
+        "scope": "NIH release announcement dated 20 July."
+      }
+    ],
+    "bindings": {},
+    "source_check": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/30035154/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-6b292a5d2dc36e8d": {
+    "claims": [
+      "p3a-r-6b292a5d2dc36e8d-1"
+    ],
+    "dates": [
+      {
+        "kind": "public repository release",
+        "year": 2022,
+        "evidence_id": "p3a-r-6b292a5d2dc36e8d-1",
+        "scope": "Public archive version 1.0, 6 July, 104 structures."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-3cd268e9762c791b": {
+    "claims": [
+      "p3a-r-3cd268e9762c791b-1",
+      "p3a-r-3cd268e9762c791b-2"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2016,
+        "evidence_id": "p3a-r-3cd268e9762c791b-1",
+        "scope": "First training batch dated 1 December 2016, before the 2017 event."
+      },
+      {
+        "kind": "challenge edition",
+        "year": 2017,
+        "evidence_id": "p3a-r-3cd268e9762c791b-1",
+        "scope": "MICCAI event following the first training batch."
+      }
+    ],
+    "bindings": {
+      "Liver segmentation": {
+        "input": "Liver CT volume",
+        "output": "Liver mask",
+        "scope": "Task-specific target",
+        "granularity": "Voxel"
+      },
+      "Tumour segmentation": {
+        "input": "Liver CT volume",
+        "output": "Lesion mask",
+        "scope": "Task-specific target",
+        "granularity": "Voxel"
+      }
+    }
+  },
+  "r-ef8eca9ffb5a4bed": {
+    "claims": [
+      "p3a-r-ef8eca9ffb5a4bed-1",
+      "p3a-r-ef8eca9ffb5a4bed-2"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2022,
+        "evidence_id": "p3a-r-ef8eca9ffb5a4bed-1",
+        "scope": "Download announced 1 May 2022."
+      }
+    ],
+    "bindings": {
+      "Segmentation": {
+        "input": "Abdomen CT/MRI volume",
+        "output": "15 organ masks",
+        "scope": "Task-specific target",
+        "granularity": "Voxel"
+      }
+    }
+  },
+  "r-df4a906863a65695": {
+    "claims": [
+      "p3a-r-df4a906863a65695-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2012,
+        "evidence_id": "p3a-r-df4a906863a65695-1",
+        "scope": "Training download available from 19 April."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-63c7051904b8ae3d": {
+    "claims": [
+      "p3a-r-63c7051904b8ae3d-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2017,
+        "evidence_id": "p3a-r-63c7051904b8ae3d-1",
+        "scope": "Organizer schedule for registered training access from 22 March."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-6eb63a0c48cb918d": {
+    "claims": [
+      "p3a-r-6eb63a0c48cb918d-1"
+    ],
+    "dates": [
+      {
+        "kind": "public repository release",
+        "year": 2022,
+        "evidence_id": "p3a-r-6eb63a0c48cb918d-1",
+        "scope": "Public training deposit dated May 2022. No inference about an earlier private revision."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-e4ae5ebf311540e0": {
+    "claims": [
+      "p3a-r-e4ae5ebf311540e0-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2023,
+        "evidence_id": "p3a-r-e4ae5ebf311540e0-1",
+        "scope": "Revised training date 22 April."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-52a42cd843f3c584": {
+    "claims": [
+      "p3a-r-52a42cd843f3c584-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2021,
+        "evidence_id": "p3a-r-52a42cd843f3c584-1",
+        "scope": "Organizer training release schedule, 2021 edition."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-6d500f4558304150": {
+    "claims": [
+      "p3a-r-6d500f4558304150-1",
+      "p3a-r-6d500f4558304150-2"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2022,
+        "evidence_id": "p3a-r-6d500f4558304150-1",
+        "scope": "Training release schedule, 2022 edition."
+      }
+    ],
+    "bindings": {
+      "Organ segmentation": {
+        "input": "Abdomen CT volume",
+        "output": "13 organ masks",
+        "scope": "Labelled training subset",
+        "granularity": "Voxel"
+      }
+    }
+  },
+  "r-ebae820a7a185ce0": {
+    "claims": [
+      "p3a-r-ebae820a7a185ce0-1"
+    ],
+    "dates": [
+      {
+        "kind": "public repository release",
+        "year": 2023,
+        "evidence_id": "p3a-r-ebae820a7a185ce0-1",
+        "scope": "Public version 1.0 dated 5 January."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-33c8710eb8eae591": {
+    "claims": [
+      "p3a-r-33c8710eb8eae591-1"
+    ],
+    "dates": [
+      {
+        "kind": "public repository release",
+        "year": 2024,
+        "evidence_id": "p3a-r-33c8710eb8eae591-1",
+        "scope": "Public CT task archive dated 2024. Excludes the simulated projection task."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-a3cacf203dc6d7b9": {
+    "claims": [
+      "p3a-r-a3cacf203dc6d7b9-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2022,
+        "evidence_id": "p3a-r-a3cacf203dc6d7b9-1",
+        "scope": "First autoPET organizer training release calendar."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-e47c2942894a9957": {
+    "claims": [
+      "p3a-r-e47c2942894a9957-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2022,
+        "evidence_id": "p3a-r-e47c2942894a9957-1",
+        "scope": "First autoPET organizer training release calendar."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-b10ff5178a534a31": {
+    "claims": [
+      "p3a-r-b10ff5178a534a31-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2023,
+        "evidence_id": "p3a-r-b10ff5178a534a31-1",
+        "scope": "Second autoPET training data announcement."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-1a06c5a65bc64b39": {
+    "claims": [
+      "p3a-r-1a06c5a65bc64b39-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2023,
+        "evidence_id": "p3a-r-1a06c5a65bc64b39-1",
+        "scope": "Second autoPET training data announcement."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-687a98250bf59de3": {
+    "claims": [
+      "p3a-r-687a98250bf59de3-1",
+      "p3a-r-687a98250bf59de3-2"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2022,
+        "evidence_id": "p3a-r-687a98250bf59de3-1",
+        "scope": "Updated training release date 7 June."
+      }
+    ],
+    "bindings": {
+      "Segmentation": {
+        "input": "FDG PET/CT",
+        "output": "Tumour mask",
+        "scope": "Segmentation cases",
+        "granularity": "Voxel"
+      },
+      "Recurrence-free survival prediction": {
+        "input": "FDG PET/CT with clinical data",
+        "output": "Recurrence-free survival",
+        "scope": "Cases with outcome information",
+        "granularity": "Patient"
+      }
+    }
+  },
+  "r-23f8c143af497173": {
+    "claims": [
+      "p3a-r-23f8c143af497173-1",
+      "p3a-r-23f8c143af497173-2"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2022,
+        "evidence_id": "p3a-r-23f8c143af497173-1",
+        "scope": "Updated training release date 7 June."
+      }
+    ],
+    "bindings": {
+      "Segmentation": {
+        "input": "FDG PET/CT",
+        "output": "Tumour mask",
+        "scope": "Segmentation cases",
+        "granularity": "Voxel"
+      },
+      "Recurrence-free survival prediction": {
+        "input": "FDG PET/CT with clinical data",
+        "output": "Recurrence-free survival",
+        "scope": "Cases with outcome information",
+        "granularity": "Patient"
+      }
+    }
+  },
+  "r-51271cf519f4dd14": {
+    "claims": [
+      "p3a-r-51271cf519f4dd14-1",
+      "p3a-r-51271cf519f4dd14-2"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2018,
+        "evidence_id": "p3a-r-51271cf519f4dd14-1",
+        "scope": "Edition-specific organizer timeline records training availability."
+      }
+    ],
+    "bindings": {
+      "Tumour subregion segmentation": {
+        "input": "T1, T1Gd, T2 and FLAIR volumes",
+        "output": "Tumour masks",
+        "scope": "Segmentation track",
+        "granularity": "Voxel"
+      },
+      "Overall survival prediction": {
+        "input": "T1, T1Gd, T2 and FLAIR volumes",
+        "output": "Survival in days",
+        "scope": "Cases with available overall survival",
+        "granularity": "Case"
+      }
+    },
+    "supervision_origin": {
+      "value": "Expert-reviewed masks and clinical outcomes",
+      "evidence_ids": [
+        "ev-33e43d76d0350a69",
+        "ev-33e43d76d0350a69"
+      ]
+    }
+  },
+  "r-320c5602722fcaf1": {
+    "claims": [
+      "p3a-r-320c5602722fcaf1-1",
+      "p3a-r-320c5602722fcaf1-2"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2019,
+        "evidence_id": "p3a-r-320c5602722fcaf1-1",
+        "scope": "Edition-specific organizer timeline records training availability."
+      }
+    ],
+    "bindings": {
+      "Tumour subregion segmentation": {
+        "input": "T1, T1Gd, T2 and FLAIR volumes",
+        "output": "Tumour masks",
+        "scope": "Segmentation track",
+        "granularity": "Voxel"
+      },
+      "Overall survival prediction": {
+        "input": "T1, T1Gd, T2 and FLAIR volumes",
+        "output": "Survival in days",
+        "scope": "Cases with available overall survival",
+        "granularity": "Case"
+      }
+    },
+    "supervision_origin": {
+      "value": "Expert-reviewed masks and clinical outcomes",
+      "evidence_ids": [
+        "ev-e25e14ebc71d9e0c",
+        "ev-e25e14ebc71d9e0c"
+      ]
+    }
+  },
+  "r-feee7d07a204cbf0": {
+    "claims": [
+      "p3a-r-feee7d07a204cbf0-1",
+      "p3a-r-feee7d07a204cbf0-2"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2020,
+        "evidence_id": "p3a-r-feee7d07a204cbf0-1",
+        "scope": "Edition-specific organizer timeline records training availability."
+      }
+    ],
+    "bindings": {
+      "Tumour subregion segmentation": {
+        "input": "T1, T1Gd, T2 and FLAIR volumes",
+        "output": "Tumour masks",
+        "scope": "Segmentation track",
+        "granularity": "Voxel"
+      },
+      "Overall survival prediction": {
+        "input": "T1, T1Gd, T2 and FLAIR volumes",
+        "output": "Survival in days",
+        "scope": "Cases with available overall survival",
+        "granularity": "Case"
+      }
+    },
+    "supervision_origin": {
+      "value": "Expert-reviewed masks and clinical outcomes",
+      "evidence_ids": [
+        "ev-e6dfefb6da1c0e86",
+        "ev-e6dfefb6da1c0e86"
+      ]
+    }
+  },
+  "r-70132a8bbaa7b2fc": {
+    "claims": [
+      "p3a-r-70132a8bbaa7b2fc-1"
+    ],
+    "dates": [
+      {
+        "kind": "first public availability",
+        "year": 2015,
+        "evidence_id": "skin-8619a1c2570b78cc",
+        "scope": "Documented distribution or access for this version. Download and paper citation on a page dated July 2015. This is documented availability rather than the exact launch date."
+      }
+    ],
+    "bindings": {
+      "Diagnostic classification": {
+        "input": "Non-dermoscopic photograph",
+        "output": "Melanoma or naevus",
+        "scope": "Documented classification or segmentation subset",
+        "granularity": "Image"
+      }
+    }
+  },
+  "r-18f7f6bc494e0a35": {
+    "claims": [
+      "p3a-r-18f7f6bc494e0a35-1"
+    ],
+    "dates": [
+      {
+        "kind": "first public availability",
+        "year": 2013,
+        "evidence_id": "skin-c0c7cfb401b6a20c",
+        "scope": "Documented distribution or access for this version. The published comparison dates PH2 availability to 2013 and reports 160 nevi and 40 melanomas. The use condition is historical."
+      }
+    ],
+    "bindings": {
+      "Lesion segmentation": {
+        "input": "Dermoscopic image",
+        "output": "Manual lesion boundary",
+        "scope": "Task-specific target",
+        "granularity": "Lesion"
+      },
+      "Lesion diagnosis": {
+        "input": "Dermoscopic image",
+        "output": "Lesion diagnosis",
+        "scope": "Task-specific target",
+        "granularity": "Image"
+      },
+      "Dermoscopic structure identification": {
+        "input": "Dermoscopic image",
+        "output": "Structure descriptors",
+        "scope": "Task-specific target",
+        "granularity": "Structure"
+      }
+    }
+  },
+  "r-298e2764196826f8": {
+    "claims": [
+      "p3a-r-298e2764196826f8-1"
+    ],
+    "dates": [
+      {
+        "kind": "challenge edition",
+        "year": 2020,
+        "evidence_id": "skin-0ef059a6bf7f9752",
+        "scope": "Edition chronology, not a claim of first public availability."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-c2be547a7a5f499e": {
+    "claims": [
+      "p3a-r-c2be547a7a5f499e-1"
+    ],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://midog.deepmicroscopy.org/2022/the-dataset",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-cec623fed2d14156": {
+    "claims": [
+      "p3a-r-cec623fed2d14156-1",
+      "p3a-r-cec623fed2d14156-2"
+    ],
+    "dates": [],
+    "bindings": {
+      "Action triplet recognition": {
+        "input": "Sampled laparoscopic frame",
+        "output": "Surgical action triplet",
+        "scope": "Task-specific target",
+        "granularity": "Frame"
+      }
+    }
+  },
+  "r-db1ba9faf4d3cd1e": {
+    "claims": [
+      "p3a-r-db1ba9faf4d3cd1e-1",
+      "p3a-r-db1ba9faf4d3cd1e-2"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2019,
+        "evidence_id": "p3a-r-db1ba9faf4d3cd1e-2",
+        "scope": "RSNA launch notice confirms the first data wave on September 3."
+      }
+    ],
+    "bindings": {
+      "Detection": {
+        "input": "Brain CT",
+        "output": "Acute haemorrhage presence",
+        "granularity": "Unknown",
+        "scope": "Task-specific labelled observations only"
+      },
+      "Classification": {
+        "input": "Brain CT",
+        "output": "Haemorrhage subtype",
+        "granularity": "Unknown",
+        "scope": "Task-specific labelled observations only"
+      }
+    },
+    "source_check": {
+      "source": "https://mira.rsna.org/dataset/1",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-367769178ec35f3b": {
+    "claims": [
+      "p3a-r-367769178ec35f3b-1"
+    ],
+    "dates": [],
+    "bindings": {}
+  },
+  "r-4e5f070dbde02dce": {
+    "claims": [
+      "p3a-r-4e5f070dbde02dce-1"
+    ],
+    "dates": [
+      {
+        "kind": "first public availability",
+        "year": 2022,
+        "evidence_id": "ev-b5bab41c88bd7c3e",
+        "scope": "Documented distribution or access for this version. Four views per exam with double reading and boxes for suspicious findings."
+      }
+    ],
+    "bindings": {
+      "Classification": {
+        "input": "Four DICOM mammograms",
+        "output": "Breast BI-RADS rating",
+        "scope": "Breast assessment",
+        "granularity": "Breast"
+      },
+      "Detection": {
+        "input": "Four DICOM mammograms",
+        "output": "Finding boxes",
+        "scope": "Annotated findings only",
+        "granularity": "Finding"
+      }
+    },
+    "supervision_origin": {
+      "value": "Expert annotation",
+      "evidence_ids": [
+        "ev-b5bab41c88bd7c3e",
+        "ev-b5bab41c88bd7c3e"
+      ]
+    }
+  },
+  "r-f04d4215a0a0db6a": {
+    "claims": [
+      "p3a-r-f04d4215a0a0db6a-1"
+    ],
+    "dates": [
+      {
+        "kind": "first public availability",
+        "year": 2022,
+        "evidence_id": "ev-2e22a578962271ca",
+        "scope": "Documented distribution or access for this version. Documented release year = 2022"
+      }
+    ],
+    "bindings": {
+      "Finding localization": {
+        "input": "Pediatric PA radiograph",
+        "output": "Finding boxes",
+        "scope": "Task-specific target",
+        "granularity": "Region"
+      },
+      "Disease classification": {
+        "input": "Pediatric PA radiograph",
+        "output": "Disease labels",
+        "scope": "Task-specific target",
+        "granularity": "Study"
+      }
+    },
+    "supervision_origin": {
+      "value": "Expert annotation",
+      "evidence_ids": [
+        "ev-37279f95db2a5637"
+      ]
+    }
+  },
+  "r-b27f1fce06641862": {
+    "claims": [
+      "p3a-r-b27f1fce06641862-1",
+      "p3a-collection-r-b27f1fce06641862"
+    ],
+    "dates": [],
+    "bindings": {}
+  },
+  "r-447f19981448a332": {
+    "claims": [
+      "p3a-r-447f19981448a332-1"
+    ],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-878b7ea009f94896": {
+    "claims": [
+      "p3a-r-878b7ea009f94896-1"
+    ],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://www.cancerimagingarchive.net/collection/lctsc/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-6c1d95b7682ca8aa": {
+    "claims": [
+      "p3a-r-6c1d95b7682ca8aa-1"
+    ],
+    "dates": [],
+    "bindings": {}
+  },
+  "r-685b2ecb96b7e33f": {
+    "claims": [
+      "p3a-r-685b2ecb96b7e33f-1"
+    ],
+    "dates": [],
+    "bindings": {}
+  },
+  "r-a1a4b9d7fc11b4bb": {
+    "claims": [
+      "p3a-r-a1a4b9d7fc11b4bb-1"
+    ],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-d97284088c252bac": {
+    "claims": [
+      "p3a-r-d97284088c252bac-1"
+    ],
+    "dates": [],
+    "bindings": {
+      "Thoracic cavity segmentation": {
+        "input": "Lung1 CT linked to NIfTI masks",
+        "output": "Bilateral cavity masks",
+        "scope": "Task-specific target",
+        "granularity": "Voxel"
+      },
+      "Pleural effusion segmentation": {
+        "input": "Lung1 CT linked to NIfTI masks",
+        "output": "Pleural effusion masks",
+        "scope": "Task-specific target",
+        "granularity": "Voxel"
+      }
+    }
+  },
+  "r-825eefe3c2cf6d50": {
+    "claims": [
+      "p3a-r-825eefe3c2cf6d50-1"
+    ],
+    "dates": [
+      {
+        "kind": "challenge edition",
+        "year": 2023,
+        "evidence_id": "ev-0fb17e36f06cf99c",
+        "scope": "Edition chronology, not a claim of first public availability."
+      }
+    ],
+    "bindings": {
+      "Detection": {
+        "input": "3D automated breast ultrasound",
+        "output": "Tumour location",
+        "scope": "Task-specific target",
+        "granularity": "Lesion"
+      },
+      "Segmentation": {
+        "input": "3D automated breast ultrasound",
+        "output": "Tumour mask",
+        "scope": "Task-specific target",
+        "granularity": "Voxel"
+      },
+      "Classification": {
+        "input": "3D automated breast ultrasound",
+        "output": "Tumour class",
+        "scope": "Task-specific target",
+        "granularity": "Lesion"
+      }
+    }
+  },
+  "r-c2a340d9cc1a2f41": {
+    "claims": [
+      "p3a-r-c2a340d9cc1a2f41-1"
+    ],
+    "dates": [],
+    "bindings": {
+      "Classification": {
+        "input": "Dental image",
+        "output": "Dental condition category",
+        "scope": "Documented classification or segmentation subset",
+        "granularity": "Image"
+      }
+    }
+  },
+  "r-8a5741c21124e3ac": {
+    "claims": [
+      "p3a-r-8a5741c21124e3ac-1"
+    ],
+    "dates": [],
+    "bindings": {
+      "Nodule detection": {
+        "input": "Thoracic CT",
+        "output": "Reader lesion marks",
+        "scope": "Individual reader, no consensus assumed",
+        "granularity": "Lesion and reader"
+      },
+      "Nodule characterization": {
+        "input": "Thoracic CT",
+        "output": "Reader-specific nodule attributes",
+        "scope": "Individual reader, no consensus assumed",
+        "granularity": "Lesion and reader"
+      }
+    }
+  },
+  "r-32677c53f7409ecf": {
+    "claims": [
+      "p3a-r-32677c53f7409ecf-1"
+    ],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-fb71d41480f6484f": {
+    "claims": [
+      "p3a-r-fb71d41480f6484f-1"
+    ],
+    "dates": [],
+    "bindings": {}
+  },
+  "r-d7d4ddf2002ff168": {
+    "claims": [
+      "p3a-r-d7d4ddf2002ff168-1"
+    ],
+    "dates": [],
+    "bindings": {
+      "Segmentation": {
+        "input": "Abdomen/Chest CT volume",
+        "output": "Five common organ segmentations",
+        "scope": "Common organs only, excluding optional brain masks",
+        "granularity": "Voxel"
+      }
+    }
+  },
+  "r-1515c2195ec2c03b": {
+    "claims": [
+      "p3a-r-1515c2195ec2c03b-1"
+    ],
+    "dates": [
+      {
+        "kind": "first public availability",
+        "year": 2019,
+        "evidence_id": "ev-4b2c4fe4ac94b3de",
+        "scope": "Documented distribution or access for this version. Documented number of patients = 300, release year = 2019"
+      }
+    ],
+    "bindings": {
+      "Kidney segmentation": {
+        "input": "Kidney CT volume",
+        "output": "Kidney mask",
+        "scope": "Task-specific target",
+        "granularity": "Voxel"
+      },
+      "Tumour segmentation": {
+        "input": "Kidney CT volume",
+        "output": "Tumour mask",
+        "scope": "Task-specific target",
+        "granularity": "Voxel"
+      }
+    }
+  },
+  "r-4192e9a062efd2f9": {
+    "claims": [
+      "p3a-r-4192e9a062efd2f9-1"
+    ],
+    "dates": [
+      {
+        "kind": "first public availability",
+        "year": 2021,
+        "evidence_id": "ev-d22b4b9c0c7102db",
+        "scope": "Documented distribution or access for this version. Documented release year = 2021"
+      }
+    ],
+    "bindings": {
+      "Abnormality localization": {
+        "input": "Frontal radiograph",
+        "output": "Anomaly ellipses",
+        "scope": "Annotated reading or image, not an independent patient",
+        "granularity": "Region"
+      },
+      "Attention analysis": {
+        "input": "Frontal radiograph",
+        "output": "Gaze trace and transcript",
+        "scope": "Annotated reading or image, not an independent patient",
+        "granularity": "Reading session"
+      }
+    }
+  },
+  "r-b871a602d150fc0d": {
+    "claims": [
+      "p3a-r-b871a602d150fc0d-1"
+    ],
+    "dates": [
+      {
+        "kind": "first public availability",
+        "year": 2020,
+        "evidence_id": "ev-1e78f8429f715439",
+        "scope": "Documented distribution or access for this version. Documented release year = 2020"
+      }
+    ],
+    "bindings": {
+      "Disease classification": {
+        "input": "Radiograph",
+        "output": "Clinical group",
+        "scope": "Annotated reading or image, not an independent patient",
+        "granularity": "Case"
+      },
+      "Multimodal explanation": {
+        "input": "Radiograph",
+        "output": "Reader attention",
+        "scope": "Annotated reading or image, not an independent patient",
+        "granularity": "Fixation"
+      }
+    },
+    "source_check": {
+      "source": "https://physionet.org/content/egd-cxr/1.0.0/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-54a291876ddcaac6": {
+    "claims": [],
+    "dates": [
+      {
+        "kind": "first public availability",
+        "year": 2021,
+        "evidence_id": "ev-834e975f67caaa19",
+        "scope": "Documented distribution or access for this version. Documented release year = 2021"
+      }
+    ],
+    "bindings": {
+      "Anatomy localization": {
+        "input": "Frontal radiograph",
+        "output": "Anatomy boxes",
+        "scope": "Annotated reading or image, not an independent patient",
+        "granularity": "Region"
+      },
+      "Attribute prediction": {
+        "input": "Frontal radiograph",
+        "output": "Anatomical attributes",
+        "scope": "Annotated reading or image, not an independent patient",
+        "granularity": "Anatomical region"
+      }
+    },
+    "supervision_origin": {
+      "value": "Automatically extracted labels and model-generated boxes",
+      "evidence_ids": [
+        "ev-949a83ead186c3bd"
+      ]
+    },
+    "source_check": {
+      "source": "https://physionet.org/content/chest-imagenome/1.0.0/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-2ab7f7bba0b9658c": {
+    "claims": [
+      "p3a-r-2ab7f7bba0b9658c-1"
+    ],
+    "dates": [],
+    "bindings": {}
+  },
+  "r-e0b0ac20e2d0fa0c": {
+    "claims": [
+      "p3a-r-e0b0ac20e2d0fa0c-1"
+    ],
+    "dates": [],
+    "bindings": {}
+  },
+  "r-c85457b5a9611bca": {
+    "claims": [
+      "p3a-r-c85457b5a9611bca-1"
+    ],
+    "dates": [],
+    "bindings": {}
+  },
+  "r-d4e257d968768d11": {
+    "claims": [
+      "p3a-r-d4e257d968768d11-1"
+    ],
+    "dates": [
+      {
+        "kind": "major update",
+        "year": 2025,
+        "evidence_id": "ev-2dcb94022ef956fe",
+        "scope": "PhysioNet version 2.0.0 released on March 19."
+      }
+    ],
+    "bindings": {},
+    "origin": {
+      "value": "Derived",
+      "evidence_id": "ev-c3e0fac8b2255771",
+      "scope": "MIMIC-CXR-JPG 2.0.0 and MIMIC-CXR reports"
+    },
+    "supervision_origin": {
+      "value": "Automatic labels and expert references in separate splits",
+      "evidence_ids": [
+        "ev-2dcb94022ef956fe"
+      ]
+    },
+    "source_check": {
+      "source": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-2b64ad84ab4f4303": {
+    "claims": [
+      "p3a-r-2b64ad84ab4f4303-1"
+    ],
+    "dates": [],
+    "bindings": {}
+  },
+  "r-65546ddf961991cf": {
+    "claims": [
+      "p3a-r-65546ddf961991cf-1"
+    ],
+    "dates": [],
+    "bindings": {},
+    "supervision_origin": {
+      "value": "Expert annotation",
+      "evidence_ids": [
+        "ev-0b393c48996c1250",
+        "ev-afa726f72b140d58"
+      ]
+    }
+  },
+  "r-7b6d560041fbeafe": {
+    "claims": [
+      "p3a-r-7b6d560041fbeafe-1"
+    ],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-b8cb4ba17b9bfab1": {
+    "claims": [
+      "p3a-r-b8cb4ba17b9bfab1-1"
+    ],
+    "dates": [],
+    "bindings": {}
+  },
+  "r-88de31bfcf033761": {
+    "claims": [
+      "p3a-r-88de31bfcf033761-1"
+    ],
+    "dates": [],
+    "bindings": {}
+  },
+  "r-2f8a0007762a3123": {
+    "claims": [
+      "p3a-r-2f8a0007762a3123-1"
+    ],
+    "dates": [],
+    "bindings": {}
+  },
+  "r-32f32c78c7ac643d": {
+    "claims": [
+      "p3a-r-32f32c78c7ac643d-1"
+    ],
+    "dates": [],
+    "bindings": {}
+  },
+  "r-372c4fc48c9e073b": {
+    "claims": [
+      "p3a-r-372c4fc48c9e073b-1"
+    ],
+    "dates": [],
+    "bindings": {}
+  },
+  "r-6d883cd58fdd86c4": {
+    "claims": [
+      "p3a-r-6d883cd58fdd86c4-1"
+    ],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://www.cancerimagingarchive.net/analysis-result/pan-cancer-nuclei-seg/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-382cf8367373ec80": {
+    "claims": [
+      "p3a-r-382cf8367373ec80-1"
+    ],
+    "dates": [],
+    "bindings": {},
+    "origin": {
+      "value": "Derived",
+      "evidence_id": "skin-1fa39856493a777b",
+      "scope": "TCGA histopathology slides"
+    },
+    "supervision_origin": {
+      "value": "Model-generated lymphocyte maps",
+      "evidence_ids": [
+        "skin-1fa39856493a777b"
+      ]
+    }
+  },
+  "r-1eecd2a288b15686": {
+    "claims": [
+      "p3a-r-1eecd2a288b15686-1"
+    ],
+    "dates": [],
+    "bindings": {}
+  },
+  "r-c83a8a69df02243a": {
+    "claims": [
+      "p3a-r-c83a8a69df02243a-1"
+    ],
+    "dates": [],
+    "bindings": {}
+  },
+  "r-a93b43a614cd22d2": {
+    "claims": [
+      "p3a-r-a93b43a614cd22d2-1"
+    ],
+    "dates": [],
+    "bindings": {}
+  },
+  "r-b3a154d79f330577": {
+    "claims": [
+      "p3a-r-b3a154d79f330577-1"
+    ],
+    "dates": [],
+    "bindings": {}
+  },
+  "r-169647254adaf6ab": {
+    "claims": [
+      "p3a-r-169647254adaf6ab-1"
+    ],
+    "dates": [],
+    "bindings": {}
+  },
+  "r-5acc218b1843cb36": {
+    "claims": [
+      "p3a-r-5acc218b1843cb36-1"
+    ],
+    "dates": [],
+    "bindings": {}
+  },
+  "r-d7fee76dbd7c5f42": {
+    "claims": [
+      "p3a-r-d7fee76dbd7c5f42-1"
+    ],
+    "dates": [],
+    "bindings": {}
+  },
+  "r-beab487b7d6899b7": {
+    "claims": [
+      "p3a-r-beab487b7d6899b7-1"
+    ],
+    "dates": [],
+    "bindings": {}
+  },
+  "r-d335075043b2e87f": {
+    "claims": [
+      "p3a-r-d335075043b2e87f-1"
+    ],
+    "dates": [],
+    "bindings": {}
+  },
+  "r-98a679bfa4622ca8": {
+    "claims": [
+      "p3a-r-98a679bfa4622ca8-1"
+    ],
+    "dates": [
+      {
+        "kind": "public repository release",
+        "year": 2020,
+        "evidence_id": "p3a-r-98a679bfa4622ca8-1",
+        "scope": "Version 1.0 of MedMNIST lists the BreastMNIST archive on November 12."
+      }
+    ],
+    "bindings": {},
+    "source_check": {
+      "source": "https://raw.githubusercontent.com/MedMNIST/MedMNIST/main/medmnist/info.py",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-282f0ace85b9372b": {
+    "claims": [
+      "p3a-r-282f0ace85b9372b-1"
+    ],
+    "dates": [
+      {
+        "kind": "public repository release",
+        "year": 2019,
+        "evidence_id": "p3a-r-282f0ace85b9372b-1",
+        "scope": "Version 1 includes MRI and CT from different patients. Only the MRI view is evaluated here."
+      }
+    ],
+    "bindings": {},
+    "source_check": {
+      "source": "https://chaos.grand-challenge.org/",
+      "outcome": "Retrieval blocked or unusable",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-b8e8cadb8d798d95": {
+    "claims": [
+      "p3a-r-b8e8cadb8d798d95-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2023,
+        "evidence_id": "p3a-r-b8e8cadb8d798d95-1",
+        "scope": "Organiser calendar dates training cases to 21 April."
+      }
+    ],
+    "bindings": {},
+    "source_check": {
+      "source": "https://atlas-challenge.u-bourgogne.fr/dataset",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-7e58c60285f01493": {
+    "claims": [
+      "p3a-r-7e58c60285f01493-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2023,
+        "evidence_id": "p3a-r-7e58c60285f01493-1",
+        "scope": "Training data release dated 30 March."
+      }
+    ],
+    "bindings": {},
+    "source_check": {
+      "source": "https://toothfairy.grand-challenge.org/toothfairy/",
+      "outcome": "Retrieval blocked or unusable",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-05fc48d989be3528": {
+    "claims": [
+      "p3a-r-05fc48d989be3528-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2022,
+        "evidence_id": "p3a-r-05fc48d989be3528-1",
+        "scope": "Official training availability calendar: April 1 2022."
+      }
+    ],
+    "bindings": {
+      "Left atrial segmentation": {
+        "input": "Late gadolinium enhancement cardiac MRI",
+        "output": "Left atrial mask",
+        "granularity": "Voxel",
+        "scope": "Task-specific labelled observations only"
+      },
+      "Scar quantification": {
+        "input": "Late gadolinium enhancement cardiac MRI",
+        "output": "Atrial scar reference",
+        "granularity": "Scar region",
+        "scope": "Task-specific labelled observations only"
+      }
+    },
+    "source_check": {
+      "source": "https://zmiclab.github.io/projects/lascarqs22/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-f53493f8a61f993b": {
+    "claims": [
+      "p3a-r-f53493f8a61f993b-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2024,
+        "evidence_id": "p3a-r-f53493f8a61f993b-1",
+        "scope": "Official training availability calendar: May 10 2024."
+      }
+    ],
+    "bindings": {
+      "Left atrial segmentation": {
+        "input": "Late gadolinium enhancement cardiac MRI",
+        "output": "Left atrial mask",
+        "granularity": "Voxel",
+        "scope": "Task-specific labelled observations only"
+      },
+      "Scar quantification": {
+        "input": "Late gadolinium enhancement cardiac MRI",
+        "output": "Atrial scar reference",
+        "granularity": "Scar region",
+        "scope": "Task-specific labelled observations only"
+      }
+    },
+    "source_check": {
+      "source": "https://www.zmic.org.cn/care_2024/track2/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-bdb79f4b1df9d5ec": {
+    "claims": [
+      "p3a-r-bdb79f4b1df9d5ec-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2024,
+        "evidence_id": "p3a-r-bdb79f4b1df9d5ec-1",
+        "scope": "Official training availability calendar: May 10 2024."
+      }
+    ],
+    "bindings": {},
+    "source_check": {
+      "source": "https://www.zmic.org.cn/care_2024/track4/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-5bbc88a1762b69a3": {
+    "claims": [
+      "p3a-r-5bbc88a1762b69a3-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2024,
+        "evidence_id": "p3a-r-5bbc88a1762b69a3-1",
+        "scope": "Official training availability calendar: May 10 2024."
+      }
+    ],
+    "bindings": {
+      "Segmentation": {
+        "input": "One cardiac volume (CT or MR)",
+        "output": "Seven cardiac structure masks",
+        "granularity": "Voxel",
+        "scope": "Task-specific labelled observations only"
+      }
+    },
+    "source_check": {
+      "source": "https://www.zmic.org.cn/care_2024/track5/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-80db79fc9a5cabbb": {
+    "claims": [
+      "p3a-r-80db79fc9a5cabbb-1"
+    ],
+    "dates": [
+      {
+        "kind": "training availability",
+        "year": 2009,
+        "evidence_id": "p3a-r-80db79fc9a5cabbb-1",
+        "scope": "Official training availability calendar: June 2009."
+      }
+    ],
+    "bindings": {},
+    "source_check": {
+      "source": "https://www.na-mic.org/wiki/2009_prostate_segmentation_challenge_MICCAI",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-7e148077144fc00c": {
+    "claims": [],
+    "dates": [
+      {
+        "kind": "challenge edition",
+        "year": 2018,
+        "evidence_id": "skin-11d2ced05cf10079",
+        "scope": "Edition chronology, not a claim of first public availability."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-e4864bdc0c75448f": {
+    "claims": [],
+    "dates": [
+      {
+        "kind": "challenge edition",
+        "year": 2020,
+        "evidence_id": "skin-706462799874379f",
+        "scope": "Edition chronology, not a claim of first public availability."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-be073cdac7b1d809": {
+    "claims": [],
+    "dates": [
+      {
+        "kind": "challenge edition",
+        "year": 2016,
+        "evidence_id": "skin-911282a2e2a497d2",
+        "scope": "Edition chronology, not a claim of first public availability."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-bd2df1377d736f92": {
+    "claims": [],
+    "dates": [
+      {
+        "kind": "challenge edition",
+        "year": 2017,
+        "evidence_id": "skin-c1752e8f99b07916",
+        "scope": "Edition chronology, not a claim of first public availability."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-5d23b94c459411cd": {
+    "claims": [],
+    "dates": [
+      {
+        "kind": "challenge edition",
+        "year": 2019,
+        "evidence_id": "skin-b013412d29df2b0d",
+        "scope": "Edition chronology, not a claim of first public availability."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-30b635347767076e": {
+    "claims": [],
+    "dates": [
+      {
+        "kind": "first public availability",
+        "year": 2018,
+        "evidence_id": "skin-dac41bba625ebef6",
+        "scope": "Documented distribution or access for this version. The December 2018 author instructions explicitly describe downloadable images and metadata. Year denotes documented availability, not the exact launch day."
+      }
+    ],
+    "bindings": {
+      "Seven-point checklist prediction": {
+        "input": "Clinical and dermoscopic images + Metadata",
+        "output": "Checklist criteria",
+        "scope": "Documented classification or segmentation subset",
+        "granularity": "Lesion case"
+      },
+      "Lesion diagnosis": {
+        "input": "Clinical and dermoscopic images + Metadata",
+        "output": "Lesion diagnosis",
+        "scope": "Documented classification or segmentation subset",
+        "granularity": "Lesion case"
+      }
+    }
+  },
+  "r-0b045b0aa82c8765": {
+    "claims": [],
+    "dates": [
+      {
+        "kind": "first public availability",
+        "year": 2021,
+        "evidence_id": "skin-ff222a125cec2367",
+        "scope": "Documented distribution or access for this version. First tracked annotation CSV added on 16 April 2021. This date covers the annotation file only."
+      }
+    ],
+    "bindings": {
+      "Skin condition classification": {
+        "input": "Clinical atlas photograph",
+        "output": "Condition",
+        "scope": "Documented classification or segmentation subset",
+        "granularity": "Image"
+      },
+      "Performance assessment across skin types": {
+        "input": "Clinical atlas photograph",
+        "output": "Condition stratified by Fitzpatrick type",
+        "scope": "Documented classification or segmentation subset",
+        "granularity": "Image"
+      }
+    },
+    "origin": {
+      "value": "Derived",
+      "evidence_id": "skin-a32e074c2612dba2",
+      "scope": "DermaAmin and Atlas Dermatologico"
+    }
+  },
+  "r-687e96b78d9cd121": {
+    "claims": [],
+    "dates": [
+      {
+        "kind": "first public availability",
+        "year": 2020,
+        "evidence_id": "skin-f2f8cc50fe593d0e",
+        "scope": "Documented distribution or access for this version. The v1 deposit records PNG smartphone images, clinical features and six diagnostic categories."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-c4d71ef6bcbd4a23": {
+    "claims": [],
+    "dates": [
+      {
+        "kind": "first public availability",
+        "year": 2023,
+        "evidence_id": "ev-6233f8706fea709f",
+        "scope": "Documented distribution or access for this version. The site dates the release of public training examples to January 2023."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-e7871498b90e77aa": {
+    "claims": [],
+    "dates": [
+      {
+        "kind": "first public availability",
+        "year": 2018,
+        "evidence_id": "skin-592df70825cf45b5",
+        "scope": "Documented distribution or access for this version. DataCite records Harvard Dataverse availability on 4 June 2018."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-ed2e99d3118b3725": {
+    "claims": [],
+    "dates": [
+      {
+        "kind": "first public availability",
+        "year": 2017,
+        "evidence_id": "ev-28c6b893c81c9df6",
+        "scope": "Documented distribution or access for this version. Training cases with reference values released in May 2017."
+      }
+    ],
+    "bindings": {}
+  },
+  "r-7c17108a9049e653": {
+    "claims": [
+      "p3a-collection-r-7c17108a9049e653"
+    ],
+    "dates": [
+      {
+        "kind": "first public availability",
+        "year": 2019,
+        "evidence_id": "ev-e9942a7d27c3fd99",
+        "scope": "Documented distribution or access for this version. Documented release year = 2019"
+      }
+    ],
+    "bindings": {},
+    "origin": {
+      "value": "Original collection",
+      "evidence_id": "ev-ff2871c51ecb885a",
+      "scope": "Beth Israel Deaconess Medical Center"
+    },
+    "supervision_origin": {
+      "value": "Naturally occurring clinical report",
+      "evidence_ids": [
+        "ev-220e43acbead31cb"
+      ]
+    },
+    "source_check": {
+      "source": "https://physionet.org/content/mimic-cxr/2.0.0/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-35be90875c607d30": {
+    "claims": [],
+    "dates": [
+      {
+        "kind": "first public availability",
+        "year": 2024,
+        "evidence_id": "ev-d0054a750ab75b50",
+        "scope": "Documented distribution or access for this version. Documented release year = 2024"
+      }
+    ],
+    "bindings": {},
+    "source_check": {
+      "source": "https://physionet.org/content/mimic-ext-mimic-cxr-vqa/1.0.0/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-967b0c42455a0cc6": {
+    "claims": [],
+    "dates": [
+      {
+        "kind": "first public availability",
+        "year": 2025,
+        "evidence_id": "ev-226b35481732021f",
+        "scope": "Documented distribution or access for this version. Documented release year = 2025"
+      }
+    ],
+    "bindings": {},
+    "source_check": {
+      "source": "https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-46658e99671c7865": {
+    "claims": [],
+    "dates": [
+      {
+        "kind": "first public availability",
+        "year": 2022,
+        "evidence_id": "ev-33394692fc1799a5",
+        "scope": "Documented distribution or access for this version. Documented original tasks = ['Phrase grounding'], input structure = Chest radiograph and finding phrase, output structure = Phrase-linked bounding boxes, annotation type "
+      }
+    ],
+    "bindings": {},
+    "source_check": {
+      "source": "https://physionet.org/content/ms-cxr/0.1/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-c3fa70e0084f34ae": {
+    "claims": [],
+    "dates": [
+      {
+        "kind": "first public availability",
+        "year": 2023,
+        "evidence_id": "ev-bae420a310e3b90c",
+        "scope": "Documented distribution or access for this version. Documented original tasks = ['Progression classification', 'Temporal sentence similarity'], input structure = Frontal image pairs or sentence pairs, output structure = Ch"
+      }
+    ],
+    "bindings": {},
+    "source_check": {
+      "source": "https://physionet.org/content/ms-cxr-t/1.0.0/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-2c9f7a9b14af0301": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "origin": {
+      "value": "Original collection",
+      "evidence_id": "ev-1484d923327573b3",
+      "scope": "One male and one female cadaver"
+    }
+  },
+  "r-cdc7ee8d1cc0340a": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "origin": {
+      "value": "Original collection",
+      "evidence_id": "ev-8b2565a325213c0d",
+      "scope": "One male and one female cadaver"
+    }
+  },
+  "r-85a57a0b4b7f6f5e": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "origin": {
+      "value": "Original collection",
+      "evidence_id": "ev-0a84f88b953d753b",
+      "scope": "One male and one female cadaver"
+    }
+  },
+  "r-21d28687d0910ad2": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "origin": {
+      "value": "Original collection",
+      "evidence_id": "ev-81efe7cc3af1f832",
+      "scope": "Stanford Hospital"
+    }
+  },
+  "r-c5dc89cd4cb470b6": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "origin": {
+      "value": "Original collection",
+      "evidence_id": "ev-fa4b05cdde76bca7",
+      "scope": "Shenzhen No. 3 People's Hospital"
+    }
+  },
+  "r-32f6cf67dc9a0291": {
+    "claims": [],
+    "dates": [],
+    "bindings": {
+      "Classification": {
+        "input": "Fundus photography image",
+        "output": "Fundus category",
+        "scope": "Documented classification or segmentation subset",
+        "granularity": "Image"
+      }
+    },
+    "origin": {
+      "value": "Original collection",
+      "evidence_id": "ev-86695510a8a596a8",
+      "scope": "Joint Shantou International Eye Centre"
+    }
+  },
+  "r-22ae267f33c5bef0": {
+    "claims": [],
+    "dates": [],
+    "bindings": {
+      "Classification": {
+        "input": "Lip or tongue photograph",
+        "output": "Cancerous or non-cancerous",
+        "scope": "Documented classification or segmentation subset",
+        "granularity": "Image"
+      }
+    },
+    "origin": {
+      "value": "Original collection",
+      "evidence_id": "ev-1b77c6e87eb1f4a5",
+      "scope": "ENT hospitals in Ahmedabad"
+    },
+    "supervision_origin": {
+      "value": "Clinician-assisted classification",
+      "evidence_ids": [
+        "ev-1b77c6e87eb1f4a5",
+        "ev-1b77c6e87eb1f4a5"
+      ]
+    }
+  },
+  "r-785d5b32e224b3bf": {
+    "claims": [],
+    "dates": [],
+    "bindings": {
+      "Segmentation": {
+        "input": "Head CT JPEG slices",
+        "output": "Haemorrhage mask",
+        "scope": "Masked slices only",
+        "granularity": "Pixel"
+      }
+    },
+    "origin": {
+      "value": "Derived",
+      "evidence_id": "ev-9bb525d6d8198402",
+      "scope": "PhysioNet CT-ICH 1.0.0"
+    }
+  },
+  "r-6f7cb3a02d8ac530": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "origin": {
+      "value": "Derived",
+      "evidence_id": "ev-4483d9eae2e2c3ca",
+      "scope": "JSRT, PadChest, ChestX-ray14 and Open-I"
+    }
+  },
+  "r-259bd33b08cabbe0": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "origin": {
+      "value": "Derived",
+      "evidence_id": "ev-e15bdcef3aabcedb",
+      "scope": "NIH ChestX-ray14"
+    }
+  },
+  "r-4495369308418dbc": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "origin": {
+      "value": "Derived",
+      "evidence_id": "ev-fe3d9b37b05b7fec",
+      "scope": "NIH ChestX-ray14"
+    }
+  },
+  "r-6dcabae90405662e": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "origin": {
+      "value": "Derived",
+      "evidence_id": "ev-f2d658c15f86bba6",
+      "scope": "MIMIC-CXR and CheXpert Plus"
+    }
+  },
+  "r-bf97266205240665": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "origin": {
+      "value": "Derived",
+      "evidence_id": "ev-120f05e9cfeabdd3",
+      "scope": "DRIVE"
+    }
+  },
+  "r-61c7bb9c296df102": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "supervision_origin": {
+      "value": "Automatically extracted report labels",
+      "evidence_ids": [
+        "ev-3bcb6bf1bc20352a"
+      ]
+    },
+    "source_check": {
+      "source": "https://arxiv.org/pdf/1901.07042",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-dc158d30aaf502a0": {
+    "claims": [],
+    "dates": [],
+    "bindings": {
+      "Semantic segmentation": {
+        "input": "Frames",
+        "output": "Anatomy and instrument masks",
+        "scope": "Documented classification or segmentation subset",
+        "granularity": "Pixel"
+      }
+    }
+  },
+  "r-e00a868eff831b82": {
+    "claims": [],
+    "dates": [],
+    "bindings": {
+      "Classification": {
+        "input": "Mammogram",
+        "output": "Biopsy diagnosis",
+        "scope": "Documented classification or segmentation subset",
+        "granularity": "Patient"
+      }
+    }
+  },
+  "r-dd23ac8ba8f561e5": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://knoap2020.grand-challenge.org/Home/",
+      "outcome": "Retrieval blocked or unusable",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-29b55c75aa9e06d9": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://stanfordmlgroup.github.io/competitions/mura/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-fa98f62c1452bd5e": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/",
+      "outcome": "Retrieval blocked or unusable",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-b7911c648c9a1081": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/",
+      "outcome": "Retrieval blocked or unusable",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-3b3d4d57d9e2035e": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/",
+      "outcome": "Retrieval blocked or unusable",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-e6b666cb1cb61dbc": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/",
+      "outcome": "Retrieval blocked or unusable",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-155385df26a7611e": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6906728/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-9b0df03ee4a17d8c": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://www.kaggle.com/c/ultrasound-nerve-segmentation/data/?select=sample_submission.csv",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-50dbda6aff15cc7d": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://tn-scui2020.grand-challenge.org/Home/",
+      "outcome": "Retrieval blocked or unusable",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-b67042d87c54342a": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://github.com/haifangong/TRFE-Net-for-thyroid-nodule-segmentation",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-0ec51d368ad4d9c9": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/30802851/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-6021f5c489fbebc5": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/32119094/",
+      "outcome": "Retrieval blocked or unusable",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-e5cd5b47690d0f89": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://uls23.grand-challenge.org/uls23/",
+      "outcome": "Retrieval blocked or unusable",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-60777b866ace05e7": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://arxiv.org/abs/2111.02403",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-f42afee4a8243029": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://hdl.handle.net/10754/665793#page=7",
+      "outcome": "Retrieval blocked or unusable",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-d9657b32fc80c686": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://link.springer.com/book/10.1007/978-3-030-67194-5",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-d55b5e4f42a5c339": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://github.com/MIRACLE-Center/CTSpine1K",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-8af6914ecf9db3a3": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://multicenteraorta.grand-challenge.org/",
+      "outcome": "Retrieval blocked or unusable",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-99c7e9ee666fa0f8": {
+    "claims": [],
+    "dates": [
+      {
+        "kind": "major update",
+        "year": 2026,
+        "evidence_id": "ev-25b60e8a62a08453",
+        "scope": "Zenodo version 3. This record describes the updated package only."
+      }
+    ],
+    "bindings": {},
+    "source_check": {
+      "source": "https://zenodo.org/records/22688334",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-f1b957f17252bbbf": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://diposit.ub.edu/server/api/core/bitstreams/f2f7dc43-becc-4554-910d-360ed7fd339c/content#page=10",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-8efc717bc071052d": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://www.ub.edu/mnms-2/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-d5fb1099fd17d783": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/37087838/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-a39d516caedef73a": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://liuquande.github.io/SAML/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-525bce73f01d1aef": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://ski10.grand-challenge.org/Home/",
+      "outcome": "Retrieval blocked or unusable",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-ab0d8f8dae8c4484": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://arxiv.org/pdf/2106.05735",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-9525468fbed74b25": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://arxiv.org/pdf/2106.05735",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-e4851526ccd2fea7": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://knoap2020.grand-challenge.org/Home/",
+      "outcome": "Retrieval blocked or unusable",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-6aff6aa4dc3c8cbf": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://stanfordmlgroup.github.io/competitions/mrnet/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-ef9e292d740b5d8c": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://emidec.com/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-3ae4e1e6fbd97d82": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://iseg2017.web.unc.edu/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-b76b789ee029b02b": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://www.kaggle.com/c/uw-madison-gi-tract-image-segmentation/data",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-ae6386751e297b7e": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://iseg2019.web.unc.edu/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-1dd7654164f05f17": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://www.cardiacatlas.org/atriaseg2018-challenge/",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-e3fb455325b0762d": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "http://segchd.csail.mit.edu/data.html",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-3d1419ffd8232988": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://link.springer.com/book/10.1007/978-3-030-67194-5",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-0496a7654a6587bd": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://pubmed.ncbi.nlm.nih.gov/26625409/",
+      "outcome": "Retrieval blocked or unusable",
+      "checked_on": "2026-12-24"
+    }
+  },
+  "r-50e0d96e8e28fa2c": {
+    "claims": [],
+    "dates": [],
+    "bindings": {},
+    "source_check": {
+      "source": "https://resourcecenter.ieee.org/conferences/isbi-2023/spsisbi23vid0161",
+      "outcome": "Source examined. Only explicitly supported fields retained.",
+      "checked_on": "2026-12-24"
+    }
+  }
+}

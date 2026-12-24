@@ -45,7 +45,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 ## Research axes
 
 - Three-dimensional medical volumes (inferred)
-- Image-level or sample-level labels (inferred)
+- Image-level or sample-level labels, Pixel-level or voxel-level masks (verified_present)
 - Detection and localisation, Segmentation, Classification and recognition (verified_present)
 
 ## Lineage
@@ -62,12 +62,14 @@ Latest verified release field: 2026-12-24
 
 [Tdsc-Abus2023 - TDSC-ABUS2023 - Grand Challenge](https://tdsc-abus2023.grand-challenge.org/) — Training, closed test and open validation volumes.
 
+[TDSC-ABUS2023 — Separate tumour classification and voxel segmentation targets.](https://tdsc-abus2023.grand-challenge.org/) — Separate tumour classification and voxel segmentation targets.
+
 - [src-6cd96c3e0a89d768](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L16418)
 - [src-ee99d1fcfd1e9954](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1391)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: representation, objective, scale.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: representation, supervision, objective, scale.
 
 Identity evidence: [TDSC-ABUS2023](https://tdsc-abus2023.grand-challenge.org/).
 
@@ -80,3 +82,15 @@ Ultrasound · field evidence. Training, closed test and open validation volumes.
 - [Closed test](https://tdsc-abus2023.grand-challenge.org/) — 70 volumes
 
 - [Open validation](https://tdsc-abus2023.grand-challenge.org/) — 30 volumes
+
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · A · Core eligibility 111. First documented availability: unresolved.
+
+All three primary criteria met.
+
+- Classification (derived): 3D automated breast ultrasound → Tumour class
+
+- Detection (derived): 3D automated breast ultrasound → Tumour location
+
+- Segmentation (derived): 3D automated breast ultrasound → Tumour mask

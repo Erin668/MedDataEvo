@@ -40,13 +40,13 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
 | Verification status | partial | inferred |
-| Review notes | Incomplete axis coverage; Shared url; Check identity, dates, units, task scope and rights | inferred |
+| Review notes | Shared url; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
 
 - Three-dimensional medical volumes (inferred)
-- Other or unknown supervision (inferred)
-- Segmentation (inferred)
+- Pixel-level or voxel-level masks (verified_present)
+- Segmentation (verified_present)
 
 ## Lineage
 
@@ -54,24 +54,36 @@ No verified edge recorded.
 
 ## Evidence
 
-Latest verified release field: 2026-12-23
+Latest verified release field: 2026-12-24
 
 [CHAOS CT — zenodo.org](https://zenodo.org/records/3431873) — Documented medical specialty = &#91;'Radiology'&#93;, imaging modality = &#91;'CT'&#93;, anatomical region = &#91;'Liver'&#93;, input structure = Liver CT volume, output structure = Liver mask, annotation type = &#91;'Liver mask'&#93;, annotation granularity = Voxel, original tasks = &#91;'Segmentation'&#93;
 
 [CHAOS CT — zenodo.org](https://zenodo.org/records/3431873) — Documented release year = 2019
+
+[CHAOS CT — The CT component has a liver target. No transfer of MR targets.](https://zenodo.org/records/3431873) — The CT component has a liver target. No transfer of MR targets.
 
 - [src-274ae2dcc55f6d05](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L7826)
 - [src-3b62eca615e8b20a](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L815)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: representation, supervision, objective.
+
+Identity evidence: [CHAOS CT](https://zenodo.org/records/3431873).
 
 - Segmentation · Liver CT volume + Liver mask · release task · ev-981d315efb885814
 
 ## Global screening
 
 CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · A · Core eligibility 111. First documented availability: unresolved.
+
+All three primary criteria met.
+
+- Segmentation (derived): Liver CT volume → Liver mask
 
 ## Chest CT screening
 

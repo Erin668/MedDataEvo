@@ -65,6 +65,12 @@ No verified edge recorded.
 
 CT and X-ray · component only. The linked page returned no usable descriptive text. Check the archive or author publication. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · F · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, input_structure, original_tasks, output_structure, release_year, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Chest X-ray screening
 
 Mixed Collection · component_only · [1](https://lhncbc.nlm.nih.gov/LHC-publications/PDF/pub9356.pdf)

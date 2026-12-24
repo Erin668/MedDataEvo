@@ -80,3 +80,9 @@ PET · field evidence. ACRIN-FLT-BREAST archive. Human. The version 1 date, wher
 - [Images (component)](https://www.cancerimagingarchive.net/collection/acrin-flt-breast/) — 688,598 images
 
 - [Images (component)](https://www.cancerimagingarchive.net/collection/acrin-flt-breast/) — 83 subjects
+
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: input_structure, original_tasks, output_structure, sample_representation or complete task bindings, supervision, target_capabilities.

@@ -91,6 +91,14 @@ CT and X-ray · field evidence. MIDRC-RICORD-1B archive. Human. The version 1 da
 
 - [Images (component)](https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/) — 117 subjects
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · C · Core eligibility 100. First documented availability: unresolved.
+
+Open core requirements: supervision, target_capabilities.
+
+- Negative control evaluation (derived): Negative thoracic CT → COVID-negative status
+
 ## Chest CT screening
 
 Thoracic Ct · partial · [1](https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/)

@@ -57,10 +57,10 @@ The review used accessible author pages, repository metadata, article abstracts,
 | subsequent_tasks | 0 |
 | access_type | 21 |
 | licence | 21 |
-| dataset_name | 22 |
+| dataset_name | 23 |
 | representation | 0 |
-| supervision | 0 |
-| target_capabilities | 0 |
+| supervision | 5 |
+| target_capabilities | 8 |
 | sample_representation | 0 |
 | number_of_qa_pairs | 0 |
 | number_of_annotators | 1 |
@@ -271,7 +271,7 @@ Follow each card for task denominators and the JSONL for source-specific gaps. B
 | [CPTAC-PDA](../dataset-cards/r-f7e0ebb3377cd778.md) | review queue | unresolved | 0 | Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals. |  |
 | [CPTAC-SAR](../dataset-cards/r-f8083c5ac2414ce8.md) | mixed collection | component_only | 0 | Chest acquisition or region is listed. The full archive denominator is not a chest-only sample count. | [1](https://www.cancerimagingarchive.net/collection/cptac-sar/) |
 | [CPTAC-UCEC](../dataset-cards/r-ed0c109614fa9e19.md) | review queue | unresolved | 0 | Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals. |  |
-| [NSCLC-Radiomics](../dataset-cards/r-447f19981448a332.md) | thoracic CT | partial | 17 | Lung1. DICOM inventory includes RTSTRUCT and SEG. | [1](https://www.cancerimagingarchive.net/collection/nsclc-radiomics/) [2](https://www.nature.com/articles/ncomms5006) [3](https://www.cancerimagingarchive.net/analysis-result/plethora/) |
+| [NSCLC-Radiomics](../dataset-cards/r-447f19981448a332.md) | thoracic CT | partial | 18 | Lung1. DICOM inventory includes RTSTRUCT and SEG. | [1](https://www.cancerimagingarchive.net/collection/nsclc-radiomics/) [2](https://www.nature.com/articles/ncomms5006) [3](https://www.cancerimagingarchive.net/analysis-result/plethora/) |
 | [NSCLC-Radiomics-Genomics](../dataset-cards/r-7edcccff57b9063e.md) | thoracic CT | partial | 17 | Lung3 surgical cohort. A shared publication does not identify Lung1 subjects. | [1](https://www.cancerimagingarchive.net/collection/nsclc-radiomics-genomics/) [2](https://www.nature.com/articles/ncomms5006) |
 | [NSCLC-Radiogenomics](../dataset-cards/r-95e667f0643b3761.md) | specialized CT | partial | 15 | Radiogenomic association | [1](https://www.cancerimagingarchive.net/collection/nsclc-radiogenomics/) |
 | [NSCLC-Cetuximab (RTOG-0617)](../dataset-cards/r-14c9c65a241ac841.md) | mixed collection | component_only | 0 | Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred. | [1](https://www.cancerimagingarchive.net/collection/nsclc-cetuximab/) |
@@ -306,10 +306,10 @@ Follow each card for task denominators and the JSONL for source-specific gaps. B
 | [Head-Neck Cetuximab (RTOG 0522)](../dataset-cards/r-3d3be8ed6ecb947c.md) | excluded | excluded | 0 | Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive. |  |
 | [Head-Neck-PET-CT](../dataset-cards/r-0adba3a7e1fc4fe3.md) | excluded | excluded | 0 | Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive. |  |
 | [Head-Neck-Radiomics-HN1](../dataset-cards/r-1688fb207b566570.md) | excluded | excluded | 0 | Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive. |  |
-| [LCTSC](../dataset-cards/r-878b7ea009f94896.md) | thoracic CT | partial | 15 | Organs at risk segmentation | [1](https://www.cancerimagingarchive.net/collection/lctsc/) |
+| [LCTSC](../dataset-cards/r-878b7ea009f94896.md) | thoracic CT | partial | 16 | Organs at risk segmentation | [1](https://www.cancerimagingarchive.net/collection/lctsc/) |
 | [LDCT-and-Projection-data](../dataset-cards/r-b29df58c2b366b3a.md) | mixed collection | component_only | 0 | Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred. | [1](https://www.cancerimagingarchive.net/collection/ldct-and-projection-data/) |
-| [LIDC-IDRI](../dataset-cards/r-8a5741c21124e3ac.md) | thoracic CT | partial | 18 | CT component. The mixed archive includes DX and CR. Reader disagreement was retained. | [1](https://www.cancerimagingarchive.net/collection/lidc-idri/) [2](https://pubmed.ncbi.nlm.nih.gov/21452728/) [3](https://luna16.grand-challenge.org/Data/) [4](https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/) [5](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) [6](https://www.nature.com/articles/s41597-022-01721-8) [7](https://www.nature.com/articles/s41597-021-00893-z) [8](https://subsolidnodules.grand-challenge.org/) [9](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/) |
-| [Lung-PET-CT-Dx](../dataset-cards/r-6c1d95b7682ca8aa.md) | specialized CT | partial | 15 | Tumour localization | [1](https://www.cancerimagingarchive.net/collection/lung-pet-ct-dx/) |
+| [LIDC-IDRI](../dataset-cards/r-8a5741c21124e3ac.md) | thoracic CT | partial | 19 | CT component. The mixed archive includes DX and CR. Reader disagreement was retained. | [1](https://www.cancerimagingarchive.net/collection/lidc-idri/) [2](https://pubmed.ncbi.nlm.nih.gov/21452728/) [3](https://luna16.grand-challenge.org/Data/) [4](https://www.cancerimagingarchive.net/analysis-result/dicom-lidc-idri-nodules/) [5](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) [6](https://www.nature.com/articles/s41597-022-01721-8) [7](https://www.nature.com/articles/s41597-021-00893-z) [8](https://subsolidnodules.grand-challenge.org/) [9](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/) |
+| [Lung-PET-CT-Dx](../dataset-cards/r-6c1d95b7682ca8aa.md) | specialized CT | partial | 17 | Tumour localization | [1](https://www.cancerimagingarchive.net/collection/lung-pet-ct-dx/) |
 | [LungCT-Diagnosis](../dataset-cards/r-2fb79ef7ab49c834.md) | thoracic CT | partial | 15 | Survival stratification | [1](https://www.cancerimagingarchive.net/collection/lungct-diagnosis/) [2](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406) |
 | [National Lung Screening Trial (NLST)](../dataset-cards/r-50a88ba855f11a9a.md) | specialized CT | partial | 17 | TCIA CT subset. Both imported views describe NLST. Count the CT cohort once. Access to clinical data can differ. | [1](https://www.cancerimagingarchive.net/collection/nlst/) [2](https://pubmed.ncbi.nlm.nih.gov/21714641/) [3](https://learn2reg.grand-challenge.org/learn2reg-2022/) |
 | [OPC-Radiomics](../dataset-cards/r-e2d75f149dfd061c.md) | excluded | excluded | 0 | Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive. |  |
@@ -319,7 +319,7 @@ Follow each card for task denominators and the JSONL for source-specific gaps. B
 | [QIDW](../dataset-cards/r-2c95ca8c45d9b1f2.md) | review queue | unresolved | 0 | No accessible matching primary record established the imported edition. Do not transfer sample counts or licences from a similar title. |  |
 | [RIDER Lung PET-CT](../dataset-cards/r-527207dd22f5dd18.md) | mixed collection | component_only | 0 | Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred. | [1](https://www.cancerimagingarchive.net/collection/rider-lung-pet-ct/) |
 | [SMIR Full Body CT](../dataset-cards/r-7ce8e97c58d69289.md) | review queue | unresolved | 0 | Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals. |  |
-| [SPIE-AAPM Lung CT Challenge](../dataset-cards/r-685b2ecb96b7e33f.md) | thoracic CT | partial | 15 | Nodule classification | [1](https://www.cancerimagingarchive.net/collection/spie-aapm-lung-ct-challenge/) |
+| [SPIE-AAPM Lung CT Challenge](../dataset-cards/r-685b2ecb96b7e33f.md) | thoracic CT | partial | 17 | Nodule classification | [1](https://www.cancerimagingarchive.net/collection/spie-aapm-lung-ct-challenge/) |
 | [Vestibular-Schwannoma-SEG](../dataset-cards/r-9b5edf094f7fc3c9.md) | excluded | excluded | 0 | Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive. |  |
 | [MM-WHS](../dataset-cards/r-2d4bba301c0b4930.md) | review queue | unresolved | 0 | Cross-category CT lead. Thoracic coverage needs a series-level manifest. |  |
 | [Soft-tissue-Sarcoma](../dataset-cards/r-9e7e02b935d72421.md) | excluded | excluded | 0 | Imported target is non-thoracic or phantom-only. No clinical chest cohort counted. |  |
@@ -368,8 +368,8 @@ Follow each card for task denominators and the JSONL for source-specific gaps. B
 | [APOLLO-5-ESCA](../dataset-cards/r-5ce83a3acc2cb9ff.md) | excluded | excluded | 0 | Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive. |  |
 | [APOLLO-5-PAAD](../dataset-cards/r-b1656b3cc1b65240.md) | excluded | excluded | 0 | Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive. |  |
 | [APOLLO-5-THYM](../dataset-cards/r-26ed0e62dc382622.md) | review queue | unresolved | 0 | Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals. |  |
-| [Lung-Fused-CT-Pathology](../dataset-cards/r-32677c53f7409ecf.md) | specialized CT | partial | 15 | Lesion segmentation | [1](https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/) |
-| [LUAD-CT-Survival](../dataset-cards/r-beab487b7d6899b7.md) | thoracic CT | partial | 12 | Survival classification | [1](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406) |
+| [Lung-Fused-CT-Pathology](../dataset-cards/r-32677c53f7409ecf.md) | specialized CT | partial | 16 | Lesion segmentation | [1](https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/) |
+| [LUAD-CT-Survival](../dataset-cards/r-beab487b7d6899b7.md) | thoracic CT | partial | 15 | Survival classification | [1](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406) |
 | [ARAR0331](../dataset-cards/r-c4cf8686993e9741.md) | review queue | unresolved | 0 | Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals. |  |
 | [GammaKnife-Hippocampal](../dataset-cards/r-eda586547cf9d474.md) | excluded | excluded | 0 | Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive. |  |
 | [A091105](../dataset-cards/r-5413b998166ca935.md) | review queue | unresolved | 0 | Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals. |  |
@@ -379,9 +379,9 @@ Follow each card for task denominators and the JSONL for source-specific gaps. B
 | [Phantom FDA](../dataset-cards/r-e45769e832f18385.md) | excluded | excluded | 0 | Imported target is non-thoracic or phantom-only. No clinical chest cohort counted. |  |
 | [CTpred-Sunitinib-panNET](../dataset-cards/r-740b8cf886450f31.md) | review queue | unresolved | 0 | Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals. |  |
 | [CALGB50303-Tumor-Annotations](../dataset-cards/r-9a1f90f7f7929e15.md) | review queue | unresolved | 0 | Unconfirmed CT scope or release identity. Check original protocol and series metadata before including in thoracic totals. |  |
-| [RIDER-LungCT-Seg](../dataset-cards/r-a1a4b9d7fc11b4bb.md) | thoracic CT | partial | 16 | Tumour segmentation | [1](https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/) |
+| [RIDER-LungCT-Seg](../dataset-cards/r-a1a4b9d7fc11b4bb.md) | thoracic CT | partial | 17 | Tumour segmentation | [1](https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/) |
 | [Radiomic-Feature-Standards](../dataset-cards/r-6d9bbbcaf22562b8.md) | specialized CT | partial | 11 | Radiomic feature agreement | [1](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/) |
-| [PleThora](../dataset-cards/r-d97284088c252bac.md) | thoracic CT | partial | 16 | Thoracic cavity segmentation (402 scans) · Pleural effusion segmentation (78 subjects, 172 files) | [1](https://www.cancerimagingarchive.net/analysis-result/plethora/) |
+| [PleThora](../dataset-cards/r-d97284088c252bac.md) | thoracic CT | partial | 18 | Thoracic cavity segmentation (402 scans) · Pleural effusion segmentation (78 subjects, 172 files) | [1](https://www.cancerimagingarchive.net/analysis-result/plethora/) |
 | [MRI-DIR](../dataset-cards/r-0025d0284741ee16.md) | excluded | excluded | 0 | Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive. |  |
 | [Ivy Glioblastoma Atlas Project (IvyGAP)](../dataset-cards/r-c58ab1db3647428d.md) | excluded | excluded | 0 | Imported target or modality is outside dedicated thoracic CT. This does not exclude incidental coverage in a parent archive. |  |
 | [RIDER Pilot](../dataset-cards/r-32f0f8fa6abd80d2.md) | mixed collection | component_only | 0 | Mixed acquisitions, derived objects or unpartitioned cohort. No CT-specific participant total inferred. | [1](https://www.cancerimagingarchive.net/collection/rider-pilot/) |

@@ -71,6 +71,12 @@ Identity evidence: [UCLA Consortium for Neuropsychiatric Phenomics LA5c Study](h
 
 MRI · field evidence. OpenNeuro dataset description. UCLA Consortium for Neuropsychiatric Phenomics LA5c Study. Version matched to accession. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: input_structure, original_tasks, output_structure, release_year, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Brain MRI screening
 
 Component · component_only · [1](https://raw.githubusercontent.com/OpenNeuroDatasets/ds000030/master/README)

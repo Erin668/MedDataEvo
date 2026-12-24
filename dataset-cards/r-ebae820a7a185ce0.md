@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-ebae820a7a185ce0 | inferred |
 | Dataset family id | f-dd8d846024282fe3 | inferred |
-| Release year | 2023 | inferred |
+| Release year | 2023 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -58,18 +58,28 @@ Latest verified release field: 2026-12-24
 
 [Closing Remarks - The Head and Neck Organ-at-Risk CT & MR Segmentation Challenge - Grand Challenge](https://han-seg2023.grand-challenge.org/) — Challenge segmentation target. No pooling across editions.
 
+[HaN-Seg — Public version 1.0 dated 5 January.](https://zenodo.org/records/7442914) — Public version 1.0 dated 5 January.
+
 - [src-520f99bc67c022ff](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L8402)
 - [src-89a89ddf92bd2466](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L851)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: representation, supervision, objective.
 
 Identity evidence: [HaN-Seg](https://han-seg2023.grand-challenge.org/).
 
 ## Global screening
 
 CT and X-ray · field evidence. Challenge segmentation target. No pooling across editions. [Methods](../docs/phase2_verification.md)
+
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · A · Core eligibility 111. First documented availability: 2023.
+
+All three primary criteria met.
+
+- Segmentation (direct): Head and neck CT and MRI → Organ-at-risk contours
 
 ## Chest CT screening
 

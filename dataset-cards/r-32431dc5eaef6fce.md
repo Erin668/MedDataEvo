@@ -81,6 +81,12 @@ PET · field evidence. QIN-BREAST archive. Human. The version 1 date, where avai
 
 - [Images (component)](https://www.cancerimagingarchive.net/collection/qin-breast/) — 68 subjects
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: input_structure, original_tasks, output_structure, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Brain MRI screening
 
 Excluded · Source not established

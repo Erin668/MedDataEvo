@@ -72,6 +72,16 @@ Latest verified release field: 2026-12-23
 
 CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, release_year, sample_representation or complete task bindings, supervision, target_capabilities.
+
+- Diagnosis (unknown): Task output is not isolated in the verified claim
+
+- Prognosis (unknown): Task output is not isolated in the verified claim
+
 ## Chest CT screening
 
 Specialized Ct · partial · [1](https://som-shahlab.github.io/inspect-website/)

@@ -83,6 +83,12 @@ PET · field evidence. CALGB50303 archive. Human. The version 1 date, where avai
 
 - [Images (component)](https://www.cancerimagingarchive.net/collection/calgb50303/) — 155 subjects
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: input_structure, original_tasks, output_structure, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Chest CT screening
 
 Mixed Collection · component_only · [1](https://www.cancerimagingarchive.net/collection/calgb50303/)

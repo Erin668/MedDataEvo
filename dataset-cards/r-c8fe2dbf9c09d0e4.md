@@ -72,6 +72,16 @@ Latest verified release field: 2026-12-22
 
 Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, release_year, sample_representation or complete task bindings, supervision, target_capabilities.
+
+- Anatomy and instrument segmentation (unknown): Temporal sampling unit requires confirmation
+
+- Phase recognition (derived): Ophthalmic surgical video sequence → phase labels
+
 ## Endoscopy screening
 
 Excluded · [1](https://github.com/Negin-Ghamsarian/Cataract-1K) [2](https://github.com/Negin-Ghamsarian/Cataract-1K/blob/main/README.md)

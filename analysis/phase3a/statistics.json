@@ -1,0 +1,55 @@
+{
+  "before": {
+    "representation": 60,
+    "supervision": 34,
+    "objective": 32,
+    "scale": 120,
+    "reuse": 43,
+    "all_three": 27,
+    "any_analysis": 155
+  },
+  "after": {
+    "representation": 123,
+    "supervision": 102,
+    "objective": 109,
+    "scale": 146,
+    "reuse": 55,
+    "all_three": 92,
+    "any_analysis": 226
+  },
+  "category": {
+    "A": 92,
+    "E": 452,
+    "F": 164,
+    "D": 356,
+    "B": 48,
+    "C": 31
+  },
+  "intersection": {
+    "111": 92,
+    "000": 1007,
+    "001": 7,
+    "011": 4,
+    "101": 6,
+    "100": 21,
+    "010": 2,
+    "110": 4
+  },
+  "tasks": {
+    "direct": 104,
+    "derived": 470,
+    "unknown": 237
+  },
+  "eligible_tasks": 150,
+  "joint_dated": 52,
+  "queue": 1143,
+  "reviewed": 159,
+  "claims": 101,
+  "availability": 63,
+  "statuses": {
+    "partial": 952,
+    "requires_manual_review": 139,
+    "unverified": 48,
+    "verified": 4
+  }
+}

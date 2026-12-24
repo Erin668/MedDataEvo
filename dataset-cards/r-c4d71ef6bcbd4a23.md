@@ -74,3 +74,11 @@ Identity evidence: [PSFHS](https://ps-fh-aop-2023.grand-challenge.org/).
 Ultrasound · field evidence. Challenge report preprint. [Methods](../docs/phase2_verification.md)
 
 - [Labelled training set](https://ps-fh-aop-2023.grand-challenge.org/) — 4,000 cases
+
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · A · Core eligibility 111. First documented availability: 2023.
+
+All three primary criteria met.
+
+- Segmentation (direct): Intrapartum ultrasound → Pubic symphysis and fetal head masks

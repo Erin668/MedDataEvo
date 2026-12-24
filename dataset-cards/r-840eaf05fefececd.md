@@ -75,6 +75,14 @@ Latest verified release field: 2026-12-22
 
 CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, input_structure, output_structure, sample_representation or complete task bindings, supervision, target_capabilities.
+
+- Medical image classification (unknown): No unique binding
+
 ## Dermatology review
 
 DermaMNIST component of MedMNIST v1 only. Other components are outside the scope. The imported MedMNIST records describe the same benchmark in several categories. Never sum these rows.

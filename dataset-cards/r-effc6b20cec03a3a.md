@@ -82,3 +82,11 @@ PET · field evidence. Physical phantom data for a QIN segmentation challenge. D
 - [Images (component)](https://www.cancerimagingarchive.net/collection/qin-pet-phantom/) — 2,816 images
 
 - [Images (component)](https://www.cancerimagingarchive.net/collection/qin-pet-phantom/) — 2 subjects
+
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: output_structure, sample_representation or complete task bindings, supervision, target_capabilities.
+
+- PET segmentation variability assessment (unknown): No unique binding

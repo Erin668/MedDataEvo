@@ -71,6 +71,12 @@ Identity evidence: [APOLLO-5-ESCA](https://www.cancerimagingarchive.net/wp-conte
 
 CT and X-ray · field evidence. TCIA form v2 names the APOLLO-5 collections and describes approval for non-public imaging. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: input_structure, original_tasks, output_structure, release_year, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Chest CT screening
 
 Excluded · Source not established

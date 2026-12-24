@@ -71,6 +71,14 @@ Identity evidence: [SEG.A. 2023](https://multicenteraorta.grand-challenge.org/).
 
 CT and X-ray · field evidence. Challenge segmentation target. No pooling across editions. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · B · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: release_year.
+
+- Segmentation (direct): CT angiography → Aortic mask
+
 ## Chest CT screening
 
 Mixed Collection · component_only · [1](https://multicenteraorta.grand-challenge.org/multicenteraorta/)

@@ -71,6 +71,14 @@ Latest verified release field: 2026-12-23
 
 CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, release_year, supervision, target_capabilities.
+
+- Tuberculosis classification (derived): Shenzhen Hospital chest radiograph → TB status
+
 ## Chest X-ray screening
 
 Chest Radiography · partial · [1](https://lhncbc.nlm.nih.gov/LHC-publications/PDF/pub9356.pdf) [2](https://arxiv.org/abs/1803.01199) [3](https://arxiv.org/pdf/1803.01199)

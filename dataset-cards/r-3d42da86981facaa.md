@@ -65,6 +65,12 @@ No verified edge recorded.
 
 MRI · component only. Multiple sclerosis track only. The other challenge track is nonmedical. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, input_structure, original_tasks, output_structure, release_year, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Brain MRI screening
 
 Component · component_only · [1](https://shifts.ai/challenges)

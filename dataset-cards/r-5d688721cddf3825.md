@@ -69,6 +69,14 @@ Latest verified release field: 2026-12-24
 
 MRI · field evidence. CuRIOUS 2018 cross-modality registration. Channel-specific scope is retained in the imported metadata. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, input_structure, output_structure, release_year, sample_representation or complete task bindings, supervision.
+
+- Image registration (unknown): No unique binding
+
 ## Brain MRI screening
 
 Component · component_only · [1](https://pubmed.ncbi.nlm.nih.gov/31425023/)

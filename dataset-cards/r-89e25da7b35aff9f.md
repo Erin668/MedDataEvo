@@ -69,6 +69,14 @@ Latest verified release field: 2026-12-24
 
 MRI · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, release_year.
+
+- Segmentation (direct): Infant MRI → Cerebellum segmentation
+
 ## Brain MRI screening
 
 Brain Mri · partial · [1](https://tarheels.live/cseg2022/)

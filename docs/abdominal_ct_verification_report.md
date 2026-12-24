@@ -4,7 +4,7 @@
 
 Screened 427 imported JSON rows representing 407 release records. README copies are excluded from the denominator. All CT categories and anatomy or family matches across other sections were screened. Non-abdominal controls and uncertain archive views remain in the register.
 
-**29 partial reviews, 43 component-only records, 68 unresolved, 267 excluded, 0 fully verified.** A partial review establishes individual fields only. 29 records have 55 changed field comparisons including terminology normalization, missing values and exclusions. 4 releases have 8 separate original task views. No release was physically split or merged.
+**28 partial reviews, 43 component-only records, 68 unresolved, 267 excluded, 1 fully verified.** A partial review establishes individual fields only. 29 records have 55 changed field comparisons including terminology normalization, missing values and exclusions. 4 releases have 8 separate original task views. No release was physically split or merged.
 
 ![Scope](../assets/figures/abdominal_ct_scope.svg)
 
@@ -57,11 +57,11 @@ The review used accessible author pages, repository metadata, article abstracts,
 | subsequent_tasks | 0 |
 | access_type | 7 |
 | licence | 8 |
-| dataset_name | 13 |
+| dataset_name | 14 |
 | representation | 15 |
-| supervision | 15 |
-| target_capabilities | 15 |
-| sample_representation | 0 |
+| supervision | 16 |
+| target_capabilities | 16 |
+| sample_representation | 5 |
 | number_of_qa_pairs | 0 |
 | number_of_annotators | 0 |
 | official_split | 0 |
@@ -162,24 +162,24 @@ Follow each card for task denominators and the JSONL for source-specific gaps. B
 | [AutoPET II](../dataset-cards/r-b10ff5178a534a31.md) | review queue | unresolved | 0 | Abdominal CT series coverage, edition or primary evidence pending. See the original record. |  |
 | [ULS23](../dataset-cards/r-e5cd5b47690d0f89.md) | mixed collection | component_only | 0 | CT component only. Abdominal series count unresolved. | [1](https://uls23.grand-challenge.org/evaluation-procedure/) |
 | [DeepLesion](../dataset-cards/r-bd39d3adf1204f8d.md) | mixed collection | component_only | 0 | CT component only. Abdominal series count unresolved. | [1](https://pmc.ncbi.nlm.nih.gov/articles/PMC6052252/) |
-| [CT-ORG](../dataset-cards/r-d7d4ddf2002ff168.md) | abdominal CT | partial | 17 | Mixed coverage. Some images originate in LiTS. | [1](https://www.cancerimagingarchive.net/collection/ct-org/) |
+| [CT-ORG](../dataset-cards/r-d7d4ddf2002ff168.md) | abdominal CT | fully_verified | 18 | Mixed coverage. Some images originate in LiTS. | [1](https://www.cancerimagingarchive.net/collection/ct-org/) |
 | [SegTHOR](../dataset-cards/r-60105cd9528d2c64.md) | excluded | excluded | 0 | Imported target outside abdominal CT. |  |
 | [AbdomenAtlas](../dataset-cards/r-b5f5bdc092e283a5.md) | abdominal CT | partial | 11 | Unversioned import. Paper and public distribution use different denominators. | [1](https://pubmed.ncbi.nlm.nih.gov/39116766/) [2](https://github.com/MrGiovanni/SuPreM) [3](https://www.zongweiz.com/dataset) |
 | [CT-RATE](../dataset-cards/r-b98240912f889a48.md) | excluded | excluded | 0 | Imported target outside abdominal CT. |  |
 | [M3D](../dataset-cards/r-5d79201f59ea149e.md) | review queue | unresolved | 0 | Abdominal CT series coverage, edition or primary evidence pending. See the original record. |  |
-| [AMOS22](../dataset-cards/r-ef8eca9ffb5a4bed.md) | multiple modalities | partial | 14 | Original catalogue URL retained for version checks. | [1](https://arxiv.org/abs/2206.08023) [2](https://zenodo.org/records/10992155) |
+| [AMOS22](../dataset-cards/r-ef8eca9ffb5a4bed.md) | multiple modalities | partial | 15 | Original catalogue URL retained for version checks. | [1](https://arxiv.org/abs/2206.08023) [2](https://zenodo.org/records/10992155) |
 | [AMOS-MM](../dataset-cards/r-b7a00151d932b583.md) | multiple modalities | partial | 9 | Challenge design. The complete modality breakdown and released payload require confirmation. | [1](https://zenodo.org/records/10992155) |
 | [FLARE21](../dataset-cards/r-52a42cd843f3c584.md) | abdominal CT | partial | 14 | Organ segmentation | [1](https://github.com/JunMa11/FLARE/blob/main/README.md) [2](https://flare.grand-challenge.org/Data/) [3](https://github.com/JunMa11/FLARE) |
-| [FLARE22](../dataset-cards/r-6d500f4558304150.md) | abdominal CT | partial | 14 | Organ segmentation | [1](https://github.com/JunMa11/FLARE/blob/main/README.md) [2](https://flare22.grand-challenge.org/Dataset/) [3](https://github.com/JunMa11/FLARE) |
+| [FLARE22](../dataset-cards/r-6d500f4558304150.md) | abdominal CT | partial | 15 | Organ segmentation | [1](https://github.com/JunMa11/FLARE/blob/main/README.md) [2](https://flare22.grand-challenge.org/Dataset/) [3](https://github.com/JunMa11/FLARE) |
 | [FLARE23](../dataset-cards/r-db76f69c2c6a55ce.md) | abdominal CT | partial | 10 | Organ segmentation · Tumour segmentation | [1](https://github.com/JunMa11/FLARE/blob/main/README.md) [2](https://codalab.lisn.upsaclay.fr/competitions/12239) [3](https://github.com/JunMa11/FLARE) |
 | [WORD](../dataset-cards/r-60777b866ace05e7.md) | abdominal CT | partial | 16 | Segmentation | [1](https://arxiv.org/abs/2111.02403) [2](https://github.com/Luoxd1996/RAOS) [3](https://github.com/HiLab-git/WORD) |
 | [RAOS](../dataset-cards/r-20822f2ed9f03764.md) | multiple modalities | partial | 9 | Segmentation | [1](https://github.com/Luoxd1996/RAOS) |
 | [SLIVER07](../dataset-cards/r-c6cbe037bd6a787b.md) | abdominal CT | partial | 9 | Segmentation | [1](https://sliver07.grand-challenge.org/) |
-| [LiTS](../dataset-cards/r-3cd268e9762c791b.md) | abdominal CT | partial | 16 | Online publication 2022, print 2023. Seven sites. Both targets share scans. Original catalogue URL retained for version checks. | [1](https://pmc.ncbi.nlm.nih.gov/articles/PMC10631490/) [2](https://arxiv.org/pdf/2106.05735) [3](https://hdl.handle.net/10754/665793#page=7) [4](https://www.cancerimagingarchive.net/collection/ct-org/) |
+| [LiTS](../dataset-cards/r-3cd268e9762c791b.md) | abdominal CT | partial | 17 | Online publication 2022, print 2023. Seven sites. Both targets share scans. Original catalogue URL retained for version checks. | [1](https://pmc.ncbi.nlm.nih.gov/articles/PMC10631490/) [2](https://arxiv.org/pdf/2106.05735) [3](https://hdl.handle.net/10754/665793#page=7) [4](https://www.cancerimagingarchive.net/collection/ct-org/) |
 | [Pancreas-CT](../dataset-cards/r-1da80a4b0c3ec020.md) | abdominal CT | partial | 15 | Crops 25 and 70 duplicate case 2. Archive summary and current files differ. | [1](https://www.cancerimagingarchive.net/collection/pancreas-ct/) [2](https://hdl.handle.net/10754/665793#page=7) [3](https://flare.grand-challenge.org/Data/) |
-| [CHAOS CT](../dataset-cards/r-d7fee76dbd7c5f42.md) | abdominal CT | partial | 9 | Segmentation | [1](https://zenodo.org/records/3431873) |
+| [CHAOS CT](../dataset-cards/r-d7fee76dbd7c5f42.md) | abdominal CT | partial | 12 | Segmentation | [1](https://zenodo.org/records/3431873) |
 | [CHAOS MRI](../dataset-cards/r-282f0ace85b9372b.md) | review queue | unresolved | 0 | Abdominal CT series coverage, edition or primary evidence pending. See the original record. |  |
-| [KiTS19](../dataset-cards/r-1515c2195ec2c03b.md) | abdominal CT | partial | 18 | Kidney segmentation · Tumour segmentation | [1](https://arxiv.org/abs/1904.00445) [2](https://kits.lib.umn.edu/) [3](https://kits-challenge.org/kits23/) [4](https://hdl.handle.net/10754/665793#page=7) |
+| [KiTS19](../dataset-cards/r-1515c2195ec2c03b.md) | abdominal CT | partial | 19 | Kidney segmentation · Tumour segmentation | [1](https://arxiv.org/abs/1904.00445) [2](https://kits.lib.umn.edu/) [3](https://kits-challenge.org/kits23/) [4](https://hdl.handle.net/10754/665793#page=7) |
 | [KiTS21](../dataset-cards/r-59fa5fa3abf1cb2f.md) | abdominal CT | partial | 11 | Segmentation | [1](https://github.com/neheller/kits21) [2](https://kits-challenge.org/kits23/) |
 | [KiTS23](../dataset-cards/r-763546dd3733edab.md) | abdominal CT | partial | 16 | Segmentation | [1](https://kits-challenge.org/kits23/) |
 | [KiPA22](../dataset-cards/r-887105efbf0ae4c8.md) | multiple modalities | partial | 9 | Segmentation | [1](https://kipa22.grand-challenge.org/) |

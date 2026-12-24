@@ -72,6 +72,16 @@ Latest verified release field: 2026-12-22
 
 Other imaging · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, release_year, supervision, target_capabilities.
+
+- Mitotic figure detection (derived): Histology image → cell locations
+
+- Nuclear atypia grading (derived): Histology image → atypia grade
+
 ## Pathology screening
 
 Pathology · partial · [1](https://mitos-atypia-14.grand-challenge.org/)

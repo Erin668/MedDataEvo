@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-bd39d3adf1204f8d | inferred |
 | Dataset family id | f-4200a3b211c297fe | inferred |
-| Release year | 2018 | inferred |
+| Release year | 2018 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -58,12 +58,14 @@ Latest verified release field: 2026-12-24
 
 [DeepLesion study or documentation](https://pubmed.ncbi.nlm.nih.gov/30035154/) — Radiologist bookmarks mined from clinical archives.
 
+[DeepLesion — NIH release announcement dated 20 July.](https://www.nih.gov/news-events/news-releases/nih-clinical-center-releases-dataset-32000-ct-images) — NIH release announcement dated 20 July.
+
 - [src-e09c019ff83e4d1d](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L7570)
 - [src-ea3f108b460425f0](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L799)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: representation, objective, scale.
 
 Identity evidence: [DeepLesion](https://pubmed.ncbi.nlm.nih.gov/30035154/).
 
@@ -74,6 +76,14 @@ CT and X-ray · field evidence. Radiologist bookmarks mined from clinical archiv
 - [Original cohort](https://pubmed.ncbi.nlm.nih.gov/30035154/) — 32,735 lesions
 
 - [Original cohort](https://pubmed.ncbi.nlm.nih.gov/30035154/) — 32,120 slices
+
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · B · Core eligibility 101. First documented availability: 2018.
+
+Open core requirements: supervision.
+
+- Detection (direct): CT slice → Lesion measurements
 
 ## Chest CT screening
 

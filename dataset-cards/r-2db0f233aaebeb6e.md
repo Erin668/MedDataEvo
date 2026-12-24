@@ -81,6 +81,12 @@ CT and X-ray · field evidence. QIBA-VOLCT-1B archive. Human. The version 1 date
 
 - [Segmentations and Reports (component)](https://www.cancerimagingarchive.net/analysis-result/qiba-volct-1b/) — 40 subjects
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: input_structure, original_tasks, output_structure, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Chest CT screening
 
 Mixed Collection · component_only · [1](https://www.cancerimagingarchive.net/analysis-result/qiba-volct-1b/)

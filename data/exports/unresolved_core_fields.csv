@@ -1,11 +1,8 @@
 release_id,dataset_name,field,status,evidence,derived_available
 r-0b045b0aa82c8765,Fitzpatrick17k,homepage_url,unknown,[],False
 r-0b045b0aa82c8765,Fitzpatrick17k,licence,unknown,[],False
-r-70132a8bbaa7b2fc,MED-NODE,dataset_name,reported,[],False
 r-70132a8bbaa7b2fc,MED-NODE,licence,unknown,[],False
-r-18f7f6bc494e0a35,PH2,dataset_name,reported,[],False
 r-18f7f6bc494e0a35,PH2,homepage_url,unknown,[],False
-r-298e2764196826f8,DFUC 2020,dataset_name,reported,[],False
 r-298e2764196826f8,DFUC 2020,licence,unknown,[],False
 r-3f4fddb6f6f1ff18,SD-128 / SD-198 / SD-260,dataset_name,reported,[],False
 r-3f4fddb6f6f1ff18,SD-128 / SD-198 / SD-260,homepage_url,unknown,[],False
@@ -300,10 +297,7 @@ r-afa77b7c4bf75464,National Lung Screening Trial,supervision,inferred,[],False
 r-afa77b7c4bf75464,National Lung Screening Trial,target_capabilities,inferred,[],False
 r-db1ba9faf4d3cd1e,RSNA Intracranial Hemorrhage Detection,access_type,inferred,[],False
 r-db1ba9faf4d3cd1e,RSNA Intracranial Hemorrhage Detection,licence,unknown,[],False
-r-db1ba9faf4d3cd1e,RSNA Intracranial Hemorrhage Detection,release_year,inferred,[],False
 r-db1ba9faf4d3cd1e,RSNA Intracranial Hemorrhage Detection,representation,inferred,[],False
-r-db1ba9faf4d3cd1e,RSNA Intracranial Hemorrhage Detection,supervision,inferred,[],False
-r-db1ba9faf4d3cd1e,RSNA Intracranial Hemorrhage Detection,target_capabilities,inferred,[],False
 r-e0333e0869de0ca5,CT diagnosis of COVID-19,access_type,inferred,[],False
 r-e0333e0869de0ca5,CT diagnosis of COVID-19,dataset_name,reported,[],False
 r-e0333e0869de0ca5,CT diagnosis of COVID-19,homepage_url,unknown,[],False
@@ -594,12 +588,9 @@ r-e8f2c6c281d2d46e,COVID-19-Image,representation,inferred,[],False
 r-e8f2c6c281d2d46e,COVID-19-Image,sample_representation,unknown,[],False
 r-e8f2c6c281d2d46e,COVID-19-Image,supervision,inferred,[],False
 r-e8f2c6c281d2d46e,COVID-19-Image,target_capabilities,inferred,[],False
-r-2ab7f7bba0b9658c,Chest X-ray PA Dataset,dataset_name,reported,[],False
 r-2ab7f7bba0b9658c,Chest X-ray PA Dataset,homepage_url,unknown,[],False
 r-2ab7f7bba0b9658c,Chest X-ray PA Dataset,representation,inferred,[],False
 r-2ab7f7bba0b9658c,Chest X-ray PA Dataset,sample_representation,unknown,[],True
-r-2ab7f7bba0b9658c,Chest X-ray PA Dataset,supervision,inferred,[],False
-r-2ab7f7bba0b9658c,Chest X-ray PA Dataset,target_capabilities,inferred,[],False
 r-96f2b7b5b8fe014d,NHANES II X-ray,access_type,unknown,[],False
 r-96f2b7b5b8fe014d,NHANES II X-ray,dataset_name,reported,[],False
 r-96f2b7b5b8fe014d,NHANES II X-ray,homepage_url,unknown,[],False
@@ -805,7 +796,6 @@ r-163b5e01970b507f,CMB-CRC,representation,inferred,[],False
 r-163b5e01970b507f,CMB-CRC,sample_representation,unknown,[],False
 r-163b5e01970b507f,CMB-CRC,supervision,inferred,[],False
 r-163b5e01970b507f,CMB-CRC,target_capabilities,inferred,[],False
-r-e0b0ac20e2d0fa0c,MIDRC-RICORD-1c,dataset_name,reported,[],False
 r-e0b0ac20e2d0fa0c,MIDRC-RICORD-1c,homepage_url,unknown,[],False
 r-e0b0ac20e2d0fa0c,MIDRC-RICORD-1c,representation,inferred,[],False
 r-e0b0ac20e2d0fa0c,MIDRC-RICORD-1c,sample_representation,unknown,[],False
@@ -858,27 +848,18 @@ r-8e26574f23eb4d55,DENTEX,supervision,inferred,[],False
 r-8e26574f23eb4d55,DENTEX,target_capabilities,inferred,[],False
 r-71eadc71f7a28d0d,CL-Detection2023,access_type,inferred,[],False
 r-71eadc71f7a28d0d,CL-Detection2023,licence,unknown,[],False
-r-71eadc71f7a28d0d,CL-Detection2023,release_year,inferred,[],False
 r-71eadc71f7a28d0d,CL-Detection2023,representation,inferred,[],False
-r-71eadc71f7a28d0d,CL-Detection2023,supervision,inferred,[],False
-r-71eadc71f7a28d0d,CL-Detection2023,target_capabilities,inferred,[],False
 r-367769178ec35f3b,ISBI2023 CEPHA29,access_type,unknown,[],False
 r-367769178ec35f3b,ISBI2023 CEPHA29,licence,unknown,[],False
 r-367769178ec35f3b,ISBI2023 CEPHA29,representation,inferred,[],False
-r-367769178ec35f3b,ISBI2023 CEPHA29,supervision,inferred,[],False
-r-367769178ec35f3b,ISBI2023 CEPHA29,target_capabilities,inferred,[],False
 r-08556ee7794836d9,ARCADE,access_type,inferred,[],False
 r-08556ee7794836d9,ARCADE,licence,unknown,[],False
-r-08556ee7794836d9,ARCADE,release_year,inferred,[],False
 r-08556ee7794836d9,ARCADE,representation,inferred,[],False
-r-08556ee7794836d9,ARCADE,supervision,inferred,[],False
-r-08556ee7794836d9,ARCADE,target_capabilities,inferred,[],False
 r-fb71d41480f6484f,MedFM2023,access_type,inferred,[],False
 r-fb71d41480f6484f,MedFM2023,licence,unknown,[],False
 r-fb71d41480f6484f,MedFM2023,representation,inferred,[],False
 r-fb71d41480f6484f,MedFM2023,sample_representation,unknown,[],False
 r-fb71d41480f6484f,MedFM2023,supervision,inferred,[],False
-r-fb71d41480f6484f,MedFM2023,target_capabilities,inferred,[],False
 r-56b883b4e409fd57,CoronARe,access_type,inferred,[],False
 r-56b883b4e409fd57,CoronARe,licence,unknown,[],False
 r-56b883b4e409fd57,CoronARe,release_year,unknown,[],False
@@ -896,12 +877,9 @@ r-57157a76a16122eb,AHOD0831,representation,inferred,[],False
 r-57157a76a16122eb,AHOD0831,sample_representation,unknown,[],False
 r-57157a76a16122eb,AHOD0831,supervision,inferred,[],False
 r-57157a76a16122eb,AHOD0831,target_capabilities,inferred,[],False
-r-c85457b5a9611bca,CheXmask,dataset_name,reported,[],False
 r-c85457b5a9611bca,CheXmask,homepage_url,unknown,[],False
 r-c85457b5a9611bca,CheXmask,representation,inferred,[],False
 r-c85457b5a9611bca,CheXmask,sample_representation,unknown,[],True
-r-c85457b5a9611bca,CheXmask,supervision,inferred,[],False
-r-c85457b5a9611bca,CheXmask,target_capabilities,inferred,[],False
 r-29e7ea4528258cac,Knee Osteoarthritis Dataset,access_type,inferred,[],False
 r-29e7ea4528258cac,Knee Osteoarthritis Dataset,original_tasks,unknown,[],False
 r-29e7ea4528258cac,Knee Osteoarthritis Dataset,representation,inferred,[],False
@@ -924,12 +902,9 @@ r-b902ee374080d7d1,RSNA Bone Age,release_year,inferred,[],False
 r-b902ee374080d7d1,RSNA Bone Age,representation,inferred,[],False
 r-b902ee374080d7d1,RSNA Bone Age,supervision,inferred,[],False
 r-b902ee374080d7d1,RSNA Bone Age,target_capabilities,inferred,[],False
-r-d4e257d968768d11,CXR-LT,dataset_name,reported,[],False
 r-d4e257d968768d11,CXR-LT,homepage_url,unknown,[],False
 r-d4e257d968768d11,CXR-LT,representation,inferred,[],False
 r-d4e257d968768d11,CXR-LT,sample_representation,unknown,[],False
-r-d4e257d968768d11,CXR-LT,supervision,inferred,[],False
-r-d4e257d968768d11,CXR-LT,target_capabilities,inferred,[],False
 r-b65b28d0056daddc,PENGWIN2024-Task2,access_type,inferred,[],False
 r-b65b28d0056daddc,PENGWIN2024-Task2,homepage_url,unknown,[],False
 r-b65b28d0056daddc,PENGWIN2024-Task2,licence,unknown,[],False
@@ -1717,11 +1692,8 @@ r-7f47348d590ed2d1,PathologyVQA,release_year,inferred,[],False
 r-7f47348d590ed2d1,PathologyVQA,representation,inferred,"[{""evidence_id"": ""ev-cef37b1c5a3cad0c"", ""source"": ""https://arxiv.org/abs/2003.10286"", ""status"": ""inferred"", ""value"": [""A2"", ""A8""], ""verified_at"": null}]",False
 r-7f47348d590ed2d1,PathologyVQA,supervision,inferred,"[{""evidence_id"": ""ev-cef37b1c5a3cad0c"", ""source"": ""https://arxiv.org/abs/2003.10286"", ""status"": ""inferred"", ""value"": [""B10""], ""verified_at"": null}]",False
 r-7f47348d590ed2d1,PathologyVQA,target_capabilities,inferred,"[{""evidence_id"": ""ev-cef37b1c5a3cad0c"", ""source"": ""https://arxiv.org/abs/2003.10286"", ""status"": ""inferred"", ""value"": [""C10""], ""verified_at"": null}]",False
-r-2b64ad84ab4f4303,SLN-Breast,dataset_name,reported,[],False
 r-2b64ad84ab4f4303,SLN-Breast,representation,inferred,[],False
 r-2b64ad84ab4f4303,SLN-Breast,sample_representation,unknown,[],True
-r-2b64ad84ab4f4303,SLN-Breast,supervision,inferred,[],False
-r-2b64ad84ab4f4303,SLN-Breast,target_capabilities,inferred,[],False
 r-2c31ec27036ed0f1,MoNuSeg,access_type,inferred,[],False
 r-2c31ec27036ed0f1,MoNuSeg,dataset_name,reported,[],False
 r-2c31ec27036ed0f1,MoNuSeg,release_year,inferred,[],False
@@ -1770,7 +1742,6 @@ r-6ad5b8f4e77bf507,Overlapping Cervical Cells,representation,inferred,[],False
 r-6ad5b8f4e77bf507,Overlapping Cervical Cells,sample_representation,unknown,[],False
 r-6ad5b8f4e77bf507,Overlapping Cervical Cells,supervision,inferred,[],False
 r-6ad5b8f4e77bf507,Overlapping Cervical Cells,target_capabilities,inferred,[],False
-r-c2be547a7a5f499e,MIDOG2022,dataset_name,reported,[],False
 r-c2be547a7a5f499e,MIDOG2022,homepage_url,unknown,[],False
 r-c2be547a7a5f499e,MIDOG2022,representation,inferred,[],False
 r-c2be547a7a5f499e,MIDOG2022,sample_representation,unknown,[],True
@@ -2379,30 +2350,20 @@ r-ffdfa70019e66527,PatchCamelyon,representation,inferred,[],False
 r-ffdfa70019e66527,PatchCamelyon,sample_representation,unknown,[],True
 r-ffdfa70019e66527,PatchCamelyon,supervision,inferred,[],False
 r-ffdfa70019e66527,PatchCamelyon,target_capabilities,inferred,[],False
-r-65546ddf961991cf,Bone Marrow Cytomorphology,dataset_name,reported,[],False
 r-65546ddf961991cf,Bone Marrow Cytomorphology,representation,inferred,[],False
 r-65546ddf961991cf,Bone Marrow Cytomorphology,sample_representation,unknown,[],True
-r-65546ddf961991cf,Bone Marrow Cytomorphology,supervision,inferred,[],False
-r-65546ddf961991cf,Bone Marrow Cytomorphology,target_capabilities,inferred,[],False
 r-b8076fd8fd4ce949,Lung-Fused-CT-Pathology,representation,inferred,[],False
 r-b8076fd8fd4ce949,Lung-Fused-CT-Pathology,sample_representation,unknown,[],True
 r-b8076fd8fd4ce949,Lung-Fused-CT-Pathology,supervision,inferred,[],False
 r-b8076fd8fd4ce949,Lung-Fused-CT-Pathology,target_capabilities,inferred,[],False
-r-7b6d560041fbeafe,HNSCC-mIF-mIHC,dataset_name,reported,[],False
 r-7b6d560041fbeafe,HNSCC-mIF-mIHC,representation,inferred,[],False
 r-7b6d560041fbeafe,HNSCC-mIF-mIHC,sample_representation,unknown,[],False
-r-7b6d560041fbeafe,HNSCC-mIF-mIHC,supervision,inferred,[],False
-r-7b6d560041fbeafe,HNSCC-mIF-mIHC,target_capabilities,inferred,[],False
-r-b8cb4ba17b9bfab1,SN-AM,dataset_name,reported,[],False
 r-b8cb4ba17b9bfab1,SN-AM,representation,inferred,[],False
 r-b8cb4ba17b9bfab1,SN-AM,sample_representation,unknown,[],True
 r-b8cb4ba17b9bfab1,SN-AM,supervision,inferred,[],False
 r-b8cb4ba17b9bfab1,SN-AM,target_capabilities,inferred,[],False
-r-88de31bfcf033761,Ovarian Bevacizumab Response,dataset_name,reported,[],False
 r-88de31bfcf033761,Ovarian Bevacizumab Response,representation,inferred,[],False
 r-88de31bfcf033761,Ovarian Bevacizumab Response,sample_representation,unknown,[],True
-r-88de31bfcf033761,Ovarian Bevacizumab Response,supervision,inferred,[],False
-r-88de31bfcf033761,Ovarian Bevacizumab Response,target_capabilities,inferred,[],False
 r-c334e71e65bb40f7,CMB-LCA,access_type,inferred,[],False
 r-c334e71e65bb40f7,CMB-LCA,licence,unknown,[],False
 r-c334e71e65bb40f7,CMB-LCA,original_tasks,unknown,[],False
@@ -2416,13 +2377,10 @@ r-e5ae432d93705d9f,CPTAC-COAD,representation,inferred,[],False
 r-e5ae432d93705d9f,CPTAC-COAD,sample_representation,unknown,[],False
 r-e5ae432d93705d9f,CPTAC-COAD,supervision,inferred,[],False
 r-e5ae432d93705d9f,CPTAC-COAD,target_capabilities,inferred,[],False
-r-2f8a0007762a3123,Hungarian-Colorectal-Screening,dataset_name,reported,[],False
 r-2f8a0007762a3123,Hungarian-Colorectal-Screening,original_tasks,unknown,[],False
 r-2f8a0007762a3123,Hungarian-Colorectal-Screening,representation,inferred,[],False
 r-2f8a0007762a3123,Hungarian-Colorectal-Screening,sample_representation,unknown,[],False
-r-2f8a0007762a3123,Hungarian-Colorectal-Screening,supervision,inferred,[],False
 r-2f8a0007762a3123,Hungarian-Colorectal-Screening,target_capabilities,inferred,[],False
-r-32f32c78c7ac643d,DLBCL-Morphology,dataset_name,reported,[],False
 r-32f32c78c7ac643d,DLBCL-Morphology,original_tasks,unknown,[],False
 r-32f32c78c7ac643d,DLBCL-Morphology,representation,inferred,[],False
 r-32f32c78c7ac643d,DLBCL-Morphology,sample_representation,unknown,[],False
@@ -2446,32 +2404,23 @@ r-8034158be86d7125,CPTAC-BRCA,representation,inferred,[],False
 r-8034158be86d7125,CPTAC-BRCA,sample_representation,unknown,[],False
 r-8034158be86d7125,CPTAC-BRCA,supervision,inferred,[],False
 r-8034158be86d7125,CPTAC-BRCA,target_capabilities,inferred,[],False
-r-372c4fc48c9e073b,AML-Cytomorphology_LMU,dataset_name,reported,[],False
 r-372c4fc48c9e073b,AML-Cytomorphology_LMU,representation,inferred,[],False
 r-372c4fc48c9e073b,AML-Cytomorphology_LMU,sample_representation,unknown,[],True
-r-372c4fc48c9e073b,AML-Cytomorphology_LMU,supervision,inferred,[],False
-r-372c4fc48c9e073b,AML-Cytomorphology_LMU,target_capabilities,inferred,[],False
 r-13496275ecd4b64a,MiMM_SBILab,dataset_name,reported,[],False
 r-13496275ecd4b64a,MiMM_SBILab,original_tasks,unknown,[],False
 r-13496275ecd4b64a,MiMM_SBILab,representation,inferred,[],False
 r-13496275ecd4b64a,MiMM_SBILab,sample_representation,unknown,[],False
 r-13496275ecd4b64a,MiMM_SBILab,supervision,inferred,[],False
 r-13496275ecd4b64a,MiMM_SBILab,target_capabilities,inferred,[],False
-r-6d883cd58fdd86c4,Pan-Cancer-Nuclei-Seg,dataset_name,reported,[],False
 r-6d883cd58fdd86c4,Pan-Cancer-Nuclei-Seg,representation,inferred,[],False
 r-6d883cd58fdd86c4,Pan-Cancer-Nuclei-Seg,sample_representation,unknown,[],True
 r-6d883cd58fdd86c4,Pan-Cancer-Nuclei-Seg,supervision,inferred,[],False
-r-6d883cd58fdd86c4,Pan-Cancer-Nuclei-Seg,target_capabilities,inferred,[],False
-r-382cf8367373ec80,TIL-WSI-TCGA,dataset_name,reported,[],False
 r-382cf8367373ec80,TIL-WSI-TCGA,representation,inferred,[],False
 r-382cf8367373ec80,TIL-WSI-TCGA,sample_representation,unknown,[],True
 r-382cf8367373ec80,TIL-WSI-TCGA,supervision,inferred,[],False
 r-382cf8367373ec80,TIL-WSI-TCGA,target_capabilities,inferred,[],False
-r-1eecd2a288b15686,C-NMC 2019,dataset_name,reported,[],False
 r-1eecd2a288b15686,C-NMC 2019,representation,inferred,[],False
 r-1eecd2a288b15686,C-NMC 2019,sample_representation,unknown,[],True
-r-1eecd2a288b15686,C-NMC 2019,supervision,inferred,[],False
-r-1eecd2a288b15686,C-NMC 2019,target_capabilities,inferred,[],False
 r-680e2a575fcbc7e1,CPTAC-AML,dataset_name,reported,[],False
 r-680e2a575fcbc7e1,CPTAC-AML,original_tasks,unknown,[],False
 r-680e2a575fcbc7e1,CPTAC-AML,representation,inferred,[],False
@@ -2484,27 +2433,18 @@ r-ef58ceea47509d16,NADT-Prostate,representation,inferred,[],False
 r-ef58ceea47509d16,NADT-Prostate,sample_representation,unknown,[],False
 r-ef58ceea47509d16,NADT-Prostate,supervision,inferred,[],False
 r-ef58ceea47509d16,NADT-Prostate,target_capabilities,inferred,[],False
-r-c83a8a69df02243a,HER2 tumor ROIs,dataset_name,reported,[],False
 r-c83a8a69df02243a,HER2 tumor ROIs,representation,inferred,[],False
 r-c83a8a69df02243a,HER2 tumor ROIs,sample_representation,unknown,[],True
-r-c83a8a69df02243a,HER2 tumor ROIs,supervision,inferred,[],False
-r-c83a8a69df02243a,HER2 tumor ROIs,target_capabilities,inferred,[],False
 r-09521edbf19ba24b,CRC_FFPE-CODEX_CellNeighs,dataset_name,reported,[],False
 r-09521edbf19ba24b,CRC_FFPE-CODEX_CellNeighs,original_tasks,unknown,[],False
 r-09521edbf19ba24b,CRC_FFPE-CODEX_CellNeighs,representation,inferred,[],False
 r-09521edbf19ba24b,CRC_FFPE-CODEX_CellNeighs,sample_representation,unknown,[],False
 r-09521edbf19ba24b,CRC_FFPE-CODEX_CellNeighs,supervision,inferred,[],False
 r-09521edbf19ba24b,CRC_FFPE-CODEX_CellNeighs,target_capabilities,inferred,[],False
-r-a93b43a614cd22d2,Post-NAT-BRCA,dataset_name,reported,[],False
 r-a93b43a614cd22d2,Post-NAT-BRCA,representation,inferred,[],False
 r-a93b43a614cd22d2,Post-NAT-BRCA,sample_representation,unknown,[],True
-r-a93b43a614cd22d2,Post-NAT-BRCA,supervision,inferred,[],False
-r-a93b43a614cd22d2,Post-NAT-BRCA,target_capabilities,inferred,[],False
-r-b3a154d79f330577,Osteosarcoma Tumor Assessment,dataset_name,reported,[],False
 r-b3a154d79f330577,Osteosarcoma Tumor Assessment,representation,inferred,[],False
 r-b3a154d79f330577,Osteosarcoma Tumor Assessment,sample_representation,unknown,[],True
-r-b3a154d79f330577,Osteosarcoma Tumor Assessment,supervision,inferred,[],False
-r-b3a154d79f330577,Osteosarcoma Tumor Assessment,target_capabilities,inferred,[],False
 r-a6b8aad437755f76,Quilt-1M,access_type,inferred,[],False
 r-a6b8aad437755f76,Quilt-1M,dataset_name,reported,[],False
 r-a6b8aad437755f76,Quilt-1M,homepage_url,unknown,[],False
@@ -2543,7 +2483,6 @@ r-9717cd8e0f96c60f,RadImageNet (Subset: US),sample_representation,unknown,[],Fal
 r-9717cd8e0f96c60f,RadImageNet (Subset: US),supervision,inferred,[],False
 r-9717cd8e0f96c60f,RadImageNet (Subset: US),target_capabilities,inferred,[],False
 r-98a679bfa4622ca8,BreastMNIST,access_type,unknown,[],False
-r-98a679bfa4622ca8,BreastMNIST,release_year,inferred,[],False
 r-98a679bfa4622ca8,BreastMNIST,representation,inferred,[],False
 r-a8dd5ec59a4c5db5,CLUST15,access_type,unknown,[],False
 r-a8dd5ec59a4c5db5,CLUST15,dataset_name,reported,[],False
@@ -3328,12 +3267,9 @@ r-b7d30faf36040170,SCDB,sample_representation,unknown,[],False
 r-b7d30faf36040170,SCDB,supervision,inferred,[],False
 r-b7d30faf36040170,SCDB,target_capabilities,inferred,[],False
 r-169647254adaf6ab,ROSE,access_type,unknown,[],False
-r-169647254adaf6ab,ROSE,dataset_name,reported,[],False
 r-169647254adaf6ab,ROSE,homepage_url,unknown,[],False
 r-169647254adaf6ab,ROSE,representation,inferred,[],False
 r-169647254adaf6ab,ROSE,sample_representation,unknown,[],True
-r-169647254adaf6ab,ROSE,supervision,inferred,[],False
-r-169647254adaf6ab,ROSE,target_capabilities,inferred,[],False
 r-e00a868eff831b82,CMMD,representation,inferred,[],False
 r-4f6b32b73d566ec6,Br35H,access_type,inferred,[],False
 r-4f6b32b73d566ec6,Br35H,dataset_name,reported,[],False
@@ -3355,7 +3291,6 @@ r-22ae267f33c5bef0,OralCancer,representation,inferred,[],False
 r-c2a340d9cc1a2f41,Oral_Diseases,access_type,inferred,[],False
 r-c2a340d9cc1a2f41,Oral_Diseases,licence,unknown,[],False
 r-c2a340d9cc1a2f41,Oral_Diseases,representation,inferred,[],False
-r-c2a340d9cc1a2f41,Oral_Diseases,target_capabilities,inferred,[],False
 r-3bd75d86e26f9cbd,MRL Eye Gender,access_type,unknown,[],False
 r-3bd75d86e26f9cbd,MRL Eye Gender,dataset_name,reported,[],False
 r-3bd75d86e26f9cbd,MRL Eye Gender,homepage_url,unknown,[],False
@@ -3375,7 +3310,6 @@ r-ad54b8bf1f595cc2,MITOS-ATYPIA-14,sample_representation,unknown,[],True
 r-ad54b8bf1f595cc2,MITOS-ATYPIA-14,supervision,inferred,[],False
 r-ad54b8bf1f595cc2,MITOS-ATYPIA-14,target_capabilities,inferred,[],False
 r-4e5f070dbde02dce,VinDr-Mammo,representation,inferred,[],False
-r-4e5f070dbde02dce,VinDr-Mammo,supervision,inferred,[],False
 r-b5b5359ebd8b8b45,VinDr-SpineXR,access_type,unknown,[],False
 r-b5b5359ebd8b8b45,VinDr-SpineXR,homepage_url,unknown,[],False
 r-b5b5359ebd8b8b45,VinDr-SpineXR,licence,unknown,[],False
@@ -3388,14 +3322,9 @@ r-b5b5359ebd8b8b45,VinDr-SpineXR,target_capabilities,inferred,[],False
 r-f04d4215a0a0db6a,VinDr-PCXR,homepage_url,unknown,[],False
 r-f04d4215a0a0db6a,VinDr-PCXR,representation,inferred,[],False
 r-f04d4215a0a0db6a,VinDr-PCXR,sample_representation,unknown,[],True
-r-f04d4215a0a0db6a,VinDr-PCXR,supervision,inferred,[],False
-r-f04d4215a0a0db6a,VinDr-PCXR,target_capabilities,inferred,[],False
-r-5acc218b1843cb36,VinDr-CXR,dataset_name,reported,[],False
 r-5acc218b1843cb36,VinDr-CXR,homepage_url,unknown,[],False
 r-5acc218b1843cb36,VinDr-CXR,representation,inferred,[],False
 r-5acc218b1843cb36,VinDr-CXR,sample_representation,unknown,[],True
-r-5acc218b1843cb36,VinDr-CXR,supervision,inferred,[],False
-r-5acc218b1843cb36,VinDr-CXR,target_capabilities,inferred,[],False
 r-e34c0bfb94c4a35c,RFMiD,access_type,inferred,[],False
 r-e34c0bfb94c4a35c,RFMiD,dataset_name,reported,[],False
 r-e34c0bfb94c4a35c,RFMiD,homepage_url,unknown,[],False
@@ -3432,15 +3361,12 @@ r-a349f0f6b3ad42a4,UniMedVL-5M,target_capabilities,inferred,[],False
 r-6b292a5d2dc36e8d,TotalSegmentator,access_type,unknown,[],False
 r-6b292a5d2dc36e8d,TotalSegmentator,homepage_url,unknown,[],False
 r-6b292a5d2dc36e8d,TotalSegmentator,licence,unknown,[],False
-r-6b292a5d2dc36e8d,TotalSegmentator,release_year,inferred,[],False
 r-6b292a5d2dc36e8d,TotalSegmentator,representation,inferred,[],False
 r-a3cacf203dc6d7b9,AutoPET,access_type,inferred,[],False
 r-a3cacf203dc6d7b9,AutoPET,licence,unknown,[],False
-r-a3cacf203dc6d7b9,AutoPET,release_year,inferred,[],False
 r-a3cacf203dc6d7b9,AutoPET,representation,inferred,[],False
 r-b10ff5178a534a31,AutoPET II,access_type,inferred,[],False
 r-b10ff5178a534a31,AutoPET II,licence,unknown,[],False
-r-b10ff5178a534a31,AutoPET II,release_year,inferred,[],False
 r-b10ff5178a534a31,AutoPET II,representation,inferred,[],False
 r-e5cd5b47690d0f89,ULS23,access_type,inferred,[],False
 r-e5cd5b47690d0f89,ULS23,licence,unknown,[],False
@@ -3449,10 +3375,8 @@ r-e5cd5b47690d0f89,ULS23,representation,inferred,[],False
 r-bd39d3adf1204f8d,DeepLesion,access_type,unknown,[],False
 r-bd39d3adf1204f8d,DeepLesion,homepage_url,unknown,[],False
 r-bd39d3adf1204f8d,DeepLesion,licence,unknown,[],False
-r-bd39d3adf1204f8d,DeepLesion,release_year,inferred,[],False
 r-bd39d3adf1204f8d,DeepLesion,representation,inferred,[],False
 r-bd39d3adf1204f8d,DeepLesion,supervision,inferred,[],False
-r-d7d4ddf2002ff168,CT-ORG,sample_representation,unknown,[],False
 r-60105cd9528d2c64,SegTHOR,access_type,unknown,[],False
 r-60105cd9528d2c64,SegTHOR,dataset_name,reported,[],False
 r-60105cd9528d2c64,SegTHOR,homepage_url,unknown,[],False
@@ -3490,8 +3414,6 @@ r-5d79201f59ea149e,M3D,target_capabilities,inferred,[],False
 r-ef8eca9ffb5a4bed,AMOS22,access_type,inferred,[],False
 r-ef8eca9ffb5a4bed,AMOS22,homepage_url,unknown,[],False
 r-ef8eca9ffb5a4bed,AMOS22,licence,unknown,[],False
-r-ef8eca9ffb5a4bed,AMOS22,release_year,inferred,[],False
-r-ef8eca9ffb5a4bed,AMOS22,sample_representation,unknown,[],False
 r-b7a00151d932b583,AMOS-MM,access_type,unknown,[],False
 r-b7a00151d932b583,AMOS-MM,dataset_name,reported,[],False
 r-b7a00151d932b583,AMOS-MM,licence,unknown,[],False
@@ -3502,12 +3424,9 @@ r-b7a00151d932b583,AMOS-MM,supervision,inferred,[],False
 r-b7a00151d932b583,AMOS-MM,target_capabilities,inferred,[],False
 r-52a42cd843f3c584,FLARE21,access_type,inferred,[],False
 r-52a42cd843f3c584,FLARE21,licence,unknown,[],False
-r-52a42cd843f3c584,FLARE21,release_year,inferred,[],False
 r-52a42cd843f3c584,FLARE21,sample_representation,unknown,[],True
 r-6d500f4558304150,FLARE22,access_type,inferred,[],False
 r-6d500f4558304150,FLARE22,licence,unknown,[],False
-r-6d500f4558304150,FLARE22,release_year,inferred,[],False
-r-6d500f4558304150,FLARE22,sample_representation,unknown,[],False
 r-db76f69c2c6a55ce,FLARE23,access_type,unknown,[],False
 r-db76f69c2c6a55ce,FLARE23,licence,unknown,[],False
 r-db76f69c2c6a55ce,FLARE23,release_year,inferred,[],False
@@ -3538,24 +3457,17 @@ r-c6cbe037bd6a787b,SLIVER07,target_capabilities,inferred,[],False
 r-3cd268e9762c791b,LiTS,access_type,unknown,[],False
 r-3cd268e9762c791b,LiTS,homepage_url,unknown,[],False
 r-3cd268e9762c791b,LiTS,licence,unknown,[],False
-r-3cd268e9762c791b,LiTS,release_year,inferred,[],False
-r-3cd268e9762c791b,LiTS,sample_representation,unknown,[],False
 r-1da80a4b0c3ec020,Pancreas-CT,sample_representation,unknown,[],True
 r-d7fee76dbd7c5f42,CHAOS CT,access_type,inferred,[],False
-r-d7fee76dbd7c5f42,CHAOS CT,dataset_name,reported,[],False
 r-d7fee76dbd7c5f42,CHAOS CT,homepage_url,unknown,[],False
 r-d7fee76dbd7c5f42,CHAOS CT,licence,unknown,[],False
 r-d7fee76dbd7c5f42,CHAOS CT,representation,inferred,[],False
 r-d7fee76dbd7c5f42,CHAOS CT,sample_representation,unknown,[],True
-r-d7fee76dbd7c5f42,CHAOS CT,supervision,inferred,[],False
-r-d7fee76dbd7c5f42,CHAOS CT,target_capabilities,inferred,[],False
 r-282f0ace85b9372b,CHAOS MRI,access_type,inferred,[],False
 r-282f0ace85b9372b,CHAOS MRI,licence,unknown,[],False
-r-282f0ace85b9372b,CHAOS MRI,release_year,inferred,[],False
 r-282f0ace85b9372b,CHAOS MRI,representation,inferred,[],False
 r-1515c2195ec2c03b,KiTS19,access_type,inferred,[],False
 r-1515c2195ec2c03b,KiTS19,licence,unknown,[],False
-r-1515c2195ec2c03b,KiTS19,sample_representation,unknown,[],False
 r-59fa5fa3abf1cb2f,KiTS21,access_type,unknown,[],False
 r-59fa5fa3abf1cb2f,KiTS21,licence,unknown,[],False
 r-59fa5fa3abf1cb2f,KiTS21,release_year,inferred,[],False
@@ -3668,7 +3580,6 @@ r-3da189c62ae6b621,CT Images in COVID-19,target_capabilities,inferred,[],False
 r-b27f1fce06641862,Chest CT Scans with COVID-19,access_type,inferred,[],False
 r-b27f1fce06641862,Chest CT Scans with COVID-19,original_tasks,unknown,[],False
 r-b27f1fce06641862,Chest CT Scans with COVID-19,representation,inferred,[],False
-r-b27f1fce06641862,Chest CT Scans with COVID-19,supervision,inferred,[],False
 r-b27f1fce06641862,Chest CT Scans with COVID-19,target_capabilities,inferred,[],False
 r-353c34ed8c9c6a91,MIDRC-RICORD-1a,access_type,inferred,[],False
 r-353c34ed8c9c6a91,MIDRC-RICORD-1a,licence,unknown,[],False
@@ -3767,7 +3678,6 @@ r-f1c9d976761ee838,FUMPE,supervision,inferred,[],False
 r-f1c9d976761ee838,FUMPE,target_capabilities,inferred,[],False
 r-d72d68f9ce1c3d67,InSTANCE2022,access_type,inferred,[],False
 r-d72d68f9ce1c3d67,InSTANCE2022,licence,unknown,[],False
-r-d72d68f9ce1c3d67,InSTANCE2022,release_year,inferred,[],False
 r-d72d68f9ce1c3d67,InSTANCE2022,representation,inferred,[],False
 r-5c8c4347796b47c7,ISLES 2024,access_type,unknown,[],False
 r-5c8c4347796b47c7,ISLES 2024,homepage_url,unknown,[],False
@@ -3779,11 +3689,9 @@ r-5c8c4347796b47c7,ISLES 2024,supervision,inferred,[],False
 r-5c8c4347796b47c7,ISLES 2024,target_capabilities,inferred,[],False
 r-ebae820a7a185ce0,HaN-Seg,access_type,inferred,[],False
 r-ebae820a7a185ce0,HaN-Seg,licence,unknown,[],False
-r-ebae820a7a185ce0,HaN-Seg,release_year,inferred,[],False
 r-ebae820a7a185ce0,HaN-Seg,representation,inferred,[],False
 r-e4ae5ebf311540e0,SegRap2023,access_type,inferred,[],False
 r-e4ae5ebf311540e0,SegRap2023,licence,unknown,[],False
-r-e4ae5ebf311540e0,SegRap2023,release_year,inferred,[],False
 r-e4ae5ebf311540e0,SegRap2023,representation,inferred,[],False
 r-8f814eb935b6a20a,PDDCA,access_type,unknown,[],False
 r-8f814eb935b6a20a,PDDCA,dataset_name,reported,[],False
@@ -3905,17 +3813,12 @@ r-9530a5ba125e7156,HECKTOR 2021,supervision,inferred,[],False
 r-9530a5ba125e7156,HECKTOR 2021,target_capabilities,inferred,[],False
 r-687a98250bf59de3,HECKTOR 2022,access_type,unknown,[],False
 r-687a98250bf59de3,HECKTOR 2022,licence,unknown,[],False
-r-687a98250bf59de3,HECKTOR 2022,release_year,inferred,[],False
 r-687a98250bf59de3,HECKTOR 2022,representation,inferred,[],False
-r-687a98250bf59de3,HECKTOR 2022,supervision,inferred,[],False
-r-687a98250bf59de3,HECKTOR 2022,target_capabilities,inferred,[],False
 r-773655dec54155ee,VerSe19,access_type,inferred,[],False
 r-773655dec54155ee,VerSe19,licence,unknown,[],False
-r-773655dec54155ee,VerSe19,release_year,inferred,[],False
 r-773655dec54155ee,VerSe19,representation,inferred,[],False
 r-8d8071dc4668d604,VerSe20,access_type,inferred,[],False
 r-8d8071dc4668d604,VerSe20,licence,unknown,[],False
-r-8d8071dc4668d604,VerSe20,release_year,inferred,[],False
 r-8d8071dc4668d604,VerSe20,representation,inferred,[],False
 r-d55b5e4f42a5c339,CTSpine1K,access_type,inferred,[],False
 r-d55b5e4f42a5c339,CTSpine1K,licence,unknown,[],False
@@ -4227,7 +4130,6 @@ r-ed0c109614fa9e19,CPTAC-UCEC,supervision,inferred,[],False
 r-ed0c109614fa9e19,CPTAC-UCEC,target_capabilities,inferred,[],False
 r-447f19981448a332,NSCLC-Radiomics,representation,inferred,[],False
 r-447f19981448a332,NSCLC-Radiomics,sample_representation,unknown,[],True
-r-447f19981448a332,NSCLC-Radiomics,supervision,inferred,[],False
 r-447f19981448a332,NSCLC-Radiomics,target_capabilities,inferred,[],False
 r-7edcccff57b9063e,NSCLC-Radiomics-Genomics,representation,inferred,[],False
 r-7edcccff57b9063e,NSCLC-Radiomics-Genomics,sample_representation,unknown,[],True
@@ -4442,7 +4344,6 @@ r-1688fb207b566570,Head-Neck-Radiomics-HN1,target_capabilities,inferred,[],False
 r-878b7ea009f94896,LCTSC,representation,inferred,[],False
 r-878b7ea009f94896,LCTSC,sample_representation,unknown,[],True
 r-878b7ea009f94896,LCTSC,supervision,inferred,[],False
-r-878b7ea009f94896,LCTSC,target_capabilities,inferred,[],False
 r-b29df58c2b366b3a,LDCT-and-Projection-data,access_type,inferred,[],False
 r-b29df58c2b366b3a,LDCT-and-Projection-data,licence,unknown,[],False
 r-b29df58c2b366b3a,LDCT-and-Projection-data,original_tasks,unknown,[],False
@@ -4453,11 +4354,8 @@ r-b29df58c2b366b3a,LDCT-and-Projection-data,target_capabilities,inferred,[],Fals
 r-8a5741c21124e3ac,LIDC-IDRI,representation,inferred,[],False
 r-8a5741c21124e3ac,LIDC-IDRI,sample_representation,unknown,[],False
 r-8a5741c21124e3ac,LIDC-IDRI,supervision,inferred,[],False
-r-8a5741c21124e3ac,LIDC-IDRI,target_capabilities,inferred,[],False
 r-6c1d95b7682ca8aa,Lung-PET-CT-Dx,representation,inferred,[],False
 r-6c1d95b7682ca8aa,Lung-PET-CT-Dx,sample_representation,unknown,[],True
-r-6c1d95b7682ca8aa,Lung-PET-CT-Dx,supervision,inferred,[],False
-r-6c1d95b7682ca8aa,Lung-PET-CT-Dx,target_capabilities,inferred,[],False
 r-2fb79ef7ab49c834,LungCT-Diagnosis,representation,inferred,[],False
 r-2fb79ef7ab49c834,LungCT-Diagnosis,sample_representation,unknown,[],True
 r-2fb79ef7ab49c834,LungCT-Diagnosis,supervision,inferred,[],False
@@ -4523,8 +4421,6 @@ r-7ce8e97c58d69289,SMIR Full Body CT,supervision,inferred,[],False
 r-7ce8e97c58d69289,SMIR Full Body CT,target_capabilities,inferred,[],False
 r-685b2ecb96b7e33f,SPIE-AAPM Lung CT Challenge,representation,inferred,[],False
 r-685b2ecb96b7e33f,SPIE-AAPM Lung CT Challenge,sample_representation,unknown,[],True
-r-685b2ecb96b7e33f,SPIE-AAPM Lung CT Challenge,supervision,inferred,[],False
-r-685b2ecb96b7e33f,SPIE-AAPM Lung CT Challenge,target_capabilities,inferred,[],False
 r-9b5edf094f7fc3c9,Vestibular-Schwannoma-SEG,original_tasks,unknown,[],False
 r-9b5edf094f7fc3c9,Vestibular-Schwannoma-SEG,representation,inferred,[],False
 r-9b5edf094f7fc3c9,Vestibular-Schwannoma-SEG,sample_representation,unknown,[],False
@@ -4682,25 +4578,17 @@ r-82bfb95bb32139bf,fastPET-LD,sample_representation,unknown,[],False
 r-82bfb95bb32139bf,fastPET-LD,supervision,inferred,[],False
 r-82bfb95bb32139bf,fastPET-LD,target_capabilities,inferred,[],False
 r-0a46cf79534eb47a,Low Dose CT,access_type,unknown,[],False
-r-0a46cf79534eb47a,Low Dose CT,dataset_name,reported,[],False
 r-0a46cf79534eb47a,Low Dose CT,homepage_url,unknown,[],False
 r-0a46cf79534eb47a,Low Dose CT,licence,unknown,[],False
-r-0a46cf79534eb47a,Low Dose CT,original_tasks,unknown,[],False
-r-0a46cf79534eb47a,Low Dose CT,release_year,inferred,[],False
 r-0a46cf79534eb47a,Low Dose CT,representation,inferred,[],False
 r-0a46cf79534eb47a,Low Dose CT,sample_representation,unknown,[],False
 r-0a46cf79534eb47a,Low Dose CT,supervision,inferred,[],False
-r-0a46cf79534eb47a,Low Dose CT,target_capabilities,inferred,[],False
 r-85a0ad1a8de30978,LUMIC,access_type,inferred,[],False
-r-85a0ad1a8de30978,LUMIC,dataset_name,reported,[],False
 r-85a0ad1a8de30978,LUMIC,homepage_url,unknown,[],False
 r-85a0ad1a8de30978,LUMIC,licence,unknown,[],False
-r-85a0ad1a8de30978,LUMIC,original_tasks,unknown,[],False
-r-85a0ad1a8de30978,LUMIC,release_year,inferred,[],False
 r-85a0ad1a8de30978,LUMIC,representation,inferred,[],False
 r-85a0ad1a8de30978,LUMIC,sample_representation,unknown,[],False
 r-85a0ad1a8de30978,LUMIC,supervision,inferred,[],False
-r-85a0ad1a8de30978,LUMIC,target_capabilities,inferred,[],False
 r-c0f6fa7d5c6953f5,CAD-PE,access_type,unknown,[],False
 r-c0f6fa7d5c6953f5,CAD-PE,dataset_name,reported,[],False
 r-c0f6fa7d5c6953f5,CAD-PE,homepage_url,unknown,[],False
@@ -4733,7 +4621,6 @@ r-d0aef039628b45b7,RIDER Lung CT,supervision,inferred,[],False
 r-d0aef039628b45b7,RIDER Lung CT,target_capabilities,inferred,[],False
 r-1e3f559f8652bad9,OpenKBP,access_type,unknown,[],False
 r-1e3f559f8652bad9,OpenKBP,licence,unknown,[],False
-r-1e3f559f8652bad9,OpenKBP,release_year,inferred,[],False
 r-1e3f559f8652bad9,OpenKBP,representation,inferred,[],False
 r-1e3f559f8652bad9,OpenKBP,supervision,inferred,[],False
 r-1e3f559f8652bad9,OpenKBP,target_capabilities,inferred,[],False
@@ -4902,15 +4789,11 @@ r-26ed0e62dc382622,APOLLO-5-THYM,target_capabilities,inferred,[],False
 r-32677c53f7409ecf,Lung-Fused-CT-Pathology,representation,inferred,[],False
 r-32677c53f7409ecf,Lung-Fused-CT-Pathology,sample_representation,unknown,[],True
 r-32677c53f7409ecf,Lung-Fused-CT-Pathology,supervision,inferred,[],False
-r-32677c53f7409ecf,Lung-Fused-CT-Pathology,target_capabilities,inferred,[],False
 r-beab487b7d6899b7,LUAD-CT-Survival,access_type,inferred,[],False
-r-beab487b7d6899b7,LUAD-CT-Survival,dataset_name,reported,[],False
 r-beab487b7d6899b7,LUAD-CT-Survival,homepage_url,unknown,[],False
 r-beab487b7d6899b7,LUAD-CT-Survival,licence,unknown,[],False
 r-beab487b7d6899b7,LUAD-CT-Survival,representation,inferred,[],False
 r-beab487b7d6899b7,LUAD-CT-Survival,sample_representation,unknown,[],True
-r-beab487b7d6899b7,LUAD-CT-Survival,supervision,inferred,[],False
-r-beab487b7d6899b7,LUAD-CT-Survival,target_capabilities,inferred,[],False
 r-c4cf8686993e9741,ARAR0331,original_tasks,unknown,[],False
 r-c4cf8686993e9741,ARAR0331,representation,inferred,[],False
 r-c4cf8686993e9741,ARAR0331,sample_representation,unknown,[],False
@@ -4961,15 +4844,12 @@ r-9a1f90f7f7929e15,CALGB50303-Tumor-Annotations,target_capabilities,inferred,[],
 r-a1a4b9d7fc11b4bb,RIDER-LungCT-Seg,representation,inferred,[],False
 r-a1a4b9d7fc11b4bb,RIDER-LungCT-Seg,sample_representation,unknown,[],True
 r-a1a4b9d7fc11b4bb,RIDER-LungCT-Seg,supervision,inferred,[],False
-r-a1a4b9d7fc11b4bb,RIDER-LungCT-Seg,target_capabilities,inferred,[],False
 r-6d9bbbcaf22562b8,Radiomic-Feature-Standards,representation,inferred,[],False
 r-6d9bbbcaf22562b8,Radiomic-Feature-Standards,sample_representation,unknown,[],True
 r-6d9bbbcaf22562b8,Radiomic-Feature-Standards,supervision,inferred,[],False
 r-6d9bbbcaf22562b8,Radiomic-Feature-Standards,target_capabilities,inferred,[],False
 r-d97284088c252bac,PleThora,representation,inferred,[],False
 r-d97284088c252bac,PleThora,sample_representation,unknown,[],True
-r-d97284088c252bac,PleThora,supervision,inferred,[],False
-r-d97284088c252bac,PleThora,target_capabilities,inferred,[],False
 r-0025d0284741ee16,MRI-DIR,access_type,inferred,[],False
 r-0025d0284741ee16,MRI-DIR,licence,unknown,[],False
 r-0025d0284741ee16,MRI-DIR,original_tasks,unknown,[],False
@@ -5018,15 +4898,11 @@ r-8af6914ecf9db3a3,SEG.A. 2023,licence,unknown,[],False
 r-8af6914ecf9db3a3,SEG.A. 2023,release_year,inferred,[],False
 r-8af6914ecf9db3a3,SEG.A. 2023,representation,inferred,[],False
 r-87c011dab5120934,P2ILF,access_type,inferred,[],False
-r-87c011dab5120934,P2ILF,dataset_name,reported,[],False
 r-87c011dab5120934,P2ILF,homepage_url,unknown,[],False
 r-87c011dab5120934,P2ILF,licence,unknown,[],False
-r-87c011dab5120934,P2ILF,original_tasks,unknown,[],False
-r-87c011dab5120934,P2ILF,release_year,inferred,[],False
 r-87c011dab5120934,P2ILF,representation,inferred,[],False
 r-87c011dab5120934,P2ILF,sample_representation,unknown,[],False
 r-87c011dab5120934,P2ILF,supervision,inferred,[],False
-r-87c011dab5120934,P2ILF,target_capabilities,inferred,[],False
 r-35f259590b1343d5,SynthStrip,access_type,unknown,[],False
 r-35f259590b1343d5,SynthStrip,dataset_name,reported,[],False
 r-35f259590b1343d5,SynthStrip,homepage_url,unknown,[],False
@@ -5049,7 +4925,6 @@ r-caf8a5ce94094588,MOOD,supervision,inferred,[],False
 r-caf8a5ce94094588,MOOD,target_capabilities,inferred,[],False
 r-33c8710eb8eae591,PENGWIN2024-Task1,access_type,inferred,[],False
 r-33c8710eb8eae591,PENGWIN2024-Task1,licence,unknown,[],False
-r-33c8710eb8eae591,PENGWIN2024-Task1,release_year,inferred,[],False
 r-33c8710eb8eae591,PENGWIN2024-Task1,representation,inferred,[],False
 r-f87f6c170592baf1,TriALS2024-Task1,access_type,inferred,[],False
 r-f87f6c170592baf1,TriALS2024-Task1,dataset_name,reported,[],False
@@ -5140,7 +5015,6 @@ r-99c7e9ee666fa0f8,TotalSegmentator MRI,release_year,inferred,[],False
 r-99c7e9ee666fa0f8,TotalSegmentator MRI,representation,inferred,[],False
 r-63c7051904b8ae3d,ACDC,access_type,unknown,[],False
 r-63c7051904b8ae3d,ACDC,licence,unknown,[],False
-r-63c7051904b8ae3d,ACDC,release_year,inferred,[],False
 r-63c7051904b8ae3d,ACDC,representation,inferred,[],False
 r-f1b957f17252bbbf,M&Ms,access_type,unknown,[],False
 r-f1b957f17252bbbf,M&Ms,homepage_url,unknown,[],False
@@ -5153,11 +5027,9 @@ r-8efc717bc071052d,M&Ms-2,release_year,inferred,[],False
 r-8efc717bc071052d,M&Ms-2,representation,inferred,[],False
 r-05fc48d989be3528,LAScarQS 2022,access_type,unknown,[],False
 r-05fc48d989be3528,LAScarQS 2022,licence,unknown,[],False
-r-05fc48d989be3528,LAScarQS 2022,release_year,inferred,[],False
 r-05fc48d989be3528,LAScarQS 2022,representation,inferred,[],False
 r-f53493f8a61f993b,LAScarQS++ 2024,access_type,unknown,[],False
 r-f53493f8a61f993b,LAScarQS++ 2024,licence,unknown,[],False
-r-f53493f8a61f993b,LAScarQS++ 2024,release_year,inferred,[],False
 r-f53493f8a61f993b,LAScarQS++ 2024,representation,inferred,[],False
 r-d5fb1099fd17d783,MyoPS2020,access_type,unknown,[],False
 r-d5fb1099fd17d783,MyoPS2020,homepage_url,unknown,[],False
@@ -5166,11 +5038,9 @@ r-d5fb1099fd17d783,MyoPS2020,release_year,inferred,[],False
 r-d5fb1099fd17d783,MyoPS2020,representation,inferred,[],False
 r-bdb79f4b1df9d5ec,MyoPS++ 2024,access_type,unknown,[],False
 r-bdb79f4b1df9d5ec,MyoPS++ 2024,licence,unknown,[],False
-r-bdb79f4b1df9d5ec,MyoPS++ 2024,release_year,inferred,[],False
 r-bdb79f4b1df9d5ec,MyoPS++ 2024,representation,inferred,[],False
 r-5bbc88a1762b69a3,WHS++ 2024,access_type,unknown,[],False
 r-5bbc88a1762b69a3,WHS++ 2024,licence,unknown,[],False
-r-5bbc88a1762b69a3,WHS++ 2024,release_year,inferred,[],False
 r-5bbc88a1762b69a3,WHS++ 2024,representation,inferred,[],False
 r-5d688721cddf3825,CuRIOUS2018-MR FLAIR,access_type,inferred,[],False
 r-5d688721cddf3825,CuRIOUS2018-MR FLAIR,dataset_name,reported,[],False
@@ -5321,11 +5191,9 @@ r-e8925d8db98dda23,Learn2Reg LUMIR,supervision,inferred,[],False
 r-e8925d8db98dda23,Learn2Reg LUMIR,target_capabilities,inferred,[],False
 r-80db79fc9a5cabbb,PROMISE09,access_type,unknown,[],False
 r-80db79fc9a5cabbb,PROMISE09,licence,unknown,[],False
-r-80db79fc9a5cabbb,PROMISE09,release_year,inferred,[],False
 r-80db79fc9a5cabbb,PROMISE09,representation,inferred,[],False
 r-df4a906863a65695,PROMISE12,access_type,inferred,[],False
 r-df4a906863a65695,PROMISE12,licence,unknown,[],False
-r-df4a906863a65695,PROMISE12,release_year,inferred,[],False
 r-df4a906863a65695,PROMISE12,representation,inferred,[],False
 r-95a903ea1303d03e,Prostate-3T,original_tasks,unknown,[],False
 r-95a903ea1303d03e,Prostate-3T,representation,inferred,[],False
@@ -5479,7 +5347,6 @@ r-0646ba6a9af7aebc,ISLES 2018,target_capabilities,inferred,[],False
 r-6eb63a0c48cb918d,ISLES 2022,access_type,inferred,[],False
 r-6eb63a0c48cb918d,ISLES 2022,homepage_url,unknown,[],False
 r-6eb63a0c48cb918d,ISLES 2022,licence,unknown,[],False
-r-6eb63a0c48cb918d,ISLES 2022,release_year,inferred,[],False
 r-6eb63a0c48cb918d,ISLES 2022,representation,inferred,[],False
 r-075a2b7776e95601,ISLES 2024,access_type,unknown,[],False
 r-075a2b7776e95601,ISLES 2024,homepage_url,unknown,[],False
@@ -5543,20 +5410,11 @@ r-89edee14609910df,BraTS 2017,supervision,inferred,[],False
 r-89edee14609910df,BraTS 2017,target_capabilities,inferred,[],False
 r-51271cf519f4dd14,BraTS 2018,access_type,unknown,[],False
 r-51271cf519f4dd14,BraTS 2018,licence,unknown,[],False
-r-51271cf519f4dd14,BraTS 2018,release_year,inferred,[],False
 r-51271cf519f4dd14,BraTS 2018,representation,inferred,[],False
-r-51271cf519f4dd14,BraTS 2018,supervision,inferred,[],False
-r-51271cf519f4dd14,BraTS 2018,target_capabilities,inferred,[],False
 r-320c5602722fcaf1,BraTS 2019,licence,unknown,[],False
-r-320c5602722fcaf1,BraTS 2019,release_year,inferred,[],False
 r-320c5602722fcaf1,BraTS 2019,representation,inferred,[],False
-r-320c5602722fcaf1,BraTS 2019,supervision,inferred,[],False
-r-320c5602722fcaf1,BraTS 2019,target_capabilities,inferred,[],False
 r-feee7d07a204cbf0,BraTS 2020,licence,unknown,[],False
-r-feee7d07a204cbf0,BraTS 2020,release_year,inferred,[],False
 r-feee7d07a204cbf0,BraTS 2020,representation,inferred,[],False
-r-feee7d07a204cbf0,BraTS 2020,supervision,inferred,[],False
-r-feee7d07a204cbf0,BraTS 2020,target_capabilities,inferred,[],False
 r-389325d568023d7b,BraTS 2021,access_type,unknown,[],False
 r-389325d568023d7b,BraTS 2021,homepage_url,unknown,[],False
 r-389325d568023d7b,BraTS 2021,licence,unknown,[],False
@@ -6492,7 +6350,6 @@ r-c4cf32604b384dd0,RIDER Breast MR,sample_representation,unknown,[],False
 r-c4cf32604b384dd0,RIDER Breast MR,supervision,inferred,[],False
 r-c4cf32604b384dd0,RIDER Breast MR,target_capabilities,inferred,[],False
 r-b8e8cadb8d798d95,ATLAS2023,licence,unknown,[],False
-r-b8e8cadb8d798d95,ATLAS2023,release_year,inferred,[],False
 r-b8e8cadb8d798d95,ATLAS2023,representation,inferred,[],False
 r-c13fbc83916b1cea,SMILE-UHURA2023,access_type,inferred,[],False
 r-c13fbc83916b1cea,SMILE-UHURA2023,dataset_name,reported,[],False
@@ -6762,11 +6619,9 @@ r-effc6b20cec03a3a,QIN PET Phantom,supervision,inferred,[],False
 r-effc6b20cec03a3a,QIN PET Phantom,target_capabilities,inferred,[],False
 r-e47c2942894a9957,AutoPET,access_type,inferred,[],False
 r-e47c2942894a9957,AutoPET,licence,unknown,[],False
-r-e47c2942894a9957,AutoPET,release_year,inferred,[],False
 r-e47c2942894a9957,AutoPET,representation,inferred,[],False
 r-1a06c5a65bc64b39,AutoPET II,access_type,inferred,[],False
 r-1a06c5a65bc64b39,AutoPET II,licence,unknown,[],False
-r-1a06c5a65bc64b39,AutoPET II,release_year,inferred,[],False
 r-1a06c5a65bc64b39,AutoPET II,representation,inferred,[],False
 r-394e381474a2c33a,COVID-19-NY-SBU,original_tasks,unknown,[],False
 r-394e381474a2c33a,COVID-19-NY-SBU,representation,inferred,[],False
@@ -6789,10 +6644,7 @@ r-d0722d4839c2188a,HECKTOR 2021,supervision,inferred,[],False
 r-d0722d4839c2188a,HECKTOR 2021,target_capabilities,inferred,[],False
 r-23f8c143af497173,HECKTOR 2022,access_type,unknown,[],False
 r-23f8c143af497173,HECKTOR 2022,licence,unknown,[],False
-r-23f8c143af497173,HECKTOR 2022,release_year,inferred,[],False
 r-23f8c143af497173,HECKTOR 2022,representation,inferred,[],False
-r-23f8c143af497173,HECKTOR 2022,supervision,inferred,[],False
-r-23f8c143af497173,HECKTOR 2022,target_capabilities,inferred,[],False
 r-2d757c2b25c4806a,ACRIN-HNSCC-FDG-PET-CT (ACRIN 6685),access_type,inferred,[],False
 r-2d757c2b25c4806a,ACRIN-HNSCC-FDG-PET-CT (ACRIN 6685),licence,unknown,[],False
 r-2d757c2b25c4806a,ACRIN-HNSCC-FDG-PET-CT (ACRIN 6685),original_tasks,unknown,[],False
@@ -7154,7 +7006,6 @@ r-f9eb7392a5eaff9f,PETfrog,target_capabilities,inferred,[],False
 r-825eefe3c2cf6d50,TDSC-ABUS2023,access_type,inferred,[],False
 r-825eefe3c2cf6d50,TDSC-ABUS2023,licence,unknown,[],False
 r-825eefe3c2cf6d50,TDSC-ABUS2023,representation,inferred,[],False
-r-825eefe3c2cf6d50,TDSC-ABUS2023,supervision,inferred,[],False
 r-0496a7654a6587bd,CETUS2014,access_type,unknown,[],False
 r-0496a7654a6587bd,CETUS2014,homepage_url,unknown,[],False
 r-0496a7654a6587bd,CETUS2014,licence,unknown,[],False
@@ -7383,10 +7234,7 @@ r-d6e38cf6e855bee7,CADA-RRE,supervision,inferred,[],False
 r-d6e38cf6e855bee7,CADA-RRE,target_capabilities,inferred,[],False
 r-e438129205a3f103,XPRESS2023,access_type,inferred,[],False
 r-e438129205a3f103,XPRESS2023,licence,unknown,[],False
-r-e438129205a3f103,XPRESS2023,release_year,inferred,[],False
 r-e438129205a3f103,XPRESS2023,representation,inferred,[],False
-r-e438129205a3f103,XPRESS2023,supervision,inferred,[],False
-r-e438129205a3f103,XPRESS2023,target_capabilities,inferred,[],False
 r-968c226d1fe7d7ab,Learn2Reg ThoraxCBCT,access_type,inferred,[],False
 r-968c226d1fe7d7ab,Learn2Reg ThoraxCBCT,dataset_name,reported,[],False
 r-968c226d1fe7d7ab,Learn2Reg ThoraxCBCT,homepage_url,unknown,[],False
@@ -7407,7 +7255,6 @@ r-20a4ee931932fdaa,Pelvic-Reference-Data,supervision,inferred,[],False
 r-20a4ee931932fdaa,Pelvic-Reference-Data,target_capabilities,inferred,[],False
 r-7e58c60285f01493,ToothFairy2023,access_type,inferred,[],False
 r-7e58c60285f01493,ToothFairy2023,licence,unknown,[],False
-r-7e58c60285f01493,ToothFairy2023,release_year,inferred,[],False
 r-7e58c60285f01493,ToothFairy2023,representation,inferred,[],False
 r-191eef62af0de7ea,RETOUCH,access_type,inferred,[],False
 r-191eef62af0de7ea,RETOUCH,dataset_name,reported,[],False
@@ -7505,10 +7352,7 @@ r-0daf3337885015a9,Eye OCT Datasets,sample_representation,unknown,[],False
 r-0daf3337885015a9,Eye OCT Datasets,supervision,inferred,[],False
 r-0daf3337885015a9,Eye OCT Datasets,target_capabilities,inferred,[],False
 r-cec623fed2d14156,CholecT50,access_type,inferred,[],False
-r-cec623fed2d14156,CholecT50,dataset_name,reported,[],False
 r-cec623fed2d14156,CholecT50,homepage_url,unknown,[],False
-r-cec623fed2d14156,CholecT50,supervision,inferred,[],False
-r-cec623fed2d14156,CholecT50,target_capabilities,inferred,[],False
 r-144e662f40a21850,CholecTriplet 2021,access_type,inferred,[],False
 r-144e662f40a21850,CholecTriplet 2021,dataset_name,reported,[],False
 r-144e662f40a21850,CholecTriplet 2021,homepage_url,unknown,[],False
@@ -7731,11 +7575,9 @@ r-df123fcd0c52257a,m2cai16-tool-locations,supervision,inferred,[],False
 r-df123fcd0c52257a,m2cai16-tool-locations,target_capabilities,inferred,[],False
 r-9c7eee18898d4104,A-AFMA,access_type,inferred,[],False
 r-9c7eee18898d4104,A-AFMA,licence,unknown,[],False
-r-9c7eee18898d4104,A-AFMA,release_year,inferred,[],False
 r-9c7eee18898d4104,A-AFMA,representation,inferred,[],False
 r-9c7eee18898d4104,A-AFMA,sample_representation,unknown,[],False
 r-9c7eee18898d4104,A-AFMA,supervision,inferred,[],False
-r-9c7eee18898d4104,A-AFMA,target_capabilities,inferred,[],False
 r-23779951aa9c8b86,GIANA,access_type,inferred,[],False
 r-23779951aa9c8b86,GIANA,dataset_name,reported,[],False
 r-23779951aa9c8b86,GIANA,homepage_url,unknown,[],False
@@ -7860,12 +7702,9 @@ r-3a102baf717a2fd9,FetReg,representation,inferred,[],False
 r-3a102baf717a2fd9,FetReg,sample_representation,unknown,[],True
 r-3a102baf717a2fd9,FetReg,supervision,inferred,[],False
 r-3a102baf717a2fd9,FetReg,target_capabilities,inferred,[],False
-r-d335075043b2e87f,EndoVis23-PitVis,dataset_name,reported,[],False
 r-d335075043b2e87f,EndoVis23-PitVis,homepage_url,unknown,[],False
 r-d335075043b2e87f,EndoVis23-PitVis,representation,inferred,[],False
 r-d335075043b2e87f,EndoVis23-PitVis,sample_representation,unknown,[],True
-r-d335075043b2e87f,EndoVis23-PitVis,supervision,inferred,[],False
-r-d335075043b2e87f,EndoVis23-PitVis,target_capabilities,inferred,[],False
 r-14f048f697840995,EndoVis23-SurgToolLoc,access_type,unknown,[],False
 r-14f048f697840995,EndoVis23-SurgToolLoc,dataset_name,reported,[],False
 r-14f048f697840995,EndoVis23-SurgToolLoc,homepage_url,unknown,[],False
@@ -8141,11 +7980,8 @@ r-54a291876ddcaac6,Chest ImaGenome v1.0.0,sample_representation,unknown,[],False
 r-4192e9a062efd2f9,REFLACX v1.0.0,representation,inferred,[],False
 r-4192e9a062efd2f9,REFLACX v1.0.0,sample_representation,unknown,[],False
 r-4192e9a062efd2f9,REFLACX v1.0.0,supervision,inferred,[],False
-r-4192e9a062efd2f9,REFLACX v1.0.0,target_capabilities,inferred,[],False
 r-b871a602d150fc0d,Eye Gaze Data for Chest X-rays,representation,inferred,[],False
 r-b871a602d150fc0d,Eye Gaze Data for Chest X-rays,sample_representation,unknown,[],False
-r-b871a602d150fc0d,Eye Gaze Data for Chest X-rays,supervision,inferred,[],False
-r-b871a602d150fc0d,Eye Gaze Data for Chest X-rays,target_capabilities,inferred,[],False
 r-e7e31222acb46487,CAD-Chest v1.0,representation,inferred,[],False
 r-e7e31222acb46487,CAD-Chest v1.0,sample_representation,unknown,[],True
 r-e7e31222acb46487,CAD-Chest v1.0,supervision,inferred,[],False

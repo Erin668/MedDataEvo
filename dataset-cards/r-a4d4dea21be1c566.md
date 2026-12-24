@@ -71,6 +71,14 @@ Latest verified release field: 2026-12-22
 
 Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, release_year, supervision, target_capabilities.
+
+- RPE morphology classification (derived): Phase contrast microscopy image → patch class
+
 ## Pathology screening
 
 Excluded · [1](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0149399)

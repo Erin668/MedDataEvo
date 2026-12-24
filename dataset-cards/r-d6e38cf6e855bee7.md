@@ -71,6 +71,14 @@ Identity evidence: [CADA-RRE](https://cada-rre.grand-challenge.org/).
 
 Other imaging · field evidence. Clinical acquisition for diagnostic and treatment decisions. Rupture labels are per aneurysm. Shared task views are not additive. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: release_year, supervision, target_capabilities.
+
+- Classification (direct): Cerebral angiographic volume → Rupture status
+
 ## Brain MRI screening
 
 Excluded · Source not established

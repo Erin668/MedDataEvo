@@ -23,16 +23,16 @@
   },
   "dataset_name": {
     "verified": {
-      "count": 496,
-      "percent": 43.39
+      "count": 527,
+      "percent": 46.11
     },
     "inferred": {
       "count": 0,
       "percent": 0.0
     },
     "reported": {
-      "count": 647,
-      "percent": 56.61
+      "count": 616,
+      "percent": 53.89
     },
     "conflicting": {
       "count": 0,
@@ -133,12 +133,12 @@
   },
   "release_year": {
     "verified": {
-      "count": 393,
-      "percent": 34.38
+      "count": 435,
+      "percent": 38.06
     },
     "inferred": {
-      "count": 722,
-      "percent": 63.17
+      "count": 680,
+      "percent": 59.49
     },
     "reported": {
       "count": 0,
@@ -155,8 +155,8 @@
   },
   "data_collection_period": {
     "verified": {
-      "count": 0,
-      "percent": 0.0
+      "count": 2,
+      "percent": 0.17
     },
     "inferred": {
       "count": 0,
@@ -171,8 +171,8 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 1143,
-      "percent": 100.0
+      "count": 1141,
+      "percent": 99.83
     }
   },
   "institution": {
@@ -463,8 +463,8 @@
   },
   "input_structure": {
     "verified": {
-      "count": 633,
-      "percent": 55.38
+      "count": 635,
+      "percent": 55.56
     },
     "inferred": {
       "count": 0,
@@ -479,14 +479,14 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 510,
-      "percent": 44.62
+      "count": 508,
+      "percent": 44.44
     }
   },
   "output_structure": {
     "verified": {
-      "count": 545,
-      "percent": 47.68
+      "count": 547,
+      "percent": 47.86
     },
     "inferred": {
       "count": 0,
@@ -501,14 +501,14 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 598,
-      "percent": 52.32
+      "count": 596,
+      "percent": 52.14
     }
   },
   "sample_representation": {
     "verified": {
-      "count": 144,
-      "percent": 12.6
+      "count": 149,
+      "percent": 13.04
     },
     "inferred": {
       "count": 0,
@@ -523,8 +523,8 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 999,
-      "percent": 87.4
+      "count": 994,
+      "percent": 86.96
     }
   },
   "dimensionality": {
@@ -1057,8 +1057,8 @@
   },
   "original_tasks": {
     "verified": {
-      "count": 584,
-      "percent": 51.09
+      "count": 587,
+      "percent": 51.36
     },
     "inferred": {
       "count": 0,
@@ -1073,8 +1073,8 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 559,
-      "percent": 48.91
+      "count": 556,
+      "percent": 48.64
     }
   },
   "subsequent_tasks": {
@@ -1123,12 +1123,12 @@
   },
   "target_capabilities": {
     "verified": {
-      "count": 144,
-      "percent": 12.6
+      "count": 189,
+      "percent": 16.54
     },
     "inferred": {
-      "count": 838,
-      "percent": 73.32
+      "count": 799,
+      "percent": 69.9
     },
     "reported": {
       "count": 0,
@@ -1139,8 +1139,8 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 161,
-      "percent": 14.09
+      "count": 155,
+      "percent": 13.56
     }
   },
   "learning_paradigms": {
@@ -1523,8 +1523,8 @@
       "percent": 0.0
     },
     "inferred": {
-      "count": 953,
-      "percent": 83.38
+      "count": 956,
+      "percent": 83.64
     },
     "reported": {
       "count": 0,
@@ -1535,8 +1535,8 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 190,
-      "percent": 16.62
+      "count": 187,
+      "percent": 16.36
     }
   },
   "verification_status": {
@@ -1761,12 +1761,12 @@
   },
   "supervision": {
     "verified": {
-      "count": 129,
-      "percent": 11.29
+      "count": 167,
+      "percent": 14.61
     },
     "inferred": {
-      "count": 302,
-      "percent": 26.42
+      "count": 289,
+      "percent": 25.28
     },
     "reported": {
       "count": 0,
@@ -1777,8 +1777,8 @@
       "percent": 0.0
     },
     "unknown": {
-      "count": 712,
-      "percent": 62.29
+      "count": 687,
+      "percent": 60.1
     }
   },
   "reported_scale": {

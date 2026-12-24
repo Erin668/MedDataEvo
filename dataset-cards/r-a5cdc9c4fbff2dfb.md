@@ -77,6 +77,18 @@ Latest verified release field: 2026-12-23
 
 CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, release_year, supervision, target_capabilities.
+
+- Drug resistance prediction (derived): Chest CT → Resistance
+
+- Severity scoring (derived): Chest CT → Severity
+
+- Tuberculosis typing (derived): Chest CT → TB type
+
 ## Chest CT screening
 
 Thoracic Ct · partial · [1](https://www.imageclef.org/2018/tuberculosis)

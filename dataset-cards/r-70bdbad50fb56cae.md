@@ -69,6 +69,14 @@ Latest verified release field: 2026-12-24
 
 MRI · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, release_year, supervision, target_capabilities.
+
+- Registration (direct): Moving and fixed MR volumes → Spatial transformation
+
 ## Brain MRI screening
 
 Brain Mri · partial · [1](https://arxiv.org/pdf/2112.04489)

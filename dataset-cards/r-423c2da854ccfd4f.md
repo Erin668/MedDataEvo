@@ -69,6 +69,14 @@ Latest verified release field: 2026-12-24
 
 MRI · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, input_structure, output_structure, release_year, sample_representation or complete task bindings, supervision, target_capabilities.
+
+- Tumour segmentation (unknown): No unique binding
+
 ## Brain MRI screening
 
 Brain Mri · partial · [1](https://zenodo.org/records/6362180/files/TheBrainTumorSegmentationChallenge%282022ContinuousUpdates%26GeneralizabilityAssessment%29_03-16-2022_10-27-47.pdf?download=1#page=19)

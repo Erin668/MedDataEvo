@@ -65,6 +65,12 @@ No verified edge recorded.
 
 Ultrasound · unresolved. The 2014 tracking paper is insufficient to identify the imported CLUST15 edition. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, input_structure, original_tasks, output_structure, release_year, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Abdominal CT screening
 
 Excluded · Source not established

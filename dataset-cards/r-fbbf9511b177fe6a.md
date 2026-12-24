@@ -93,6 +93,12 @@ PET · field evidence. CMB-CRC archive. Human. The version 1 date, where availab
 
 - [Tissue Slide Images, Pathology Metadata (component)](https://www.cancerimagingarchive.net/collection/cmb-crc/) — 102 subjects
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: input_structure, original_tasks, output_structure, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Abdominal CT screening
 
 Excluded · Source not established

@@ -16346,6 +16346,33 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-819e895d79165865",
+    "release_id": "r-0a46cf79534eb47a",
+    "subset_id": null,
+    "objective": "Image reconstruction",
+    "status": "original",
+    "source": "https://www.aapm.org/GrandChallenge/LowDoseCT/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-48dc78fc6dc2abf1",
+    "release_id": "r-0a46cf79534eb47a",
+    "subset_id": null,
+    "objective": "Lesion detection",
+    "status": "original",
+    "source": "https://www.aapm.org/GrandChallenge/LowDoseCT/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1aadedaf86480658",
+    "release_id": "r-85a0ad1a8de30978",
+    "subset_id": null,
+    "objective": "Image registration",
+    "status": "original",
+    "source": "https://lumic.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-8a779afbecb719da",
     "release_id": "r-c0f6fa7d5c6953f5",
     "subset_id": null,
@@ -16496,6 +16523,24 @@
     "objective": "Segmentation",
     "status": "original",
     "source": "https://multicenteraorta.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-fc55df3eaa348d58",
+    "release_id": "r-87c011dab5120934",
+    "subset_id": null,
+    "objective": "Landmark detection",
+    "status": "original",
+    "source": "https://p2ilf.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-7cf8f7d50d9fee62",
+    "release_id": "r-87c011dab5120934",
+    "subset_id": null,
+    "objective": "Registration",
+    "status": "original",
+    "source": "https://p2ilf.grand-challenge.org/",
     "subset_ids": []
   },
   {

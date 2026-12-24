@@ -73,6 +73,12 @@ Identity evidence: [Stockholm Sleepy Brain Study](https://raw.githubusercontent.
 
 MRI · field evidence. OpenNeuro dataset description. The Stockholm Sleepy Brain Study: Effects of Sleep Deprivation on Cognitive and Emotional Processing in Young and Old. Version matched to accession. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: original_tasks, output_structure, release_year, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Brain MRI screening
 
 Brain Mri · partial · [1](https://raw.githubusercontent.com/OpenNeuroDatasets/ds000201/master/README) [2](https://raw.githubusercontent.com/OpenNeuroDatasets/ds000201/1.0.3/dataset_description.json)

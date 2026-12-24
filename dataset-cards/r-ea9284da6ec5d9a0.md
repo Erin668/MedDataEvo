@@ -71,6 +71,14 @@ Latest verified release field: 2026-12-22
 
 Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, supervision, target_capabilities.
+
+- Retinal disease classification (derived): Retinal OCT image → Four classes
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://www.kaggle.com/api/v1/datasets/view/paultimothymooney/kermany2018) [2](https://data.mendeley.com/datasets/rscbjbr9sj/3)

@@ -61,7 +61,7 @@ release_year,annotation_granularity,release_count
 2016,"Patient, Contour",1
 2016,Pixel,1
 2016,"Pixel, Superpixel, Image",1
-2016,Voxel,2
+2016,Voxel,3
 2016,patch,1
 2016,vessel,1
 2017,Clip,1
@@ -75,7 +75,7 @@ release_year,annotation_granularity,release_count
 2017,Pixel,1
 2017,Pixel and voxel,1
 2017,"Pixel, Superpixel, Image",1
-2017,Voxel,7
+2017,Voxel,6
 2017,Voxel and case,1
 2017,frame,1
 2017,pixel,1
@@ -135,7 +135,7 @@ release_year,annotation_granularity,release_count
 2020,Cell and paired section,1
 2020,Examination,1
 2020,Frame,1
-2020,Image,5
+2020,Image,6
 2020,Image and line,1
 2020,Image and pixel,3
 2020,Image pair,1
@@ -166,7 +166,7 @@ release_year,annotation_granularity,release_count
 2021,Cell,1
 2021,Examination,1
 2021,Frame,4
-2021,Image,10
+2021,Image,9
 2021,Image and pixel,1
 2021,Lesion,2
 2021,Nucleus,2

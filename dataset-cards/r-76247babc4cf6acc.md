@@ -108,6 +108,14 @@ CT and X-ray · field evidence. QIN-LUNGCT-SEG archive. Human, Physical Phantom.
 
 - [CT Images & Segmentations Combined (component)](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) — 31 subjects
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · C · Core eligibility 100. First documented availability: unresolved.
+
+Open core requirements: supervision, target_capabilities.
+
+- Segmentation reproducibility (derived): Clinical and phantom CT → Repeated DICOM segmentations
+
 ## Chest CT screening
 
 Specialized Ct · partial · [1](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) [2](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/)

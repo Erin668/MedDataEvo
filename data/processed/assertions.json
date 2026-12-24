@@ -2767,6 +2767,22 @@
             "status": "verified_present"
           }
         ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-05fc48d989be3528-1",
+        "value": 2022,
+        "verified_at": "2026-12-24",
+        "source": "https://zmiclab.github.io/projects/lascarqs22/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-05fc48d989be3528-1",
+            "value": 2022,
+            "verified_at": "2026-12-24",
+            "source": "https://zmiclab.github.io/projects/lascarqs22/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -4312,6 +4328,62 @@
             "status": "verified_present"
           }
         ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-08556ee7794836d9-1",
+        "value": 2023,
+        "verified_at": "2026-12-24",
+        "source": "https://arcade.grand-challenge.org/arcade/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-08556ee7794836d9-1",
+            "value": 2023,
+            "verified_at": "2026-12-24",
+            "source": "https://arcade.grand-challenge.org/arcade/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-08556ee7794836d9-1",
+        "value": [
+          "B4"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://arcade.grand-challenge.org/arcade/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-08556ee7794836d9-1",
+            "value": [
+              "B4"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://arcade.grand-challenge.org/arcade/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-08556ee7794836d9-1",
+        "value": [
+          "C3"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://arcade.grand-challenge.org/arcade/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-08556ee7794836d9-1",
+            "value": [
+              "C3"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://arcade.grand-challenge.org/arcade/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -5039,6 +5111,121 @@
       }
     },
     "last_verified": "2026-12-22"
+  },
+  {
+    "scope": "release",
+    "target_id": "r-0a46cf79534eb47a",
+    "fields": {
+      "release_year": {
+        "evidence_id": "p3a-r-0a46cf79534eb47a-1",
+        "value": 2016,
+        "verified_at": "2026-12-24",
+        "source": "https://www.aapm.org/GrandChallenge/LowDoseCT/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-0a46cf79534eb47a-1",
+            "value": 2016,
+            "verified_at": "2026-12-24",
+            "source": "https://www.aapm.org/GrandChallenge/LowDoseCT/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-0a46cf79534eb47a-1",
+        "value": "Low Dose CT",
+        "verified_at": "2026-12-24",
+        "source": "https://www.aapm.org/GrandChallenge/LowDoseCT/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-0a46cf79534eb47a-1",
+            "value": "Low Dose CT",
+            "verified_at": "2026-12-24",
+            "source": "https://www.aapm.org/GrandChallenge/LowDoseCT/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "input_structure": {
+        "evidence_id": "p3a-r-0a46cf79534eb47a-1",
+        "value": "Low-dose CT",
+        "verified_at": "2026-12-24",
+        "source": "https://www.aapm.org/GrandChallenge/LowDoseCT/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-0a46cf79534eb47a-1",
+            "value": "Low-dose CT",
+            "verified_at": "2026-12-24",
+            "source": "https://www.aapm.org/GrandChallenge/LowDoseCT/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "output_structure": {
+        "evidence_id": "p3a-r-0a46cf79534eb47a-1",
+        "value": "Lesion locations in training cases",
+        "verified_at": "2026-12-24",
+        "source": "https://www.aapm.org/GrandChallenge/LowDoseCT/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-0a46cf79534eb47a-1",
+            "value": "Lesion locations in training cases",
+            "verified_at": "2026-12-24",
+            "source": "https://www.aapm.org/GrandChallenge/LowDoseCT/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "original_tasks": {
+        "evidence_id": "p3a-r-0a46cf79534eb47a-1",
+        "value": [
+          "Lesion detection",
+          "Image reconstruction"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.aapm.org/GrandChallenge/LowDoseCT/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-0a46cf79534eb47a-1",
+            "value": [
+              "Lesion detection",
+              "Image reconstruction"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.aapm.org/GrandChallenge/LowDoseCT/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-0a46cf79534eb47a-1",
+        "value": [
+          "C2",
+          "C4"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.aapm.org/GrandChallenge/LowDoseCT/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-0a46cf79534eb47a-1",
+            "value": [
+              "C2",
+              "C4"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.aapm.org/GrandChallenge/LowDoseCT/",
+            "status": "verified_present"
+          }
+        ]
+      }
+    },
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -10530,6 +10717,22 @@
             "status": "verified_present"
           }
         ]
+      },
+      "sample_representation": {
+        "evidence_id": "p3a-r-1515c2195ec2c03b-1",
+        "value": "Kidney CT + kidney and tumour semantic segmentation",
+        "verified_at": "2026-12-24",
+        "source": "https://arxiv.org/abs/1904.00445",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-1515c2195ec2c03b-1",
+            "value": "Kidney CT + kidney and tumour semantic segmentation",
+            "verified_at": "2026-12-24",
+            "source": "https://arxiv.org/abs/1904.00445",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -11781,9 +11984,65 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-169647254adaf6ab-1",
+        "value": "ROSE",
+        "verified_at": "2026-12-24",
+        "source": "https://arxiv.org/abs/2007.05201",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-169647254adaf6ab-1",
+            "value": "ROSE",
+            "verified_at": "2026-12-24",
+            "source": "https://arxiv.org/abs/2007.05201",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-169647254adaf6ab-1",
+        "value": [
+          "B4"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://arxiv.org/abs/2007.05201",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-169647254adaf6ab-1",
+            "value": [
+              "B4"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://arxiv.org/abs/2007.05201",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-169647254adaf6ab-1",
+        "value": [
+          "C3"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://arxiv.org/abs/2007.05201",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-169647254adaf6ab-1",
+            "value": [
+              "C3"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://arxiv.org/abs/2007.05201",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -13303,9 +13562,25 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-18f7f6bc494e0a35-1",
+        "value": "PH2",
+        "verified_at": "2026-12-24",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/24110966/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-18f7f6bc494e0a35-1",
+            "value": "PH2",
+            "verified_at": "2026-12-24",
+            "source": "https://pubmed.ncbi.nlm.nih.gov/24110966/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -14505,6 +14780,22 @@
             ],
             "verified_at": "2026-12-24",
             "source": "https://autopet-ii.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-1a06c5a65bc64b39-1",
+        "value": 2023,
+        "verified_at": "2026-12-24",
+        "source": "https://autopet-ii.grand-challenge.org/timeline/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-1a06c5a65bc64b39-1",
+            "value": 2023,
+            "verified_at": "2026-12-24",
+            "source": "https://autopet-ii.grand-challenge.org/timeline/",
             "status": "verified_present"
           }
         ]
@@ -18344,6 +18635,22 @@
             "status": "verified_present"
           }
         ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-1e3f559f8652bad9-1",
+        "value": 2020,
+        "verified_at": "2026-12-24",
+        "source": "https://www.aapm.org/GrandChallenge/OpenKBP/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-1e3f559f8652bad9-1",
+            "value": 2020,
+            "verified_at": "2026-12-24",
+            "source": "https://www.aapm.org/GrandChallenge/OpenKBP/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -19041,9 +19348,65 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-1eecd2a288b15686-1",
+        "value": "C-NMC 2019",
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/c-nmc-2019/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-1eecd2a288b15686-1",
+            "value": "C-NMC 2019",
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/c-nmc-2019/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-1eecd2a288b15686-1",
+        "value": [
+          "B2"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/c-nmc-2019/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-1eecd2a288b15686-1",
+            "value": [
+              "B2"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/c-nmc-2019/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-1eecd2a288b15686-1",
+        "value": [
+          "C1"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/c-nmc-2019/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-1eecd2a288b15686-1",
+            "value": [
+              "C1"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/c-nmc-2019/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -22398,6 +22761,66 @@
             "status": "verified_present"
           }
         ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-23f8c143af497173-1",
+        "value": 2022,
+        "verified_at": "2026-12-24",
+        "source": "https://hecktor.grand-challenge.org/Timeline/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-23f8c143af497173-1",
+            "value": 2022,
+            "verified_at": "2026-12-24",
+            "source": "https://hecktor.grand-challenge.org/Timeline/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-23f8c143af497173-2",
+        "value": [
+          "B4",
+          "B16"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/37195050/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-23f8c143af497173-2",
+            "value": [
+              "B4",
+              "B16"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://pubmed.ncbi.nlm.nih.gov/37195050/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-23f8c143af497173-2",
+        "value": [
+          "C3",
+          "C18"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/37195050/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-23f8c143af497173-2",
+            "value": [
+              "C3",
+              "C18"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://pubmed.ncbi.nlm.nih.gov/37195050/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -25669,6 +26092,22 @@
             "status": "verified_present"
           }
         ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-282f0ace85b9372b-1",
+        "value": 2019,
+        "verified_at": "2026-12-24",
+        "source": "https://zenodo.org/records/3362845",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-282f0ace85b9372b-1",
+            "value": 2019,
+            "verified_at": "2026-12-24",
+            "source": "https://zenodo.org/records/3362845",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -26571,9 +27010,25 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-298e2764196826f8-1",
+        "value": "DFUC 2020",
+        "verified_at": "2026-12-24",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8320006/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-298e2764196826f8-1",
+            "value": "DFUC 2020",
+            "verified_at": "2026-12-24",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8320006/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -27429,9 +27884,65 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-2ab7f7bba0b9658c-1",
+        "value": "Chest X-ray PA Dataset",
+        "verified_at": "2026-12-24",
+        "source": "https://data.mendeley.com/datasets/jctsfj2sfn/1",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-2ab7f7bba0b9658c-1",
+            "value": "Chest X-ray PA Dataset",
+            "verified_at": "2026-12-24",
+            "source": "https://data.mendeley.com/datasets/jctsfj2sfn/1",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-2ab7f7bba0b9658c-1",
+        "value": [
+          "B2"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://data.mendeley.com/datasets/jctsfj2sfn/1",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-2ab7f7bba0b9658c-1",
+            "value": [
+              "B2"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://data.mendeley.com/datasets/jctsfj2sfn/1",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-2ab7f7bba0b9658c-1",
+        "value": [
+          "C1"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://data.mendeley.com/datasets/jctsfj2sfn/1",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-2ab7f7bba0b9658c-1",
+            "value": [
+              "C1"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://data.mendeley.com/datasets/jctsfj2sfn/1",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-23"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -27700,9 +28211,65 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-2b64ad84ab4f4303-1",
+        "value": "SLN-Breast",
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/sln-breast/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-2b64ad84ab4f4303-1",
+            "value": "SLN-Breast",
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/sln-breast/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-2b64ad84ab4f4303-1",
+        "value": [
+          "B2"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/sln-breast/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-2b64ad84ab4f4303-1",
+            "value": [
+              "B2"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/sln-breast/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-2b64ad84ab4f4303-1",
+        "value": [
+          "C1"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/sln-breast/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-2b64ad84ab4f4303-1",
+            "value": [
+              "C1"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/sln-breast/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -30778,9 +31345,45 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-2f8a0007762a3123-1",
+        "value": "Hungarian-Colorectal-Screening",
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/hungarian-colorectal-screening/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-2f8a0007762a3123-1",
+            "value": "Hungarian-Colorectal-Screening",
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/hungarian-colorectal-screening/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-2f8a0007762a3123-1",
+        "value": [
+          "B2"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/hungarian-colorectal-screening/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-2f8a0007762a3123-1",
+            "value": [
+              "B2"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/hungarian-colorectal-screening/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -32880,6 +33483,66 @@
             "status": "verified_present"
           }
         ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-320c5602722fcaf1-1",
+        "value": 2019,
+        "verified_at": "2026-12-24",
+        "source": "https://www.med.upenn.edu/cbica/brats-2019/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-320c5602722fcaf1-1",
+            "value": 2019,
+            "verified_at": "2026-12-24",
+            "source": "https://www.med.upenn.edu/cbica/brats-2019/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-320c5602722fcaf1-2",
+        "value": [
+          "B4",
+          "B16"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.med.upenn.edu/cbica/brats2019/data.html",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-320c5602722fcaf1-2",
+            "value": [
+              "B4",
+              "B16"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.med.upenn.edu/cbica/brats2019/data.html",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-320c5602722fcaf1-2",
+        "value": [
+          "C3",
+          "C18"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.med.upenn.edu/cbica/brats2019/data.html",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-320c5602722fcaf1-2",
+            "value": [
+              "C3",
+              "C18"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.med.upenn.edu/cbica/brats2019/data.html",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -33426,6 +34089,26 @@
           {
             "evidence_id": "ev-82b09db1ba6d881d",
             "value": "Lung-Fused-CT-Pathology",
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-32677c53f7409ecf-1",
+        "value": [
+          "C3"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-32677c53f7409ecf-1",
+            "value": [
+              "C3"
+            ],
             "verified_at": "2026-12-24",
             "source": "https://www.cancerimagingarchive.net/collection/lung-fused-ct-pathology/",
             "status": "verified_present"
@@ -34438,9 +35121,25 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-32f32c78c7ac643d-1",
+        "value": "DLBCL-Morphology",
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/dlbcl-morphology/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-32f32c78c7ac643d-1",
+            "value": "DLBCL-Morphology",
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/dlbcl-morphology/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -35269,6 +35968,22 @@
             "value": "https://pengwin.grand-challenge.org/",
             "verified_at": "2026-12-24",
             "source": "https://pengwin.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-33c8710eb8eae591-1",
+        "value": 2024,
+        "verified_at": "2026-12-24",
+        "source": "https://zenodo.org/records/10927452",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-33c8710eb8eae591-1",
+            "value": 2024,
+            "verified_at": "2026-12-24",
+            "source": "https://zenodo.org/records/10927452",
             "status": "verified_present"
           }
         ]
@@ -36772,6 +37487,46 @@
             "status": "verified_present"
           }
         ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-367769178ec35f3b-1",
+        "value": [
+          "B5"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "http://vision.seecs.edu.pk/CEPHA29/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-367769178ec35f3b-1",
+            "value": [
+              "B5"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "http://vision.seecs.edu.pk/CEPHA29/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-367769178ec35f3b-1",
+        "value": [
+          "C2"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "http://vision.seecs.edu.pk/CEPHA29/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-367769178ec35f3b-1",
+            "value": [
+              "C2"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "http://vision.seecs.edu.pk/CEPHA29/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -37075,9 +37830,65 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-372c4fc48c9e073b-1",
+        "value": "AML-Cytomorphology_LMU",
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/aml-cytomorphology_lmu/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-372c4fc48c9e073b-1",
+            "value": "AML-Cytomorphology_LMU",
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/aml-cytomorphology_lmu/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-372c4fc48c9e073b-1",
+        "value": [
+          "B2"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/aml-cytomorphology_lmu/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-372c4fc48c9e073b-1",
+            "value": [
+              "B2"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/aml-cytomorphology_lmu/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-372c4fc48c9e073b-1",
+        "value": [
+          "C1"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/aml-cytomorphology_lmu/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-372c4fc48c9e073b-1",
+            "value": [
+              "C1"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/aml-cytomorphology_lmu/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -37652,9 +38463,25 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-382cf8367373ec80-1",
+        "value": "TIL-WSI-TCGA",
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/analysis-result/til-wsi-tcga/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-382cf8367373ec80-1",
+            "value": "TIL-WSI-TCGA",
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/analysis-result/til-wsi-tcga/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -41456,6 +42283,38 @@
             "status": "verified_present"
           }
         ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-3cd268e9762c791b-1",
+        "value": 2016,
+        "verified_at": "2026-12-24",
+        "source": "https://competitions.codalab.org/competitions/17094",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-3cd268e9762c791b-1",
+            "value": 2016,
+            "verified_at": "2026-12-24",
+            "source": "https://competitions.codalab.org/competitions/17094",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "sample_representation": {
+        "evidence_id": "p3a-r-3cd268e9762c791b-2",
+        "value": "CT + liver and lesion masks",
+        "verified_at": "2026-12-24",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10631490/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-3cd268e9762c791b-2",
+            "value": "CT + liver and lesion masks",
+            "verified_at": "2026-12-24",
+            "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10631490/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -44369,6 +45228,26 @@
             "status": "verified_present"
           }
         ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-4192e9a062efd2f9-1",
+        "value": [
+          "C2"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://physionet.org/content/reflacx-xray-localization/1.0.0/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-4192e9a062efd2f9-1",
+            "value": [
+              "C2"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://physionet.org/content/reflacx-xray-localization/1.0.0/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -45670,6 +46549,26 @@
           {
             "evidence_id": "phase2a-r-447f19981448a332",
             "value": "NSCLC-Radiomics",
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-447f19981448a332-1",
+        "value": [
+          "B16"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-447f19981448a332-1",
+            "value": [
+              "B16"
+            ],
             "verified_at": "2026-12-24",
             "source": "https://www.cancerimagingarchive.net/collection/nsclc-radiomics/",
             "status": "verified_present"
@@ -50745,6 +51644,28 @@
             "status": "verified_present"
           }
         ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-4e5f070dbde02dce-1",
+        "value": [
+          "B2",
+          "B3"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://physionet.org/content/vindr-mammo/1.0.0/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-4e5f070dbde02dce-1",
+            "value": [
+              "B2",
+              "B3"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://physionet.org/content/vindr-mammo/1.0.0/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -53309,6 +54230,66 @@
             "status": "verified_present"
           }
         ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-51271cf519f4dd14-1",
+        "value": 2018,
+        "verified_at": "2026-12-24",
+        "source": "https://www.med.upenn.edu/cbica/brats2018.html",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-51271cf519f4dd14-1",
+            "value": 2018,
+            "verified_at": "2026-12-24",
+            "source": "https://www.med.upenn.edu/cbica/brats2018.html",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-51271cf519f4dd14-2",
+        "value": [
+          "B4",
+          "B16"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.med.upenn.edu/cbica/brats2018/data.html",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-51271cf519f4dd14-2",
+            "value": [
+              "B4",
+              "B16"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.med.upenn.edu/cbica/brats2018/data.html",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-51271cf519f4dd14-2",
+        "value": [
+          "C3",
+          "C18"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.med.upenn.edu/cbica/brats2018/data.html",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-51271cf519f4dd14-2",
+            "value": [
+              "C3",
+              "C18"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.med.upenn.edu/cbica/brats2018/data.html",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -54727,6 +55708,22 @@
             ],
             "verified_at": "2026-12-24",
             "source": "https://github.com/JunMa11/FLARE/blob/main/README.md",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-52a42cd843f3c584-1",
+        "value": 2021,
+        "verified_at": "2026-12-24",
+        "source": "https://flare.grand-challenge.org/FLARE21/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-52a42cd843f3c584-1",
+            "value": 2021,
+            "verified_at": "2026-12-24",
+            "source": "https://flare.grand-challenge.org/FLARE21/",
             "status": "verified_present"
           }
         ]
@@ -58794,9 +59791,69 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-5acc218b1843cb36-1",
+        "value": "VinDr-CXR",
+        "verified_at": "2026-12-24",
+        "source": "https://physionet.org/content/vindr-cxr/1.0.0/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-5acc218b1843cb36-1",
+            "value": "VinDr-CXR",
+            "verified_at": "2026-12-24",
+            "source": "https://physionet.org/content/vindr-cxr/1.0.0/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-5acc218b1843cb36-1",
+        "value": [
+          "B3",
+          "B2"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://physionet.org/content/vindr-cxr/1.0.0/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-5acc218b1843cb36-1",
+            "value": [
+              "B3",
+              "B2"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://physionet.org/content/vindr-cxr/1.0.0/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-5acc218b1843cb36-1",
+        "value": [
+          "C2",
+          "C1"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://physionet.org/content/vindr-cxr/1.0.0/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-5acc218b1843cb36-1",
+            "value": [
+              "C2",
+              "C1"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://physionet.org/content/vindr-cxr/1.0.0/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-23"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -59724,6 +60781,22 @@
             "value": [
               "B4"
             ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.zmic.org.cn/care_2024/track5/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-5bbc88a1762b69a3-1",
+        "value": 2024,
+        "verified_at": "2026-12-24",
+        "source": "https://www.zmic.org.cn/care_2024/track5/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-5bbc88a1762b69a3-1",
+            "value": 2024,
             "verified_at": "2026-12-24",
             "source": "https://www.zmic.org.cn/care_2024/track5/",
             "status": "verified_present"
@@ -64370,6 +65443,22 @@
             "status": "verified_present"
           }
         ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-63c7051904b8ae3d-1",
+        "value": 2017,
+        "verified_at": "2026-12-24",
+        "source": "https://www.creatis.insa-lyon.fr/Challenge/acdc/contest.html",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-63c7051904b8ae3d-1",
+            "value": 2017,
+            "verified_at": "2026-12-24",
+            "source": "https://www.creatis.insa-lyon.fr/Challenge/acdc/contest.html",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -65495,9 +66584,65 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-65546ddf961991cf-1",
+        "value": "Bone Marrow Cytomorphology",
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/bone-marrow-cytomorphology_mll_helmholtz_fraunhofer/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-65546ddf961991cf-1",
+            "value": "Bone Marrow Cytomorphology",
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/bone-marrow-cytomorphology_mll_helmholtz_fraunhofer/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-65546ddf961991cf-1",
+        "value": [
+          "B2"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/bone-marrow-cytomorphology_mll_helmholtz_fraunhofer/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-65546ddf961991cf-1",
+            "value": [
+              "B2"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/bone-marrow-cytomorphology_mll_helmholtz_fraunhofer/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-65546ddf961991cf-1",
+        "value": [
+          "C1"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/bone-marrow-cytomorphology_mll_helmholtz_fraunhofer/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-65546ddf961991cf-1",
+            "value": [
+              "C1"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/bone-marrow-cytomorphology_mll_helmholtz_fraunhofer/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -67449,6 +68594,46 @@
             "status": "verified_present"
           }
         ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-685b2ecb96b7e33f-1",
+        "value": [
+          "B2"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/spie-aapm-lung-ct-challenge/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-685b2ecb96b7e33f-1",
+            "value": [
+              "B2"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/spie-aapm-lung-ct-challenge/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-685b2ecb96b7e33f-1",
+        "value": [
+          "C1"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/spie-aapm-lung-ct-challenge/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-685b2ecb96b7e33f-1",
+            "value": [
+              "C1"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/spie-aapm-lung-ct-challenge/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -67661,6 +68846,66 @@
             "value": "https://hecktor.grand-challenge.org/",
             "verified_at": "2026-12-24",
             "source": "https://hecktor.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-687a98250bf59de3-1",
+        "value": 2022,
+        "verified_at": "2026-12-24",
+        "source": "https://hecktor.grand-challenge.org/Timeline/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-687a98250bf59de3-1",
+            "value": 2022,
+            "verified_at": "2026-12-24",
+            "source": "https://hecktor.grand-challenge.org/Timeline/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-687a98250bf59de3-2",
+        "value": [
+          "B4",
+          "B16"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/37195050/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-687a98250bf59de3-2",
+            "value": [
+              "B4",
+              "B16"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://pubmed.ncbi.nlm.nih.gov/37195050/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-687a98250bf59de3-2",
+        "value": [
+          "C3",
+          "C18"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/37195050/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-687a98250bf59de3-2",
+            "value": [
+              "C3",
+              "C18"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://pubmed.ncbi.nlm.nih.gov/37195050/",
             "status": "verified_present"
           }
         ]
@@ -69958,6 +71203,22 @@
             "status": "verified_present"
           }
         ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-6b292a5d2dc36e8d-1",
+        "value": 2022,
+        "verified_at": "2026-12-24",
+        "source": "https://zenodo.org/records/6802614",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-6b292a5d2dc36e8d-1",
+            "value": 2022,
+            "verified_at": "2026-12-24",
+            "source": "https://zenodo.org/records/6802614",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -70226,6 +71487,46 @@
           {
             "evidence_id": "phase2a-r-6c1d95b7682ca8aa",
             "value": "Lung-PET-CT-Dx",
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/lung-pet-ct-dx/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-6c1d95b7682ca8aa-1",
+        "value": [
+          "B3"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/lung-pet-ct-dx/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-6c1d95b7682ca8aa-1",
+            "value": [
+              "B3"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/lung-pet-ct-dx/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-6c1d95b7682ca8aa-1",
+        "value": [
+          "C2"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/lung-pet-ct-dx/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-6c1d95b7682ca8aa-1",
+            "value": [
+              "C2"
+            ],
             "verified_at": "2026-12-24",
             "source": "https://www.cancerimagingarchive.net/collection/lung-pet-ct-dx/",
             "status": "verified_present"
@@ -71569,6 +72870,38 @@
             "status": "verified_present"
           }
         ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-6d500f4558304150-1",
+        "value": 2022,
+        "verified_at": "2026-12-24",
+        "source": "https://flare22.grand-challenge.org/Home/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-6d500f4558304150-1",
+            "value": 2022,
+            "verified_at": "2026-12-24",
+            "source": "https://flare22.grand-challenge.org/Home/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "sample_representation": {
+        "evidence_id": "p3a-r-6d500f4558304150-2",
+        "value": "Labelled abdominal CT + 13 organ masks",
+        "verified_at": "2026-12-24",
+        "source": "https://github.com/JunMa11/FLARE/blob/main/README.md",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-6d500f4558304150-2",
+            "value": "Labelled abdominal CT + 13 organ masks",
+            "verified_at": "2026-12-24",
+            "source": "https://github.com/JunMa11/FLARE/blob/main/README.md",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -71800,9 +73133,45 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-6d883cd58fdd86c4-1",
+        "value": "Pan-Cancer-Nuclei-Seg",
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/analysis-result/pan-cancer-nuclei-seg/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-6d883cd58fdd86c4-1",
+            "value": "Pan-Cancer-Nuclei-Seg",
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/analysis-result/pan-cancer-nuclei-seg/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-6d883cd58fdd86c4-1",
+        "value": [
+          "C3"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/analysis-result/pan-cancer-nuclei-seg/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-6d883cd58fdd86c4-1",
+            "value": [
+              "C3"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/analysis-result/pan-cancer-nuclei-seg/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -72893,6 +74262,22 @@
             "status": "verified_present"
           }
         ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-6eb63a0c48cb918d-1",
+        "value": 2022,
+        "verified_at": "2026-12-24",
+        "source": "https://zenodo.org/records/7153326",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-6eb63a0c48cb918d-1",
+            "value": 2022,
+            "verified_at": "2026-12-24",
+            "source": "https://zenodo.org/records/7153326",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -73678,9 +75063,25 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-70132a8bbaa7b2fc-1",
+        "value": "MED-NODE",
+        "verified_at": "2026-12-24",
+        "source": "https://www.cs.rug.nl/~imaging/databases/melanoma_naevi/index.html",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-70132a8bbaa7b2fc-1",
+            "value": "MED-NODE",
+            "verified_at": "2026-12-24",
+            "source": "https://www.cs.rug.nl/~imaging/databases/melanoma_naevi/index.html",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -74966,6 +76367,62 @@
             "evidence_id": "ev-1fea813dd7885caa",
             "value": [
               "Landmark detection"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://cl-detection2023.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-71eadc71f7a28d0d-1",
+        "value": 2023,
+        "verified_at": "2026-12-24",
+        "source": "https://cl-detection2023.grand-challenge.org/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-71eadc71f7a28d0d-1",
+            "value": 2023,
+            "verified_at": "2026-12-24",
+            "source": "https://cl-detection2023.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-71eadc71f7a28d0d-1",
+        "value": [
+          "B5"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://cl-detection2023.grand-challenge.org/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-71eadc71f7a28d0d-1",
+            "value": [
+              "B5"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://cl-detection2023.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-71eadc71f7a28d0d-1",
+        "value": [
+          "C2"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://cl-detection2023.grand-challenge.org/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-71eadc71f7a28d0d-1",
+            "value": [
+              "C2"
             ],
             "verified_at": "2026-12-24",
             "source": "https://cl-detection2023.grand-challenge.org/",
@@ -77757,6 +79214,22 @@
             "status": "verified_present"
           }
         ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-773655dec54155ee-1",
+        "value": 2019,
+        "verified_at": "2026-12-24",
+        "source": "https://verse2019.grand-challenge.org/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-773655dec54155ee-1",
+            "value": 2019,
+            "verified_at": "2026-12-24",
+            "source": "https://verse2019.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -80368,9 +81841,67 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-7b6d560041fbeafe-1",
+        "value": "HNSCC-mIF-mIHC",
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-7b6d560041fbeafe-1",
+            "value": "HNSCC-mIF-mIHC",
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-7b6d560041fbeafe-1",
+        "value": [
+          "B2"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-7b6d560041fbeafe-1",
+            "value": [
+              "B2"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-7b6d560041fbeafe-1",
+        "value": [
+          "C1",
+          "C16"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-7b6d560041fbeafe-1",
+            "value": [
+              "C1",
+              "C16"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -81246,6 +82777,22 @@
           {
             "evidence_id": "phase2a-physio-r-7c17108a9049e653",
             "value": "One or more DICOM views + One radiology report",
+            "verified_at": "2026-12-24",
+            "source": "https://physionet.org/content/mimic-cxr/2.0.0/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "data_collection_period": {
+        "evidence_id": "p3a-collection-r-7c17108a9049e653",
+        "value": "2011–2016",
+        "verified_at": "2026-12-24",
+        "source": "https://physionet.org/content/mimic-cxr/2.0.0/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-collection-r-7c17108a9049e653",
+            "value": "2011–2016",
             "verified_at": "2026-12-24",
             "source": "https://physionet.org/content/mimic-cxr/2.0.0/",
             "status": "verified_present"
@@ -83571,6 +85118,22 @@
             "status": "verified_present"
           }
         ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-7e58c60285f01493-1",
+        "value": 2023,
+        "verified_at": "2026-12-24",
+        "source": "https://toothfairy.grand-challenge.org/important-dates/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-7e58c60285f01493-1",
+            "value": 2023,
+            "verified_at": "2026-12-24",
+            "source": "https://toothfairy.grand-challenge.org/important-dates/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -85285,6 +86848,22 @@
             "status": "verified_present"
           }
         ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-80db79fc9a5cabbb-1",
+        "value": 2009,
+        "verified_at": "2026-12-24",
+        "source": "https://www.na-mic.org/wiki/2009_prostate_segmentation_challenge_MICCAI",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-80db79fc9a5cabbb-1",
+            "value": 2009,
+            "verified_at": "2026-12-24",
+            "source": "https://www.na-mic.org/wiki/2009_prostate_segmentation_challenge_MICCAI",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -86786,6 +88365,28 @@
           {
             "evidence_id": "ev-d46ddec26842be4d",
             "value": true,
+            "verified_at": "2026-12-24",
+            "source": "https://tdsc-abus2023.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-825eefe3c2cf6d50-1",
+        "value": [
+          "B2",
+          "B4"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://tdsc-abus2023.grand-challenge.org/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-825eefe3c2cf6d50-1",
+            "value": [
+              "B2",
+              "B4"
+            ],
             "verified_at": "2026-12-24",
             "source": "https://tdsc-abus2023.grand-challenge.org/",
             "status": "verified_present"
@@ -88499,6 +90100,101 @@
   },
   {
     "scope": "release",
+    "target_id": "r-85a0ad1a8de30978",
+    "fields": {
+      "release_year": {
+        "evidence_id": "p3a-r-85a0ad1a8de30978-1",
+        "value": 2018,
+        "verified_at": "2026-12-24",
+        "source": "https://lumic.grand-challenge.org/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-85a0ad1a8de30978-1",
+            "value": 2018,
+            "verified_at": "2026-12-24",
+            "source": "https://lumic.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-85a0ad1a8de30978-1",
+        "value": "LUMIC",
+        "verified_at": "2026-12-24",
+        "source": "https://lumic.grand-challenge.org/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-85a0ad1a8de30978-1",
+            "value": "LUMIC",
+            "verified_at": "2026-12-24",
+            "source": "https://lumic.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "input_structure": {
+        "evidence_id": "p3a-r-85a0ad1a8de30978-1",
+        "value": "Digital phantom lung CT",
+        "verified_at": "2026-12-24",
+        "source": "https://lumic.grand-challenge.org/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-85a0ad1a8de30978-1",
+            "value": "Digital phantom lung CT",
+            "verified_at": "2026-12-24",
+            "source": "https://lumic.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "original_tasks": {
+        "evidence_id": "p3a-r-85a0ad1a8de30978-1",
+        "value": [
+          "Image registration"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://lumic.grand-challenge.org/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-85a0ad1a8de30978-1",
+            "value": [
+              "Image registration"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://lumic.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-85a0ad1a8de30978-1",
+        "value": [
+          "C4"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://lumic.grand-challenge.org/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-85a0ad1a8de30978-1",
+            "value": [
+              "C4"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://lumic.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
+      }
+    },
+    "last_verified": "2026-12-24"
+  },
+  {
+    "scope": "release",
     "target_id": "r-85a57a0b4b7f6f5e",
     "fields": {
       "imaging_modality": {
@@ -90021,6 +91717,109 @@
             "status": "verified_present"
           }
         ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-878b7ea009f94896-1",
+        "value": [
+          "C3"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/lctsc/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-878b7ea009f94896-1",
+            "value": [
+              "C3"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/lctsc/",
+            "status": "verified_present"
+          }
+        ]
+      }
+    },
+    "last_verified": "2026-12-24"
+  },
+  {
+    "scope": "release",
+    "target_id": "r-87c011dab5120934",
+    "fields": {
+      "release_year": {
+        "evidence_id": "p3a-r-87c011dab5120934-1",
+        "value": 2022,
+        "verified_at": "2026-12-24",
+        "source": "https://p2ilf.grand-challenge.org/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-87c011dab5120934-1",
+            "value": 2022,
+            "verified_at": "2026-12-24",
+            "source": "https://p2ilf.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-87c011dab5120934-1",
+        "value": "P2ILF",
+        "verified_at": "2026-12-24",
+        "source": "https://p2ilf.grand-challenge.org/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-87c011dab5120934-1",
+            "value": "P2ILF",
+            "verified_at": "2026-12-24",
+            "source": "https://p2ilf.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "original_tasks": {
+        "evidence_id": "p3a-r-87c011dab5120934-1",
+        "value": [
+          "Landmark detection",
+          "Registration"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://p2ilf.grand-challenge.org/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-87c011dab5120934-1",
+            "value": [
+              "Landmark detection",
+              "Registration"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://p2ilf.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-87c011dab5120934-1",
+        "value": [
+          "C2",
+          "C4"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://p2ilf.grand-challenge.org/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-87c011dab5120934-1",
+            "value": [
+              "C2",
+              "C4"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://p2ilf.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -90773,9 +92572,65 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-88de31bfcf033761-1",
+        "value": "Ovarian Bevacizumab Response",
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/ovarian-bevacizumab-response/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-88de31bfcf033761-1",
+            "value": "Ovarian Bevacizumab Response",
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/ovarian-bevacizumab-response/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-88de31bfcf033761-1",
+        "value": [
+          "B16"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/ovarian-bevacizumab-response/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-88de31bfcf033761-1",
+            "value": [
+              "B16"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/ovarian-bevacizumab-response/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-88de31bfcf033761-1",
+        "value": [
+          "C18"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/ovarian-bevacizumab-response/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-88de31bfcf033761-1",
+            "value": [
+              "C18"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/ovarian-bevacizumab-response/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -92731,6 +94586,26 @@
           {
             "evidence_id": "phase2a-r-8a5741c21124e3ac",
             "value": "LIDC-IDRI",
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/lidc-idri/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-8a5741c21124e3ac-1",
+        "value": [
+          "C2"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/lidc-idri/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-8a5741c21124e3ac-1",
+            "value": [
+              "C2"
+            ],
             "verified_at": "2026-12-24",
             "source": "https://www.cancerimagingarchive.net/collection/lidc-idri/",
             "status": "verified_present"
@@ -94812,6 +96687,22 @@
           {
             "evidence_id": "ev-2cbf839851a7d37a",
             "value": "https://verse2020.grand-challenge.org/",
+            "verified_at": "2026-12-24",
+            "source": "https://verse2020.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-8d8071dc4668d604-1",
+        "value": 2020,
+        "verified_at": "2026-12-24",
+        "source": "https://verse2020.grand-challenge.org/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-8d8071dc4668d604-1",
+            "value": 2020,
             "verified_at": "2026-12-24",
             "source": "https://verse2020.grand-challenge.org/",
             "status": "verified_present"
@@ -100516,6 +102407,22 @@
             "status": "verified_present"
           }
         ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-98a679bfa4622ca8-1",
+        "value": 2020,
+        "verified_at": "2026-12-24",
+        "source": "https://zenodo.org/records/4269852",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-98a679bfa4622ca8-1",
+            "value": 2020,
+            "verified_at": "2026-12-24",
+            "source": "https://zenodo.org/records/4269852",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -102465,6 +104372,58 @@
               "Detection",
               "Localization"
             ],
+            "verified_at": "2026-12-24",
+            "source": "https://a-afma.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-9c7eee18898d4104-1",
+        "value": 2020,
+        "verified_at": "2026-12-24",
+        "source": "https://a-afma.grand-challenge.org/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-9c7eee18898d4104-1",
+            "value": 2020,
+            "verified_at": "2026-12-24",
+            "source": "https://a-afma.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-9c7eee18898d4104-1",
+        "value": [
+          "C2"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://a-afma.grand-challenge.org/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-9c7eee18898d4104-1",
+            "value": [
+              "C2"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://a-afma.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "output_structure": {
+        "evidence_id": "p3a-r-9c7eee18898d4104-1",
+        "value": "Amniotic fluid and maternal bladder detection or measurement landmarks",
+        "verified_at": "2026-12-24",
+        "source": "https://a-afma.grand-challenge.org/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-9c7eee18898d4104-1",
+            "value": "Amniotic fluid and maternal bladder detection or measurement landmarks",
             "verified_at": "2026-12-24",
             "source": "https://a-afma.grand-challenge.org/",
             "status": "verified_present"
@@ -104596,6 +106555,26 @@
           {
             "evidence_id": "ev-d2de059f776af037",
             "value": "RIDER-LungCT-Seg",
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-a1a4b9d7fc11b4bb-1",
+        "value": [
+          "C3"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-a1a4b9d7fc11b4bb-1",
+            "value": [
+              "C3"
+            ],
             "verified_at": "2026-12-24",
             "source": "https://www.cancerimagingarchive.net/analysis-result/rider-lungct-seg/",
             "status": "verified_present"
@@ -106873,6 +108852,22 @@
             ],
             "verified_at": "2026-12-24",
             "source": "https://autopet.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-a3cacf203dc6d7b9-1",
+        "value": 2022,
+        "verified_at": "2026-12-24",
+        "source": "https://autopet.grand-challenge.org/Timeline/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-a3cacf203dc6d7b9-1",
+            "value": 2022,
+            "verified_at": "2026-12-24",
+            "source": "https://autopet.grand-challenge.org/Timeline/",
             "status": "verified_present"
           }
         ]
@@ -110043,9 +112038,65 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-a93b43a614cd22d2-1",
+        "value": "Post-NAT-BRCA",
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/post-nat-brca/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-a93b43a614cd22d2-1",
+            "value": "Post-NAT-BRCA",
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/post-nat-brca/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-a93b43a614cd22d2-1",
+        "value": [
+          "B2"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/post-nat-brca/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-a93b43a614cd22d2-1",
+            "value": [
+              "B2"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/post-nat-brca/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-a93b43a614cd22d2-1",
+        "value": [
+          "C1"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/post-nat-brca/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-a93b43a614cd22d2-1",
+            "value": [
+              "C1"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/post-nat-brca/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -115510,6 +117561,22 @@
             "status": "verified_present"
           }
         ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-b10ff5178a534a31-1",
+        "value": 2023,
+        "verified_at": "2026-12-24",
+        "source": "https://autopet-ii.grand-challenge.org/timeline/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-b10ff5178a534a31-1",
+            "value": 2023,
+            "verified_at": "2026-12-24",
+            "source": "https://autopet-ii.grand-challenge.org/timeline/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -116761,6 +118828,42 @@
           {
             "evidence_id": "ev-7beb6c44d16411e6",
             "value": "Moscow hospitals",
+            "verified_at": "2026-12-24",
+            "source": "https://www.kaggle.com/api/v1/datasets/view/soham1024/chest-ct-scans-with-covid19",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-b27f1fce06641862-1",
+        "value": [
+          "B4"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.kaggle.com/api/v1/datasets/view/soham1024/chest-ct-scans-with-covid19",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-b27f1fce06641862-1",
+            "value": [
+              "B4"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.kaggle.com/api/v1/datasets/view/soham1024/chest-ct-scans-with-covid19",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "data_collection_period": {
+        "evidence_id": "p3a-collection-r-b27f1fce06641862",
+        "value": "2020-03-01 to 2020-04-25",
+        "verified_at": "2026-12-24",
+        "source": "https://www.kaggle.com/api/v1/datasets/view/soham1024/chest-ct-scans-with-covid19",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-collection-r-b27f1fce06641862",
+            "value": "2020-03-01 to 2020-04-25",
             "verified_at": "2026-12-24",
             "source": "https://www.kaggle.com/api/v1/datasets/view/soham1024/chest-ct-scans-with-covid19",
             "status": "verified_present"
@@ -118052,9 +120155,65 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-b3a154d79f330577-1",
+        "value": "Osteosarcoma Tumor Assessment",
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/osteosarcoma-tumor-assessment/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-b3a154d79f330577-1",
+            "value": "Osteosarcoma Tumor Assessment",
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/osteosarcoma-tumor-assessment/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-b3a154d79f330577-1",
+        "value": [
+          "B2"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/osteosarcoma-tumor-assessment/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-b3a154d79f330577-1",
+            "value": [
+              "B2"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/osteosarcoma-tumor-assessment/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-b3a154d79f330577-1",
+        "value": [
+          "C1"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/osteosarcoma-tumor-assessment/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-b3a154d79f330577-1",
+            "value": [
+              "C1"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/osteosarcoma-tumor-assessment/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -122056,6 +124215,46 @@
             "status": "verified_present"
           }
         ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-b871a602d150fc0d-1",
+        "value": [
+          "B2"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://physionet.org/content/egd-cxr/1.0.0/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-b871a602d150fc0d-1",
+            "value": [
+              "B2"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://physionet.org/content/egd-cxr/1.0.0/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-b871a602d150fc0d-1",
+        "value": [
+          "C1"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://physionet.org/content/egd-cxr/1.0.0/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-b871a602d150fc0d-1",
+            "value": [
+              "C1"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://physionet.org/content/egd-cxr/1.0.0/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -123011,9 +125210,25 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-b8cb4ba17b9bfab1-1",
+        "value": "SN-AM",
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/sn-am/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-b8cb4ba17b9bfab1-1",
+            "value": "SN-AM",
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/sn-am/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -123348,6 +125563,22 @@
             "value": "Registration required",
             "verified_at": "2026-12-24",
             "source": "https://atlas-challenge.u-bourgogne.fr/dataset",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-b8e8cadb8d798d95-1",
+        "value": 2023,
+        "verified_at": "2026-12-24",
+        "source": "https://atlas-challenge.u-bourgogne.fr/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-b8e8cadb8d798d95-1",
+            "value": 2023,
+            "verified_at": "2026-12-24",
+            "source": "https://atlas-challenge.u-bourgogne.fr/",
             "status": "verified_present"
           }
         ]
@@ -127135,6 +129366,22 @@
             "status": "verified_present"
           }
         ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-bd39d3adf1204f8d-1",
+        "value": 2018,
+        "verified_at": "2026-12-24",
+        "source": "https://www.nih.gov/news-events/news-releases/nih-clinical-center-releases-dataset-32000-ct-images",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-bd39d3adf1204f8d-1",
+            "value": 2018,
+            "verified_at": "2026-12-24",
+            "source": "https://www.nih.gov/news-events/news-releases/nih-clinical-center-releases-dataset-32000-ct-images",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -127333,6 +129580,22 @@
             "value": [
               "B4"
             ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.zmic.org.cn/care_2024/track4/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-bdb79f4b1df9d5ec-1",
+        "value": 2024,
+        "verified_at": "2026-12-24",
+        "source": "https://www.zmic.org.cn/care_2024/track4/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-bdb79f4b1df9d5ec-1",
+            "value": 2024,
             "verified_at": "2026-12-24",
             "source": "https://www.zmic.org.cn/care_2024/track4/",
             "status": "verified_present"
@@ -128627,9 +130890,65 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-beab487b7d6899b7-1",
+        "value": "LUAD-CT-Survival",
+        "verified_at": "2026-12-24",
+        "source": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-beab487b7d6899b7-1",
+            "value": "LUAD-CT-Survival",
+            "verified_at": "2026-12-24",
+            "source": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-beab487b7d6899b7-1",
+        "value": [
+          "B16"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-beab487b7d6899b7-1",
+            "value": [
+              "B16"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-beab487b7d6899b7-1",
+        "value": [
+          "C1"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-beab487b7d6899b7-1",
+            "value": [
+              "C1"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=24284406",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-23"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -130237,6 +132556,26 @@
             "status": "verified_present"
           }
         ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-c2a340d9cc1a2f41-1",
+        "value": [
+          "C1"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.kaggle.com/api/v1/datasets/view/salmansajid05/oral-diseases",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-c2a340d9cc1a2f41-1",
+            "value": [
+              "C1"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.kaggle.com/api/v1/datasets/view/salmansajid05/oral-diseases",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -130597,9 +132936,25 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-c2be547a7a5f499e-1",
+        "value": "MIDOG2022",
+        "verified_at": "2026-12-24",
+        "source": "https://midog.deepmicroscopy.org/2022/the-dataset",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-c2be547a7a5f499e-1",
+            "value": "MIDOG2022",
+            "verified_at": "2026-12-24",
+            "source": "https://midog.deepmicroscopy.org/2022/the-dataset",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -135541,9 +137896,69 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-c83a8a69df02243a-1",
+        "value": "HER2 tumor ROIs",
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/her2-tumor-rois/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-c83a8a69df02243a-1",
+            "value": "HER2 tumor ROIs",
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/her2-tumor-rois/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-c83a8a69df02243a-1",
+        "value": [
+          "B2",
+          "B16"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/her2-tumor-rois/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-c83a8a69df02243a-1",
+            "value": [
+              "B2",
+              "B16"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/her2-tumor-rois/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-c83a8a69df02243a-1",
+        "value": [
+          "C1",
+          "C18"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/her2-tumor-rois/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-c83a8a69df02243a-1",
+            "value": [
+              "C1",
+              "C18"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/her2-tumor-rois/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -135744,9 +138159,65 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-c85457b5a9611bca-1",
+        "value": "CheXmask",
+        "verified_at": "2026-12-24",
+        "source": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-c85457b5a9611bca-1",
+            "value": "CheXmask",
+            "verified_at": "2026-12-24",
+            "source": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-c85457b5a9611bca-1",
+        "value": [
+          "B4"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-c85457b5a9611bca-1",
+            "value": [
+              "B4"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-c85457b5a9611bca-1",
+        "value": [
+          "C3"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-c85457b5a9611bca-1",
+            "value": [
+              "C3"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-23"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -139913,9 +142384,65 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-cec623fed2d14156-1",
+        "value": "CholecT50",
+        "verified_at": "2026-12-24",
+        "source": "https://github.com/CAMMA-public/cholect50/blob/master/README.md?plain=1",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-cec623fed2d14156-1",
+            "value": "CholecT50",
+            "verified_at": "2026-12-24",
+            "source": "https://github.com/CAMMA-public/cholect50/blob/master/README.md?plain=1",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-cec623fed2d14156-2",
+        "value": [
+          "B2"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://github.com/CAMMA-public/cholect50",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-cec623fed2d14156-2",
+            "value": [
+              "B2"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://github.com/CAMMA-public/cholect50",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-cec623fed2d14156-2",
+        "value": [
+          "C1"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://github.com/CAMMA-public/cholect50",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-cec623fed2d14156-2",
+            "value": [
+              "C1"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://github.com/CAMMA-public/cholect50",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -142650,9 +145177,65 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-d335075043b2e87f-1",
+        "value": "EndoVis23-PitVis",
+        "verified_at": "2026-12-24",
+        "source": "https://huggingface.co/datasets/drdreets/PitVis-2023",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-d335075043b2e87f-1",
+            "value": "EndoVis23-PitVis",
+            "verified_at": "2026-12-24",
+            "source": "https://huggingface.co/datasets/drdreets/PitVis-2023",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-d335075043b2e87f-1",
+        "value": [
+          "B2"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://huggingface.co/datasets/drdreets/PitVis-2023",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-d335075043b2e87f-1",
+            "value": [
+              "B2"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://huggingface.co/datasets/drdreets/PitVis-2023",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-d335075043b2e87f-1",
+        "value": [
+          "C1"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://huggingface.co/datasets/drdreets/PitVis-2023",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-d335075043b2e87f-1",
+            "value": [
+              "C1"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://huggingface.co/datasets/drdreets/PitVis-2023",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -143722,9 +146305,65 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-d4e257d968768d11-1",
+        "value": "CXR-LT",
+        "verified_at": "2026-12-24",
+        "source": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-d4e257d968768d11-1",
+            "value": "CXR-LT",
+            "verified_at": "2026-12-24",
+            "source": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-d4e257d968768d11-1",
+        "value": [
+          "B2"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-d4e257d968768d11-1",
+            "value": [
+              "B2"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-d4e257d968768d11-1",
+        "value": [
+          "C1"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-d4e257d968768d11-1",
+            "value": [
+              "C1"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://physionet.org/content/cxr-lt-iccv-workshop-cvamd/2.0.0/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-23"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -145569,6 +148208,22 @@
             "status": "verified_present"
           }
         ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-d72d68f9ce1c3d67-1",
+        "value": 2022,
+        "verified_at": "2026-12-24",
+        "source": "https://instance.grand-challenge.org/Instance2022/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-d72d68f9ce1c3d67-1",
+            "value": 2022,
+            "verified_at": "2026-12-24",
+            "source": "https://instance.grand-challenge.org/Instance2022/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -146097,6 +148752,22 @@
             "status": "verified_present"
           }
         ]
+      },
+      "sample_representation": {
+        "evidence_id": "p3a-r-d7d4ddf2002ff168-1",
+        "value": "CT volume + lung, bones, liver, kidneys and bladder segmentations",
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/collection/ct-org/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-d7d4ddf2002ff168-1",
+            "value": "CT volume + lung, bones, liver, kidneys and bladder segmentations",
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/collection/ct-org/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -146268,9 +148939,65 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-d7fee76dbd7c5f42-1",
+        "value": "CHAOS CT",
+        "verified_at": "2026-12-24",
+        "source": "https://zenodo.org/records/3431873",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-d7fee76dbd7c5f42-1",
+            "value": "CHAOS CT",
+            "verified_at": "2026-12-24",
+            "source": "https://zenodo.org/records/3431873",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-d7fee76dbd7c5f42-1",
+        "value": [
+          "B4"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://zenodo.org/records/3431873",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-d7fee76dbd7c5f42-1",
+            "value": [
+              "B4"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://zenodo.org/records/3431873",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-d7fee76dbd7c5f42-1",
+        "value": [
+          "C3"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://zenodo.org/records/3431873",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-d7fee76dbd7c5f42-1",
+            "value": [
+              "C3"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://zenodo.org/records/3431873",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-23"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -147472,6 +150199,46 @@
             "status": "verified_present"
           }
         ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-d97284088c252bac-1",
+        "value": [
+          "B4"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/analysis-result/plethora/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-d97284088c252bac-1",
+            "value": [
+              "B4"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/analysis-result/plethora/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-d97284088c252bac-1",
+        "value": [
+          "C3"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.cancerimagingarchive.net/analysis-result/plethora/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-d97284088c252bac-1",
+            "value": [
+              "C3"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.cancerimagingarchive.net/analysis-result/plethora/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -148304,6 +151071,62 @@
             "value": "https://pubs.rsna.org/doi/10.1148/ryai.2020190211",
             "verified_at": "2026-12-24",
             "source": "https://mira.rsna.org/dataset/1",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-db1ba9faf4d3cd1e-1",
+        "value": [
+          "B2"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://mira.rsna.org/dataset/1",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-db1ba9faf4d3cd1e-1",
+            "value": [
+              "B2"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://mira.rsna.org/dataset/1",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-db1ba9faf4d3cd1e-1",
+        "value": [
+          "C1"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://mira.rsna.org/dataset/1",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-db1ba9faf4d3cd1e-1",
+            "value": [
+              "C1"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://mira.rsna.org/dataset/1",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-db1ba9faf4d3cd1e-2",
+        "value": 2019,
+        "verified_at": "2026-12-24",
+        "source": "https://www.rsna.org/news/2019/september/2019-ai-challenge-launch",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-db1ba9faf4d3cd1e-2",
+            "value": 2019,
+            "verified_at": "2026-12-24",
+            "source": "https://www.rsna.org/news/2019/september/2019-ai-challenge-launch",
             "status": "verified_present"
           }
         ]
@@ -150795,6 +153618,22 @@
             "status": "verified_present"
           }
         ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-df4a906863a65695-1",
+        "value": 2012,
+        "verified_at": "2026-12-24",
+        "source": "https://promise12.grand-challenge.org/Details/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-df4a906863a65695-1",
+            "value": 2012,
+            "verified_at": "2026-12-24",
+            "source": "https://promise12.grand-challenge.org/Details/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -152444,9 +155283,25 @@
             "status": "verified_present"
           }
         ]
+      },
+      "dataset_name": {
+        "evidence_id": "p3a-r-e0b0ac20e2d0fa0c-1",
+        "value": "MIDRC-RICORD-1c",
+        "verified_at": "2026-12-24",
+        "source": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230281",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-e0b0ac20e2d0fa0c-1",
+            "value": "MIDRC-RICORD-1c",
+            "verified_at": "2026-12-24",
+            "source": "https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230281",
+            "status": "verified_present"
+          }
+        ]
       }
     },
-    "last_verified": "2026-12-23"
+    "last_verified": "2026-12-24"
   },
   {
     "scope": "release",
@@ -155098,6 +157953,62 @@
             "status": "verified_present"
           }
         ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-e438129205a3f103-1",
+        "value": 2023,
+        "verified_at": "2026-12-24",
+        "source": "https://xpress.grand-challenge.org/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-e438129205a3f103-1",
+            "value": 2023,
+            "verified_at": "2026-12-24",
+            "source": "https://xpress.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-e438129205a3f103-1",
+        "value": [
+          "B4"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://xpress.grand-challenge.org/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-e438129205a3f103-1",
+            "value": [
+              "B4"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://xpress.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-e438129205a3f103-1",
+        "value": [
+          "C3"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://xpress.grand-challenge.org/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-e438129205a3f103-1",
+            "value": [
+              "C3"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://xpress.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -155475,6 +158386,22 @@
             ],
             "verified_at": "2026-12-24",
             "source": "https://autopet.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-e47c2942894a9957-1",
+        "value": 2022,
+        "verified_at": "2026-12-24",
+        "source": "https://autopet.grand-challenge.org/Timeline/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-e47c2942894a9957-1",
+            "value": 2022,
+            "verified_at": "2026-12-24",
+            "source": "https://autopet.grand-challenge.org/Timeline/",
             "status": "verified_present"
           }
         ]
@@ -156384,6 +159311,22 @@
             "value": "https://segrap2023.grand-challenge.org/",
             "verified_at": "2026-12-24",
             "source": "https://segrap2023.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-e4ae5ebf311540e0-1",
+        "value": 2023,
+        "verified_at": "2026-12-24",
+        "source": "https://segrap2023.grand-challenge.org/segrap2023/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-e4ae5ebf311540e0-1",
+            "value": 2023,
+            "verified_at": "2026-12-24",
+            "source": "https://segrap2023.grand-challenge.org/segrap2023/",
             "status": "verified_present"
           }
         ]
@@ -160599,6 +163542,22 @@
             "status": "verified_present"
           }
         ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-ebae820a7a185ce0-1",
+        "value": 2023,
+        "verified_at": "2026-12-24",
+        "source": "https://zenodo.org/records/7442914",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-ebae820a7a185ce0-1",
+            "value": 2023,
+            "verified_at": "2026-12-24",
+            "source": "https://zenodo.org/records/7442914",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -163371,6 +166330,38 @@
             "status": "verified_present"
           }
         ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-ef8eca9ffb5a4bed-1",
+        "value": 2022,
+        "verified_at": "2026-12-24",
+        "source": "https://amos22.grand-challenge.org/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-ef8eca9ffb5a4bed-1",
+            "value": 2022,
+            "verified_at": "2026-12-24",
+            "source": "https://amos22.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "sample_representation": {
+        "evidence_id": "p3a-r-ef8eca9ffb5a4bed-2",
+        "value": "One abdominal volume (CT or MRI) + organ reference masks",
+        "verified_at": "2026-12-24",
+        "source": "https://arxiv.org/abs/2206.08023",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-ef8eca9ffb5a4bed-2",
+            "value": "One abdominal volume (CT or MRI) + organ reference masks",
+            "verified_at": "2026-12-24",
+            "source": "https://arxiv.org/abs/2206.08023",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -164429,6 +167420,50 @@
             "value": 9125,
             "verified_at": "2026-12-24",
             "source": "https://www.physionet.org/content/vindr-pcxr/1.0.0/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-f04d4215a0a0db6a-1",
+        "value": [
+          "B3",
+          "B2"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://physionet.org/content/vindr-pcxr/1.0.0/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-f04d4215a0a0db6a-1",
+            "value": [
+              "B3",
+              "B2"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://physionet.org/content/vindr-pcxr/1.0.0/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-f04d4215a0a0db6a-1",
+        "value": [
+          "C2",
+          "C1"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://physionet.org/content/vindr-pcxr/1.0.0/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-f04d4215a0a0db6a-1",
+            "value": [
+              "C2",
+              "C1"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://physionet.org/content/vindr-pcxr/1.0.0/",
             "status": "verified_present"
           }
         ]
@@ -168085,6 +171120,22 @@
             "status": "verified_present"
           }
         ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-f53493f8a61f993b-1",
+        "value": 2024,
+        "verified_at": "2026-12-24",
+        "source": "https://www.zmic.org.cn/care_2024/track2/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-f53493f8a61f993b-1",
+            "value": 2024,
+            "verified_at": "2026-12-24",
+            "source": "https://www.zmic.org.cn/care_2024/track2/",
+            "status": "verified_present"
+          }
+        ]
       }
     },
     "last_verified": "2026-12-24"
@@ -170872,6 +173923,26 @@
           {
             "evidence_id": "ev-0724a5ffc61cbe78",
             "value": "https://medfm2023.grand-challenge.org/",
+            "verified_at": "2026-12-24",
+            "source": "https://medfm2023.grand-challenge.org/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-fb71d41480f6484f-1",
+        "value": [
+          "C1"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://medfm2023.grand-challenge.org/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-fb71d41480f6484f-1",
+            "value": [
+              "C1"
+            ],
             "verified_at": "2026-12-24",
             "source": "https://medfm2023.grand-challenge.org/",
             "status": "verified_present"
@@ -174034,6 +177105,66 @@
             ],
             "verified_at": "2026-12-24",
             "source": "https://www.med.upenn.edu/cbica/brats2020/tasks.html",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "release_year": {
+        "evidence_id": "p3a-r-feee7d07a204cbf0-1",
+        "value": 2020,
+        "verified_at": "2026-12-24",
+        "source": "https://www.med.upenn.edu/cbica/brats2020/",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-feee7d07a204cbf0-1",
+            "value": 2020,
+            "verified_at": "2026-12-24",
+            "source": "https://www.med.upenn.edu/cbica/brats2020/",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "supervision": {
+        "evidence_id": "p3a-r-feee7d07a204cbf0-2",
+        "value": [
+          "B4",
+          "B16"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.med.upenn.edu/cbica/brats2020/data.html",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-feee7d07a204cbf0-2",
+            "value": [
+              "B4",
+              "B16"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.med.upenn.edu/cbica/brats2020/data.html",
+            "status": "verified_present"
+          }
+        ]
+      },
+      "target_capabilities": {
+        "evidence_id": "p3a-r-feee7d07a204cbf0-2",
+        "value": [
+          "C3",
+          "C18"
+        ],
+        "verified_at": "2026-12-24",
+        "source": "https://www.med.upenn.edu/cbica/brats2020/data.html",
+        "status": "verified_present",
+        "history": [
+          {
+            "evidence_id": "p3a-r-feee7d07a204cbf0-2",
+            "value": [
+              "C3",
+              "C18"
+            ],
+            "verified_at": "2026-12-24",
+            "source": "https://www.med.upenn.edu/cbica/brats2020/data.html",
             "status": "verified_present"
           }
         ]

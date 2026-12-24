@@ -75,6 +75,14 @@ Latest verified release field: 2026-12-22
 
 Other imaging · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, release_year, supervision, target_capabilities.
+
+- Layer segmentation (derived): Spectral-domain OCT image → boundary traces
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://people.duke.edu/~sf59/software.html) [2](https://doi.org/10.1016/j.ophtha.2013.07.013)

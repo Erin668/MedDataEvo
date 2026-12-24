@@ -91,6 +91,14 @@ CT and X-ray · field evidence. NSCLC-RADIOMICS-GENOMICS archive. Human. The ver
 
 - [Images (component)](https://www.cancerimagingarchive.net/collection/nsclc-radiomics-genomics/) — 89 subjects
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · C · Core eligibility 100. First documented availability: unresolved.
+
+Open core requirements: supervision, target_capabilities.
+
+- Radiogenomic association (derived): Preoperative CT and gene expression → Molecular profiles
+
 ## Chest CT screening
 
 Thoracic Ct · partial · [1](https://www.cancerimagingarchive.net/collection/nsclc-radiomics-genomics/) [2](https://www.nature.com/articles/ncomms5006)

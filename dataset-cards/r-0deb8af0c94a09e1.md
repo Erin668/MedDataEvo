@@ -65,6 +65,12 @@ No verified edge recorded.
 
 Cross-specialty · unresolved. FUND has no import URL. Obtain a paper or accession before matching a retinal collection. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · F · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, input_structure, original_tasks, output_structure, release_year, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Ophthalmology screening
 
 Unresolved · Source not established

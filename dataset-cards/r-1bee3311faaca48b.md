@@ -80,6 +80,14 @@ Latest verified release field: 2026-12-23
 
 CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, supervision, target_capabilities.
+
+- Multi-label classification (derived): Frontal radiograph → Report-mined disease indicators
+
 ## Chest X-ray screening
 
 Chest Radiography · partial · [1](https://www.kaggle.com/nih-chest-xrays/data) [2](https://github.com/Deepwise-AILab/ChestX-Det-Dataset) [3](https://arxiv.org/pdf/2010.14925) [4](https://data.mendeley.com/datasets/jctsfj2sfn/1) [5](https://node21.grand-challenge.org/Data/) [6](https://arxiv.org/pdf/2010.03975) [7](https://arxiv.org/abs/1711.05225) [8](https://www.nature.com/articles/s41597-021-01066-8) [9](https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest)

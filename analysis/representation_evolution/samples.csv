@@ -8,6 +8,7 @@ release_year,sample_representation,release_count
 2016,3D cardiovascular MRI + Blood pool and ventricular myocardium masks,1
 2016,Bone radiograph + Osteoporosis class,1
 2016,Breast tumour microscopy image + Benign or malignant class,4
+2016,CT + liver and lesion masks,1
 2016,Dermoscopic image + Binary lesion mask | Dermoscopic image + Superpixels + Globule and streak indicators | Dermoscopic image + Globule and streak masks | Dermoscopic image + Malignancy label | Dermoscopic image + Lesion mask + Malignancy label,1
 2016,FLAIR MRI + Consensus lesion masks,1
 2016,Neck ultrasound image + Brachial plexus mask,1
@@ -42,10 +43,12 @@ release_year,sample_representation,release_count
 2019,"Dermoscopic image + Diagnostic category with out-of-training option | Dermoscopic image + Age, sex and site + Diagnostic category with out-of-training option",1
 2019,Head CT JPEG slices + Diagnosis CSV and masks for a subset,1
 2019,"Infant MRI + WM, GM and CSF masks",1
+2019,Kidney CT + kidney and tumour semantic segmentation,1
 2019,One or more DICOM views + One radiology report,1
 2019,Spine CT + Vertebral masks,1
 2019,"T1, T1Gd, T2 and FLAIR volumes + Tumour masks | T1, T1Gd, T2 and FLAIR volumes + Survival in days",1
 2019,Two- and four-chamber echocardiographic acquisitions + Cardiac contours,1
+2020,"CT volume + lung, bones, liver, kidneys and bladder segmentations",1
 2020,Cerebral angiographic volume + Aneurysm mask,1
 2020,Cerebral angiographic volume + Cerebral aneurysm location,1
 2020,Cerebral angiographic volume + Rupture status,1
@@ -64,6 +67,7 @@ release_year,sample_representation,release_count
 2020,Moving and fixed MR volumes + Anatomical labels for evaluation,2
 2020,"Multicentre cardiac MRI + LV, myocardium and RV contours",1
 2020,Prostate MRI + Four-class zonal masks,1
+2020,Single-channel breast ultrasound image + Binary malignancy class,1
 2020,Smartphone photo + Up to 22 clinical features + Lesion diagnosis,1
 2020,Spine CT + Vertebral masks,1
 2020,"T1, T1Gd, T2 and FLAIR volumes + Tumour masks | T1, T1Gd, T2 and FLAIR volumes + Survival in days",1
@@ -84,7 +88,6 @@ release_year,sample_representation,release_count
 2021,Musculoskeletal radiographic study + Normal or abnormal,1
 2021,Polyp image + Mask and bounding box,1
 2021,Serial FLAIR MRI pair + New lesion delineations,1
-2021,Single-channel breast ultrasound image + Binary malignancy class,1
 2021,Spinal CT + Vertebral masks,1
 2021,Thyroid ultrasound image + Nodule mask,1
 2022,3D rotational angiography + Internal carotid artery and aneurysm segmentation,1
@@ -98,8 +101,10 @@ release_year,sample_representation,release_count
 2022,Fetal brain MRI + Multiclass tissue masks,1
 2022,Four DICOM mammograms + BI-RADS ratings and finding boxes,1
 2022,Infant MRI + Cerebellum segmentation,1
+2022,Labelled abdominal CT + 13 organ masks,1
 2022,Late gadolinium enhancement cardiac MRI + Left atrial or scar masks,1
 2022,Noncontrast head CT + Intracranial haemorrhage mask,1
+2022,One abdominal volume (CT or MRI) + organ reference masks,1
 2022,Serial abdominal MRI slices grouped by case and day + Gastrointestinal organ masks,1
 2022,Stroke MRI + Stroke lesion masks,1
 2022,Whole-body FDG PET/CT + Tumour lesion masks,2

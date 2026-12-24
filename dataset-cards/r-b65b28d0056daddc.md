@@ -71,6 +71,12 @@ Identity evidence: [PENGWIN2024-Task2](https://pengwin.grand-challenge.org/).
 
 CT and X-ray · field evidence. Task 2 only. CT counts excluded. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: original_tasks, output_structure, release_year, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Chest X-ray screening
 
 Excluded · Source not established

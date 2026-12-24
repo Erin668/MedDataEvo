@@ -59,8 +59,8 @@ The review used accessible author pages, repository metadata, article abstracts,
 | licence | 13 |
 | dataset_name | 80 |
 | representation | 6 |
-| supervision | 14 |
-| target_capabilities | 12 |
+| supervision | 17 |
+| target_capabilities | 15 |
 | sample_representation | 23 |
 | number_of_qa_pairs | 0 |
 | number_of_annotators | 2 |
@@ -266,9 +266,9 @@ Follow each card for task denominators and the JSONL for source-specific gaps. B
 | [BraTS 2015](../dataset-cards/r-f93cf6105591be38.md) | brain MRI | partial | 7 | TCIA pre- and postoperative mixture with algorithm-fused masks. Excluded from the later curated series. Unverified edition dates and rights remain open where absent. | [1](https://www.med.upenn.edu/cbica/brats2020/data.html) |
 | [BraTS 2016](../dataset-cards/r-813df8ecfefa7d84.md) | brain MRI | partial | 7 | TCIA pre- and postoperative mixture with algorithm-fused masks. Excluded from the later curated series. Unverified edition dates and rights remain open where absent. | [1](https://www.med.upenn.edu/cbica/brats2020/data.html) |
 | [BraTS 2017](../dataset-cards/r-89edee14609910df.md) | brain MRI | partial | 13 | Task eligibility varies. No pooling across tasks or editions. Unverified edition dates and rights remain open where absent. | [1](https://www.med.upenn.edu/sbia/brats2017/data.html) |
-| [BraTS 2018](../dataset-cards/r-51271cf519f4dd14.md) | brain MRI | partial | 14 | Task eligibility varies. No pooling across tasks or editions. Unverified edition dates and rights remain open where absent. | [1](https://www.med.upenn.edu/cbica/brats2018/data.html) |
-| [BraTS 2019](../dataset-cards/r-320c5602722fcaf1.md) | brain MRI | partial | 15 | Uncertainty maps are model outputs evaluated against segmentation references. Survival eligibility is separate. Unverified edition dates and rights remain open where absent. | [1](https://www.med.upenn.edu/cbica/brats2019/data.html) [2](https://www.med.upenn.edu/cbica/brats2019/tasks.html) [3](https://arxiv.org/pdf/2112.10074#page=9) |
-| [BraTS 2020](../dataset-cards/r-feee7d07a204cbf0.md) | brain MRI | partial | 15 | Uncertainty maps are model outputs evaluated against segmentation references. Survival eligibility is separate. Unverified edition dates and rights remain open where absent. | [1](https://www.med.upenn.edu/cbica/brats2020/data.html) [2](https://www.med.upenn.edu/cbica/brats2020/tasks.html) [3](https://arxiv.org/pdf/2112.10074#page=9) |
+| [BraTS 2018](../dataset-cards/r-51271cf519f4dd14.md) | brain MRI | partial | 16 | Task eligibility varies. No pooling across tasks or editions. Unverified edition dates and rights remain open where absent. | [1](https://www.med.upenn.edu/cbica/brats2018/data.html) |
+| [BraTS 2019](../dataset-cards/r-320c5602722fcaf1.md) | brain MRI | partial | 17 | Uncertainty maps are model outputs evaluated against segmentation references. Survival eligibility is separate. Unverified edition dates and rights remain open where absent. | [1](https://www.med.upenn.edu/cbica/brats2019/data.html) [2](https://www.med.upenn.edu/cbica/brats2019/tasks.html) [3](https://arxiv.org/pdf/2112.10074#page=9) |
+| [BraTS 2020](../dataset-cards/r-feee7d07a204cbf0.md) | brain MRI | partial | 17 | Uncertainty maps are model outputs evaluated against segmentation references. Survival eligibility is separate. Unverified edition dates and rights remain open where absent. | [1](https://www.med.upenn.edu/cbica/brats2020/data.html) [2](https://www.med.upenn.edu/cbica/brats2020/tasks.html) [3](https://arxiv.org/pdf/2112.10074#page=9) |
 | [BraTS 2021](../dataset-cards/r-389325d568023d7b.md) | brain MRI | partial | 13 | Task eligibility varies. No pooling across tasks or editions. Unverified edition dates and rights remain open where absent. | [1](https://arxiv.org/abs/2107.02314) |
 | [BraTS 2022](../dataset-cards/r-423c2da854ccfd4f.md) | brain MRI | partial | 5 | Protocol specifies 2021 training data and independent evaluation cohorts. Planned evaluation is not evidence of delivery. Unverified edition dates and rights remain open where absent. | [1](https://zenodo.org/records/6362180/files/TheBrainTumorSegmentationChallenge%282022ContinuousUpdates%26GeneralizabilityAssessment%29_03-16-2022_10-27-47.pdf?download=1#page=19) |
 | [BraTS 2023](../dataset-cards/r-364332e2efdba5ca.md) | component | component_only | 0 | Paediatric high-grade glioma segmentation on pre- and post-contrast T1, T2 and FLAIR. No extrapolation to adult tracks. Unverified edition dates and rights remain open where absent. | [1](https://arxiv.org/pdf/2305.17033) [2](https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/) |

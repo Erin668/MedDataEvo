@@ -73,6 +73,12 @@ Identity evidence: [Multi-echo Cambridge](https://raw.githubusercontent.com/Open
 
 MRI · field evidence. OpenNeuro dataset description. Multi-echo Cambridge. Version matched to accession. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: original_tasks, output_structure, release_year, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Brain MRI screening
 
 Brain Mri · partial · [1](https://raw.githubusercontent.com/OpenNeuroDatasets/ds000258/master/README) [2](https://raw.githubusercontent.com/OpenNeuroDatasets/ds000258/1.0.0/dataset_description.json)

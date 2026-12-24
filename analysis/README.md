@@ -6,16 +6,16 @@ Coverage counts distinct candidate releases with all required fields. Cells coun
 |---|---|---|
 | [temporal_trends/releases](temporal_trends/releases.csv) | 1115 | 28 |
 | [representation_evolution/inputs](representation_evolution/inputs.csv) | 1111 | 32 |
-| [supervision_evolution/labels](supervision_evolution/labels.csv) | 425 | 718 |
-| [capability_evolution/objectives](capability_evolution/objectives.csv) | 969 | 174 |
+| [supervision_evolution/labels](supervision_evolution/labels.csv) | 450 | 693 |
+| [capability_evolution/objectives](capability_evolution/objectives.csv) | 975 | 168 |
 | [supervision_evolution/granularity](supervision_evolution/granularity.csv) | 488 | 655 |
 | [dataset_reuse/relations](dataset_reuse/relations.csv) | 75 | 1068 |
 | [dataset_reuse/origin](dataset_reuse/origin.csv) | 67 | 1076 |
-| [representation_evolution/pairing](representation_evolution/pairing.csv) | 431 | 712 |
-| [capability_evolution/pairing](capability_evolution/pairing.csv) | 430 | 713 |
-| [research_gaps/specialties](research_gaps/specialties.csv) | 503 | 640 |
-| [research_gaps/coverage](research_gaps/coverage.csv) | 239 | 904 |
-| [representation_evolution/samples](representation_evolution/samples.csv) | 144 | 999 |
+| [representation_evolution/pairing](representation_evolution/pairing.csv) | 455 | 688 |
+| [capability_evolution/pairing](capability_evolution/pairing.csv) | 454 | 689 |
+| [research_gaps/specialties](research_gaps/specialties.csv) | 509 | 634 |
+| [research_gaps/coverage](research_gaps/coverage.csv) | 256 | 887 |
+| [representation_evolution/samples](representation_evolution/samples.csv) | 149 | 994 |
 | [temporal_trends/number_of_patients](temporal_trends/number_of_patients.csv) | 84 | 1059 |
 | [temporal_trends/number_of_studies](temporal_trends/number_of_studies.csv) | 85 | 1058 |
 | [temporal_trends/number_of_images](temporal_trends/number_of_images.csv) | 180 | 963 |

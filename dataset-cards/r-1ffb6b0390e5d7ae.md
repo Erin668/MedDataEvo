@@ -71,6 +71,14 @@ Latest verified release field: 2026-12-22
 
 Other imaging · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, release_year, supervision, target_capabilities.
+
+- Mitochondrial segmentation (derived): Electron microscopy image → instance masks
+
 ## Brain MRI screening
 
 Excluded · Source not established

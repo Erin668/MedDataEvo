@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-b8e8cadb8d798d95 | inferred |
 | Dataset family id | f-62f4b207c7eebbe5 | inferred |
-| Release year | 2023 | inferred |
+| Release year | 2023 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -58,12 +58,14 @@ Latest verified release field: 2026-12-24
 
 [ATLAS2023 study or documentation](https://atlas-challenge.u-bourgogne.fr/dataset) — Labelled training set from the ATLAS challenge.
 
+[ATLAS2023 — Organiser calendar dates training cases to 21 April.](https://atlas-challenge.u-bourgogne.fr/) — Organiser calendar dates training cases to 21 April.
+
 - [src-9630ec1d4335f886](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L14802)
 - [src-1ce5ca61f538781f](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1264)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: representation, supervision, objective.
 
 Identity evidence: [ATLAS2023](https://atlas-challenge.u-bourgogne.fr/dataset).
 
@@ -72,6 +74,14 @@ Identity evidence: [ATLAS2023](https://atlas-challenge.u-bourgogne.fr/dataset).
 MRI · field evidence. Labelled training set from the ATLAS challenge. [Methods](../docs/phase2_verification.md)
 
 - [Training](https://atlas-challenge.u-bourgogne.fr/dataset) — 60 patients
+
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · A · Core eligibility 111. First documented availability: 2023.
+
+All three primary criteria met.
+
+- Segmentation (direct): Liver MRI → Liver and tumour masks
 
 ## Brain MRI screening
 

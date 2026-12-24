@@ -70,3 +70,13 @@ Identity evidence: [TN-SCUI2020](https://tn-scui2020.grand-challenge.org/Home/).
 ## Global screening
 
 Ultrasound · field evidence. Nodule classification and contour delineation share source images. [Methods](../docs/phase2_verification.md)
+
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · B · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: release_year.
+
+- Classification (unknown): No unique binding
+
+- Segmentation (unknown): No unique binding

@@ -81,6 +81,12 @@ CT and X-ray · field evidence. AREN0532-TUMOR-ANNOTATIONS archive. Human. The v
 
 - [AREN0532 Annotations -- Segmentations, Seed Points, and Negative Findings Assessments (component)](https://www.cancerimagingarchive.net/analysis-result/aren0532-tumor-annotations/) — 542 subjects
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: input_structure, original_tasks, output_structure, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Chest CT screening
 
 Review Queue · unresolved · Source not established

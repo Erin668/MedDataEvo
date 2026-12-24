@@ -83,6 +83,12 @@ CT and X-ray · field evidence. HEAD-NECK-CT-ATLAS archive. Human. The version 1
 
 - [Head-Neck-CT-Atlas Clinical Data (component)](https://www.cancerimagingarchive.net/analysis-result/head-neck-ct-atlas/) — 215 subjects
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: input_structure, original_tasks, output_structure, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Chest CT screening
 
 Excluded · Source not established

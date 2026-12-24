@@ -81,6 +81,18 @@ MRI · field evidence. MRNet original publication. [Methods](../docs/phase2_veri
 
 - [Meniscal tear](https://stanfordmlgroup.github.io/competitions/mrnet/?trk=public_profile_project-title) — 508 examinations
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · B · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: release_year.
+
+- ACL tear classification (unknown): No unique binding
+
+- Abnormality detection (unknown): No unique binding
+
+- Meniscal tear classification (unknown): No unique binding
+
 ## Brain MRI screening
 
 Excluded · Source not established

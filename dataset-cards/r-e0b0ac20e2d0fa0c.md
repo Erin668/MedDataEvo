@@ -54,7 +54,7 @@ No verified edge recorded.
 
 ## Evidence
 
-Latest verified release field: 2026-12-23
+Latest verified release field: 2026-12-24
 
 [MIDRC-RICORD-1c — wiki.cancerimagingarchive.net](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230281) — Documented medical specialty = &#91;'Radiology'&#93;, imaging modality = &#91;'Chest radiography'&#93;, anatomical region = &#91;'Chest'&#93;, input structure = Digital or computed radiograph, output structure = Diagnostic annotations, annotation type = &#91;'Diagnostic annotations'&#93;, annotation granularity = Study, original tasks = &#91;'COVID-19 assessment'&#93;, number of patients = 361, disease = &#91;'COVID-19'&#93;
 
@@ -62,18 +62,30 @@ Latest verified release field: 2026-12-23
 
 [MIDRC-RICORD-1c — wiki.cancerimagingarchive.net](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230281) — Documented licence = CC BY-NC 4.0, access type = Public subject to licence
 
+[MIDRC-RICORD-1c — TCIA identifies the RICORD-1c collection.](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230281) — TCIA identifies the RICORD-1c collection.
+
 - [src-9fa8cbb3e6678bc1](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L1778)
 - [src-b52bbaa68e663407](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L314)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: manual_review. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: manual_review. Eligible analyses: scale.
+
+Identity evidence: [MIDRC-RICORD-1c](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230281).
 
 - COVID-19 assessment · Alternative inputs or conditional labels · release task · ev-8e9639bcc644e975
 
 ## Global screening
 
 CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: sample_representation or complete task bindings, supervision, target_capabilities.
+
+- COVID-19 assessment (unknown): Alternative inputs or conditional labels
 
 ## Chest X-ray screening
 

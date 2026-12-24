@@ -73,6 +73,14 @@ Latest verified release field: 2026-12-22
 
 Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, release_year.
+
+- Skin disease recognition (direct): Clinical photograph → Disease category
+
 ## Dermatology review
 
 Three named clinical disease benchmarks in one imported row. Separate counts below. The catalogue URL points to an unrelated workshop. No combined image total or inferred release date. The imported workshop URL cannot establish the release date.

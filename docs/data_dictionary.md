@@ -9,7 +9,7 @@
 | release_id | string | 1143 |
 | version | string, null | 3 |
 | release_year | integer, null | 1115 |
-| data_collection_period | string, null | 0 |
+| data_collection_period | string, null | 2 |
 | institution | string, null | 3 |
 | country | string, null | 1 |
 | homepage_url | string, null | 544 |
@@ -23,9 +23,9 @@
 | clinical_procedure | array, null | 1 |
 | imaging_modality | array, null | 1031 |
 | acquisition_method | string, null | 4 |
-| input_structure | string, null | 633 |
-| output_structure | string, null | 545 |
-| sample_representation | string, null | 144 |
+| input_structure | string, null | 635 |
+| output_structure | string, null | 547 |
+| sample_representation | string, null | 149 |
 | dimensionality | string, null | 1124 |
 | data_format | string, null | 116 |
 | paired_modalities | array, null | 1 |
@@ -50,7 +50,7 @@
 | inter_annotator_agreement | string, null | 0 |
 | reasoning_available | boolean, null | 0 |
 | evidence_available | boolean, null | 0 |
-| original_tasks | array, null | 584 |
+| original_tasks | array, null | 587 |
 | subsequent_tasks | array, null | 58 |
 | potential_applications | array, null | 0 |
 | target_capabilities | array | 1143 |
@@ -71,7 +71,7 @@
 | access_type | string, null | 902 |
 | licence | string, null | 370 |
 | licence_url | string, null | 9 |
-| last_verified | string, null | 953 |
+| last_verified | string, null | 956 |
 | verification_status | string, null | 1143 |
 | upstream_record_id | array, null | 1143 |
 | upstream_url | string, null | 1143 |

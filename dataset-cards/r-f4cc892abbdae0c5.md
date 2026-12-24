@@ -81,6 +81,12 @@ CT and X-ray · field evidence. COVID-19-AR archive. Human. The version 1 date, 
 
 - [Images (component)](https://www.cancerimagingarchive.net/collection/covid-19-ar/) — 105 subjects
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: input_structure, original_tasks, output_structure, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Chest X-ray screening
 
 Mixed Collection · component_only · [1](https://www.cancerimagingarchive.net/collection/covid-19-ar/)

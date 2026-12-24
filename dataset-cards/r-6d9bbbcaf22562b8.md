@@ -92,6 +92,14 @@ CT and X-ray · field evidence. RADIOMIC-FEATURE-STANDARDS archive. Human, Compu
 
 - [Harmonized GLCM Entropy Results (component)](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/) — 10 subjects
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · C · Core eligibility 100. First documented availability: unresolved.
+
+Open core requirements: supervision, target_capabilities.
+
+- Radiomic feature agreement (derived): LIDC scans and digital reference objects → Cross-software feature measurements
+
 ## Chest CT screening
 
 Specialized Ct · partial · [1](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/)

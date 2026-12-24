@@ -75,6 +75,16 @@ Latest verified release field: 2026-12-22
 
 Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, release_year.
+
+- Lesion segmentation (unknown): No unique binding
+
+- Skin lesion classification (unknown): No unique binding
+
 ## Dermatology review
 
 Dermofit Image Library. Standardized skin lesion photography. No verified patient count or precise first release date. The inventory workshop URL is not the owner catalogue. The imported workshop URL cannot establish the release date.

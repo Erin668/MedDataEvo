@@ -54,7 +54,7 @@ No verified edge recorded.
 
 ## Evidence
 
-Latest verified release field: 2026-12-22
+Latest verified release field: 2026-12-24
 
 [SN-AM — www.cancerimagingarchive.net](https://www.cancerimagingarchive.net/collection/sn-am/) — 90 B-ALL and 100 multiple myeloma images. The archive has a mismatch between study and subject counts.
 
@@ -62,18 +62,30 @@ Latest verified release field: 2026-12-22
 
 [GCTI-SN: Geometry-inspired chemical and tissue invariant stain normalization of microscopic medical images](https://doi.org/10.1016/j.media.2020.101788) — Crossref published date of the associated paper. Separate from archive publication.
 
+[SN-AM — Stain appearance reference, not a diagnostic label.](https://www.cancerimagingarchive.net/collection/sn-am/) — Stain appearance reference, not a diagnostic label.
+
 - [src-af2504f7da995f47](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L5074)
 - [src-92fdc33873b7d134](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L559)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: representation, scale.
+
+Identity evidence: [SN-AM](https://www.cancerimagingarchive.net/collection/sn-am/).
 
 - Stain normalization · Microscopy image + reference appearance · release task · ev-2552b7e5c3e45655
 
 ## Global screening
 
 Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · C · Core eligibility 100. First documented availability: unresolved.
+
+Open core requirements: supervision, target_capabilities.
+
+- Stain normalization (derived): Microscopy image → reference appearance
 
 ## Pathology screening
 

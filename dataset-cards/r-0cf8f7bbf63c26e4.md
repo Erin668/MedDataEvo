@@ -71,6 +71,14 @@ Latest verified release field: 2026-12-22
 
 Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · E · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, release_year, supervision, target_capabilities.
+
+- Instrument type segmentation (derived): Frames → Type masks, Instance IDs, Subtype masks
+
 ## Endoscopy screening
 
 Endoscopy · partial · [1](https://repo-prod.prod.sagebase.org/repo/v1/entity/syn47193563/wiki/621973)

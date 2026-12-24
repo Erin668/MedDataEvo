@@ -65,6 +65,12 @@ No verified edge recorded.
 
 Cross-specialty · unresolved. The linked page returned no usable descriptive text. Check the archive or author publication. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · F · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, input_structure, original_tasks, output_structure, release_year, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Endoscopy screening
 
 Uncertain · unresolved · [1](https://www.synapse.org/Synapse:syn25127311/wiki/608840) [2](https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25127311/wiki)

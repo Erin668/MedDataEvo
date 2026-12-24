@@ -50,10 +50,10 @@ The review used accessible author pages, repository metadata, article abstracts,
 | subsequent_tasks | 6 |
 | access_type | 23 |
 | licence | 13 |
-| dataset_name | 2 |
+| dataset_name | 4 |
 | representation | 2 |
-| supervision | 2 |
-| target_capabilities | 3 |
+| supervision | 4 |
+| target_capabilities | 5 |
 | sample_representation | 4 |
 | number_of_qa_pairs | 1 |
 | number_of_annotators | 4 |
@@ -118,7 +118,7 @@ Follow each card for task denominators and the JSONL for source-specific gaps. B
 | [APOLLO-5-ESCA](../dataset-cards/r-5ce83a3acc2cb9ff.md) | excluded | excluded | 0 | Radiology including virtual views. No endoscopic stream identified in screening. | [1](https://wiki.cancerimagingarchive.net/login.action?os_destination=%2Fpages%2Fviewpage.action%3FpageId%3D96338104&permissionViolation=true) |
 | [UW-Madison GI Tract Image Segmentation](../dataset-cards/r-b76b789ee029b02b.md) | excluded | excluded | 0 | Radiology including virtual views. No endoscopic stream identified in screening. | [1](https://www.kaggle.com/competitions/uw-madison-gi-tract-image-segmentation) |
 | [CMB-GEC](../dataset-cards/r-52092998783fa4c8.md) | excluded | excluded | 0 | Radiology including virtual views. No endoscopic stream identified in screening. |  |
-| [CholecT50](../dataset-cards/r-cec623fed2d14156.md) | endoscopy | partial | 15 | 45 Cholec80 videos and five from Cholec120. | [1](https://github.com/CAMMA-public/cholect50) [2](https://cholectriplet2022.grand-challenge.org/) [3](https://github.com/cai4cai/cholec_instance_seg) [4](https://github.com/CAMMA-public/camma_dataset_overlaps) |
+| [CholecT50](../dataset-cards/r-cec623fed2d14156.md) | endoscopy | partial | 18 | 45 Cholec80 videos and five from Cholec120. | [1](https://github.com/CAMMA-public/cholect50) [2](https://cholectriplet2022.grand-challenge.org/) [3](https://github.com/cai4cai/cholec_instance_seg) [4](https://github.com/CAMMA-public/camma_dataset_overlaps) [5](https://github.com/CAMMA-public/cholect50/blob/master/README.md?plain=1) |
 | [CholecTriplet 2021](../dataset-cards/r-144e662f40a21850.md) | endoscopy | partial | 8 | CholecT45 excludes challenge test cases. Its deposit date does not date the challenge. | [1](https://cholectriplet2021.grand-challenge.org/) |
 | [SurgVisDom](../dataset-cards/r-84c28cc47fc6a791.md) | simulation or transfer | partial | 7 | Porcine and simulated surgery. | [1](https://surgvisdom.grand-challenge.org/) |
 | [CATARACTS](../dataset-cards/r-5a98265b01a2128f.md) | excluded | excluded | 0 | Ophthalmic imaging or surgery. No endoscopic stream identified in screening. | [1](https://cataracts.grand-challenge.org/) [2](https://cataracts.grand-challenge.org/Data/) [3](https://arxiv.org/abs/2110.10965) |
@@ -160,7 +160,7 @@ Follow each card for task denominators and the JSONL for source-specific gaps. B
 | [SegSTRONG-C](../dataset-cards/r-b6d5d530792ee68f.md) | endoscopy | partial | 9 | Paired clean and corrupted replays. Imported project link does not establish release identity. Paper year records first arXiv posting (2024). | [1](https://arxiv.org/abs/2407.11906) |
 | [SegCol](../dataset-cards/r-572ec375676f0fed.md) | endoscopy | partial | 11 | Consecutive batches of 40 from EndoMapper. | [1](https://repo-prod.prod.sagebase.org/repo/v1/entity/syn54124209/wiki/628031) |
 | [FetReg](../dataset-cards/r-3a102baf717a2fd9.md) | endoscopy | partial | 11 | Registration required. No reference mosaic supplied. | [1](https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25313156/wiki/610166) [2](https://www.sciencedirect.com/science/article/pii/S1361841523003262) |
-| [EndoVis23-PitVis](../dataset-cards/r-d335075043b2e87f.md) | endoscopy | partial | 14 | Transsphenoidal pituitary surgery. Dataset card ties release to MICCAI 2024 despite PitVis-2023 naming. Paper year records first arXiv posting (2024). | [1](https://huggingface.co/datasets/drdreets/PitVis-2023) [2](https://arxiv.org/abs/2409.01184) |
+| [EndoVis23-PitVis](../dataset-cards/r-d335075043b2e87f.md) | endoscopy | partial | 17 | Transsphenoidal pituitary surgery. Dataset card ties release to MICCAI 2024 despite PitVis-2023 naming. Paper year records first arXiv posting (2024). | [1](https://huggingface.co/datasets/drdreets/PitVis-2023) [2](https://arxiv.org/abs/2409.01184) |
 | [EndoVis23-SurgToolLoc](../dataset-cards/r-14f048f697840995.md) | endoscopy | partial | 9 | Training clips shared across editions. Test data differ. | [1](https://surgtoolloc23.grand-challenge.org/data-description/) [2](https://surgvu24.grand-challenge.org/data-description/) |
 | [EndoVis18-RSS](../dataset-cards/r-6ee2093879bd48a7.md) | endoscopy | partial | 8 | Porcine nephrectomy. Left image annotated. Site reports 149 frames per training procedure. | [1](https://endovissub2018-roboticscenesegmentation.grand-challenge.org/Data/) |
 | [EndoVis22-SAR-RARP50](../dataset-cards/r-0cfd380788183e92.md) | endoscopy | partial | 10 | 50 suturing segments from robot-assisted prostatectomy. Paper year records first arXiv posting (2023). | [1](https://arxiv.org/abs/2401.00496) |

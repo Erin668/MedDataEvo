@@ -65,6 +65,12 @@ No verified edge recorded.
 
 Cross-specialty · unresolved. The linked page returned no usable descriptive text. Check the archive or author publication. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · F · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: dataset_name, input_structure, original_tasks, output_structure, release_year, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Ophthalmology screening
 
 Candidate · unresolved · [1](https://www.mdpi.com/2079-9292/13/18/3701)

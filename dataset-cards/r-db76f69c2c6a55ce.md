@@ -78,6 +78,16 @@ Identity evidence: [FLARE23](https://github.com/JunMa11/FLARE).
 
 CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: release_year, sample_representation or complete task bindings, supervision, target_capabilities.
+
+- Organ segmentation (unknown): Task output is not isolated in the verified claim
+
+- Tumour segmentation (unknown): Task output is not isolated in the verified claim
+
 ## Chest CT screening
 
 Excluded · Source not established

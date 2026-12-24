@@ -1,0 +1,732 @@
+dimension,stratum,inventory,representation,supervision,objective,scale,reuse,all_three,any_analysis,inventory_share,eligible_share
+availability_year,2009,1,1,1,1,0,0,1,1,0.000875,0.01087
+availability_year,2012,1,1,1,1,0,0,1,1,0.000875,0.01087
+availability_year,2013,1,1,1,1,1,0,1,1,0.000875,0.01087
+availability_year,2015,1,1,1,1,1,0,1,1,0.000875,0.01087
+availability_year,2016,2,1,1,2,1,1,1,2,0.00175,0.01087
+availability_year,2017,2,2,2,2,0,0,2,2,0.00175,0.021739
+availability_year,2018,5,4,3,5,2,1,3,5,0.004374,0.032609
+availability_year,2019,6,5,6,5,2,2,5,6,0.005249,0.054348
+availability_year,2020,7,5,5,6,2,2,4,7,0.006124,0.043478
+availability_year,2021,4,2,3,4,2,3,2,4,0.0035,0.021739
+availability_year,2022,15,14,14,15,3,4,14,15,0.013123,0.152174
+availability_year,2023,12,11,11,11,0,1,11,11,0.010499,0.119565
+availability_year,2024,5,5,5,5,0,1,5,5,0.004374,0.054348
+availability_year,2025,1,1,1,1,0,1,1,1,0.000875,0.01087
+availability_year,Unknown,1080,69,47,49,132,39,40,164,0.944882,0.434783
+intersection,000,1007,0,0,0,86,10,0,90,0.881015,0.0
+intersection,001,7,0,0,7,1,2,0,7,0.006124,0.0
+intersection,010,2,0,2,0,2,1,0,2,0.00175,0.0
+intersection,011,4,0,4,4,2,3,0,4,0.0035,0.0
+intersection,100,21,21,0,0,12,7,0,21,0.018373,0.0
+intersection,101,6,6,0,6,4,1,0,6,0.005249,0.0
+intersection,110,4,4,4,0,3,3,0,4,0.0035,0.0
+intersection,111,92,92,92,92,36,28,92,92,0.08049,1.0
+modality,3D light-sheet microscopy,1,0,0,0,1,0,0,1,0.000875,0.0
+modality,4D chest CT,1,1,0,0,1,0,0,1,0.000875,0.0
+modality,Adaptive optics OCT,1,0,0,0,0,0,0,0,0.000875,0.0
+modality,Adaptive optics scanning laser ophthalmoscopy,2,0,0,0,0,0,0,0,0.00175,0.0
+modality,Angiography,4,0,0,0,0,0,0,0,0.0035,0.0
+modality,Anterior segment OCT,1,0,0,0,0,0,0,0,0.000875,0.0
+modality,CODEX multiplex imaging,2,0,0,0,0,0,0,0,0.00175,0.0
+modality,CT,235,30,27,27,70,14,26,93,0.205599,0.282609
+modality,CT angiography,1,0,0,0,0,0,0,0,0.000875,0.0
+modality,CT pulmonary angiography,4,0,0,0,0,0,0,0,0.0035,0.0
+modality,CT ventilation imaging,1,0,0,0,0,0,0,0,0.000875,0.0
+modality,Capsule endoscopy,2,0,0,0,0,0,0,0,0.00175,0.0
+modality,Cardiac CT,1,0,0,0,0,0,0,0,0.000875,0.0
+modality,Chest CT,52,17,5,8,18,11,4,20,0.045494,0.043478
+modality,Chest radiography,43,10,13,13,8,14,9,16,0.03762,0.097826
+modality,Chromoendoscopy,2,0,0,0,0,0,0,0,0.00175,0.0
+modality,Clinical foot photography,1,1,1,1,1,0,1,1,0.000875,0.01087
+modality,Clinical photography,6,4,4,4,2,0,4,4,0.005249,0.043478
+modality,Colonoscopy,16,0,0,0,0,0,0,0,0.013998,0.0
+modality,Computational phantom,1,1,0,0,0,1,0,1,0.000875,0.0
+modality,Computed radiography,30,0,0,0,18,2,0,18,0.026247,0.0
+modality,Cone-beam CT,3,1,1,1,1,0,1,2,0.002625,0.01087
+modality,Confocal laser endomicroscopy,4,0,0,0,0,0,0,0,0.0035,0.0
+modality,Confocal microscopy,1,0,0,0,0,0,0,0,0.000875,0.0
+modality,Cryosection,3,0,0,0,0,0,0,0,0.002625,0.0
+modality,Cytology,2,0,0,0,0,0,0,0,0.00175,0.0
+modality,DX,1,0,0,0,1,1,0,1,0.000875,0.0
+modality,Dermoscopy,8,8,8,8,2,5,8,8,0.006999,0.086957
+modality,EEG,1,0,0,0,0,0,0,0,0.000875,0.0
+modality,Electron microscopy,3,0,0,0,0,0,0,0,0.002625,0.0
+modality,Endoscopy,10,1,1,1,1,0,1,1,0.008749,0.01087
+modality,Fetoscopy,2,0,0,0,0,0,0,0,0.00175,0.0
+modality,Flexible endoscopy,1,0,0,0,0,0,0,0,0.000875,0.0
+modality,Fluorescein angiography,1,0,0,0,0,0,0,0,0.000875,0.0
+modality,Fluorescence microscopy,2,0,0,0,0,0,0,0,0.00175,0.0
+modality,Fundus photography,36,1,1,1,1,0,1,1,0.031496,0.01087
+modality,Gastrointestinal endoscopy,6,0,0,0,0,0,0,0,0.005249,0.0
+modality,Gastroscopy,1,0,0,0,0,0,0,0,0.000875,0.0
+modality,Histopathology,34,3,1,3,2,0,1,3,0.029746,0.01087
+modality,Histopathology (microscopy),2,0,0,0,0,0,0,0,0.00175,0.0
+modality,Histopathology (whole-slide),10,3,1,2,1,0,1,3,0.008749,0.01087
+modality,Immunofluorescence,1,0,1,1,1,0,0,1,0.000875,0.0
+modality,Immunohistochemistry,5,0,1,1,1,0,0,1,0.004374,0.0
+modality,In vivo confocal microscopy,1,0,0,0,0,0,0,0,0.000875,0.0
+modality,Infrared eye photography,6,0,0,0,0,0,0,0,0.005249,0.0
+modality,Infrared reflectance imaging,1,0,0,0,0,0,0,0,0.000875,0.0
+modality,Laparoscopy,29,2,2,2,2,1,2,2,0.025372,0.021739
+modality,Light microscopy,14,4,3,3,3,0,3,4,0.012248,0.032609
+modality,Low-dose chest CT,3,1,0,0,1,1,0,1,0.002625,0.0
+modality,MEG,1,0,0,0,0,0,0,0,0.000875,0.0
+modality,MRI,319,23,20,18,61,10,18,83,0.27909,0.195652
+modality,Mammography,10,3,2,2,5,0,2,5,0.008749,0.021739
+modality,Medical imaging,1,0,0,0,0,0,0,0,0.000875,0.0
+modality,Mixed publication figures including dermatology,9,0,0,0,0,0,0,0,0.007874,0.0
+modality,Near-infrared fundus imaging,1,0,0,0,0,0,0,0,0.000875,0.0
+modality,Nuclear medicine,32,0,0,0,9,2,0,9,0.027997,0.0
+modality,OCT,10,0,0,0,0,0,0,0,0.008749,0.0
+modality,OCT angiography,1,1,1,1,1,0,1,1,0.000875,0.01087
+modality,Ophthalmic surgical video,9,0,0,0,0,0,0,0,0.007874,0.0
+modality,PET,143,6,6,6,45,5,6,51,0.125109,0.065217
+modality,PET/CT,2,2,1,1,2,0,1,2,0.00175,0.01087
+modality,Phantom CT,1,1,0,0,0,1,0,1,0.000875,0.0
+modality,Phase contrast microscopy,1,0,0,0,0,0,0,0,0.000875,0.0
+modality,Radiography,46,2,2,2,7,2,2,9,0.040245,0.021739
+modality,Robot-assisted endoscopy,12,0,0,0,0,0,0,0,0.010499,0.0
+modality,Scanning laser ophthalmoscopy,1,0,0,0,0,0,0,0,0.000875,0.0
+modality,Simulated low-dose CT,1,0,0,0,0,0,0,0,0.000875,0.0
+modality,Slit lamp photography,1,0,0,0,0,0,0,0,0.000875,0.0
+modality,Smartphone clinical photography,1,1,1,1,1,0,1,1,0.000875,0.01087
+modality,Spectral-domain OCT,6,0,0,0,0,0,0,0,0.005249,0.0
+modality,Specular microscopy,1,0,0,0,0,0,0,0,0.000875,0.0
+modality,Stereo endoscopy,4,0,0,0,0,0,0,0,0.0035,0.0
+modality,Synthetic chest radiograph,1,0,0,0,0,0,0,0,0.000875,0.0
+modality,Synthetic endoscopy,1,0,0,0,0,0,0,0,0.000875,0.0
+modality,Tissue microarray,1,0,0,0,0,0,0,0,0.000875,0.0
+modality,Ultra-widefield OCT angiography,1,0,0,0,0,0,0,0,0.000875,0.0
+modality,Ultra-widefield fundus photography,1,0,0,0,0,0,0,0,0.000875,0.0
+modality,Ultrasound,70,6,3,4,19,1,3,24,0.061242,0.032609
+modality,Unknown,269,1,1,5,0,3,1,8,0.235346,0.01087
+modality,Video,4,0,0,0,0,0,0,0,0.0035,0.0
+modality,Whole slide imaging,46,0,0,0,0,0,0,0,0.040245,0.0
+modality,Whole-slide histopathology,41,6,5,4,5,0,4,8,0.035871,0.043478
+modality,X-ray,1,1,1,1,0,0,1,1,0.000875,0.01087
+modality,X-ray angiography,19,1,1,1,7,2,1,8,0.016623,0.01087
+objective,2D to 3D registration,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,ACL tear classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,AMD classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Abnormality classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Abnormality detection,4,0,0,0,0,0,0,0,0.0035,0.0
+objective,Abnormality localization,2,1,1,2,1,2,1,2,0.00175,0.01087
+objective,Action classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Action detection,3,0,0,0,0,0,0,0,0.002625,0.0
+objective,Action recognition,3,0,0,0,0,0,0,0,0.002625,0.0
+objective,Action relevance detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Action triplet localization,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Action triplet recognition,2,1,1,1,1,1,1,1,0.00175,0.01087
+objective,Activity recognition,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Airway extraction,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Airway segmentation,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Anatomical forecasting,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Anatomical segmentation,3,2,2,2,0,2,2,2,0.002625,0.021739
+objective,Anatomy and instrument segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Anatomy localization,1,0,1,1,0,1,0,1,0.000875,0.0
+objective,Anatomy segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Angle classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Anomaly detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Arteriovenous ratio estimation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Artery and vein classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Artery and vein segmentation,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Artifact detection,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Artifact segmentation,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Atrophy measurement,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Attention analysis,1,0,0,1,0,1,0,1,0.000875,0.0
+objective,Attribute prediction,1,0,1,1,0,1,0,1,0.000875,0.0
+objective,Attribute recognition,6,0,0,0,0,0,0,0,0.005249,0.0
+objective,Axillary lymph node status,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Barrett mucosa classification,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Bevacizumab response prediction,1,1,1,1,1,0,1,1,0.000875,0.01087
+objective,Binary classification,2,1,1,1,1,1,1,1,0.00175,0.01087
+objective,Binary segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Biomarker prediction,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Blast classification,1,1,1,1,0,0,1,1,0.000875,0.01087
+objective,Blood cell counting,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Blood cell detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Boundary detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Brain segmentation,3,0,0,0,0,0,0,0,0.002625,0.0
+objective,Brain tumour segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Breast tissue classification,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Breast tissue localization,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,COVID-19 assessment,1,0,0,0,1,0,0,1,0.000875,0.0
+objective,COVID-19 classification,3,0,0,0,0,0,0,0,0.002625,0.0
+objective,COVID-19 detection,5,0,0,0,0,0,0,0,0.004374,0.0
+objective,Calcium scoring,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Camera motion prediction,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Camera pose estimation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Cancer risk classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Caption prediction,7,0,0,0,0,0,0,0,0.006124,0.0
+objective,Carcinoma detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Cardiac motion tracking,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Caudate segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Celiac mucosa classification,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Cell classification,4,3,3,3,3,0,3,3,0.0035,0.032609
+objective,Cell counting,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Cell detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Cell identification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Cell phenotyping,1,0,1,1,1,0,0,1,0.000875,0.0
+objective,Cell segmentation,3,0,0,0,0,0,0,0,0.002625,0.0
+objective,Cerebral artery segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Classification,20,7,7,7,4,0,7,7,0.017498,0.076087
+objective,Clavicle segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Clinical language processing,1,0,1,0,1,1,0,1,0.000875,0.0
+objective,Clinically significant prostate cancer detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Cognitive forecasting,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Colon transfer evaluation,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Colorectal tissue screening,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Compound figure detection,9,0,0,0,0,0,0,0,0.007874,0.0
+objective,Computer-aided diagnosis,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Cone segmentation,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Coronary artery reconstruction,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Counterfactual generation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Critical view of safety assessment,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Cross-device DR grading,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Cross-domain activity recognition,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Cross-modality registration,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Cross-modality segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Curve segmentation,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Cytology grading,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,DR and macular edema grading,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,DR grading,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Deformable registration,1,0,0,0,1,0,0,1,0.000875,0.0
+objective,Denoising,3,0,0,0,0,0,0,0,0.002625,0.0
+objective,Depth estimation,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Dermoscopic feature localization,2,2,2,2,0,2,2,2,0.00175,0.021739
+objective,Dermoscopic feature segmentation,1,1,1,1,0,1,1,1,0.000875,0.01087
+objective,Dermoscopic structure identification,1,1,1,1,1,0,1,1,0.000875,0.01087
+objective,Detection,10,5,4,6,3,0,4,6,0.008749,0.043478
+objective,Device position classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Diabetic foot ulcer detection,1,1,1,1,1,0,1,1,0.000875,0.01087
+objective,Diabetic retinopathy classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Diagnosis,3,0,0,0,0,0,0,0,0.002625,0.0
+objective,Diagnostic classification,2,2,2,2,2,1,2,2,0.00175,0.021739
+objective,Diagnostic forecasting,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Disc and cup segmentation,4,0,0,0,0,0,0,0,0.0035,0.0
+objective,Disc and fovea localization,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Disc localization,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Disc segmentation,3,0,0,0,0,0,0,0,0.002625,0.0
+objective,Disease annotation,1,1,0,0,1,1,0,1,0.000875,0.0
+objective,Disease classification,7,5,6,6,2,5,5,6,0.006124,0.054348
+objective,Disease course analysis,1,0,0,0,1,0,0,1,0.000875,0.0
+objective,Disease detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Disease identification,3,0,0,0,0,0,0,0,0.002625,0.0
+objective,Disease localization,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Disease progression prediction,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Disease recognition,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Disease risk classification,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Disease segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Dose prediction,1,1,0,0,0,0,0,1,0.000875,0.0
+objective,Drug resistance prediction,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Drug response assessment,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Drusen and geographic atrophy segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,ER prediction,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Early cancer detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Embolism detection,3,0,0,0,0,0,0,0,0.002625,0.0
+objective,Endothelial cell localization,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Expert-set classification,1,0,1,1,1,1,0,1,0.000875,0.0
+objective,Exudate detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,False positive reduction,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Few-shot medical image classification,1,0,0,1,0,0,0,1,0.000875,0.0
+objective,Figure separation,9,0,0,0,0,0,0,0,0.007874,0.0
+objective,Finding classification,5,1,1,1,1,1,1,1,0.004374,0.01087
+objective,Finding localization,2,1,1,1,1,0,1,1,0.00175,0.01087
+objective,Fluid detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Fluid segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Fovea localization,3,0,0,0,0,0,0,0,0.002625,0.0
+objective,Fracture classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Fracture detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Ganglion cell segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Gastric tissue classification,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Generalization,3,0,0,0,0,0,0,0,0.002625,0.0
+objective,Gland segmentation,2,0,0,0,1,0,0,1,0.00175,0.0
+objective,Glaucoma assessment,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Glaucoma classification,4,0,0,0,0,0,0,0,0.0035,0.0
+objective,Glaucoma detection,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Glaucoma grading,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Glaucoma screening,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Gleason grading,5,0,0,0,0,0,0,0,0.004374,0.0
+objective,Gleason pattern segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Glomerulus segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Gross tumour volume segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Grounded report generation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,HER2 prediction,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,HER2 status prediction,1,1,1,1,0,0,1,1,0.000875,0.01087
+objective,Head circumference measurement,1,1,0,0,0,0,0,1,0.000875,0.0
+objective,Histologic grading,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Histologic subtyping,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Histology registration,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Image classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Image enhancement,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Image interpretation,1,0,1,0,1,1,0,1,0.000875,0.0
+objective,Image reconstruction,2,0,0,1,0,0,0,1,0.00175,0.0
+objective,Image registration,11,0,0,1,0,0,0,1,0.009624,0.0
+objective,Image-only classification,1,1,1,1,0,1,1,1,0.000875,0.01087
+objective,Immunohistochemical stain generation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Implantation phase detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Infarct prediction,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Instruction tuning,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Instrument detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Instrument instance segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Instrument part segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Instrument presence detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Instrument recognition,1,1,1,1,1,0,1,1,0.000875,0.01087
+objective,Instrument segmentation,6,0,0,0,0,0,0,0,0.005249,0.0
+objective,Instrument tracking,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Instrument type segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Interobserver variability,1,1,0,0,1,0,0,1,0.000875,0.0
+objective,Interpolation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Keypoint localization,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Kidney segmentation,1,1,1,1,1,1,1,1,0.000875,0.01087
+objective,Koos grading,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Lacune assessment,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Landmark detection,4,2,2,3,0,0,2,3,0.0035,0.021739
+objective,Laterality classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Layer segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Leakage segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Left atrial segmentation,2,2,2,2,0,0,2,2,0.00175,0.021739
+objective,Lens segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Lesion attribute detection,1,1,1,1,0,1,1,1,0.000875,0.01087
+objective,Lesion classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Lesion delineation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Lesion detection,3,0,0,1,0,0,0,1,0.002625,0.0
+objective,Lesion detection and segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Lesion diagnosis,2,2,2,2,1,0,2,2,0.00175,0.021739
+objective,Lesion grading,1,1,1,1,0,0,1,1,0.000875,0.01087
+objective,Lesion localization,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Lesion outcome prediction,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Lesion prediction,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Lesion segmentation,13,6,5,6,2,3,5,6,0.011374,0.054348
+objective,Lesion subtyping,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Line segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Liver segmentation,1,1,1,1,1,1,1,1,0.000875,0.01087
+objective,Lobe segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Localization,1,0,0,1,0,0,0,1,0.000875,0.0
+objective,Long-tailed classification,1,0,1,1,1,1,0,1,0.000875,0.0
+objective,Low-dose CT reconstruction,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Lung cancer screening,2,1,0,0,1,1,0,1,0.00175,0.0
+objective,Lung nodule detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Lung registration,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Lung segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Lymph node segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Lymphocyte and plasma cell detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Lymphocyte detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Lymphocyte quantification,2,0,1,1,1,0,0,1,0.00175,0.0
+objective,MGMT classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,MRI reconstruction,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Mask-assisted disease classification,1,1,1,1,0,1,1,1,0.000875,0.01087
+objective,Mean deviation prediction,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Medical image classification,3,0,0,0,0,0,0,0,0.002625,0.0
+objective,Melanoma classification,1,1,1,1,0,0,1,1,0.000875,0.01087
+objective,Meniscal tear classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Metadata-assisted classification,1,1,1,1,0,1,1,1,0.000875,0.01087
+objective,Metastasis detection,3,1,1,1,1,0,1,1,0.002625,0.01087
+objective,Metastasis segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Metastasis staging,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Microaneurysm detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Microbleed assessment,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Mitochondrial segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Mitotic figure detection,4,1,0,1,0,0,0,1,0.0035,0.0
+objective,Molecular subtyping,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Mortality prediction,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Mosaicking,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Motion analysis,1,1,0,0,1,0,0,1,0.000875,0.0
+objective,Multi-class cell detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Multi-label classification,15,0,0,0,0,0,0,0,0.013123,0.0
+objective,Multi-label report classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Multiclass classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Multimodal explanation,1,0,1,1,0,1,0,1,0.000875,0.0
+objective,Multimodal registration,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Multiple instance detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Multiple instance segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Myopia classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Negative control evaluation,1,1,0,0,1,0,0,1,0.000875,0.0
+objective,Nerve tortuosity grading,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Neuron reconstruction,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,New lesion detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Nodule characterization,2,0,0,1,2,2,0,2,0.00175,0.0
+objective,Nodule classification,1,1,1,1,1,0,1,1,0.000875,0.01087
+objective,Nodule detection,6,0,0,1,1,1,0,1,0.005249,0.0
+objective,Nodule generation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Nodule segmentation,1,0,0,0,1,1,0,1,0.000875,0.0
+objective,Normality assessment,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Notch detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Nuclear atypia grading,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Nucleus classification,6,0,0,0,0,0,0,0,0.005249,0.0
+objective,Nucleus instance segmentation,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Nucleus localization,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Nucleus segmentation,7,1,0,1,0,0,0,1,0.006124,0.0
+objective,Object detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Occluded pose estimation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Opacity localization,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Organ at risk segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Organ segmentation,3,2,2,2,2,1,2,2,0.002625,0.021739
+objective,Organs at risk segmentation,2,1,0,1,1,0,0,1,0.00175,0.0
+objective,Outcome prediction,3,0,0,0,0,0,0,0,0.002625,0.0
+objective,Outlier detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Ovarian cancer subtyping,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Overall survival prediction,4,3,3,3,0,0,3,3,0.0035,0.032609
+objective,Overlapping cell segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,PET segmentation variability assessment,1,0,0,0,1,0,0,1,0.000875,0.0
+objective,PR prediction,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Pancreatic tumor cellularity estimation,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Pathology localization,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Pattern deviation prediction,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Per-center grading,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Perceptual quality assessment,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Performance assessment across skin types,1,1,1,1,1,0,1,1,0.000875,0.01087
+objective,Perineural invasion detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Peripheral blood cell classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Perivascular space assessment,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Phase recognition,8,0,0,0,0,0,0,0,0.006999,0.0
+objective,Phrase grounding,1,1,1,1,0,1,1,1,0.000875,0.01087
+objective,Placental segmentation,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Plasma cell segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Pleural effusion segmentation,1,1,1,1,1,1,1,1,0.000875,0.01087
+objective,Pneumonia classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Pneumonia detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Pneumothorax classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Pneumothorax segmentation,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Polyp classification,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Polyp detection,7,0,0,0,0,0,0,0,0.006124,0.0
+objective,Polyp segmentation,8,0,0,0,0,0,0,0,0.006999,0.0
+objective,Prognosis,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Prognostic radiomics,1,1,1,0,1,1,0,1,0.000875,0.0
+objective,Progression classification,1,1,1,1,0,1,1,1,0.000875,0.01087
+objective,Proliferation assessment,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Pseudopapilledema identification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Pulmonary artery segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Pupil segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Quality assessment,4,0,0,0,0,0,0,0,0.0035,0.0
+objective,Quantitative connectivity harmonisation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Quantitative imaging,1,1,0,0,1,1,0,1,0.000875,0.0
+objective,Quantitative imaging repeatability,1,1,0,0,1,1,0,1,0.000875,0.0
+objective,RPE morphology classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Radiogenomic association,2,2,0,0,2,0,0,2,0.00175,0.0
+objective,Radiology and pathology alignment,2,2,0,0,0,0,0,2,0.00175,0.0
+objective,Radiology report generation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Radiomic feature agreement,1,1,0,0,0,1,0,1,0.000875,0.0
+objective,Real pose estimation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Recurrence-free survival prediction,2,2,2,2,0,2,2,2,0.00175,0.021739
+objective,Region delineation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Region grading,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Registration,6,0,0,1,0,0,0,1,0.005249,0.0
+objective,Regression,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Regular fundus DR grading,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Report generation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Retinal disease classification,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Retinal layer segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Retinal segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Risk stratification,1,0,0,0,1,0,0,1,0.000875,0.0
+objective,Robust instrument segmentation,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Saliency evaluation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Scar quantification,2,2,2,2,0,0,2,2,0.00175,0.021739
+objective,Scene segmentation,4,0,0,0,0,0,0,0,0.0035,0.0
+objective,Scleral spur localization,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Segmentation,89,34,34,34,3,8,34,34,0.077865,0.369565
+objective,Segmentation evaluation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Segmentation reproducibility,1,1,0,0,0,1,0,1,0.000875,0.0
+objective,Segmentation uncertainty estimation,2,2,2,2,0,0,2,2,0.00175,0.021739
+objective,Semantic segmentation,6,1,1,1,1,0,1,1,0.005249,0.01087
+objective,Sensitivity prediction,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Seven-point checklist prediction,1,1,1,1,0,0,1,1,0.000875,0.01087
+objective,Severity grading,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Severity scoring,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Side effect recognition,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Signet ring cell detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Simulated depth estimation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Simulated pose estimation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Skill assessment,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Skin condition classification,1,1,1,1,1,0,1,1,0.000875,0.01087
+objective,Skin disease recognition,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Skin lesion classification,2,1,1,1,1,0,1,1,0.00175,0.01087
+objective,Small vessel segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Sperm morphology classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Stain normalization,1,1,0,0,1,0,0,1,0.000875,0.0
+objective,Stain registration,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Step recognition,2,1,1,1,1,0,1,1,0.00175,0.01087
+objective,Stroke perfusion estimation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Structure segmentation for radiotherapy planning,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Structured report analysis,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Subacute lesion segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Subcellular localization,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Subfigure classification,9,0,0,0,0,0,0,0,0.007874,0.0
+objective,Surgical tracking,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Survival classification,1,1,1,1,1,1,1,1,0.000875,0.01087
+objective,Survival stratification,1,1,0,0,1,1,0,1,0.000875,0.0
+objective,Task recognition,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Temporal comparison,1,0,1,1,0,1,0,1,0.000875,0.0
+objective,Temporal sentence similarity,1,1,1,1,0,1,1,1,0.000875,0.01087
+objective,Text-guided video generation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Thoracic cavity segmentation,1,1,1,1,1,1,1,1,0.000875,0.01087
+objective,Three-class classification,2,1,1,1,1,1,1,1,0.00175,0.01087
+objective,Tissue classification,3,0,0,0,0,0,0,0,0.002625,0.0
+objective,Tissue segmentation,3,1,1,1,1,0,1,1,0.002625,0.01087
+objective,Tissue tracking,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Tool detection,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Tool localization,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Tool presence detection,6,0,0,0,0,0,0,0,0.005249,0.0
+objective,Tract mapping,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Trastuzumab response prediction,1,1,1,1,0,0,1,1,0.000875,0.01087
+objective,Treatment response prediction,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Tuberculosis classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Tuberculosis typing,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Tumor bulk segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Tumor cellularity assessment,1,1,1,1,1,0,1,1,0.000875,0.01087
+objective,Tumor classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Tumor segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Tumor viability classification,1,1,1,1,1,0,1,1,0.000875,0.01087
+objective,Tumor-infiltrating lymphocyte scoring,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Tumour compartment segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Tumour localization,1,1,1,1,1,0,1,1,0.000875,0.01087
+objective,Tumour segmentation,11,3,2,3,3,3,2,3,0.009624,0.021739
+objective,Tumour subregion segmentation,5,3,3,3,0,0,3,3,0.004374,0.032609
+objective,Tumour-infiltrating lymphocyte mapping,1,1,0,0,0,0,0,1,0.000875,0.0
+objective,Uncertainty-aware classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Unknown,556,6,4,0,84,11,0,91,0.486439,0.0
+objective,Unoccluded pose estimation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Unseen-center grading,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Ventilation estimation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Vessel segmentation,9,1,1,1,1,0,1,1,0.007874,0.01087
+objective,Video polyp segmentation,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Video pretraining,2,0,0,0,0,0,0,0,0.00175,0.0
+objective,Virtual staining,1,0,1,1,1,0,0,1,0.000875,0.0
+objective,Visual question answering,4,1,1,1,0,1,1,1,0.0035,0.01087
+objective,Weakly supervised classification,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Weakly supervised tissue segmentation,1,0,0,0,0,0,0,0,0.000875,0.0
+objective,Workflow recognition,3,0,0,0,0,0,0,0,0.002625,0.0
+objective,Zero-shot generalization,1,0,1,1,1,1,0,1,0.000875,0.0
+origin,Derived,70,28,26,26,15,33,21,36,0.061242,0.228261
+origin,Original collection,8,2,3,2,2,1,2,3,0.006999,0.021739
+origin,Unknown,1065,93,73,81,129,21,69,187,0.931759,0.75
+period,2005–2009,1,1,1,1,0,0,1,1,0.000875,0.01087
+period,2010–2014,59,9,4,4,38,8,3,39,0.051619,0.032609
+period,2015–2019,149,42,31,33,42,16,28,66,0.130359,0.304348
+period,2020–2024,223,70,64,69,65,29,59,118,0.195101,0.641304
+period,2025–2029,3,1,2,2,1,2,1,2,0.002625,0.01087
+period,Unknown,708,0,0,0,0,0,0,0,0.619423,0.0
+representation,1000 by 1000 pixel H&E tile,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,2D fetal ultrasound and pixel size,1,1,0,0,0,0,0,1,0.000875,0.0
+representation,3T T1 and diffusion MRI,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,7T MR angiography,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,A10,5,5,5,5,1,2,5,5,0.004374,0.054348
+representation,A11,1,1,1,1,0,1,1,1,0.000875,0.01087
+representation,A2,18,15,15,15,8,7,15,15,0.015748,0.163043
+representation,A3,21,10,10,8,7,9,8,10,0.018373,0.086957
+representation,A4,2,1,1,1,1,1,1,1,0.00175,0.01087
+representation,A6,3,2,2,0,2,2,0,2,0.002625,0.0
+representation,A7,1,1,1,1,0,1,1,1,0.000875,0.01087
+representation,A8,4,2,4,3,1,4,2,4,0.0035,0.021739
+representation,ADNI visit features,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Acute imaging and clinical data,2,0,0,0,0,0,0,0,0.00175,0.0
+representation,Age-stratified apparent diffusion coefficient atlases,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Anatomical T1 MRI,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Annotated angiogram,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Atlas-space NIfTI labels,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Auditory story-listening fMRI,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Axial CT,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Biomedical figure or subfigure,9,0,0,0,0,0,0,0,0.007874,0.0
+representation,Brain CT,1,1,1,1,0,0,1,1,0.000875,0.01087
+representation,Breathing phase CT pair,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,CT,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,CT and PET with molecular assays,1,1,0,0,1,0,0,1,0.000875,0.0
+representation,CT and PET-CT,1,1,1,1,1,0,1,1,0.000875,0.01087
+representation,CT and baseline clinical data,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,CT and digitized histology,1,1,0,0,0,0,0,1,0.000875,0.0
+representation,CT angiogram,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,CT angiography,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,CT examination,1,1,1,1,0,0,1,1,0.000875,0.01087
+representation,CT linked to pathology,1,1,0,1,1,0,0,1,0.000875,0.0
+representation,CT pulmonary angiogram,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,CT with fracture annotations,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,CT with nodules,1,1,1,1,1,0,1,1,0.000875,0.01087
+representation,CT with variable abnormalities,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Cardiac CT,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Cardiac MRI,1,1,1,1,0,0,1,1,0.000875,0.01087
+representation,Cardiac k-space,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Carotid vessel wall imaging,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Chest CT,5,0,0,0,0,0,0,0,0.004374,0.0
+representation,Clinical and phantom CT,1,1,0,0,0,1,0,1,0.000875,0.0
+representation,Clinical radiology and whole-slide pathology collections,7,0,0,0,0,0,0,0,0.006124,0.0
+representation,Clips,5,0,0,0,0,0,0,0,0.004374,0.0
+representation,Contoured CT,1,1,0,0,0,0,0,1,0.000875,0.0
+representation,Contrast-enhanced spectral mammography,1,1,0,0,1,0,0,1,0.000875,0.0
+representation,Coregistered multiparametric MRI,1,0,0,0,1,0,0,1,0.000875,0.0
+representation,Coronary angiogram,1,1,1,1,0,0,1,1,0.000875,0.01087
+representation,Delayed-enhancement cardiac MRI,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Dental CBCT,1,1,1,1,0,0,1,1,0.000875,0.01087
+representation,Diagnostic CT and intraoperative cone-beam CT,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Diagnostic contrast-enhanced CT,1,1,0,0,1,1,0,1,0.000875,0.0
+representation,Diffusion MRI,3,0,0,0,0,0,0,0,0.002625,0.0
+representation,Digital phantom lung CT,1,0,0,1,0,0,0,1,0.000875,0.0
+representation,Digitized prostate biopsy,2,0,0,0,0,0,0,0,0.00175,0.0
+representation,FDG PET/CT with clinical data,2,2,2,2,0,2,2,2,0.00175,0.021739
+representation,FLAIR MRI,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Fibrotic lung CT,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Four echocardiogram views per patient,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Four-echo resting-state BOLD MRI,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Frontal DICOM converted from PNG,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Functional MRI,2,0,0,0,0,0,0,0,0.00175,0.0
+representation,Fundus photography + OCT pair,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Gadolinium-enhanced cardiac MRI,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,H&E breast microscopy field,2,0,0,0,0,0,0,0,0.00175,0.0
+representation,H&E tissue microarray core,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,H&E whole slide,2,2,0,1,0,0,0,2,0.00175,0.0
+representation,Head and neck CT and MRI,1,1,1,1,0,0,1,1,0.000875,0.01087
+representation,Head and neck PET/CT,2,0,0,0,0,0,0,0,0.00175,0.0
+representation,Heterogeneous CT,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,High resolution MRI and resting-state acquisitions,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Histology region of interest,1,1,0,1,0,0,0,1,0.000875,0.0
+representation,Infant MRI,3,0,0,0,0,0,0,0,0.002625,0.0
+representation,Initial or serial CT,1,0,0,0,1,0,0,1,0.000875,0.0
+representation,Intrapartum ultrasound,1,1,1,1,0,0,1,1,0.000875,0.01087
+representation,Knee MRI,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,LIDC XML linked to source CT,1,0,0,0,1,1,0,1,0.000875,0.0
+representation,LIDC scans and digital reference objects,1,1,0,0,0,1,0,1,0.000875,0.0
+representation,Labelled ceT1 and unlabelled high-resolution T2,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Late gadolinium enhancement cardiac MRI,2,2,2,2,0,0,2,2,0.00175,0.021739
+representation,Liver MRI,1,1,1,1,0,0,1,1,0.000875,0.01087
+representation,Longitudinal MRI and PET sessions,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Longitudinal brain MRI,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Longitudinal imaging with relative dates,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Longitudinal low-dose CT screening studies,2,1,0,0,1,1,0,1,0.00175,0.0
+representation,Low-dose CT,2,0,0,1,0,0,0,1,0.00175,0.0
+representation,Low-dose whole lung CT,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Lung CT,2,1,1,0,0,0,0,1,0.00175,0.0
+representation,Lung1 CT linked to NIfTI masks,1,1,1,1,1,1,1,1,0.000875,0.01087
+representation,MRI and digitized histology,1,1,0,0,0,0,0,1,0.000875,0.0
+representation,MRI during cue-induced craving task,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Mediastinal CT,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Moffitt CT examinations,1,1,0,0,1,1,0,1,0.000875,0.0
+representation,Movie viewing fMRI,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Multicentre cardiac MRI,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Multicentre prostate MRI,1,1,1,1,0,0,1,1,0.000875,0.01087
+representation,Multicentre volumetric CT,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Multimodal 3T MRI,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Multiparametric MRI,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Multisequence MRI of healthy volunteers,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Multiview cardiac MRI,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Nasopharyngeal CT,1,1,1,1,0,0,1,1,0.000875,0.01087
+representation,Naturalistic movie fMRI,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Negative thoracic CT,1,1,0,0,1,0,0,1,0.000875,0.0
+representation,Noncontrast CT with multiple reconstructions,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Noncontrast head CT,1,1,1,1,0,0,1,1,0.000875,0.01087
+representation,One selected CT per participant,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,PA view from the four-finding test partition,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,PET phantom acquisition,1,0,0,0,1,0,0,1,0.000875,0.0
+representation,PET/CT,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Paediatric T1 template,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Paired chest CT,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Paired screening lung CT,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Paired small and large fields of view,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Pelvic CT,1,1,1,1,0,0,1,1,0.000875,0.01087
+representation,Pelvic X-ray,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,"Planning CT, contrast T1 and T2 FLAIR",1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Porto CT,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Pre- and post-contrast brain MRI,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Preoperative CT and gene expression,1,1,0,0,1,0,0,1,0.000875,0.0
+representation,Preoperative contrast T1 and FLAIR with intraoperative ultrasound,2,0,0,0,0,0,0,0,0.00175,0.0
+representation,Preoperative thin-section CT,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Presurgical CT and seeded tumour masks,1,1,1,1,1,1,1,1,0.000875,0.01087
+representation,Pretreatment CT,1,1,0,0,1,0,0,1,0.000875,0.0
+representation,Pretreatment CT with outcomes,1,1,1,0,1,1,0,1,0.000875,0.0
+representation,Pretreatment and follow-up imaging,2,0,0,0,2,0,0,2,0.00175,0.0
+representation,Primary tumor tissue microarray,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Prostate MRI,2,2,2,2,0,1,2,2,0.00175,0.021739
+representation,Prostate MRI and transrectal ultrasound,2,0,0,0,0,0,0,0,0.00175,0.0
+representation,Prostate lesion MRI,1,1,1,1,0,0,1,1,0.000875,0.01087
+representation,Quantitative T1 and 15-minute resting-state fMRI,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,RIDER repeat CT,1,1,0,1,1,1,0,1,0.000875,0.0
+representation,Radiotherapy planning CT,3,1,0,1,1,0,0,1,0.002625,0.0
+representation,Repeated T1 MRI within one visit,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Repeated anatomical T1 with variable additional sequences,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Repeated structural MRI,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Respiratory phases during therapy,1,1,0,0,1,0,0,1,0.000875,0.0
+representation,Resting-state fMRI,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Same-day repeat CT,1,1,0,0,1,1,0,1,0.000875,0.0
+representation,Segments,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Sequences,20,0,0,0,0,0,0,0,0.017498,0.0
+representation,Serial CT,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Serial FDG PET/CT,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Serial FLAIR MRI pair,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Serial MRI,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Simulated low-photon measurements,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Skull-stripped ADC map,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Spinal CT,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Spine CT,2,2,2,2,0,0,2,2,0.00175,0.021739
+representation,Stroke MRI,1,1,1,1,0,0,1,1,0.000875,0.01087
+representation,Structural T1 MRI,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Subsampled diffusion MRI,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,T1 MRI,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,T1 and FLAIR MRI,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,T2 and ADC channels,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,T2 prostate MRI,2,1,1,1,0,1,1,1,0.00175,0.01087
+representation,TOF-MRA and structural MRI,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Task BOLD imaging,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Task fMRI,2,0,0,0,0,0,0,0,0.00175,0.0
+representation,Thoracic CT,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Thoracic CT with reader-specific XML,1,0,0,1,1,1,0,1,0.000875,0.0
+representation,Three aligned cardiac sequences,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Time-of-flight MR angiography,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Transrectal ultrasound with MRI targets where available,2,2,0,0,0,0,0,2,0.00175,0.0
+representation,Two MRI sessions,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Two- and four-chamber echocardiographic acquisitions,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Unknown,508,0,0,2,75,9,0,81,0.444444,0.0
+representation,"Variable combinations of LGE, T2 and bSSFP",1,1,1,1,0,0,1,1,0.000875,0.01087
+representation,Volumetric CT,1,0,0,0,0,0,0,0,0.000875,0.0
+representation,Whole-body FDG PET/CT,4,4,4,4,0,0,4,4,0.0035,0.043478
+representation,X-ray imaging,1,1,1,1,0,0,1,1,0.000875,0.01087
+representation,frame,19,1,1,1,1,0,1,1,0.016623,0.01087
+representation,image,241,23,26,26,20,7,22,30,0.210849,0.23913
+representation,patch,4,0,0,0,0,0,0,0,0.0035,0.0
+representation,report,4,1,0,0,1,1,0,1,0.0035,0.0
+representation,slice,5,2,1,2,2,0,1,2,0.004374,0.01087
+representation,study or examination,3,0,0,0,1,0,0,1,0.002625,0.0
+representation,video,36,1,1,2,1,0,1,2,0.031496,0.01087
+representation,volume,46,7,7,7,3,0,7,9,0.040245,0.076087
+specialty,Cardiac surgery,1,0,0,0,0,0,0,0,0.000875,0.0
+specialty,Dermatology,13,11,11,11,5,5,11,11,0.011374,0.119565
+specialty,Diabetic foot care,1,1,1,1,1,0,1,1,0.000875,0.01087
+specialty,Fetal surgery,2,0,0,0,0,0,0,0,0.00175,0.0
+specialty,Gastroenterology,32,0,0,0,0,0,0,0,0.027997,0.0
+specialty,Gynecology,3,0,0,0,0,0,0,0,0.002625,0.0
+specialty,Neuroradiology,111,6,6,4,13,4,4,17,0.097113,0.043478
+specialty,Neurosurgery,1,1,1,1,1,0,1,1,0.000875,0.01087
+specialty,Oncology,14,0,0,0,2,0,0,2,0.012248,0.0
+specialty,Ophthalmology,79,2,2,2,2,0,2,2,0.069116,0.021739
+specialty,Pathology,108,14,10,11,11,0,8,18,0.094488,0.086957
+specialty,Preclinical oncology,1,0,0,0,0,0,0,0,0.000875,0.0
+specialty,Radiology,150,38,27,30,36,33,22,50,0.131234,0.23913
+specialty,Surgery,47,2,2,2,2,1,2,2,0.04112,0.021739
+specialty,Unknown,605,47,41,46,74,12,40,123,0.529309,0.434783
+specialty,Veterinary pathology,1,1,1,1,1,0,1,1,0.000875,0.01087
+supervision,B1,1,1,1,1,1,0,1,1,0.000875,0.01087
+supervision,B10,1,1,1,1,0,1,1,1,0.000875,0.01087
+supervision,B16,9,9,9,8,3,4,8,9,0.007874,0.086957
+supervision,B2,62,35,39,38,25,13,35,39,0.054243,0.380435
+supervision,B3,7,6,7,7,5,3,6,7,0.006124,0.065217
+supervision,B4,103,57,57,54,14,19,54,57,0.090114,0.586957
+supervision,B5,2,2,2,2,0,0,2,2,0.00175,0.021739
+supervision,B6,1,0,1,1,0,1,0,1,0.000875,0.0
+supervision,B8,1,0,1,0,1,1,0,1,0.000875,0.0
+supervision,B9,7,0,0,0,0,0,0,0,0.006124,0.0
+supervision,Unknown,976,27,0,13,103,20,0,124,0.853893,0.0
+year,2009,1,1,1,1,0,0,1,1,0.000875,0.01087
+year,2011,12,0,0,1,5,1,0,5,0.010499,0.0
+year,2012,2,2,1,1,1,1,1,2,0.00175,0.01087
+year,2013,11,2,1,1,4,1,1,4,0.009624,0.01087
+year,2014,34,5,2,1,28,5,1,28,0.029746,0.01087
+year,2015,27,5,2,2,12,2,2,14,0.023622,0.021739
+year,2016,17,3,2,3,2,2,2,5,0.014873,0.021739
+year,2017,18,8,7,6,6,5,5,11,0.015748,0.054348
+year,2018,44,10,5,8,8,3,5,15,0.038495,0.054348
+year,2019,43,16,15,14,14,4,14,21,0.03762,0.152174
+year,2020,44,20,16,18,11,8,13,25,0.038495,0.141304
+year,2021,49,10,9,10,24,6,8,26,0.04287,0.086957
+year,2022,77,18,18,19,21,6,17,36,0.067367,0.184783
+year,2023,47,16,15,16,8,8,15,25,0.04112,0.163043
+year,2024,6,6,6,6,1,1,6,6,0.005249,0.065217
+year,2025,3,1,2,2,1,2,1,2,0.002625,0.01087
+year,Unknown,708,0,0,0,0,0,0,0,0.619423,0.0

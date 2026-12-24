@@ -73,6 +73,16 @@ Cross-specialty · field evidence. Expert measurements and ventricular tracings.
 
 - [Dataset](https://echonet.github.io/dynamic/index.html) — 10,030 videos
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: release_year, supervision, target_capabilities.
+
+- Regression (unknown): No unique binding
+
+- Segmentation (unknown): No unique binding
+
 ## Endoscopy screening
 
 Excluded · [1](https://echonet.github.io/dynamic/index.html)

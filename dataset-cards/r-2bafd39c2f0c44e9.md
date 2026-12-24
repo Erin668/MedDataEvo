@@ -83,6 +83,12 @@ MRI · field evidence. PDMR-425362-245-T archive. Mouse. The version 1 date, whe
 
 - [Images (component)](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) — 20 subjects
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: original_tasks, output_structure, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Dermatology review
 
 Metastatic melanoma xenograft imaging. Twenty mouse subjects are not twenty patients. The archive distinguishes raw MR storage objects.

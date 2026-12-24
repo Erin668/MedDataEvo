@@ -40,13 +40,13 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Licence | CC BY 4.0 | verified_present |
 | Paper url | Unknown | unknown |
 | Verification status | partial | inferred |
-| Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
+| Review notes | Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
 
 - Two-dimensional medical images (inferred)
-- Other or unknown supervision (inferred)
-- Classification and recognition (inferred)
+- Image-level or sample-level labels (verified_present)
+- Classification and recognition (verified_present)
 
 ## Lineage
 
@@ -57,7 +57,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 
 ## Evidence
 
-Latest verified release field: 2026-12-23
+Latest verified release field: 2026-12-24
 
 [Chest X-ray PA Dataset — data.mendeley.com](https://data.mendeley.com/datasets/jctsfj2sfn/1) — Documented medical specialty = &#91;'Radiology'&#93;, imaging modality = &#91;'Chest radiography'&#93;, anatomical region = &#91;'Chest'&#93;, input structure = PA image with metadata, output structure = COVID-19, pneumonia or normal, annotation type = &#91;'COVID-19, pneumonia or normal'&#93;, annotation granularity = Image, original tasks = &#91;'Three-class classification'&#93;, number of images = 4575, disease = &#91;'COVID-19', 'Pneumonia'&#93;
 
@@ -69,18 +69,30 @@ Latest verified release field: 2026-12-23
 
 [Chest X-ray PA Dataset — data.mendeley.com](https://data.mendeley.com/datasets/jctsfj2sfn/1) — NIH collection named in the source list.
 
+[Chest X-ray PA Dataset — Three radiographic categories in the PA release.](https://data.mendeley.com/datasets/jctsfj2sfn/1) — Three radiographic categories in the PA release.
+
 - [src-0c80f81d781e6015](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L1362)
 - [src-c14dd89115cdb628](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L288)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: representation, supervision, objective, scale, reuse.
+
+Identity evidence: [Chest X-ray PA Dataset](https://data.mendeley.com/datasets/jctsfj2sfn/1).
 
 - Three-class classification · PA image with metadata + COVID-19, pneumonia or normal · release task · ev-14310fa74da92024
 
 ## Global screening
 
 CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · A · Core eligibility 111. First documented availability: unresolved.
+
+All three primary criteria met.
+
+- Three-class classification (derived): PA image with metadata → COVID-19, pneumonia or normal
 
 ## Chest X-ray screening
 

@@ -1,5 +1,7 @@
 # MedDataEvo
 
+[Phase 3A audit](docs/phase3a_audit.md) · [Historical coverage](data/exports/three_axis_coverage.csv) · [Research queue](data/exports/phase3a_verification_queue.csv)
+
 [Global review](docs/phase2_verification.md) · [Screening ledger](data/exports/global_screening_ledger.csv) · [Verification backlog](data/exports/verification_backlog.csv)
 
 [Phase 2A audit](docs/phase2a_audit.md) · [Analysis readiness](docs/analysis_readiness.md) · [Eligible releases](browse/by-readiness/README.md)

@@ -56,10 +56,10 @@ Read counts at the stated level. A participant may contribute two eyes, repeated
 | subsequent_tasks | 6 |
 | access_type | 16 |
 | licence | 17 |
-| dataset_name | 5 |
+| dataset_name | 6 |
 | representation | 1 |
-| supervision | 1 |
-| target_capabilities | 1 |
+| supervision | 2 |
+| target_capabilities | 2 |
 | sample_representation | 1 |
 
 ## Review register
@@ -169,7 +169,7 @@ Follow each card for task denominators and the JSONL for source-specific gaps. B
 | [Corneal Endothelial Cell](../dataset-cards/r-81cb4f93b32526d7.md) | ophthalmology | partial | 11 | 61 ungradable images. | [1](https://www.nature.com/articles/s41598-019-41034-2) |
 | [Corneal Nerve](../dataset-cards/r-494767e017d26e20.md) | candidate | unresolved | 0 | Later publication describes 90 evaluation images. Edition unconfirmed. | [1](https://www.research.unipd.it/retrieve/7ac816d4-3f32-4045-b6f3-c77ce47bf8df/s11760-023-02790-x.pdf) |
 | [Corneal Nerve Tortuosity](../dataset-cards/r-ef9acf961f1b047f.md) | ophthalmology | partial | 11 | Nerve tortuosity grading | [1](https://pubmed.ncbi.nlm.nih.gov/21775658/) |
-| [ROSE](../dataset-cards/r-169647254adaf6ab.md) | ophthalmology | partial | 13 | ROSE-1 has 117 angiograms from 39 subjects. ROSE-2 has 112 angiograms from 112 eyes. Combined patient count unknown. Training/test splits are 90/27 and 90/22 respectively. | [1](https://arxiv.org/abs/2007.05201) [2](https://api.datacite.org/dois/10.5281/zenodo.12775880) |
+| [ROSE](../dataset-cards/r-169647254adaf6ab.md) | ophthalmology | partial | 16 | ROSE-1 has 117 angiograms from 39 subjects. ROSE-2 has 112 angiograms from 112 eyes. Combined patient count unknown. Training/test splits are 90/27 and 90/22 respectively. | [1](https://arxiv.org/abs/2007.05201) [2](https://api.datacite.org/dois/10.5281/zenodo.12775880) |
 | [MRL Eye Gender](../dataset-cards/r-3bd75d86e26f9cbd.md) | adjacent | partial | 7 | Shared infrared collection of 37 people. Imported task is a metadata attribute, not a diagnosis. | [1](https://mrl.cs.vsb.cz/eyedataset.html) |
 | [RFMiD](../dataset-cards/r-e34c0bfb94c4a35c.md) | ophthalmology | partial | 12 | Disease risk classification · Disease identification | [1](https://www.mdpi.com/2306-5729/6/2/14) |
 | [Chaksu](../dataset-cards/r-8f66fa724983b5eb.md) | ophthalmology | partial | 15 | Disc and cup segmentation · Glaucoma assessment | [1](https://www.nature.com/articles/s41597-023-01943-4) [2](https://api.datacite.org/dois/10.6084/m9.figshare.20123135) |

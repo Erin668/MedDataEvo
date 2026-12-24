@@ -578,6 +578,9 @@ def build(t, export, table, inventory):
         "".join(json.dumps(x, ensure_ascii=False) + "\n" for x in axes),
     )
     report(rows, baseline, before, ready, audit, ledger, t, table, inventory)
+    import phase3a
+    phase3a.build(t, ready, ledger, axes, cards, export, table)
+    csv(export, "global_screening_ledger", ledger)
     return cards
 
 

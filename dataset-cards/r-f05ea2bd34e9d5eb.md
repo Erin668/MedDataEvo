@@ -73,6 +73,12 @@ Identity evidence: [rsfMR comorbidity SmokingandSchizophrenia](https://raw.githu
 
 MRI · field evidence. OpenNeuro dataset description. rsfMRI_comrobidity-SmokingandSchizophrenia. Version matched to accession. [Methods](../docs/phase2_verification.md)
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: input_structure, original_tasks, output_structure, release_year, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Brain MRI screening
 
 Brain Mri · partial · [1](https://openneuro.org/datasets/ds001461) [2](https://raw.githubusercontent.com/OpenNeuroDatasets/ds001461/1.0.3/dataset_description.json)

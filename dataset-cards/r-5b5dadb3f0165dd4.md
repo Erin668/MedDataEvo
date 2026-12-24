@@ -93,6 +93,12 @@ CT and X-ray · field evidence. CMB-CRC archive. Human. The version 1 date, wher
 
 - [Tissue Slide Images, Pathology Metadata (component)](https://www.cancerimagingarchive.net/collection/cmb-crc/) — 102 subjects
 
+## Historical evidence
+
+[Gap audit](../docs/phase3a_audit.md) · D · Core eligibility 000. First documented availability: unresolved.
+
+Open core requirements: input_structure, original_tasks, output_structure, sample_representation or complete task bindings, supervision, target_capabilities.
+
 ## Chest CT screening
 
 Review Queue · unresolved · Source not established
