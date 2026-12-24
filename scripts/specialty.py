@@ -45,7 +45,7 @@ def chart(counts, subject):
             else "Imported release records (including unresolved matches)"
         )
         ax.set_title(
-            f"{subject.replace('_',' ').title().replace('Xray','X-ray').replace('Chest Ct','Chest CT').replace('Abdominal Ct','Abdominal CT')} screening by scope",
+            f"{subject.replace('_',' ').title().replace('Xray','X-ray').replace('Chest Ct','Chest CT').replace('Abdominal Ct','Abdominal CT').replace('Brain Mri','Brain MRI')} screening by scope",
             loc="left",
             weight="bold",
             pad=14,
@@ -83,7 +83,14 @@ def render(t, table, show, export, subject, scope_text, scope_rules):
         + (
             ["number_of_qa_pairs", "number_of_annotators", "official_split"]
             if subject
-            in ("pathology", "endoscopy", "chest_xray", "chest_ct", "abdominal_ct")
+            in (
+                "pathology",
+                "endoscopy",
+                "chest_xray",
+                "chest_ct",
+                "abdominal_ct",
+                "brain_mri",
+            )
             else []
         )
     )
@@ -199,6 +206,17 @@ def render(t, table, show, export, subject, scope_text, scope_rules):
                 original_records=raw,
                 verified_fields=fields,
                 field_evidence=evidence,
+                **(
+                    {
+                        "claim_ids": x["claims"],
+                        "review_methods": {
+                            cid: claims[cid]["verification_method"]
+                            for cid in x["claims"]
+                        },
+                    }
+                    if subject == "brain_mri"
+                    else {}
+                ),
                 task_records=detail if fields else [],
                 context_only=x.get("context_only"),
                 context_tasks=detail if not fields else [],
@@ -232,7 +250,7 @@ def render(t, table, show, export, subject, scope_text, scope_rules):
             ]
         )
         body = (
-            f"\n## {subject.replace('_',' ').title().replace('Xray','X-ray').replace('Chest Ct','Chest CT').replace('Abdominal Ct','Abdominal CT')} screening\n\n"
+            f"\n## {subject.replace('_',' ').title().replace('Xray','X-ray').replace('Chest Ct','Chest CT').replace('Abdominal Ct','Abdominal CT').replace('Brain Mri','Brain MRI')} screening\n\n"
             + (
                 x["group"].title()
                 if x["group"] == status
@@ -285,7 +303,14 @@ def render(t, table, show, export, subject, scope_text, scope_rules):
         for use in (
             x.get("uses", [])
             if subject
-            in ("pathology", "endoscopy", "chest_xray", "chest_ct", "abdominal_ct")
+            in (
+                "pathology",
+                "endoscopy",
+                "chest_xray",
+                "chest_ct",
+                "abdominal_ct",
+                "brain_mri",
+            )
             else []
         ):
             body += f"- [Documented use]({use['url']}) — {use['task']}\n"
@@ -345,7 +370,7 @@ def render(t, table, show, export, subject, scope_text, scope_rules):
         else ""
     )
     report = (
-        f"""# {subject.replace('_',' ').title().replace('Xray','X-ray').replace('Chest Ct','Chest CT').replace('Abdominal Ct','Abdominal CT')} verification audit
+        f"""# {subject.replace('_',' ').title().replace('Xray','X-ray').replace('Chest Ct','Chest CT').replace('Abdominal Ct','Abdominal CT').replace('Brain Mri','Brain MRI')} verification audit
 
 [Evolution]({subject}_evolution.md) · [Field evidence](../{PREFIX}verified.jsonl) · [Changes](../{PREFIX}corrections.csv) · [Lineage](../{PREFIX}lineage.jsonl) · [Statistics](../analysis/{subject}/statistics.json)
 
@@ -371,7 +396,14 @@ The review used accessible author pages, repository metadata, article abstracts,
             summary,
         )
     )
-    if subject in ("pathology", "endoscopy", "chest_xray", "chest_ct", "abdominal_ct"):
+    if subject in (
+        "pathology",
+        "endoscopy",
+        "chest_xray",
+        "chest_ct",
+        "abdominal_ct",
+        "brain_mri",
+    ):
         report += (
             "\n## Reported partitions and annotation counts\n\nCounts may overlap or disagree with a published total. Each row retains its original scope.\n\n"
             + table(
@@ -382,6 +414,19 @@ The review used accessible author pages, repository metadata, article abstracts,
                     for v in r.get("observations", [])
                 ],
             )
+        )
+    if subject == "brain_mri":
+        report += "\n## Outstanding release identities\n\n" + table(
+            ["Imported record", "Reason"],
+            [[r["name"], r["notes"]] for r in rows if r["status"] == "unresolved"],
+        )
+        report += "\n## Subsequent research uses\n\n" + table(
+            ["Resource", "Reported use"],
+            [
+                [r["name"], f"[{v['task']}]({v['url']})"]
+                for r in rows
+                for v in r["documented_uses"]
+            ],
         )
     if subject == "pathology":
         parts = {}

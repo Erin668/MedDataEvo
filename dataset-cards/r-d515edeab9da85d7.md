@@ -60,3 +60,14 @@ No verified edge recorded.
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Brain MRI screening
+
+Component · component_only · [1](https://pmc.ncbi.nlm.nih.gov/articles/PMC6413299/)
+
+A domain adaptation study describes 20 training scans in the 2008 challenge. Original deposit match unresolved.
+
+[Documented research use](https://pmc.ncbi.nlm.nih.gov/articles/PMC6413299/) — description A domain adaptation study describes 20 training scans in the 2008 challenge. Original deposit match unresolved.
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

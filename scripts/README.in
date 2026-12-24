@@ -14,6 +14,10 @@ This research inventory follows changes in what a model observes, what supervisi
 
 [Comparative study](docs/evolution/README.md) · [MIMIC-CXR](docs/evolution/mimic.md) · [ISIC and HAM10000](docs/evolution/isic.md) · [Cholec80](docs/evolution/cholec.md) · [Interactive HTML download](assets/figures/evolution/all.html) · [GraphML](data/exports/evolution/all.graphml)
 
+## Brain MRI evidence review
+
+[Verification](docs/brain_mri_verification_report.md) · [Evolution](docs/brain_mri_evolution.md) · [Graph](docs/evolution/brain.md) · [Records](data/exports/brain_mri_verified.jsonl) · [Corrections](data/exports/brain_mri_corrections.csv) · [Lineage](data/exports/brain_mri_lineage.jsonl)
+
 ## Abdominal CT evidence review
 
 [Verification](docs/abdominal_ct_verification_report.md) · [Evolution](docs/abdominal_ct_evolution.md) · [Graph](docs/evolution/abdomen.md) · [Records](data/exports/abdominal_ct_verified.jsonl) · [Corrections](data/exports/abdominal_ct_corrections.csv) · [Lineage](data/exports/abdominal_ct_lineage.jsonl)

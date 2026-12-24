@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Neuroradiology | verified_present |
 | Reported anatomy | Brain | reported |
 | Organ | Brain | inferred |
 | Reported condition | Healthy | reported |
@@ -28,18 +28,18 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Input structure | Unknown | unknown |
 | Output structure | Unknown | unknown |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
+| Annotation type | Regional segmentation | verified_present |
 | Annotation granularity | Unknown | unknown |
 | Reported label | True | reported |
 | Reported task | Seg | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Registration | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | registration | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Shared url; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,9 +54,27 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[Continuous Registration - Grand Challenge](https://continuousregistration.grand-challenge.org/data/) — Registration evaluation with anatomical labels.
+
 - [src-ca92824c01db7324](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L15282)
 - [src-f9cd96094e471a12](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1294)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Brain MRI screening
+
+Brain Mri · partial · [1](https://continuousregistration.grand-challenge.org/data/)
+
+Registration evaluation with anatomical labels.
+
+| Reported subset | Unit | Count |
+|---|---|---|
+| LPBA40 | structures | 56 |
+| LPBA40 | volunteers | 40 |
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

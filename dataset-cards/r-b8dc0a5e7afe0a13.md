@@ -1,4 +1,4 @@
-# [ACNS0332](../dataset-cards/r-b8dc0a5e7afe0a13.md) [↗](https://doi.org/10.7937/TCIA.582B-XZ89)
+# [ACNS0332](../dataset-cards/r-b8dc0a5e7afe0a13.md) [↗](https://www.cancerimagingarchive.net/collection/acns0332/)
 
 [Home](../README.md) · [Interpretation](../docs/methodology.md) · [Inventory](../browse/by-year/README.md)
 
@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Neuroradiology | verified_present |
 | Reported anatomy | Brain/Spine | reported |
 | Organ | Unknown | unknown |
 | Reported condition | Brain cancer | reported |
@@ -39,7 +39,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Access type | Unknown | unknown |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,12 +54,18 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[ACNS0332 - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/acns0332/) — Source-specific archive or analysis population. No cross-study deduplication.
+
 - [src-281a40a4ae26c0ed](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L9938)
 - [src-6e2d4cb19a618c43](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L947)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+Identity evidence: [ACNS0332](https://www.cancerimagingarchive.net/collection/acns0332/).
 
 ## Chest CT screening
 
@@ -69,6 +75,20 @@ Imported target is non-thoracic or phantom-only. No clinical chest cohort counte
 
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
+
+## Brain MRI screening
+
+Multiple Modalities · partial · [1](https://www.cancerimagingarchive.net/collection/acns0332/)
+
+Source-specific archive or analysis population. No cross-study deduplication.
+
+| Reported subset | Unit | Count |
+|---|---|---|
+| Reported cohort | subjects | 85 |
+
+- [Documented use](https://www.cancerimagingarchive.net/analysis-result/acns0332-tumor-annotations/) — ACNS0332-Tumor-Annotations — The archive identifies the parent collection. Exact overlap remains unresolved.
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)
 
 ## Abdominal CT screening
 

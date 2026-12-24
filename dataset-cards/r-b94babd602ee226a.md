@@ -39,7 +39,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Access type | open | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | unverified | inferred |
+| Verification status | partial | inferred |
 | Review notes | Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,9 +54,22 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[A longitudinal neuroimaging dataset on language processing in children ages 5, 7, and 9 years old - OpenNeuro](https://openneuro.org/datasets/ds003604/) — OpenNeuro accession confirms imaging type. Version counts still require reconciliation.
+
 - [src-45c5fa84fdc54906](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L12946)
 - [src-47e7febf9c3c50f9](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1148)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Brain MRI screening
+
+Brain Mri · partial · [1](https://openneuro.org/datasets/ds003604/)
+
+OpenNeuro accession confirms imaging type. Version counts still require reconciliation.
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

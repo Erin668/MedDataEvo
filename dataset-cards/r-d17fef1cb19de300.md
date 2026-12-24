@@ -60,3 +60,14 @@ No verified edge recorded.
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Brain MRI screening
+
+Component · component_only · [1](https://slcn.grand-challenge.org/)
+
+Neonatal imaging source identified. This is distinct from HCP Young Adult.
+
+[Developing Human Connectome Project](https://slcn.grand-challenge.org/) — description Neonatal imaging source identified. This is distinct from HCP Young Adult.
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

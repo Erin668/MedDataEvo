@@ -60,3 +60,15 @@ No verified edge recorded.
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Brain MRI screening
+
+Component · component_only · [1](https://arxiv.org/pdf/2305.17033) [2](https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/)
+
+Paediatric high-grade glioma segmentation on pre- and post-contrast T1, T2 and FLAIR. No extrapolation to adult tracks. Unverified edition dates and rights remain open where absent.
+
+[BraTS-PEDs 2023](https://arxiv.org/pdf/2305.17033) — description Paediatric high-grade glioma segmentation on pre- and post-contrast T1, T2 and FLAIR. No extrapolation to adult tracks.
+
+- [Documented use](https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/) — The pool lists HCP S1200 and BraTS 2023. Track coverage is unresolved.
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

@@ -60,3 +60,18 @@ No verified edge recorded.
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Brain MRI screening
+
+Component · component_only · [1](https://continuousregistration.grand-challenge.org/data/)
+
+Challenge text reports 18 images despite the name. Do not infer a patient count from either number.
+
+[CUMC12 registration view](https://continuousregistration.grand-challenge.org/data/) — description Challenge text reports 18 images despite the name. Do not infer a patient count from either number.
+
+| Reported subset | Unit | Count |
+|---|---|---|
+| Challenge description | images | 18 |
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

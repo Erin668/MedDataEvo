@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Neuroradiology | verified_present |
 | Reported anatomy | Brain | reported |
 | Organ | Brain | inferred |
 | Reported condition | Developmental disorders | reported |
@@ -25,7 +25,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
+| Input structure | Task BOLD imaging | verified_present |
 | Output structure | Unknown | unknown |
 | Sample representation | Unknown | unknown |
 | Annotation type | Unknown | unknown |
@@ -39,7 +39,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Access type | open | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,9 +54,22 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[ds001486 OpenNeuro README](https://raw.githubusercontent.com/OpenNeuroDatasets/ds001486/master/README) — Repository README describes acquisition. Release snapshot not independently matched.
+
 - [src-f2aeaf7806b5988d](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L13106)
 - [src-d198a3b06446ffae](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1158)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Brain MRI screening
+
+Brain Mri · partial · [1](https://raw.githubusercontent.com/OpenNeuroDatasets/ds001486/master/README)
+
+Repository README describes acquisition. Release snapshot not independently matched.
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

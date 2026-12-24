@@ -101,3 +101,12 @@ MED-NODE digital clinical photographs. Formal licence, patient identities and fi
 - [Source](https://www.cs.rug.nl/~imaging/databases/melanoma_naevi/) Groningen describes 70 melanoma and 100 naevus images. {"image_categories": {"melanoma": 70, "naevus": 100}}
 
 - [Source](https://www.cs.rug.nl/~imaging/databases/melanoma_naevi/) The distribution page was last changed in July 2015. {"public_availability_by": 2015}
+
+## Brain MRI screening
+
+Excluded · Source not established
+
+Imported anatomy or modality outside the brain MRI review.
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

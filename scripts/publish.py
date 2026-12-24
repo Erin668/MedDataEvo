@@ -215,12 +215,14 @@ def publish(t, s):
 
     from chest_xray import render as render_chest_xray
     from chest_ct import render as render_chest_ct
+    from brain_mri import render as render_brain_mri
     from abdominal_ct import render as render_abdominal_ct
     from endoscopy import render as render_endoscopy
     from pathology import render as render_pathology
 
     chest_xray_cards = render_chest_xray(t, table, show, export)
     chest_ct_cards = render_chest_ct(t, table, show, export)
+    brain_mri_cards = render_brain_mri(t, table, show, export)
     abdominal_ct_cards = render_abdominal_ct(t, table, show, export)
     endoscopy_cards = render_endoscopy(t, table, show, export)
     pathology_cards = render_pathology(t, table, show, export)
@@ -323,6 +325,7 @@ def publish(t, s):
             + skin_cards.get(r["release_id"], "")
             + chest_xray_cards.get(r["release_id"], "")
             + chest_ct_cards.get(r["release_id"], "")
+            + brain_mri_cards.get(r["release_id"], "")
             + abdominal_ct_cards.get(r["release_id"], "")
             + endoscopy_cards.get(r["release_id"], "")
             + pathology_cards.get(r["release_id"], "")
@@ -380,6 +383,7 @@ def publish(t, s):
         "ophthalmology_scope",
         "chest_xray_scope",
         "chest_ct_scope",
+        "brain_mri_scope",
         "abdominal_ct_scope",
         "endoscopy_scope",
         "pathology_scope",

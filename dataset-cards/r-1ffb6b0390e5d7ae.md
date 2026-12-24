@@ -67,6 +67,15 @@ Latest verified release field: 2026-12-22
 
 - Mitochondrial segmentation · Electron microscopy image + instance masks · release task · ev-311f8802a2b4f30a
 
+## Brain MRI screening
+
+Excluded · Source not established
+
+Imported anatomy or modality outside the brain MRI review.
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)
+
 ## Pathology screening
 
 Adjacent · partial · [1](https://mitoem.grand-challenge.org/)

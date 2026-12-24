@@ -82,6 +82,15 @@ Imported target or modality is outside dedicated thoracic CT. This does not excl
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
 
+## Brain MRI screening
+
+Excluded · Source not established
+
+Imported anatomy or modality outside the brain MRI review.
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)
+
 ## Abdominal CT screening
 
 Multiple Modalities · partial · [1](https://arxiv.org/abs/2206.08023) [2](https://zenodo.org/records/10992155)

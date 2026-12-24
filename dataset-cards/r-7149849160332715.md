@@ -61,6 +61,15 @@ No verified edge recorded.
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
 
+## Brain MRI screening
+
+Excluded · Source not established
+
+Nonhuman or phantom data outside the clinical cohort.
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)
+
 ## Pathology screening
 
 Mixed · unresolved · [1](https://www.cancerimagingarchive.net/collection/icdc-glioma/)

@@ -185,7 +185,7 @@
 | [CMB-GEC](../../dataset-cards/r-af79519cc860fb3b.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=127665431) | 2022 | Seg, Cls |
 | [CMB-MEL](../../dataset-cards/r-167cb56dc94cf9e4.md) [↗](https://www.cancerimagingarchive.net/collection/cmb-mel/) | 2022 | Seg |
 | [DENTEX](../../dataset-cards/r-8e26574f23eb4d55.md) [↗](https://dentex.grand-challenge.org/data/) | 2023 | Det |
-| [braimMRI](../../dataset-cards/r-0ee616ee4e1f8d21.md) [↗](https://tianchi.aliyun.com/dataset/dataDetail?dataId=127459) | 2022 | Seg |
+| [braimMRI](../../dataset-cards/r-0ee616ee4e1f8d21.md) [↗](https://tianchi.aliyun.com/dataset/127459) | 2022 | Seg |
 | [Brain-MRI](../../dataset-cards/r-1f80cd8659bb0f5d.md) [↗](https://tianchi.aliyun.com/dataset/127583) | 2020 | Seg |
 | [CMB-GEC](../../dataset-cards/r-db9ce831e9a2e83a.md) [↗](https://www.cancerimagingarchive.net/collection/cmb-gec/) | 2022 | Seg, Cls |
 | [TUPAC](../../dataset-cards/r-a12aa14c7e19fa8b.md) [↗](https://tupac.grand-challenge.org/TUPAC/) | 2015 | Reg |
@@ -229,7 +229,7 @@
 | [Learn2Reg Hippocampus MR](../../dataset-cards/r-70bdbad50fb56cae.md) [↗](https://learn2reg.grand-challenge.org/) | 2020 | Reg |
 | [Learn2Reg LUMIR](../../dataset-cards/r-e8925d8db98dda23.md) [↗](https://learn2reg.grand-challenge.org/) | 2024 | Reg |
 | [QIN GBM Treatment Response](../../dataset-cards/r-831023f2596dee8a.md) [↗](https://www.cancerimagingarchive.net/collection/qin-gbm-treatment-response/) | 2015 | Cls |
-| [QIN-BRAIN-DSC-MR](../../dataset-cards/r-50a180b4f762132f.md) [↗](https://www.cancerimagingarchive.net/collection/qin-brain-dsc-mri/) | 2016 | Seg |
+| [QIN-BRAIN-DSC-MR](../../dataset-cards/r-50a180b4f762132f.md) [↗](https://www.cancerimagingarchive.net/collection/qin-brain-dsc-mri/) | 2015 | Seg |
 | [TADPOLE](../../dataset-cards/r-b2e3f1f0b2699937.md) [↗](https://tadpole.grand-challenge.org/Home/) | 2017 | Cls/ Reg |
 | [MSSEG-2](../../dataset-cards/r-93e3fa1fb0f25ee0.md) [↗](https://portal.fli-iam.irisa.fr/msseg-2/data/) | 2021 | Seg |
 | [MSSEG 2016](../../dataset-cards/r-2aa1f9fff1da7bbf.md) [↗](https://portal.fli-iam.irisa.fr/msseg-challenge/) | 2016 | Seg |
@@ -242,13 +242,13 @@
 | [ISLES 2022](../../dataset-cards/r-6eb63a0c48cb918d.md) [↗](https://isles22.grand-challenge.org/) | 2022 | Seg |
 | [ISLES 2024](../../dataset-cards/r-075a2b7776e95601.md) [↗](https://www.isles-challenge.org/) | 2024 | Seg |
 | [WMH](../../dataset-cards/r-fce90d488d7a76ec.md) [↗](https://wmh.isi.uu.nl/) | 2017 | Seg |
-| [BraTS 2012](../../dataset-cards/r-6d0e16727ad3de1e.md) [↗](https://www.smir.ch/BRATS/Start2012) | 2012 | Seg |
-| [BraTS 2013](../../dataset-cards/r-fec89a5b5c2de718.md) [↗](https://www.smir.ch/BRATS/Start2013) | 2013 | Seg |
-| [BraTS 2014](../../dataset-cards/r-d88ed9fe0dd748f4.md) [↗](https://www.smir.ch/BRATS/Start2014) | 2014 | Seg |
-| [BraTS 2015](../../dataset-cards/r-f93cf6105591be38.md) [↗](https://www.smir.ch/BRATS/Start2015) | 2015 | Seg/Prog |
-| [BraTS 2016](../../dataset-cards/r-813df8ecfefa7d84.md) [↗](https://www.smir.ch/BRATS/Start2016) | 2016 | Seg/Prog |
+| [BraTS 2012](../../dataset-cards/r-6d0e16727ad3de1e.md) [↗](https://www.med.upenn.edu/cbica/brats2020/data.html) | 2012 | Seg |
+| [BraTS 2013](../../dataset-cards/r-fec89a5b5c2de718.md) [↗](https://www.med.upenn.edu/cbica/brats2020/data.html) | 2013 | Seg |
+| [BraTS 2014](../../dataset-cards/r-d88ed9fe0dd748f4.md) [↗](https://www.med.upenn.edu/cbica/brats2020/data.html) | 2014 | Seg |
+| [BraTS 2015](../../dataset-cards/r-f93cf6105591be38.md) [↗](https://www.med.upenn.edu/cbica/brats2020/data.html) | 2015 | Seg/Prog |
+| [BraTS 2016](../../dataset-cards/r-813df8ecfefa7d84.md) [↗](https://www.med.upenn.edu/cbica/brats2020/data.html) | 2016 | Seg/Prog |
 | [BraTS 2017](../../dataset-cards/r-89edee14609910df.md) [↗](https://www.med.upenn.edu/sbia/brats2017/data.html) | 2017 | Seg/Surv |
-| [BraTS 2018](../../dataset-cards/r-51271cf519f4dd14.md) [↗](https://www.med.upenn.edu/sbia/brats2018/data.html) | 2018 | Seg/Surv |
+| [BraTS 2018](../../dataset-cards/r-51271cf519f4dd14.md) [↗](https://www.med.upenn.edu/cbica/brats2018/data.html) | 2018 | Seg/Surv |
 | [BraTS 2019](../../dataset-cards/r-320c5602722fcaf1.md) [↗](https://www.med.upenn.edu/cbica/brats2019/data.html) | 2019 | Seg/Surv |
 | [BraTS 2020](../../dataset-cards/r-feee7d07a204cbf0.md) [↗](https://www.med.upenn.edu/cbica/brats2020/data.html) | 2020 | Seg/Surv |
 | [BraTS 2021](../../dataset-cards/r-389325d568023d7b.md) [↗](https://www.med.upenn.edu/cbica/brats2021/) | 2021 | Seg/MGMT |
@@ -257,7 +257,7 @@
 | [MSD01 BrainTumour](../../dataset-cards/r-743de744bac02da8.md) [↗](http://medicaldecathlon.com/) | 2018 | Seg |
 | [FeTA 2021](../../dataset-cards/r-27135cc79ffb41ab.md) [↗](https://feta-2021.grand-challenge.org/) | 2021 | Seg |
 | [FeTA 2022](../../dataset-cards/r-1a1667f80d94d55b.md) [↗](https://feta.grand-challenge.org/feta-2022/) | 2022 | Seg |
-| [1000 Functional Connectomes Project](../../dataset-cards/r-c8103e360deb62f7.md) [↗](http://fcon_1000.projects.nitrc.org/fcpClassic/FcpTable.html) | 2010 | Cls |
+| [1000 Functional Connectomes Project](../../dataset-cards/r-c8103e360deb62f7.md) [↗](https://fcon_1000.projects.nitrc.org/fcpClassic/FcpTable.html) | 2010 | Cls |
 | [Language Processing Children](../../dataset-cards/r-b94babd602ee226a.md) [↗](https://openneuro.org/datasets/ds003604/versions/1.0.6) | 2022 | Cls |
 | [ADNI](../../dataset-cards/r-838263c515b3336c.md) [↗](https://adni.loni.usc.edu) | 2017 | Cls |
 | [ADNIDOD](../../dataset-cards/r-c47e0f523f37213e.md) [↗](https://ida.loni.usc.edu/login.jsp?project=ADNIDOD) | 2017 | Cls |
@@ -267,7 +267,7 @@
 | [BOLD Verb Generation](../../dataset-cards/r-d1312f099f6f9c65.md) [↗](https://openneuro.org/datasets/ds003145/versions/1.0.2) | 2020 | Reg |
 | [Brain Correlates of Math Development](../../dataset-cards/r-c9dd87a1b9fc4d07.md) [↗](https://openneuro.org/datasets/ds001486/versions/1.3.1) | 2018 | Cls |
 | [Brain Segmentation Testing Protocol](../../dataset-cards/r-0097bfec04454614.md) [↗](https://www.nitrc.org/projects/bstp/) | 2011 | Seg |
-| [BrainMetShare](../../dataset-cards/r-c2a7b7afd27bf03d.md) [↗](https://stanfordaimi.azurewebsites.net/datasets/ae0182f1-d5b6-451a-8177-d1f39f019962) | 2020 | Seg |
+| [BrainMetShare](../../dataset-cards/r-c2a7b7afd27bf03d.md) [↗](https://aimi.stanford.edu/datasets/brainmetshare) | 2020 | Seg |
 | [CAMR Rat Brain MR Data](../../dataset-cards/r-4a9bd27caabb3824.md) [↗](https://openneuro.org/datasets/ds002870/versions/1.0.1) | 2020 | Reg |
 | [Caltech Conte Center](../../dataset-cards/r-e628ce91a3c6fadf.md) [↗](https://openneuro.org/datasets/ds003798/versions/1.0.5) | 2022 | Cls |
 | [Cognitive Training](../../dataset-cards/r-61ddece64d9a0f4f.md) [↗](https://openneuro.org/datasets/ds002843/versions/1.0.1) | 2020 | Cls |
@@ -281,7 +281,7 @@
 | [Resting State Bilinguals](../../dataset-cards/r-fbb1163361c76c99.md) [↗](https://openneuro.org/datasets/ds001747/versions/1.0.0) | 2019 | Cls |
 | [Brain Genomics Superstruct Project (GSP)](../../dataset-cards/r-b581e22c370a7d47.md) [↗](https://www.neuroinfo.org/gsp) | 2015 | Seg |
 | [Human Connectome Project (HCP)](../../dataset-cards/r-fea2f16efb577a13.md) [↗](https://www.humanconnectome.org/) | 2017 | Cls/Rec |
-| [IXI Dataset](../../dataset-cards/r-b0a1aec386ed6147.md) [↗](http://brain-development.org/ixi-dataset/) | 2024 | Reg/Rec |
+| [IXI Dataset](../../dataset-cards/r-b0a1aec386ed6147.md) [↗](https://brain-development.org/ixi-dataset/) | 2024 | Reg/Rec |
 | [LGG-1p19qDeletion](../../dataset-cards/r-16b9e1113d559c18.md) [↗](https://www.cancerimagingarchive.net/collection/lgg-1p19qdeletion/) | 2017 | Seg/ Cls |
 | [Lausanne TOF-MRA Aneurysm Cohort](../../dataset-cards/r-3ace89f8f1057c4c.md) [↗](https://openneuro.org/datasets/ds003949) | 2021 | Det |
 | [MASiVar](../../dataset-cards/r-2402c29e3e05e0a6.md) [↗](https://openneuro.org/datasets/ds003416/versions/2.0.2) | 2021 | Trk |
@@ -320,7 +320,7 @@
 | [MUDI2019](../../dataset-cards/r-62dca8522006119d.md) [↗](http://cmic.cs.ucl.ac.uk/cdmri19/challenge.html) | 2019 | Rec |
 | [iSeg-2019](../../dataset-cards/r-ae6386751e297b7e.md) [↗](https://iseg2019.web.unc.edu/) | 2019 | Seg |
 | [Longitudinal Multiple Sclerosis Lesion Segmentation](../../dataset-cards/r-c2c74f5cf7f8e3f9.md) [↗](https://smart-stats-tools.org/lesion-challenge-2015) | 2015 | Seg |
-| [Brain Tumor Progression Prediction](../../dataset-cards/r-7a9fb981914f2b02.md) [↗](https://www.cancerimagingarchive.net/collection/brain-tumor-progression/) | 2021 | Cls |
+| [Brain Tumor Progression Prediction](../../dataset-cards/r-7a9fb981914f2b02.md) [↗](https://www.cancerimagingarchive.net/collection/brain-tumor-progression/) | 2018 | Cls |
 | [IronTract Challenge 2019](../../dataset-cards/r-78d98d2678b49af4.md) [↗](https://irontract.mgh.harvard.edu/) | 2019 | Trk |
 | [DiSCo 2021](../../dataset-cards/r-ddb18bf232b1cea3.md) [↗](http://hardi.epfl.ch/static/events/2021_challenge/) | 2021 | Reg |
 | [RealNoiseMR 2021](../../dataset-cards/r-184ad65d75bb711e.md) [↗](https://realnoisemri.grand-challenge.org/) | 2021 | Rec |
@@ -333,7 +333,7 @@
 | [NEATBrainS15](../../dataset-cards/r-1a7fa6d06e7406e9.md) [↗](https://www.isi.uu.nl/research/challenges/neatbrains/) | 2015 | Seg |
 | [MRBrainS18](../../dataset-cards/r-d1b673d0d0e76733.md) [↗](https://mrbrains18.isi.uu.nl/data/) | 2018 | Seg |
 | [3T Brain-Behavior MR](../../dataset-cards/r-fdfcf8b1eb6de88e.md) [↗](https://www.nitrc.org/projects/confrep2014) | 2014 | Reg |
-| [Connectivity Test-Retest MR](../../dataset-cards/r-c2c1051367a37b8f.md) [↗](http://fcon_1000.projects.nitrc.org/indi/CoRR/html/bnu_1.html) | 2015 | Trk |
+| [Connectivity Test-Retest MR](../../dataset-cards/r-c2c1051367a37b8f.md) [↗](https://fcon_1000.projects.nitrc.org/indi/CoRR/html/bnu_1.html) | 2015 | Trk |
 | [Mindboggle-101](../../dataset-cards/r-b07e854778dc7ff8.md) [↗](https://mindboggle.info/data.html) | 2012 | Seg |
 | [Individual Brain Charting (IBC)](../../dataset-cards/r-530be8944a4160da.md) [↗](https://project.inria.fr/IBC/) | 2020 | Cls |
 | [Raider](../../dataset-cards/r-9cc1433e14ddc44d.md) [↗](https://github.com/HaxbyLab/raiders_data) | 2015 | Cls |
@@ -352,7 +352,7 @@
 | [SLCN](../../dataset-cards/r-d17fef1cb19de300.md) [↗](https://slcn.grand-challenge.org/) | 2023 | Reg/Cls |
 | [Shifts Challenge 2022](../../dataset-cards/r-3d42da86981facaa.md) [↗](https://shifts.grand-challenge.org/) | 2022 | Seg |
 | [Mouse-Astrocytoma](../../dataset-cards/r-9206217af854590e.md) [↗](https://www.cancerimagingarchive.net/collection/mouse-astrocytoma/) | 2017 | Cls |
-| [GBM-MR-NER-Outcomes](../../dataset-cards/r-f02aefb5324e15c3.md) [↗](https://doi.org/10.7937/K9/TCIA.2014.FAB7YRPZ) | 2014 | Reg |
+| [GBM-MR-NER-Outcomes](../../dataset-cards/r-f02aefb5324e15c3.md) [↗](https://www.cancerimagingarchive.net/analysis-result/gbm-mr-ner-outcomes/) | 2014 | Reg |
 | [UPENN-GBM](../../dataset-cards/r-3180689183756e97.md) [↗](https://www.cancerimagingarchive.net/collection/upenn-gbm/) | 2022 | Seg |
 | [IvyGAP-Radiomics](../../dataset-cards/r-2402bde25f45bbf1.md) [↗](https://www.cancerimagingarchive.net/analysis-result/ivygap-radiomics/) | 2020 | Seg |
 | [Brain-TR-GammaKnife](../../dataset-cards/r-b731f115f0059182.md) [↗](https://www.cancerimagingarchive.net/collection/brain-tr-gammaknife/) | 2023 | Seg/ Cls |
@@ -437,7 +437,7 @@
 
 | Dataset | Year | Task |
 |---|---|---|
-| [ACNS0332](../../dataset-cards/r-b8dc0a5e7afe0a13.md) [↗](https://doi.org/10.7937/TCIA.582B-XZ89) | 2021 | Seg |
+| [ACNS0332](../../dataset-cards/r-b8dc0a5e7afe0a13.md) [↗](https://www.cancerimagingarchive.net/collection/acns0332/) | 2021 | Seg |
 
 ## Brainstem, Mandible, Chiasm, Optic Nerves, Paro... (1)
 

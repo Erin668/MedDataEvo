@@ -60,3 +60,12 @@ No verified edge recorded.
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Brain MRI screening
+
+Excluded · [1](https://pubmed.ncbi.nlm.nih.gov/34632021/)
+
+Numerical connectivity phantom.
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

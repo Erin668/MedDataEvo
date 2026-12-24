@@ -8,6 +8,10 @@ The existing inventory now supports scoped evidence, independent family membersh
 
 The [Dataset Evolution Graph](docs/evolution/README.md) tracks documented reuse and uncertain overlaps independently of canonical release verification.
 
+## Brain MRI evidence review
+
+[Verification](docs/brain_mri_verification_report.md) · [Evolution](docs/brain_mri_evolution.md) · [Graph](docs/evolution/brain.md) · [Records](data/exports/brain_mri_verified.jsonl) · [Corrections](data/exports/brain_mri_corrections.csv) · [Lineage](data/exports/brain_mri_lineage.jsonl)
+
 ## Abdominal CT evidence review
 
 [Verification](docs/abdominal_ct_verification_report.md) · [Evolution](docs/abdominal_ct_evolution.md) · [Graph](docs/evolution/abdomen.md) · [Records](data/exports/abdominal_ct_verified.jsonl) · [Corrections](data/exports/abdominal_ct_corrections.csv) · [Lineage](data/exports/abdominal_ct_lineage.jsonl)

@@ -28,7 +28,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Input structure | Unknown | unknown |
 | Output structure | Unknown | unknown |
 | Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
+| Annotation type | Segmentations, Seed points, Negative findings | verified_present |
 | Annotation granularity | Unknown | unknown |
 | Reported label | True | reported |
 | Reported task | Seg | reported |
@@ -39,7 +39,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Access type | open | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,9 +54,23 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[ACNS0332-TUMOR-ANNOTATIONS - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/analysis-result/acns0332-tumor-annotations/) — Longitudinal paediatric tumour annotations. Removed files are not a reference count.
+
 - [src-382db550e55b8bdf](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L15122)
 - [src-353443c01002ef18](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1284)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Brain MRI screening
+
+Limited Evidence · partial · [1](https://www.cancerimagingarchive.net/analysis-result/acns0332-tumor-annotations/)
+
+Longitudinal paediatric tumour annotations. Removed files are not a reference count.
+
+- [derived_from](r-b8dc0a5e7afe0a13.md) — The archive identifies the parent collection. Exact overlap remains unresolved. [Source](https://www.cancerimagingarchive.net/analysis-result/acns0332-tumor-annotations/)
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

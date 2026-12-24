@@ -1,0 +1,603 @@
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d31" for="edge" attr.name="evidence_urls" attr.type="string" />
+  <key id="d30" for="edge" attr.name="evidence" attr.type="string" />
+  <key id="d29" for="edge" attr.name="references" attr.type="string" />
+  <key id="d28" for="edge" attr.name="types" attr.type="string" />
+  <key id="d27" for="edge" attr.name="status" attr.type="string" />
+  <key id="d26" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d25" for="edge" attr.name="target" attr.type="string" />
+  <key id="d24" for="edge" attr.name="source" attr.type="string" />
+  <key id="d23" for="edge" attr.name="id" attr.type="string" />
+  <key id="d22" for="edge" attr.name="case" attr.type="string" />
+  <key id="d21" for="edge" attr.name="directional" attr.type="boolean" />
+  <key id="d20" for="node" attr.name="year" attr.type="string" />
+  <key id="d19" for="node" attr.name="evidence_urls" attr.type="string" />
+  <key id="d18" for="node" attr.name="position" attr.type="string" />
+  <key id="d17" for="node" attr.name="inventory_release" attr.type="string" />
+  <key id="d16" for="node" attr.name="references" attr.type="string" />
+  <key id="d15" for="node" attr.name="observations" attr.type="string" />
+  <key id="d14" for="node" attr.name="capability" attr.type="string" />
+  <key id="d13" for="node" attr.name="objective" attr.type="string" />
+  <key id="d12" for="node" attr.name="supervision" attr.type="string" />
+  <key id="d11" for="node" attr.name="sample" attr.type="string" />
+  <key id="d10" for="node" attr.name="origin" attr.type="string" />
+  <key id="d9" for="node" attr.name="event" attr.type="string" />
+  <key id="d8" for="node" attr.name="year" attr.type="long" />
+  <key id="d7" for="node" attr.name="name" attr.type="string" />
+  <key id="d6" for="node" attr.name="id" attr.type="string" />
+  <key id="d5" for="node" attr.name="case" attr.type="string" />
+  <key id="d4" for="graph" attr.name="sources" attr.type="string" />
+  <key id="d3" for="graph" attr.name="taxonomy" attr.type="string" />
+  <key id="d2" for="graph" attr.name="ledger" attr.type="string" />
+  <key id="d1" for="graph" attr.name="scope" attr.type="string" />
+  <key id="d0" for="graph" attr.name="directed" attr.type="boolean" />
+  <graph edgedefault="directed">
+    <node id="neuro786">
+      <data key="d5">brain</data>
+      <data key="d6">neuro786</data>
+      <data key="d7">ADNI</data>
+      <data key="d8">2004</data>
+      <data key="d9">Study launch</data>
+      <data key="d10">Longitudinal biomarker study</data>
+      <data key="d11">Serial MRI and clinical measures</data>
+      <data key="d12">Cognitive assessments</data>
+      <data key="d13">Track disease progression</data>
+      <data key="d14">Track disease progression</data>
+      <data key="d15">ADNI1 structural protocols differ from later phases. Qualified users access QC-passing scans through IDA. Unverified edition dates and rights remain open where absent.</data>
+      <data key="d16">["Noaa"]</data>
+      <data key="d17">r-838263c515b3336c</data>
+      <data key="d18">[0, 0]</data>
+      <data key="d19">["https://adni.loni.usc.edu/about/"]</data>
+    </node>
+    <node id="neuro749">
+      <data key="d5">brain</data>
+      <data key="d6">neuro749</data>
+      <data key="d7">TADPOLE</data>
+      <data key="d8">2018</data>
+      <data key="d9">Protocol preprint</data>
+      <data key="d10">ADNI visits</data>
+      <data key="d11">Visit feature history</data>
+      <data key="d12">Subsequent clinical and volumetric measures</data>
+      <data key="d13">Forecast progression</data>
+      <data key="d14">Forecast progression</data>
+      <data key="d15">Forecasts use historical observations. D4 size was prospective in this protocol. Unverified edition dates and rights remain open where absent.</data>
+      <data key="d16">["Ntp2", "Ntr"]</data>
+      <data key="d17">r-b2e3f1f0b2699937</data>
+      <data key="d18">[1, 0]</data>
+      <data key="d19">["https://arxiv.org/pdf/1805.03909", "https://arxiv.org/abs/2001.09016"]</data>
+    </node>
+    <node id="neuro809">
+      <data key="d5">brain</data>
+      <data key="d6">neuro809</data>
+      <data key="d7">HCP S1200</data>
+      <data key="d8">2017</data>
+      <data key="d9">Release</data>
+      <data key="d10">Healthy young adults</data>
+      <data key="d11">Structural and functional scans</data>
+      <data key="d12">Behaviour and retest data</data>
+      <data key="d13">Characterise connectivity</data>
+      <data key="d14">Characterise connectivity</data>
+      <data key="d15">S1200 is a scoped Young Adult release within the HCP programme. Counts and date do not describe all HCP projects. Unverified edition dates and rights remain open where absent.</data>
+      <data key="d16">["Nh"]</data>
+      <data key="d17">r-fea2f16efb577a13</data>
+      <data key="d18">[2, 0]</data>
+      <data key="d19">["https://www.humanconnectome.org/study/hcp-young-adult/document/1200-subjects-data-release"]</data>
+    </node>
+    <node id="neurogroup">
+      <data key="d5">brain</data>
+      <data key="d6">neurogroup</data>
+      <data key="d7">HCP group averages</data>
+      <data key="d8">2017</data>
+      <data key="d9">Release</data>
+      <data key="d10">S1200</data>
+      <data key="d11">Group maps</data>
+      <data key="d12">Effect sizes and connectivity</data>
+      <data key="d13">Population mapping</data>
+      <data key="d14">Population mapping</data>
+      <data key="d15">Different denominators across summaries</data>
+      <data key="d16">["Nmg"]</data>
+      <data key="d18">[3, 0]</data>
+      <data key="d19">["https://hcp-db.humanconnectome.org/study/hcp-young-adult/document/extensively-processed-fmri-data-documentation"]</data>
+    </node>
+    <node id="neuro724">
+      <data key="d5">brain</data>
+      <data key="d6">neuro724</data>
+      <data key="d7">OASIS-1</data>
+      <data key="d8">2007</data>
+      <data key="d9">Publication</data>
+      <data key="d10">Ageing cohort</data>
+      <data key="d11">Within-visit T1 repeats</data>
+      <data key="d12">Clinical status</data>
+      <data key="d13">Cross-sectional analysis</data>
+      <data key="d14">Cross-sectional analysis</data>
+      <data key="d15">Three or four within-session T1 acquisitions per participant. Unverified edition dates and rights remain open where absent.</data>
+      <data key="d16">["Nop"]</data>
+      <data key="d17">r-bb080ec13730ca35</data>
+      <data key="d18">[0, 1]</data>
+      <data key="d19">["https://pubmed.ncbi.nlm.nih.gov/17714011/"]</data>
+    </node>
+    <node id="neuro879">
+      <data key="d5">brain</data>
+      <data key="d6">neuro879</data>
+      <data key="d7">Mindboggle-101</data>
+      <data key="d8">2012</data>
+      <data key="d9">Publication</data>
+      <data key="d10">Multiple sources</data>
+      <data key="d11">T1 brain</data>
+      <data key="d12">Cortical labels</data>
+      <data key="d13">Anatomical labelling</data>
+      <data key="d14">Anatomical labelling</data>
+      <data key="d15">Includes 20 OASIS reliability subjects and five newly scanned participants.</data>
+      <data key="d16">["Nmb1"]</data>
+      <data key="d17">r-b07e854778dc7ff8</data>
+      <data key="d18">[1, 1]</data>
+      <data key="d19">["https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2012.00171/full"]</data>
+    </node>
+    <node id="neuro727">
+      <data key="d5">brain</data>
+      <data key="d6">neuro727</data>
+      <data key="d7">Learn2Reg OASIS</data>
+      <data key="d8">2021</data>
+      <data key="d9">Challenge</data>
+      <data key="d10">OASIS cross-sectional</data>
+      <data key="d11">Pairs of brains</data>
+      <data key="d12">35 structures</data>
+      <data key="d13">Registration</data>
+      <data key="d14">Registration</data>
+      <data key="d15">Labels assess correspondence between subjects. Pairs are not independent participants.</data>
+      <data key="d16">["Nlr"]</data>
+      <data key="d17">r-9e0dc3a1ac34744d</data>
+      <data key="d18">[2, 1]</data>
+      <data key="d19">["https://arxiv.org/pdf/2112.04489"]</data>
+    </node>
+    <node id="neuro725">
+      <data key="d5">brain</data>
+      <data key="d6">neuro725</data>
+      <data key="d7">OASIS-2</data>
+      <data key="d8">2010</data>
+      <data key="d9">Publication</data>
+      <data key="d10">Older adults</data>
+      <data key="d11">Repeated MRI visits</data>
+      <data key="d12">Clinical Dementia Rating</data>
+      <data key="d13">Longitudinal comparison</data>
+      <data key="d14">Longitudinal comparison</data>
+      <data key="d15">At least two visits per participant separated by at least one year. Unverified edition dates and rights remain open where absent.</data>
+      <data key="d16">["No2a"]</data>
+      <data key="d17">r-10f8601c1ba13fe3</data>
+      <data key="d18">[3, 1]</data>
+      <data key="d19">["https://pubmed.ncbi.nlm.nih.gov/19929323/"]</data>
+    </node>
+    <node id="neuro761">
+      <data key="d5">brain</data>
+      <data key="d6">neuro761</data>
+      <data key="d7">BraTS 2012</data>
+      <data key="d8">2012</data>
+      <data key="d9">Challenge</data>
+      <data key="d10">Glioma imaging</data>
+      <data key="d11">MRI</data>
+      <data key="d12">Expert masks</data>
+      <data key="d13">Tumour segmentation</data>
+      <data key="d14">Tumour segmentation</data>
+      <data key="d15">Expert contours reused in later editions. Unverified edition dates and rights remain open where absent.</data>
+      <data key="d16">["Nb"]</data>
+      <data key="d17">r-6d0e16727ad3de1e</data>
+      <data key="d18">[0, 2]</data>
+      <data key="d19">["https://www.med.upenn.edu/cbica/brats2020/data.html"]</data>
+    </node>
+    <node id="neuro769">
+      <data key="d5">brain</data>
+      <data key="d6">neuro769</data>
+      <data key="d7">BraTS 2020</data>
+      <data key="d8">2020</data>
+      <data key="d9">Challenge</data>
+      <data key="d10">Multisite glioma imaging</data>
+      <data key="d11">Four MRI sequences</data>
+      <data key="d12">Masks and survival subset</data>
+      <data key="d13">Delineation, prognosis and uncertainty</data>
+      <data key="d14">Delineation, prognosis and uncertainty</data>
+      <data key="d15">Uncertainty maps are model outputs evaluated against segmentation references. Survival eligibility is separate. Unverified edition dates and rights remain open where absent.</data>
+      <data key="d16">["Nb", "Nbr20"]</data>
+      <data key="d17">r-feee7d07a204cbf0</data>
+      <data key="d18">[1, 2]</data>
+      <data key="d19">["https://www.med.upenn.edu/cbica/brats2020/data.html", "https://www.med.upenn.edu/cbica/brats2020/tasks.html"]</data>
+    </node>
+    <node id="neuro770">
+      <data key="d5">brain</data>
+      <data key="d6">neuro770</data>
+      <data key="d7">BraTS 2021</data>
+      <data key="d8">2021</data>
+      <data key="d9">Challenge</data>
+      <data key="d10">Multisite glioma imaging</data>
+      <data key="d11">Multiparametric MRI</data>
+      <data key="d12">Masks or MGMT status</data>
+      <data key="d13">Segmentation and molecular classification</data>
+      <data key="d14">Segmentation and molecular classification</data>
+      <data key="d15">Task eligibility varies. No pooling across tasks or editions. Unverified edition dates and rights remain open where absent.</data>
+      <data key="d16">["Ns"]</data>
+      <data key="d17">r-389325d568023d7b</data>
+      <data key="d18">[2, 2]</data>
+      <data key="d19">["https://arxiv.org/abs/2107.02314"]</data>
+    </node>
+    <node id="neuro771">
+      <data key="d5">brain</data>
+      <data key="d6">neuro771</data>
+      <data key="d7">BraTS 2022 protocol</data>
+      <data key="d8">2022</data>
+      <data key="d9">Plan</data>
+      <data key="d10">2021 data and external cohorts</data>
+      <data key="d11">MRI</data>
+      <data key="d12">Tumour labels</data>
+      <data key="d13">Assess transfer</data>
+      <data key="d14">Assess transfer</data>
+      <data key="d15">Protocol specifies 2021 training data and independent evaluation cohorts. Planned evaluation is not evidence of delivery. Unverified edition dates and rights remain open where absent.</data>
+      <data key="d16">["Nbb"]</data>
+      <data key="d17">r-423c2da854ccfd4f</data>
+      <data key="d18">[3, 2]</data>
+      <data key="d19">["https://zenodo.org/records/6362180/files/TheBrainTumorSegmentationChallenge%282022ContinuousUpdates%26GeneralizabilityAssessment%29_03-16-2022_10-27-47.pdf?download=1#page=19"]</data>
+    </node>
+    <node id="neuro765">
+      <data key="d5">brain</data>
+      <data key="d6">neuro765</data>
+      <data key="d7">BraTS 2016</data>
+      <data key="d8">2016</data>
+      <data key="d9">Challenge</data>
+      <data key="d10">TCIA</data>
+      <data key="d11">MRI</data>
+      <data key="d12">Algorithm fusion</data>
+      <data key="d13">Tumour segmentation</data>
+      <data key="d14">Tumour segmentation</data>
+      <data key="d15">TCIA pre- and postoperative mixture with algorithm-fused masks. Excluded from the later curated series. Unverified edition dates and rights remain open where absent.</data>
+      <data key="d16">["Nb"]</data>
+      <data key="d17">r-813df8ecfefa7d84</data>
+      <data key="d18">[0, 3]</data>
+      <data key="d19">["https://www.med.upenn.edu/cbica/brats2020/data.html"]</data>
+    </node>
+    <node id="neuro773">
+      <data key="d5">brain</data>
+      <data key="d6">neuro773</data>
+      <data key="d7">MSD Brain</data>
+      <data key="d8">2021</data>
+      <data key="d9">Preprint</data>
+      <data key="d10">BraTS subsets</data>
+      <data key="d11">Four MRI sequences</data>
+      <data key="d12">Subregion masks</data>
+      <data key="d13">General segmentation</data>
+      <data key="d14">General segmentation</data>
+      <data key="d15">The challenge describes 750 multiparametric examples across 19 institutions.</data>
+      <data key="d16">["Nm"]</data>
+      <data key="d17">r-743de744bac02da8</data>
+      <data key="d18">[1, 3]</data>
+      <data key="d19">["https://arxiv.org/pdf/2106.05735"]</data>
+    </node>
+    <node id="neuro766">
+      <data key="d5">brain</data>
+      <data key="d6">neuro766</data>
+      <data key="d7">BraTS 2017</data>
+      <data key="d8">2017</data>
+      <data key="d9">Challenge</data>
+      <data key="d10">Multisite glioma imaging</data>
+      <data key="d11">Four MRI sequences</data>
+      <data key="d12">Contours and survival</data>
+      <data key="d13">Segmentation and prognosis</data>
+      <data key="d14">Segmentation and prognosis</data>
+      <data key="d15">Task eligibility varies. No pooling across tasks or editions. Unverified edition dates and rights remain open where absent.</data>
+      <data key="d16">["N766"]</data>
+      <data key="d17">r-89edee14609910df</data>
+      <data key="d18">[2, 3]</data>
+      <data key="d19">["https://www.med.upenn.edu/sbia/brats2017/data.html"]</data>
+    </node>
+    <node id="neuro772">
+      <data key="d5">brain</data>
+      <data key="d6">neuro772</data>
+      <data key="d7">BraTS-PEDs</data>
+      <data key="d8">2023</data>
+      <data key="d9">Preprint</data>
+      <data key="d10">Paediatric centres</data>
+      <data key="d11">Structural MRI</data>
+      <data key="d12">Tumour regions</data>
+      <data key="d13">Paediatric segmentation</data>
+      <data key="d14">Paediatric segmentation</data>
+      <data key="d15">Paediatric high-grade glioma segmentation on pre- and post-contrast T1, T2 and FLAIR. No extrapolation to adult tracks. Unverified edition dates and rights remain open where absent.</data>
+      <data key="d16">["Nb3"]</data>
+      <data key="d17">r-364332e2efdba5ca</data>
+      <data key="d18">[3, 3]</data>
+      <data key="d19">["https://arxiv.org/pdf/2305.17033"]</data>
+    </node>
+    <node id="neuro775">
+      <data key="d5">brain</data>
+      <data key="d6">neuro775</data>
+      <data key="d7">MSD Hippocampus</data>
+      <data key="d8">2021</data>
+      <data key="d9">Preprint</data>
+      <data key="d10">Vanderbilt</data>
+      <data key="d11">T1 region</data>
+      <data key="d12">Anterior and posterior masks</data>
+      <data key="d13">Segmentation</data>
+      <data key="d14">Segmentation</data>
+      <data key="d15">The text reports 195 source images. Table counts refer to hippocampal volumes.</data>
+      <data key="d16">["Nm"]</data>
+      <data key="d17">r-c3f323eedc97d73b</data>
+      <data key="d18">[0, 4]</data>
+      <data key="d19">["https://arxiv.org/pdf/2106.05735"]</data>
+    </node>
+    <node id="neuro728">
+      <data key="d5">brain</data>
+      <data key="d6">neuro728</data>
+      <data key="d7">Learn2Reg Hippo</data>
+      <data key="d8">2020</data>
+      <data key="d9">Challenge</data>
+      <data key="d10">MSD hippocampus</data>
+      <data key="d11">Pairs of regions</data>
+      <data key="d12">Anatomical labels</data>
+      <data key="d13">Registration</data>
+      <data key="d14">Registration</data>
+      <data key="d15">Labels assess correspondence between subjects. Pairs are not independent participants.</data>
+      <data key="d16">["Nlr"]</data>
+      <data key="d17">r-70bdbad50fb56cae</data>
+      <data key="d18">[1, 4]</data>
+      <data key="d19">["https://arxiv.org/pdf/2112.04489"]</data>
+    </node>
+    <node id="neuro810">
+      <data key="d5">brain</data>
+      <data key="d6">neuro810</data>
+      <data key="d7">IXI</data>
+      <data key="d20">Undated</data>
+      <data key="d9">Documentation</data>
+      <data key="d10">Healthy volunteers</data>
+      <data key="d11">Multisequence MRI</data>
+      <data key="d12">No target established</data>
+      <data key="d13">Acquisition resource</data>
+      <data key="d14">Acquisition resource</data>
+      <data key="d15">Nearly 600 MR images is approximate. Channels include T1, T2, PD, angiography and diffusion. Unverified edition dates and rights remain open where absent.</data>
+      <data key="d16">["Ni"]</data>
+      <data key="d17">r-b0a1aec386ed6147</data>
+      <data key="d18">[2, 4]</data>
+      <data key="d19">["https://brain-development.org/ixi-dataset/"]</data>
+    </node>
+    <node id="neurotiny">
+      <data key="d5">brain</data>
+      <data key="d6">neurotiny</data>
+      <data key="d7">IXITiny</data>
+      <data key="d20">Undated</data>
+      <data key="d9">Documentation</data>
+      <data key="d10">IXI</data>
+      <data key="d11">Reduced T1 image</data>
+      <data key="d12">Brain mask</data>
+      <data key="d13">Brain segmentation</data>
+      <data key="d14">Brain segmentation</data>
+      <data key="d15">566 T1 images</data>
+      <data key="d16">["Nix"]</data>
+      <data key="d18">[3, 4]</data>
+      <data key="d19">["https://docs.torchio.org/latest/datasets/"]</data>
+    </node>
+    <node id="neuro838">
+      <data key="d5">brain</data>
+      <data key="d6">neuro838</data>
+      <data key="d7">BraTS-TCGA-GBM</data>
+      <data key="d8">2017</data>
+      <data key="d9">Archive version 1</data>
+      <data key="d10">TCGA glioma analyses</data>
+      <data key="d11">Coregistered preoperative MRI</data>
+      <data key="d12">Corrected labels and radiomics</data>
+      <data key="d13">Tumour phenotyping</data>
+      <data key="d14">Spatial localisation</data>
+      <data key="d15">Preoperative MRI with segmentation labels and radiomic features. Year uses the archive version 1 date.</data>
+      <data key="d16">["N838"]</data>
+      <data key="d17">r-e1007e75608c624f</data>
+      <data key="d18">[0, -1]</data>
+      <data key="d19">["https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/"]</data>
+    </node>
+    <node id="neuro924">
+      <data key="d5">brain</data>
+      <data key="d6">neuro924</data>
+      <data key="d7">DICOM-Glioma-SEG</data>
+      <data key="d8">2020</data>
+      <data key="d9">Archive version 1</data>
+      <data key="d10">TCGA glioma analyses</data>
+      <data key="d11">Patient-space masks</data>
+      <data key="d12">DICOM SEG</data>
+      <data key="d13">Restore source coordinates</data>
+      <data key="d14">Spatial localisation</data>
+      <data key="d15">The transformation restores patient orientation and resolution. Year uses the archive version 1 date.</data>
+      <data key="d16">["Nq924"]</data>
+      <data key="d17">r-be3bea66e40757ba</data>
+      <data key="d18">[1, -1]</data>
+      <data key="d19">["https://www.cancerimagingarchive.net/analysis-result/dicom-glioma-seg/"]</data>
+    </node>
+    <node id="neuro839">
+      <data key="d5">brain</data>
+      <data key="d6">neuro839</data>
+      <data key="d7">BraTS-TCGA-LGG</data>
+      <data key="d8">2017</data>
+      <data key="d9">Archive version 1</data>
+      <data key="d10">TCGA glioma analyses</data>
+      <data key="d11">Coregistered preoperative MRI</data>
+      <data key="d12">Corrected labels and radiomics</data>
+      <data key="d13">Tumour phenotyping</data>
+      <data key="d14">Spatial localisation</data>
+      <data key="d15">Preoperative MRI with segmentation labels and radiomic features. Year uses the archive version 1 date.</data>
+      <data key="d16">["N839"]</data>
+      <data key="d17">r-850fdab39ba5d432</data>
+      <data key="d18">[2, -1]</data>
+      <data key="d19">["https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/"]</data>
+    </node>
+    <node id="neuro726">
+      <data key="d5">brain</data>
+      <data key="d6">neuro726</data>
+      <data key="d7">OASIS-3</data>
+      <data key="d8">2019</data>
+      <data key="d9">Preprint</data>
+      <data key="d10">Knight ADRC projects</data>
+      <data key="d11">Serial MRI and PET</data>
+      <data key="d12">Clinical ratings and structural segmentations</data>
+      <data key="d13">Study ageing and dementia</data>
+      <data key="d14">Longitudinal phenotyping</data>
+      <data key="d15">2168 MR sessions in the preprint. Site inventory reports 2842.</data>
+      <data key="d16">["No3y", "Noa3"]</data>
+      <data key="d17">r-00db7d2d668c6e7d</data>
+      <data key="d18">[3, -1]</data>
+      <data key="d19">["https://www.medrxiv.org/content/10.1101/2019.12.13.19014902v1.full.pdf#page=19", "https://sites.wustl.edu/oasisbrains/home/oasis-3/"]</data>
+    </node>
+    <edge source="neuro786" target="neuro749">
+      <data key="d21">True</data>
+      <data key="d22">brain</data>
+      <data key="d23">E88</data>
+      <data key="d24">neuro786</data>
+      <data key="d25">neuro749</data>
+      <data key="d26">derivation</data>
+      <data key="d27">confirmed</data>
+      <data key="d28">["Task reformulation", "Multimodal integration", "Benchmark construction"]</data>
+      <data key="d29">["Ntr"]</data>
+      <data key="d30">ADNI histories support forecasts evaluated against newly observed visits.</data>
+      <data key="d31">["https://arxiv.org/abs/2001.09016"]</data>
+    </edge>
+    <edge source="neuro809" target="neurogroup">
+      <data key="d21">True</data>
+      <data key="d22">brain</data>
+      <data key="d23">E89</data>
+      <data key="d24">neuro809</data>
+      <data key="d25">neurogroup</data>
+      <data key="d26">derivation</data>
+      <data key="d27">confirmed</data>
+      <data key="d28">["Task reformulation"]</data>
+      <data key="d29">["Nmg"]</data>
+      <data key="d30">S1200 imaging is aggregated into group maps. No additional scans are implied.</data>
+      <data key="d31">["https://hcp-db.humanconnectome.org/study/hcp-young-adult/document/extensively-processed-fmri-data-documentation"]</data>
+    </edge>
+    <edge source="neuro724" target="neuro879">
+      <data key="d21">True</data>
+      <data key="d22">brain</data>
+      <data key="d23">E90</data>
+      <data key="d24">neuro724</data>
+      <data key="d25">neuro879</data>
+      <data key="d26">derivation</data>
+      <data key="d27">confirmed</data>
+      <data key="d28">["Annotation enrichment", "Dataset combination"]</data>
+      <data key="d29">["Nmb1"]</data>
+      <data key="d30">The authors identify 20 OASIS reliability subjects among several sources.</data>
+      <data key="d31">["https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2012.00171/full"]</data>
+    </edge>
+    <edge source="neuro724" target="neuro727">
+      <data key="d21">True</data>
+      <data key="d22">brain</data>
+      <data key="d23">E91</data>
+      <data key="d24">neuro724</data>
+      <data key="d25">neuro727</data>
+      <data key="d26">derivation</data>
+      <data key="d27">confirmed</data>
+      <data key="d28">["Annotation enrichment", "Benchmark construction"]</data>
+      <data key="d29">["Nlr"]</data>
+      <data key="d30">Cross-sectional MRI is paired for registration with corrected regional labels.</data>
+      <data key="d31">["https://arxiv.org/pdf/2112.04489"]</data>
+    </edge>
+    <edge source="neuro761" target="neuro769">
+      <data key="d21">True</data>
+      <data key="d22">brain</data>
+      <data key="d23">E92</data>
+      <data key="d24">neuro761</data>
+      <data key="d25">neuro769</data>
+      <data key="d26">derivation</data>
+      <data key="d27">confirmed</data>
+      <data key="d28">["Benchmark construction"]</data>
+      <data key="d29">["Nb"]</data>
+      <data key="d30">The organisers document reuse of expert-labelled 2012 and 2013 data in the later series. The intersection is unquantified.</data>
+      <data key="d31">["https://www.med.upenn.edu/cbica/brats2020/data.html"]</data>
+    </edge>
+    <edge source="neuro770" target="neuro771">
+      <data key="d21">True</data>
+      <data key="d22">brain</data>
+      <data key="d23">E93</data>
+      <data key="d24">neuro770</data>
+      <data key="d25">neuro771</data>
+      <data key="d26">derivation</data>
+      <data key="d27">confirmed</data>
+      <data key="d28">["Benchmark construction"]</data>
+      <data key="d29">["Nbb"]</data>
+      <data key="d30">The protocol specifies 2021 training data. Execution and participant overlap remain unverified.</data>
+      <data key="d31">["https://zenodo.org/records/6362180/files/TheBrainTumorSegmentationChallenge%282022ContinuousUpdates%26GeneralizabilityAssessment%29_03-16-2022_10-27-47.pdf?download=1#page=19"]</data>
+    </edge>
+    <edge source="neuro765" target="neuro773">
+      <data key="d21">True</data>
+      <data key="d22">brain</data>
+      <data key="d23">E94</data>
+      <data key="d24">neuro765</data>
+      <data key="d25">neuro773</data>
+      <data key="d26">derivation</data>
+      <data key="d27">confirmed</data>
+      <data key="d28">["Dataset combination", "Benchmark construction"]</data>
+      <data key="d29">["Nm"]</data>
+      <data key="d30">The authors report a subset of the 2016 and 2017 challenge data.</data>
+      <data key="d31">["https://arxiv.org/pdf/2106.05735"]</data>
+    </edge>
+    <edge source="neuro766" target="neuro773">
+      <data key="d21">True</data>
+      <data key="d22">brain</data>
+      <data key="d23">E95</data>
+      <data key="d24">neuro766</data>
+      <data key="d25">neuro773</data>
+      <data key="d26">derivation</data>
+      <data key="d27">confirmed</data>
+      <data key="d28">["Dataset combination", "Benchmark construction"]</data>
+      <data key="d29">["Nm"]</data>
+      <data key="d30">The Decathlon draws on 2016 and 2017 data, without a case map.</data>
+      <data key="d31">["https://arxiv.org/pdf/2106.05735"]</data>
+    </edge>
+    <edge source="neuro775" target="neuro728">
+      <data key="d21">True</data>
+      <data key="d22">brain</data>
+      <data key="d23">E96</data>
+      <data key="d24">neuro775</data>
+      <data key="d25">neuro728</data>
+      <data key="d26">derivation</data>
+      <data key="d27">confirmed</data>
+      <data key="d28">["Task reformulation", "Benchmark construction"]</data>
+      <data key="d29">["Nlr"]</data>
+      <data key="d30">The registration paper explicitly identifies prior Decathlon use. Publication dates differ from task dates.</data>
+      <data key="d31">["https://arxiv.org/pdf/2112.04489"]</data>
+    </edge>
+    <edge source="neuro810" target="neurotiny">
+      <data key="d21">True</data>
+      <data key="d22">brain</data>
+      <data key="d23">E97</data>
+      <data key="d24">neuro810</data>
+      <data key="d25">neurotiny</data>
+      <data key="d26">derivation</data>
+      <data key="d27">confirmed</data>
+      <data key="d28">["Annotation enrichment"]</data>
+      <data key="d29">["Nix"]</data>
+      <data key="d30">TorchIO describes 566 reduced T1 images with brain segmentations.</data>
+      <data key="d31">["https://docs.torchio.org/latest/datasets/"]</data>
+    </edge>
+    <edge source="neuro838" target="neuro924">
+      <data key="d21">True</data>
+      <data key="d22">brain</data>
+      <data key="d23">E98</data>
+      <data key="d24">neuro838</data>
+      <data key="d25">neuro924</data>
+      <data key="d26">derivation</data>
+      <data key="d27">confirmed</data>
+      <data key="d28">["Format conversion"]</data>
+      <data key="d29">["Nq924"]</data>
+      <data key="d30">The archive identifies both preoperative analysis sets as sources of the DICOM conversions.</data>
+      <data key="d31">["https://www.cancerimagingarchive.net/analysis-result/dicom-glioma-seg/"]</data>
+    </edge>
+    <edge source="neuro839" target="neuro924">
+      <data key="d21">True</data>
+      <data key="d22">brain</data>
+      <data key="d23">E99</data>
+      <data key="d24">neuro839</data>
+      <data key="d25">neuro924</data>
+      <data key="d26">derivation</data>
+      <data key="d27">confirmed</data>
+      <data key="d28">["Format conversion"]</data>
+      <data key="d29">["Nq924"]</data>
+      <data key="d30">The archive identifies both preoperative analysis sets as sources of the DICOM conversions.</data>
+      <data key="d31">["https://www.cancerimagingarchive.net/analysis-result/dicom-glioma-seg/"]</data>
+    </edge>
+    <data key="d0">True</data>
+    <data key="d1">brain</data>
+    <data key="d2">data/verified/evolution.json</data>
+    <data key="d3">{"New clinical data collection": "Newly acquired patient imaging or procedures documented for a derivative. Reader studies count separately from acquisition.", "Dataset expansion": "Additional observations relative to a specified parent, including previously recorded material.", "Re-annotation": "A fresh reading of an existing clinical observation, including independently dictated interpretations.", "Annotation enrichment": "Additional target information or finer granularity on observations, including a new localization layer.", "Task reformulation": "A different prediction target or prediction unit. A change in input alone is insufficient.", "Multimodal integration": "A distinct linked signal such as gaze, audio or clinical covariates is introduced.", "Synthetic annotation generation": "Software generates labels, relations or questions. Generated pixels are not implied.", "Dataset combination": "Several documented source collections or partitions are assembled for the target.", "Benchmark construction": "An explicit evaluation protocol or challenge track is constructed.", "Format conversion": "Re-encoding or resizing existing observations into a standardized image representation."}</data>
+    <data key="d4">{"N766": {"title": "BraTS 2017", "url": "https://www.med.upenn.edu/sbia/brats2017/data.html"}, "N838": {"title": "BraTS-TCGA-GBM", "url": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/"}, "N839": {"title": "BraTS-TCGA-LGG", "url": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/"}, "Nb": {"title": "Multimodal Brain Tumor Segmentation Challenge 2020: Data | CBICA | Perelman School of Medicine at the University of Pennsylvania", "url": "https://www.med.upenn.edu/cbica/brats2020/data.html"}, "Nb3": {"title": "BraTS-PEDs 2023", "url": "https://arxiv.org/pdf/2305.17033"}, "Nbb": {"title": "The Brain Tumor Segmentation Challenge (2022 Continuous Updates &amp; Generalizability Assessment)", "url": "https://zenodo.org/records/6362180/files/TheBrainTumorSegmentationChallenge%282022ContinuousUpdates%26GeneralizabilityAssessment%29_03-16-2022_10-27-47.pdf?download=1#page=19"}, "Nbr20": {"title": "Multimodal Brain Tumor Segmentation Challenge 2020: Tasks | CBICA | Perelman School of Medicine at the University of Pennsylvania", "url": "https://www.med.upenn.edu/cbica/brats2020/tasks.html"}, "Nh": {"title": "1200 Subjects Data Release - Connectome", "url": "https://www.humanconnectome.org/study/hcp-young-adult/document/1200-subjects-data-release"}, "Ni": {"title": "IXI Dataset &#8211; Brain Development", "url": "https://brain-development.org/ixi-dataset/"}, "Nix": {"title": "Medical image datasets - TorchIO", "url": "https://docs.torchio.org/latest/datasets/"}, "Nlr": {"title": "Learn2Reg", "url": "https://arxiv.org/pdf/2112.04489"}, "Nm": {"title": "The Medical Segmentation Decathlon", "url": "https://arxiv.org/pdf/2106.05735"}, "Nmb1": {"title": "Frontiers | 101 Labeled Brain Images and a Consistent Human Cortical Labeling Protocol", "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2012.00171/full"}, "Nmg": {"title": "Extensively Processed fMRI Data - Connectome", "url": "https://hcp-db.humanconnectome.org/study/hcp-young-adult/document/extensively-processed-fmri-data-documentation"}, "No2a": {"title": "Open access series of imaging studies: longitudinal MRI data in nondemented and demented older adults.", "url": "https://pubmed.ncbi.nlm.nih.gov/19929323/"}, "No3y": {"title": "OASIS-3: Longitudinal Neuroimaging, Clinical, and Cognitive Dataset for Normal Aging and Alzheimer Disease", "url": "https://www.medrxiv.org/content/10.1101/2019.12.13.19014902v1.full.pdf#page=19"}, "Noa3": {"title": "OASIS Brains", "url": "https://sites.wustl.edu/oasisbrains/home/oasis-3/"}, "Noaa": {"title": "ADNI&#160;|&#160; About ADNI", "url": "https://adni.loni.usc.edu/about/"}, "Nop": {"title": "Open Access Series of Imaging Studies (OASIS): cross-sectional MRI data in young, middle aged, nondemented, and demented older adults - PubMed", "url": "https://pubmed.ncbi.nlm.nih.gov/17714011/"}, "Nq924": {"title": "DICOM-GLIOMA-SEG - The Cancer Imaging Archive (TCIA)", "url": "https://www.cancerimagingarchive.net/analysis-result/dicom-glioma-seg/"}, "Ns": {"title": "[2107.02314] The RSNA-ASNR-MICCAI BraTS 2021 Benchmark on Brain Tumor Segmentation and Radiogenomic Classification", "url": "https://arxiv.org/abs/2107.02314"}, "Ntp2": {"title": "TADPOLE protocol", "url": "https://arxiv.org/pdf/1805.03909"}, "Ntr": {"title": "[2001.09016] TADPOLE Challenge: Accurate Alzheimer's disease prediction through crowdsourced forecasting of future data", "url": "https://arxiv.org/abs/2001.09016"}}</data>
+  </graph>
+</graphml>

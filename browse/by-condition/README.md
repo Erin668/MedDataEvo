@@ -86,7 +86,7 @@
 
 | Dataset | Year | Task |
 |---|---|---|
-| [1000 Functional Connectomes Project](../../dataset-cards/r-c8103e360deb62f7.md) [↗](http://fcon_1000.projects.nitrc.org/fcpClassic/FcpTable.html) | 2010 | Cls |
+| [1000 Functional Connectomes Project](../../dataset-cards/r-c8103e360deb62f7.md) [↗](https://fcon_1000.projects.nitrc.org/fcpClassic/FcpTable.html) | 2010 | Cls |
 
 ## Age-related brain conditions (2)
 
@@ -270,7 +270,7 @@
 
 | Dataset | Year | Task |
 |---|---|---|
-| [braimMRI](../../dataset-cards/r-0ee616ee4e1f8d21.md) [↗](https://tianchi.aliyun.com/dataset/dataDetail?dataId=127459) | 2022 | Seg |
+| [braimMRI](../../dataset-cards/r-0ee616ee4e1f8d21.md) [↗](https://tianchi.aliyun.com/dataset/127459) | 2022 | Seg |
 | [B-ALL Classification](../../dataset-cards/r-b274b74e613b9efc.md) [↗](https://competitions.codalab.org/competitions/20395) | 2018 | Cls |
 | [Br35H](../../dataset-cards/r-4f6b32b73d566ec6.md) [↗](https://www.heywhale.com/mw/dataset/61d3e5682d30dc001701f728) | 2022 | Cls |
 
@@ -290,8 +290,8 @@
 
 | Dataset | Year | Task |
 |---|---|---|
-| [ACNS0332](../../dataset-cards/r-b8dc0a5e7afe0a13.md) [↗](https://doi.org/10.7937/TCIA.582B-XZ89) | 2021 | Seg |
-| [Brain Tumor Progression Prediction](../../dataset-cards/r-7a9fb981914f2b02.md) [↗](https://www.cancerimagingarchive.net/collection/brain-tumor-progression/) | 2021 | Cls |
+| [ACNS0332](../../dataset-cards/r-b8dc0a5e7afe0a13.md) [↗](https://www.cancerimagingarchive.net/collection/acns0332/) | 2021 | Seg |
+| [Brain Tumor Progression Prediction](../../dataset-cards/r-7a9fb981914f2b02.md) [↗](https://www.cancerimagingarchive.net/collection/brain-tumor-progression/) | 2018 | Cls |
 | [Brain-TR-GammaKnife](../../dataset-cards/r-b731f115f0059182.md) [↗](https://www.cancerimagingarchive.net/collection/brain-tr-gammaknife/) | 2023 | Seg/ Cls |
 | [RIDER Neuro MR](../../dataset-cards/r-8e74bb699fdc306d.md) [↗](https://www.cancerimagingarchive.net/collection/rider-neuro-mri/) | 2011 | Cls |
 | [DICOM-Glioma-SEG](../../dataset-cards/r-be3bea66e40757ba.md) [↗](https://www.cancerimagingarchive.net/analysis-result/dicom-glioma-seg/) | 2020 | Seg |
@@ -319,7 +319,7 @@
 
 | Dataset | Year | Task |
 |---|---|---|
-| [BrainMetShare](../../dataset-cards/r-c2a7b7afd27bf03d.md) [↗](https://stanfordaimi.azurewebsites.net/datasets/ae0182f1-d5b6-451a-8177-d1f39f019962) | 2020 | Seg |
+| [BrainMetShare](../../dataset-cards/r-c2a7b7afd27bf03d.md) [↗](https://aimi.stanford.edu/datasets/brainmetshare) | 2020 | Seg |
 
 ## Brain morphometry study (1)
 
@@ -1070,7 +1070,7 @@
 | [SynthStrip](../../dataset-cards/r-35f259590b1343d5.md) [↗](https://w3id.org/synthstrip) | 2022 | Seg |
 | [TCGA-GBM-QI-Radiogenomics](../../dataset-cards/r-122c585cc8473fe7.md) [↗](https://www.cancerimagingarchive.net/analysis-result/tcga-gbm-qi-radiogenomics/) | 2014 | Seg |
 | [TCGA-GBM-Radiogenomics](../../dataset-cards/r-fc1023f7c3366e4b.md) [↗](https://www.cancerimagingarchive.net/analysis-result/tcga-gbm-radiogenomics/) | 2014 | Seg |
-| [GBM-MR-NER-Outcomes](../../dataset-cards/r-f02aefb5324e15c3.md) [↗](https://doi.org/10.7937/K9/TCIA.2014.FAB7YRPZ) | 2014 | Reg |
+| [GBM-MR-NER-Outcomes](../../dataset-cards/r-f02aefb5324e15c3.md) [↗](https://www.cancerimagingarchive.net/analysis-result/gbm-mr-ner-outcomes/) | 2014 | Reg |
 | [UPENN-GBM](../../dataset-cards/r-3180689183756e97.md) [↗](https://www.cancerimagingarchive.net/collection/upenn-gbm/) | 2022 | Seg |
 | [IvyGAP-Radiomics](../../dataset-cards/r-2402bde25f45bbf1.md) [↗](https://www.cancerimagingarchive.net/analysis-result/ivygap-radiomics/) | 2020 | Seg |
 | [RHUH-GBM](../../dataset-cards/r-b82dd40e6209d4ed.md) [↗](https://www.cancerimagingarchive.net/collection/rhuh-gbm/) | 2023 | Seg |
@@ -1090,14 +1090,14 @@
 |---|---|---|
 | [ICDC-Glioma (GLIOMA01)_3D-MR](../../dataset-cards/r-3b69c7d5faece774.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70227341) | 2021 | NA |
 | [ABCs](../../dataset-cards/r-927139589ba35f8f.md) [↗](https://abcs.mgh.harvard.edu/index.php/data/data-description) | 2020 | Seg |
-| [QIN-BRAIN-DSC-MR](../../dataset-cards/r-50a180b4f762132f.md) [↗](https://www.cancerimagingarchive.net/collection/qin-brain-dsc-mri/) | 2016 | Seg |
-| [BraTS 2012](../../dataset-cards/r-6d0e16727ad3de1e.md) [↗](https://www.smir.ch/BRATS/Start2012) | 2012 | Seg |
-| [BraTS 2013](../../dataset-cards/r-fec89a5b5c2de718.md) [↗](https://www.smir.ch/BRATS/Start2013) | 2013 | Seg |
-| [BraTS 2014](../../dataset-cards/r-d88ed9fe0dd748f4.md) [↗](https://www.smir.ch/BRATS/Start2014) | 2014 | Seg |
-| [BraTS 2015](../../dataset-cards/r-f93cf6105591be38.md) [↗](https://www.smir.ch/BRATS/Start2015) | 2015 | Seg/Prog |
-| [BraTS 2016](../../dataset-cards/r-813df8ecfefa7d84.md) [↗](https://www.smir.ch/BRATS/Start2016) | 2016 | Seg/Prog |
+| [QIN-BRAIN-DSC-MR](../../dataset-cards/r-50a180b4f762132f.md) [↗](https://www.cancerimagingarchive.net/collection/qin-brain-dsc-mri/) | 2015 | Seg |
+| [BraTS 2012](../../dataset-cards/r-6d0e16727ad3de1e.md) [↗](https://www.med.upenn.edu/cbica/brats2020/data.html) | 2012 | Seg |
+| [BraTS 2013](../../dataset-cards/r-fec89a5b5c2de718.md) [↗](https://www.med.upenn.edu/cbica/brats2020/data.html) | 2013 | Seg |
+| [BraTS 2014](../../dataset-cards/r-d88ed9fe0dd748f4.md) [↗](https://www.med.upenn.edu/cbica/brats2020/data.html) | 2014 | Seg |
+| [BraTS 2015](../../dataset-cards/r-f93cf6105591be38.md) [↗](https://www.med.upenn.edu/cbica/brats2020/data.html) | 2015 | Seg/Prog |
+| [BraTS 2016](../../dataset-cards/r-813df8ecfefa7d84.md) [↗](https://www.med.upenn.edu/cbica/brats2020/data.html) | 2016 | Seg/Prog |
 | [BraTS 2017](../../dataset-cards/r-89edee14609910df.md) [↗](https://www.med.upenn.edu/sbia/brats2017/data.html) | 2017 | Seg/Surv |
-| [BraTS 2018](../../dataset-cards/r-51271cf519f4dd14.md) [↗](https://www.med.upenn.edu/sbia/brats2018/data.html) | 2018 | Seg/Surv |
+| [BraTS 2018](../../dataset-cards/r-51271cf519f4dd14.md) [↗](https://www.med.upenn.edu/cbica/brats2018/data.html) | 2018 | Seg/Surv |
 | [BraTS 2019](../../dataset-cards/r-320c5602722fcaf1.md) [↗](https://www.med.upenn.edu/cbica/brats2019/data.html) | 2019 | Seg/Surv |
 | [BraTS 2020](../../dataset-cards/r-feee7d07a204cbf0.md) [↗](https://www.med.upenn.edu/cbica/brats2020/data.html) | 2020 | Seg/Surv |
 | [BraTS 2021](../../dataset-cards/r-389325d568023d7b.md) [↗](https://www.med.upenn.edu/cbica/brats2021/) | 2021 | Seg/MGMT |
@@ -1248,7 +1248,7 @@
 | [AOMIC-ID1000](../../dataset-cards/r-2140db96f80ab8c7.md) [↗](https://openneuro.org/datasets/ds003097/versions/1.2.1) | 2021 | Reg |
 | [Resting State Bilinguals](../../dataset-cards/r-fbb1163361c76c99.md) [↗](https://openneuro.org/datasets/ds001747/versions/1.0.0) | 2019 | Cls |
 | [Brain Genomics Superstruct Project (GSP)](../../dataset-cards/r-b581e22c370a7d47.md) [↗](https://www.neuroinfo.org/gsp) | 2015 | Seg |
-| [IXI Dataset](../../dataset-cards/r-b0a1aec386ed6147.md) [↗](http://brain-development.org/ixi-dataset/) | 2024 | Reg/Rec |
+| [IXI Dataset](../../dataset-cards/r-b0a1aec386ed6147.md) [↗](https://brain-development.org/ixi-dataset/) | 2024 | Reg/Rec |
 
 ## Healthy ageing (1)
 
@@ -1313,7 +1313,7 @@
 | Dataset | Year | Task |
 |---|---|---|
 | [STACOM 2011](../../dataset-cards/r-7e77052cd331d94b.md) [↗](https://www.cardiacatlas.org/motion-tracking-2011-challenge/) | 2011 | Reg/Trk |
-| [Connectivity Test-Retest MR](../../dataset-cards/r-c2c1051367a37b8f.md) [↗](http://fcon_1000.projects.nitrc.org/indi/CoRR/html/bnu_1.html) | 2015 | Trk |
+| [Connectivity Test-Retest MR](../../dataset-cards/r-c2c1051367a37b8f.md) [↗](https://fcon_1000.projects.nitrc.org/indi/CoRR/html/bnu_1.html) | 2015 | Trk |
 | [STACOM 2011](../../dataset-cards/r-5ac6d88fa2f4871f.md) [↗](https://www.cardiacatlas.org/motion-tracking-2011-challenge/) | 2011 | Reg/Trk |
 
 ## Healthy young adults (2)

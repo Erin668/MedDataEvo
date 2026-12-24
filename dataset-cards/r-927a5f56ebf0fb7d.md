@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Neuroradiology | verified_present |
 | Reported anatomy | Brain | reported |
 | Organ | Brain | inferred |
 | Reported condition | Alzheimer's Disease | reported |
@@ -39,7 +39,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Access type | Unknown | unknown |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Shared name; Shared url; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,9 +54,22 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[AIBL](https://www.aibl.csiro.au/adni/index.html) — The AIBL imaging subset uses ADNI infrastructure. Hosting does not establish ADNI subject reuse.
+
 - [src-17e5a0b85d95a497](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L13058)
 - [src-a61f30f74b82514a](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1155)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Brain MRI screening
+
+Multiple Modalities · partial · [1](https://www.aibl.csiro.au/adni/index.html)
+
+The AIBL imaging subset uses ADNI infrastructure. Hosting does not establish ADNI subject reuse.
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

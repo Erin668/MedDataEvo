@@ -32,6 +32,8 @@
 | representation | 2015 | [NSCLC-Radiogenomics](../../dataset-cards/r-95e667f0643b3761.md) |
 | representation | 2015 | [Pancreas-CT](../../dataset-cards/r-1da80a4b0c3ec020.md) |
 | representation | 2016 | [ISIC16](../../dataset-cards/r-be073cdac7b1d809.md) |
+| representation | 2017 | [BraTS-TCGA-GBM](../../dataset-cards/r-e1007e75608c624f.md) |
+| representation | 2017 | [BraTS-TCGA-LGG](../../dataset-cards/r-850fdab39ba5d432.md) |
 | representation | 2017 | [ISIC17](../../dataset-cards/r-bd2df1377d736f92.md) |
 | representation | 2017 | [LCTSC](../../dataset-cards/r-878b7ea009f94896.md) |
 | representation | 2018 | [Derm7pt](../../dataset-cards/r-30b635347767076e.md) |
@@ -58,6 +60,8 @@
 | reuse | 2014 | [NSCLC-Radiomics](../../dataset-cards/r-447f19981448a332.md) |
 | reuse | 2015 | [Pancreas-CT](../../dataset-cards/r-1da80a4b0c3ec020.md) |
 | reuse | 2016 | [ISIC16](../../dataset-cards/r-be073cdac7b1d809.md) |
+| reuse | 2017 | [BraTS-TCGA-GBM](../../dataset-cards/r-e1007e75608c624f.md) |
+| reuse | 2017 | [BraTS-TCGA-LGG](../../dataset-cards/r-850fdab39ba5d432.md) |
 | reuse | 2017 | [ISIC17](../../dataset-cards/r-bd2df1377d736f92.md) |
 | reuse | 2018 | [HAM10000](../../dataset-cards/r-e7871498b90e77aa.md) |
 | reuse | 2018 | [ISIC18](../../dataset-cards/r-7e148077144fc00c.md) |
@@ -82,6 +86,8 @@
 | scale | 2014 | [NSCLC-Radiomics](../../dataset-cards/r-447f19981448a332.md) |
 | scale | 2015 | [4D-Lung](../../dataset-cards/r-d00a4cba05706b4e.md) |
 | scale | 2015 | [NSCLC-Radiogenomics](../../dataset-cards/r-95e667f0643b3761.md) |
+| scale | 2017 | [BraTS-TCGA-GBM](../../dataset-cards/r-e1007e75608c624f.md) |
+| scale | 2017 | [BraTS-TCGA-LGG](../../dataset-cards/r-850fdab39ba5d432.md) |
 | scale | 2017 | [LCTSC](../../dataset-cards/r-878b7ea009f94896.md) |
 | scale | 2018 | [HAM10000](../../dataset-cards/r-e7871498b90e77aa.md) |
 | scale | 2019 | [KiTS19](../../dataset-cards/r-1515c2195ec2c03b.md) |
@@ -89,6 +95,7 @@
 | scale | 2019 | [MIMIC-CXR-JPG v2.0.0](../../dataset-cards/r-61c7bb9c296df102.md) |
 | scale | 2019 | [NSCLC-Radiomics-Interobserver1](../../dataset-cards/r-5bb73d4468524820.md) |
 | scale | 2020 | [CT-ORG](../../dataset-cards/r-d7d4ddf2002ff168.md) |
+| scale | 2020 | [IvyGAP-Radiomics](../../dataset-cards/r-2402bde25f45bbf1.md) |
 | scale | 2020 | [Lung-PET-CT-Dx](../../dataset-cards/r-6c1d95b7682ca8aa.md) |
 | scale | 2020 | [PAD-UFES-20](../../dataset-cards/r-687e96b78d9cd121.md) |
 | scale | 2021 | [Fitzpatrick17k](../../dataset-cards/r-0b045b0aa82c8765.md) |
@@ -97,6 +104,8 @@
 | scale | 2023 | [CAD-Chest v1.0](../../dataset-cards/r-e7e31222acb46487.md) |
 | supervision | 2015 | [Pancreas-CT](../../dataset-cards/r-1da80a4b0c3ec020.md) |
 | supervision | 2016 | [ISIC16](../../dataset-cards/r-be073cdac7b1d809.md) |
+| supervision | 2017 | [BraTS-TCGA-GBM](../../dataset-cards/r-e1007e75608c624f.md) |
+| supervision | 2017 | [BraTS-TCGA-LGG](../../dataset-cards/r-850fdab39ba5d432.md) |
 | supervision | 2017 | [ISIC17](../../dataset-cards/r-bd2df1377d736f92.md) |
 | supervision | 2018 | [Derm7pt](../../dataset-cards/r-30b635347767076e.md) |
 | supervision | 2018 | [HAM10000](../../dataset-cards/r-e7871498b90e77aa.md) |

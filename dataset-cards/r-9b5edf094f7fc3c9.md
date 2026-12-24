@@ -8,11 +8,11 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-9b5edf094f7fc3c9 | inferred |
 | Dataset family id | f-d6492c4519e29a1e | inferred |
-| Release year | 2021 | inferred |
+| Release year | 2021 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Neuroradiology | verified_present |
 | Reported anatomy | Brain | reported |
 | Organ | Brain | inferred |
 | Reported condition | Vestibular schwannoma | reported |
@@ -39,7 +39,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Access type | open | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,12 +54,18 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[Vestibular-Schwannoma-SEG](https://www.cancerimagingarchive.net/collection/vestibular-schwannoma-seg/) — Archive subjects across all listed components. MRI subset size may differ. Release year uses the archive version 1 date.
+
 - [src-26320c62a2909016](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L10354)
 - [src-a2c53713a03d9cca](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L973)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+Identity evidence: [Vestibular-Schwannoma-SEG](https://www.cancerimagingarchive.net/collection/vestibular-schwannoma-seg/).
 
 ## Chest CT screening
 
@@ -69,6 +75,22 @@ Imported target or modality is outside dedicated thoracic CT. This does not excl
 
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
+
+## Brain MRI screening
+
+Brain Mri · partial · [1](https://www.cancerimagingarchive.net/collection/vestibular-schwannoma-seg/)
+
+Archive subjects across all listed components. MRI subset size may differ. Year uses the archive version 1 date.
+
+[MR image download](https://www.cancerimagingarchive.net/collection/vestibular-schwannoma-seg/) — licence CC BY 4.0
+
+| Reported subset | Unit | Count |
+|---|---|---|
+| Archive total | subjects | 242 |
+| Imaging download, not volumes | archive images | 48582 |
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)
 
 ## Abdominal CT screening
 

@@ -1092,8 +1092,6 @@ r-2615d0a3415fedf1,AREN0534,sample_representation,unknown,[],False
 r-2615d0a3415fedf1,AREN0534,supervision,inferred,[],False
 r-2615d0a3415fedf1,AREN0534,target_capabilities,inferred,[],False
 r-0ee616ee4e1f8d21,braimMRI,access_type,inferred,[],False
-r-0ee616ee4e1f8d21,braimMRI,dataset_name,reported,[],False
-r-0ee616ee4e1f8d21,braimMRI,homepage_url,unknown,[],False
 r-0ee616ee4e1f8d21,braimMRI,licence,unknown,[],False
 r-0ee616ee4e1f8d21,braimMRI,original_tasks,unknown,[],False
 r-0ee616ee4e1f8d21,braimMRI,release_year,inferred,[],False
@@ -4416,11 +4414,8 @@ r-4c306c8c8a6a402d,ACRIN-HNSCC-FDG-PET-CT (ACRIN 6685),sample_representation,unk
 r-4c306c8c8a6a402d,ACRIN-HNSCC-FDG-PET-CT (ACRIN 6685),supervision,inferred,[],False
 r-4c306c8c8a6a402d,ACRIN-HNSCC-FDG-PET-CT (ACRIN 6685),target_capabilities,inferred,[],False
 r-8e2097b0c78e9cec,ACRIN-DSC-MR-Brain (ACRIN 6677),access_type,inferred,[],False
-r-8e2097b0c78e9cec,ACRIN-DSC-MR-Brain (ACRIN 6677),dataset_name,reported,[],False
-r-8e2097b0c78e9cec,ACRIN-DSC-MR-Brain (ACRIN 6677),homepage_url,unknown,[],False
 r-8e2097b0c78e9cec,ACRIN-DSC-MR-Brain (ACRIN 6677),licence,unknown,[],False
 r-8e2097b0c78e9cec,ACRIN-DSC-MR-Brain (ACRIN 6677),original_tasks,unknown,[],False
-r-8e2097b0c78e9cec,ACRIN-DSC-MR-Brain (ACRIN 6677),release_year,inferred,[],False
 r-8e2097b0c78e9cec,ACRIN-DSC-MR-Brain (ACRIN 6677),representation,inferred,[],False
 r-8e2097b0c78e9cec,ACRIN-DSC-MR-Brain (ACRIN 6677),sample_representation,unknown,[],False
 r-8e2097b0c78e9cec,ACRIN-DSC-MR-Brain (ACRIN 6677),supervision,inferred,[],False
@@ -4436,8 +4431,6 @@ r-8d18216e69775a26,ACRIN-FLT-Breast (ACRIN 6688),sample_representation,unknown,[
 r-8d18216e69775a26,ACRIN-FLT-Breast (ACRIN 6688),supervision,inferred,[],False
 r-8d18216e69775a26,ACRIN-FLT-Breast (ACRIN 6688),target_capabilities,inferred,[],False
 r-0fcd11c5d786320b,ACRIN-FMISO-Brain (ACRIN 6684),access_type,inferred,[],False
-r-0fcd11c5d786320b,ACRIN-FMISO-Brain (ACRIN 6684),dataset_name,reported,[],False
-r-0fcd11c5d786320b,ACRIN-FMISO-Brain (ACRIN 6684),homepage_url,unknown,[],False
 r-0fcd11c5d786320b,ACRIN-FMISO-Brain (ACRIN 6684),licence,unknown,[],False
 r-0fcd11c5d786320b,ACRIN-FMISO-Brain (ACRIN 6684),original_tasks,unknown,[],False
 r-0fcd11c5d786320b,ACRIN-FMISO-Brain (ACRIN 6684),release_year,inferred,[],False
@@ -4636,8 +4629,6 @@ r-1d9e2bb51ece5688,TCGA-ESCA,sample_representation,unknown,[],False
 r-1d9e2bb51ece5688,TCGA-ESCA,supervision,inferred,[],False
 r-1d9e2bb51ece5688,TCGA-ESCA,target_capabilities,inferred,[],False
 r-6a5c5043b2dacf21,TCGA-GBM,access_type,inferred,[],False
-r-6a5c5043b2dacf21,TCGA-GBM,dataset_name,reported,[],False
-r-6a5c5043b2dacf21,TCGA-GBM,homepage_url,unknown,[],False
 r-6a5c5043b2dacf21,TCGA-GBM,licence,unknown,[],False
 r-6a5c5043b2dacf21,TCGA-GBM,original_tasks,unknown,[],False
 r-6a5c5043b2dacf21,TCGA-GBM,release_year,inferred,[],False
@@ -4695,9 +4686,6 @@ r-a3510377c80d8bd8,TCGA-KIRP,representation,inferred,[],False
 r-a3510377c80d8bd8,TCGA-KIRP,sample_representation,unknown,[],False
 r-a3510377c80d8bd8,TCGA-KIRP,supervision,inferred,[],False
 r-a3510377c80d8bd8,TCGA-KIRP,target_capabilities,inferred,[],False
-r-b2a7d156d7b0a104,TCGA-LGG,access_type,inferred,[],False
-r-b2a7d156d7b0a104,TCGA-LGG,dataset_name,reported,[],False
-r-b2a7d156d7b0a104,TCGA-LGG,homepage_url,unknown,[],False
 r-b2a7d156d7b0a104,TCGA-LGG,licence,unknown,[],False
 r-b2a7d156d7b0a104,TCGA-LGG,original_tasks,unknown,[],False
 r-b2a7d156d7b0a104,TCGA-LGG,release_year,inferred,[],False
@@ -4822,8 +4810,6 @@ r-3b20e0f4d0edd60c,CPTAC-CM,sample_representation,unknown,[],False
 r-3b20e0f4d0edd60c,CPTAC-CM,supervision,inferred,[],False
 r-3b20e0f4d0edd60c,CPTAC-CM,target_capabilities,inferred,[],False
 r-37e8d76849d14b98,CPTAC-GBM,access_type,inferred,[],False
-r-37e8d76849d14b98,CPTAC-GBM,dataset_name,reported,[],False
-r-37e8d76849d14b98,CPTAC-GBM,homepage_url,unknown,[],False
 r-37e8d76849d14b98,CPTAC-GBM,licence,unknown,[],False
 r-37e8d76849d14b98,CPTAC-GBM,original_tasks,unknown,[],False
 r-37e8d76849d14b98,CPTAC-GBM,release_year,inferred,[],False
@@ -5086,8 +5072,6 @@ r-7aa648ba7cd3ca58,Computational Methods and Clinical Applications for Spine Ima
 r-7aa648ba7cd3ca58,Computational Methods and Clinical Applications for Spine Imaging,supervision,inferred,[],False
 r-7aa648ba7cd3ca58,Computational Methods and Clinical Applications for Spine Imaging,target_capabilities,inferred,[],False
 r-b8dc0a5e7afe0a13,ACNS0332,access_type,unknown,[],False
-r-b8dc0a5e7afe0a13,ACNS0332,dataset_name,reported,[],False
-r-b8dc0a5e7afe0a13,ACNS0332,homepage_url,unknown,[],False
 r-b8dc0a5e7afe0a13,ACNS0332,licence,unknown,[],False
 r-b8dc0a5e7afe0a13,ACNS0332,original_tasks,unknown,[],False
 r-b8dc0a5e7afe0a13,ACNS0332,release_year,inferred,[],False
@@ -5150,11 +5134,8 @@ r-ee4b3e148be98538,ELCAP Public Lung Image Database,sample_representation,unknow
 r-ee4b3e148be98538,ELCAP Public Lung Image Database,supervision,inferred,[],False
 r-ee4b3e148be98538,ELCAP Public Lung Image Database,target_capabilities,inferred,[],False
 r-48ea85f66cb5bcda,GLIS-RT,access_type,inferred,[],False
-r-48ea85f66cb5bcda,GLIS-RT,dataset_name,reported,[],False
-r-48ea85f66cb5bcda,GLIS-RT,homepage_url,unknown,[],False
 r-48ea85f66cb5bcda,GLIS-RT,licence,unknown,[],False
 r-48ea85f66cb5bcda,GLIS-RT,original_tasks,unknown,[],False
-r-48ea85f66cb5bcda,GLIS-RT,release_year,inferred,[],False
 r-48ea85f66cb5bcda,GLIS-RT,representation,inferred,[],False
 r-48ea85f66cb5bcda,GLIS-RT,sample_representation,unknown,[],False
 r-48ea85f66cb5bcda,GLIS-RT,supervision,inferred,[],False
@@ -5304,11 +5285,8 @@ r-685b2ecb96b7e33f,SPIE-AAPM Lung CT Challenge,sample_representation,unknown,[],
 r-685b2ecb96b7e33f,SPIE-AAPM Lung CT Challenge,supervision,inferred,[],False
 r-685b2ecb96b7e33f,SPIE-AAPM Lung CT Challenge,target_capabilities,inferred,[],False
 r-9b5edf094f7fc3c9,Vestibular-Schwannoma-SEG,access_type,inferred,[],False
-r-9b5edf094f7fc3c9,Vestibular-Schwannoma-SEG,dataset_name,reported,[],False
-r-9b5edf094f7fc3c9,Vestibular-Schwannoma-SEG,homepage_url,unknown,[],False
 r-9b5edf094f7fc3c9,Vestibular-Schwannoma-SEG,licence,unknown,[],False
 r-9b5edf094f7fc3c9,Vestibular-Schwannoma-SEG,original_tasks,unknown,[],False
-r-9b5edf094f7fc3c9,Vestibular-Schwannoma-SEG,release_year,inferred,[],False
 r-9b5edf094f7fc3c9,Vestibular-Schwannoma-SEG,representation,inferred,[],False
 r-9b5edf094f7fc3c9,Vestibular-Schwannoma-SEG,sample_representation,unknown,[],False
 r-9b5edf094f7fc3c9,Vestibular-Schwannoma-SEG,supervision,inferred,[],False
@@ -5421,7 +5399,6 @@ r-85a57a0b4b7f6f5e,The Visible Human Project,supervision,inferred,[],False
 r-85a57a0b4b7f6f5e,The Visible Human Project,target_capabilities,inferred,[],False
 r-927139589ba35f8f,ABCs,access_type,unknown,[],False
 r-927139589ba35f8f,ABCs,dataset_name,reported,[],False
-r-927139589ba35f8f,ABCs,homepage_url,unknown,[],False
 r-927139589ba35f8f,ABCs,licence,unknown,[],False
 r-927139589ba35f8f,ABCs,original_tasks,unknown,[],False
 r-927139589ba35f8f,ABCs,release_year,inferred,[],False
@@ -5650,7 +5627,6 @@ r-f915d2c62f7e2b34,IACTA-EST2023,supervision,inferred,[],False
 r-f915d2c62f7e2b34,IACTA-EST2023,target_capabilities,inferred,[],False
 r-b6f2ae337c43f421,ISBI2023 challenge - APIS,access_type,unknown,[],False
 r-b6f2ae337c43f421,ISBI2023 challenge - APIS,dataset_name,reported,[],False
-r-b6f2ae337c43f421,ISBI2023 challenge - APIS,homepage_url,unknown,[],False
 r-b6f2ae337c43f421,ISBI2023 challenge - APIS,licence,unknown,[],False
 r-b6f2ae337c43f421,ISBI2023 challenge - APIS,original_tasks,unknown,[],False
 r-b6f2ae337c43f421,ISBI2023 challenge - APIS,release_year,inferred,[],False
@@ -5684,8 +5660,6 @@ r-2825936c3afc2d8d,DICOM-LIDC-IDRI-Nodules,sample_representation,unknown,[],Fals
 r-2825936c3afc2d8d,DICOM-LIDC-IDRI-Nodules,supervision,inferred,[],False
 r-2825936c3afc2d8d,DICOM-LIDC-IDRI-Nodules,target_capabilities,inferred,[],False
 r-fafb9593620f594b,Burdenko-GBM-Progression,access_type,inferred,[],False
-r-fafb9593620f594b,Burdenko-GBM-Progression,dataset_name,reported,[],False
-r-fafb9593620f594b,Burdenko-GBM-Progression,homepage_url,unknown,[],False
 r-fafb9593620f594b,Burdenko-GBM-Progression,licence,unknown,[],False
 r-fafb9593620f594b,Burdenko-GBM-Progression,original_tasks,unknown,[],False
 r-fafb9593620f594b,Burdenko-GBM-Progression,release_year,inferred,[],False
@@ -5778,7 +5752,6 @@ r-c4cf8686993e9741,ARAR0331,supervision,inferred,[],False
 r-c4cf8686993e9741,ARAR0331,target_capabilities,inferred,[],False
 r-eda586547cf9d474,GammaKnife-Hippocampal,access_type,inferred,[],False
 r-eda586547cf9d474,GammaKnife-Hippocampal,dataset_name,reported,[],False
-r-eda586547cf9d474,GammaKnife-Hippocampal,homepage_url,unknown,[],False
 r-eda586547cf9d474,GammaKnife-Hippocampal,licence,unknown,[],False
 r-eda586547cf9d474,GammaKnife-Hippocampal,original_tasks,unknown,[],False
 r-eda586547cf9d474,GammaKnife-Hippocampal,release_year,inferred,[],False
@@ -5885,11 +5858,8 @@ r-0025d0284741ee16,MRI-DIR,sample_representation,unknown,[],False
 r-0025d0284741ee16,MRI-DIR,supervision,inferred,[],False
 r-0025d0284741ee16,MRI-DIR,target_capabilities,inferred,[],False
 r-c58ab1db3647428d,Ivy Glioblastoma Atlas Project (IvyGAP),access_type,inferred,[],False
-r-c58ab1db3647428d,Ivy Glioblastoma Atlas Project (IvyGAP),dataset_name,reported,[],False
-r-c58ab1db3647428d,Ivy Glioblastoma Atlas Project (IvyGAP),homepage_url,unknown,[],False
 r-c58ab1db3647428d,Ivy Glioblastoma Atlas Project (IvyGAP),licence,unknown,[],False
 r-c58ab1db3647428d,Ivy Glioblastoma Atlas Project (IvyGAP),original_tasks,unknown,[],False
-r-c58ab1db3647428d,Ivy Glioblastoma Atlas Project (IvyGAP),release_year,inferred,[],False
 r-c58ab1db3647428d,Ivy Glioblastoma Atlas Project (IvyGAP),representation,inferred,[],False
 r-c58ab1db3647428d,Ivy Glioblastoma Atlas Project (IvyGAP),sample_representation,unknown,[],False
 r-c58ab1db3647428d,Ivy Glioblastoma Atlas Project (IvyGAP),supervision,inferred,[],False
@@ -6251,20 +6221,17 @@ r-6c26baa8381ab00c,CuRIOUS2022,sample_representation,unknown,[],False
 r-6c26baa8381ab00c,CuRIOUS2022,supervision,inferred,[],False
 r-6c26baa8381ab00c,CuRIOUS2022,target_capabilities,inferred,[],False
 r-e60170cbdf0b6d84,CrossMoDA2021,access_type,inferred,[],False
-r-e60170cbdf0b6d84,CrossMoDA2021,dataset_name,reported,[],False
 r-e60170cbdf0b6d84,CrossMoDA2021,homepage_url,unknown,[],False
 r-e60170cbdf0b6d84,CrossMoDA2021,licence,unknown,[],False
-r-e60170cbdf0b6d84,CrossMoDA2021,original_tasks,unknown,[],False
 r-e60170cbdf0b6d84,CrossMoDA2021,release_year,inferred,[],False
 r-e60170cbdf0b6d84,CrossMoDA2021,representation,inferred,[],False
-r-e60170cbdf0b6d84,CrossMoDA2021,sample_representation,unknown,[],False
+r-e60170cbdf0b6d84,CrossMoDA2021,sample_representation,unknown,[],True
 r-e60170cbdf0b6d84,CrossMoDA2021,supervision,inferred,[],False
 r-e60170cbdf0b6d84,CrossMoDA2021,target_capabilities,inferred,[],False
 r-60a3d3d911ce92ab,CrossMoDA2022,access_type,inferred,[],False
 r-60a3d3d911ce92ab,CrossMoDA2022,dataset_name,reported,[],False
 r-60a3d3d911ce92ab,CrossMoDA2022,homepage_url,unknown,[],False
 r-60a3d3d911ce92ab,CrossMoDA2022,licence,unknown,[],False
-r-60a3d3d911ce92ab,CrossMoDA2022,original_tasks,unknown,[],False
 r-60a3d3d911ce92ab,CrossMoDA2022,release_year,inferred,[],False
 r-60a3d3d911ce92ab,CrossMoDA2022,representation,inferred,[],False
 r-60a3d3d911ce92ab,CrossMoDA2022,sample_representation,unknown,[],False
@@ -6274,36 +6241,26 @@ r-ef7dfd65bd2f21ed,CrossMoDA2023,access_type,unknown,[],False
 r-ef7dfd65bd2f21ed,CrossMoDA2023,dataset_name,reported,[],False
 r-ef7dfd65bd2f21ed,CrossMoDA2023,homepage_url,unknown,[],False
 r-ef7dfd65bd2f21ed,CrossMoDA2023,licence,unknown,[],False
-r-ef7dfd65bd2f21ed,CrossMoDA2023,original_tasks,unknown,[],False
 r-ef7dfd65bd2f21ed,CrossMoDA2023,release_year,inferred,[],False
 r-ef7dfd65bd2f21ed,CrossMoDA2023,representation,inferred,[],False
 r-ef7dfd65bd2f21ed,CrossMoDA2023,sample_representation,unknown,[],False
 r-ef7dfd65bd2f21ed,CrossMoDA2023,supervision,inferred,[],False
 r-ef7dfd65bd2f21ed,CrossMoDA2023,target_capabilities,inferred,[],False
-r-bb080ec13730ca35,OASIS-1,access_type,inferred,[],False
-r-bb080ec13730ca35,OASIS-1,dataset_name,reported,[],False
 r-bb080ec13730ca35,OASIS-1,homepage_url,unknown,[],False
-r-bb080ec13730ca35,OASIS-1,licence,unknown,[],False
 r-bb080ec13730ca35,OASIS-1,original_tasks,unknown,[],False
 r-bb080ec13730ca35,OASIS-1,release_year,inferred,[],False
 r-bb080ec13730ca35,OASIS-1,representation,inferred,[],False
 r-bb080ec13730ca35,OASIS-1,sample_representation,unknown,[],False
 r-bb080ec13730ca35,OASIS-1,supervision,inferred,[],False
 r-bb080ec13730ca35,OASIS-1,target_capabilities,inferred,[],False
-r-10f8601c1ba13fe3,OASIS-2,access_type,unknown,[],False
-r-10f8601c1ba13fe3,OASIS-2,dataset_name,reported,[],False
 r-10f8601c1ba13fe3,OASIS-2,homepage_url,unknown,[],False
-r-10f8601c1ba13fe3,OASIS-2,licence,unknown,[],False
 r-10f8601c1ba13fe3,OASIS-2,original_tasks,unknown,[],False
 r-10f8601c1ba13fe3,OASIS-2,release_year,inferred,[],False
 r-10f8601c1ba13fe3,OASIS-2,representation,inferred,[],False
 r-10f8601c1ba13fe3,OASIS-2,sample_representation,unknown,[],False
 r-10f8601c1ba13fe3,OASIS-2,supervision,inferred,[],False
 r-10f8601c1ba13fe3,OASIS-2,target_capabilities,inferred,[],False
-r-00db7d2d668c6e7d,OASIS-3,access_type,inferred,[],False
-r-00db7d2d668c6e7d,OASIS-3,dataset_name,reported,[],False
 r-00db7d2d668c6e7d,OASIS-3,homepage_url,unknown,[],False
-r-00db7d2d668c6e7d,OASIS-3,licence,unknown,[],False
 r-00db7d2d668c6e7d,OASIS-3,original_tasks,unknown,[],False
 r-00db7d2d668c6e7d,OASIS-3,release_year,inferred,[],False
 r-00db7d2d668c6e7d,OASIS-3,representation,inferred,[],False
@@ -6314,20 +6271,16 @@ r-9e0dc3a1ac34744d,Learn2Reg OASIS,access_type,inferred,[],False
 r-9e0dc3a1ac34744d,Learn2Reg OASIS,dataset_name,reported,[],False
 r-9e0dc3a1ac34744d,Learn2Reg OASIS,homepage_url,unknown,[],False
 r-9e0dc3a1ac34744d,Learn2Reg OASIS,licence,unknown,[],False
-r-9e0dc3a1ac34744d,Learn2Reg OASIS,original_tasks,unknown,[],False
 r-9e0dc3a1ac34744d,Learn2Reg OASIS,release_year,inferred,[],False
 r-9e0dc3a1ac34744d,Learn2Reg OASIS,representation,inferred,[],False
-r-9e0dc3a1ac34744d,Learn2Reg OASIS,sample_representation,unknown,[],False
 r-9e0dc3a1ac34744d,Learn2Reg OASIS,supervision,inferred,[],False
 r-9e0dc3a1ac34744d,Learn2Reg OASIS,target_capabilities,inferred,[],False
 r-70bdbad50fb56cae,Learn2Reg Hippocampus MR,access_type,inferred,[],False
 r-70bdbad50fb56cae,Learn2Reg Hippocampus MR,dataset_name,reported,[],False
 r-70bdbad50fb56cae,Learn2Reg Hippocampus MR,homepage_url,unknown,[],False
 r-70bdbad50fb56cae,Learn2Reg Hippocampus MR,licence,unknown,[],False
-r-70bdbad50fb56cae,Learn2Reg Hippocampus MR,original_tasks,unknown,[],False
 r-70bdbad50fb56cae,Learn2Reg Hippocampus MR,release_year,inferred,[],False
 r-70bdbad50fb56cae,Learn2Reg Hippocampus MR,representation,inferred,[],False
-r-70bdbad50fb56cae,Learn2Reg Hippocampus MR,sample_representation,unknown,[],False
 r-70bdbad50fb56cae,Learn2Reg Hippocampus MR,supervision,inferred,[],False
 r-70bdbad50fb56cae,Learn2Reg Hippocampus MR,target_capabilities,inferred,[],False
 r-e8925d8db98dda23,Learn2Reg LUMIR,access_type,inferred,[],False
@@ -6421,21 +6374,15 @@ r-ffd4e714343c8ec8,QIN-SARCOMA,sample_representation,unknown,[],False
 r-ffd4e714343c8ec8,QIN-SARCOMA,supervision,inferred,[],False
 r-ffd4e714343c8ec8,QIN-SARCOMA,target_capabilities,inferred,[],False
 r-831023f2596dee8a,QIN GBM Treatment Response,access_type,inferred,[],False
-r-831023f2596dee8a,QIN GBM Treatment Response,dataset_name,reported,[],False
-r-831023f2596dee8a,QIN GBM Treatment Response,homepage_url,unknown,[],False
 r-831023f2596dee8a,QIN GBM Treatment Response,licence,unknown,[],False
 r-831023f2596dee8a,QIN GBM Treatment Response,original_tasks,unknown,[],False
-r-831023f2596dee8a,QIN GBM Treatment Response,release_year,inferred,[],False
 r-831023f2596dee8a,QIN GBM Treatment Response,representation,inferred,[],False
 r-831023f2596dee8a,QIN GBM Treatment Response,sample_representation,unknown,[],False
 r-831023f2596dee8a,QIN GBM Treatment Response,supervision,inferred,[],False
 r-831023f2596dee8a,QIN GBM Treatment Response,target_capabilities,inferred,[],False
 r-50a180b4f762132f,QIN-BRAIN-DSC-MR,access_type,inferred,[],False
-r-50a180b4f762132f,QIN-BRAIN-DSC-MR,dataset_name,reported,[],False
-r-50a180b4f762132f,QIN-BRAIN-DSC-MR,homepage_url,unknown,[],False
 r-50a180b4f762132f,QIN-BRAIN-DSC-MR,licence,unknown,[],False
 r-50a180b4f762132f,QIN-BRAIN-DSC-MR,original_tasks,unknown,[],False
-r-50a180b4f762132f,QIN-BRAIN-DSC-MR,release_year,inferred,[],False
 r-50a180b4f762132f,QIN-BRAIN-DSC-MR,representation,inferred,[],False
 r-50a180b4f762132f,QIN-BRAIN-DSC-MR,sample_representation,unknown,[],False
 r-50a180b4f762132f,QIN-BRAIN-DSC-MR,supervision,inferred,[],False
@@ -6531,35 +6478,24 @@ r-525bce73f01d1aef,SKI10,sample_representation,unknown,[],False
 r-525bce73f01d1aef,SKI10,supervision,inferred,[],False
 r-525bce73f01d1aef,SKI10,target_capabilities,inferred,[],False
 r-b2e3f1f0b2699937,TADPOLE,access_type,inferred,[],False
-r-b2e3f1f0b2699937,TADPOLE,dataset_name,reported,[],False
 r-b2e3f1f0b2699937,TADPOLE,homepage_url,unknown,[],False
 r-b2e3f1f0b2699937,TADPOLE,licence,unknown,[],False
-r-b2e3f1f0b2699937,TADPOLE,original_tasks,unknown,[],False
 r-b2e3f1f0b2699937,TADPOLE,release_year,inferred,[],False
 r-b2e3f1f0b2699937,TADPOLE,representation,inferred,[],False
-r-b2e3f1f0b2699937,TADPOLE,sample_representation,unknown,[],False
 r-b2e3f1f0b2699937,TADPOLE,supervision,inferred,[],False
 r-b2e3f1f0b2699937,TADPOLE,target_capabilities,inferred,[],False
 r-93e3fa1fb0f25ee0,MSSEG-2,access_type,unknown,[],False
 r-93e3fa1fb0f25ee0,MSSEG-2,dataset_name,reported,[],False
 r-93e3fa1fb0f25ee0,MSSEG-2,homepage_url,unknown,[],False
 r-93e3fa1fb0f25ee0,MSSEG-2,licence,unknown,[],False
-r-93e3fa1fb0f25ee0,MSSEG-2,original_tasks,unknown,[],False
 r-93e3fa1fb0f25ee0,MSSEG-2,release_year,inferred,[],False
 r-93e3fa1fb0f25ee0,MSSEG-2,representation,inferred,[],False
-r-93e3fa1fb0f25ee0,MSSEG-2,sample_representation,unknown,[],False
-r-93e3fa1fb0f25ee0,MSSEG-2,supervision,inferred,[],False
-r-93e3fa1fb0f25ee0,MSSEG-2,target_capabilities,inferred,[],False
 r-2aa1f9fff1da7bbf,MSSEG 2016,access_type,unknown,[],False
 r-2aa1f9fff1da7bbf,MSSEG 2016,dataset_name,reported,[],False
 r-2aa1f9fff1da7bbf,MSSEG 2016,homepage_url,unknown,[],False
 r-2aa1f9fff1da7bbf,MSSEG 2016,licence,unknown,[],False
-r-2aa1f9fff1da7bbf,MSSEG 2016,original_tasks,unknown,[],False
 r-2aa1f9fff1da7bbf,MSSEG 2016,release_year,inferred,[],False
 r-2aa1f9fff1da7bbf,MSSEG 2016,representation,inferred,[],False
-r-2aa1f9fff1da7bbf,MSSEG 2016,sample_representation,unknown,[],False
-r-2aa1f9fff1da7bbf,MSSEG 2016,supervision,inferred,[],False
-r-2aa1f9fff1da7bbf,MSSEG 2016,target_capabilities,inferred,[],False
 r-d515edeab9da85d7,MSSEG 2008,access_type,unknown,[],False
 r-d515edeab9da85d7,MSSEG 2008,dataset_name,reported,[],False
 r-d515edeab9da85d7,MSSEG 2008,homepage_url,unknown,[],False
@@ -6572,7 +6508,6 @@ r-d515edeab9da85d7,MSSEG 2008,supervision,inferred,[],False
 r-d515edeab9da85d7,MSSEG 2008,target_capabilities,inferred,[],False
 r-1e8de7c678f433f5,Cam-CAN,access_type,unknown,[],False
 r-1e8de7c678f433f5,Cam-CAN,dataset_name,reported,[],False
-r-1e8de7c678f433f5,Cam-CAN,homepage_url,unknown,[],False
 r-1e8de7c678f433f5,Cam-CAN,licence,unknown,[],False
 r-1e8de7c678f433f5,Cam-CAN,original_tasks,unknown,[],False
 r-1e8de7c678f433f5,Cam-CAN,release_year,inferred,[],False
@@ -6584,7 +6519,6 @@ r-35f4d13d352886dd,ISLES 2015,access_type,unknown,[],False
 r-35f4d13d352886dd,ISLES 2015,dataset_name,reported,[],False
 r-35f4d13d352886dd,ISLES 2015,homepage_url,unknown,[],False
 r-35f4d13d352886dd,ISLES 2015,licence,unknown,[],False
-r-35f4d13d352886dd,ISLES 2015,original_tasks,unknown,[],False
 r-35f4d13d352886dd,ISLES 2015,release_year,inferred,[],False
 r-35f4d13d352886dd,ISLES 2015,representation,inferred,[],False
 r-35f4d13d352886dd,ISLES 2015,sample_representation,unknown,[],False
@@ -6594,7 +6528,6 @@ r-87f3d274c5811d97,ISLES 2016,access_type,unknown,[],False
 r-87f3d274c5811d97,ISLES 2016,dataset_name,reported,[],False
 r-87f3d274c5811d97,ISLES 2016,homepage_url,unknown,[],False
 r-87f3d274c5811d97,ISLES 2016,licence,unknown,[],False
-r-87f3d274c5811d97,ISLES 2016,original_tasks,unknown,[],False
 r-87f3d274c5811d97,ISLES 2016,release_year,inferred,[],False
 r-87f3d274c5811d97,ISLES 2016,representation,inferred,[],False
 r-87f3d274c5811d97,ISLES 2016,sample_representation,unknown,[],False
@@ -6604,7 +6537,6 @@ r-2bda49b8992f6294,ISLES 2017,access_type,unknown,[],False
 r-2bda49b8992f6294,ISLES 2017,dataset_name,reported,[],False
 r-2bda49b8992f6294,ISLES 2017,homepage_url,unknown,[],False
 r-2bda49b8992f6294,ISLES 2017,licence,unknown,[],False
-r-2bda49b8992f6294,ISLES 2017,original_tasks,unknown,[],False
 r-2bda49b8992f6294,ISLES 2017,release_year,inferred,[],False
 r-2bda49b8992f6294,ISLES 2017,representation,inferred,[],False
 r-2bda49b8992f6294,ISLES 2017,sample_representation,unknown,[],False
@@ -6621,15 +6553,10 @@ r-0646ba6a9af7aebc,ISLES 2018,sample_representation,unknown,[],False
 r-0646ba6a9af7aebc,ISLES 2018,supervision,inferred,[],False
 r-0646ba6a9af7aebc,ISLES 2018,target_capabilities,inferred,[],False
 r-6eb63a0c48cb918d,ISLES 2022,access_type,inferred,[],False
-r-6eb63a0c48cb918d,ISLES 2022,dataset_name,reported,[],False
 r-6eb63a0c48cb918d,ISLES 2022,homepage_url,unknown,[],False
 r-6eb63a0c48cb918d,ISLES 2022,licence,unknown,[],False
-r-6eb63a0c48cb918d,ISLES 2022,original_tasks,unknown,[],False
 r-6eb63a0c48cb918d,ISLES 2022,release_year,inferred,[],False
 r-6eb63a0c48cb918d,ISLES 2022,representation,inferred,[],False
-r-6eb63a0c48cb918d,ISLES 2022,sample_representation,unknown,[],False
-r-6eb63a0c48cb918d,ISLES 2022,supervision,inferred,[],False
-r-6eb63a0c48cb918d,ISLES 2022,target_capabilities,inferred,[],False
 r-075a2b7776e95601,ISLES 2024,access_type,unknown,[],False
 r-075a2b7776e95601,ISLES 2024,dataset_name,reported,[],False
 r-075a2b7776e95601,ISLES 2024,homepage_url,unknown,[],False
@@ -6644,17 +6571,11 @@ r-fce90d488d7a76ec,WMH,access_type,unknown,[],False
 r-fce90d488d7a76ec,WMH,dataset_name,reported,[],False
 r-fce90d488d7a76ec,WMH,homepage_url,unknown,[],False
 r-fce90d488d7a76ec,WMH,licence,unknown,[],False
-r-fce90d488d7a76ec,WMH,original_tasks,unknown,[],False
 r-fce90d488d7a76ec,WMH,release_year,inferred,[],False
 r-fce90d488d7a76ec,WMH,representation,inferred,[],False
-r-fce90d488d7a76ec,WMH,sample_representation,unknown,[],False
-r-fce90d488d7a76ec,WMH,supervision,inferred,[],False
-r-fce90d488d7a76ec,WMH,target_capabilities,inferred,[],False
 r-6d0e16727ad3de1e,BraTS 2012,access_type,unknown,[],False
 r-6d0e16727ad3de1e,BraTS 2012,dataset_name,reported,[],False
-r-6d0e16727ad3de1e,BraTS 2012,homepage_url,unknown,[],False
 r-6d0e16727ad3de1e,BraTS 2012,licence,unknown,[],False
-r-6d0e16727ad3de1e,BraTS 2012,original_tasks,unknown,[],False
 r-6d0e16727ad3de1e,BraTS 2012,release_year,inferred,[],False
 r-6d0e16727ad3de1e,BraTS 2012,representation,inferred,[],False
 r-6d0e16727ad3de1e,BraTS 2012,sample_representation,unknown,[],False
@@ -6662,9 +6583,7 @@ r-6d0e16727ad3de1e,BraTS 2012,supervision,inferred,[],False
 r-6d0e16727ad3de1e,BraTS 2012,target_capabilities,inferred,[],False
 r-fec89a5b5c2de718,BraTS 2013,access_type,unknown,[],False
 r-fec89a5b5c2de718,BraTS 2013,dataset_name,reported,[],False
-r-fec89a5b5c2de718,BraTS 2013,homepage_url,unknown,[],False
 r-fec89a5b5c2de718,BraTS 2013,licence,unknown,[],False
-r-fec89a5b5c2de718,BraTS 2013,original_tasks,unknown,[],False
 r-fec89a5b5c2de718,BraTS 2013,release_year,inferred,[],False
 r-fec89a5b5c2de718,BraTS 2013,representation,inferred,[],False
 r-fec89a5b5c2de718,BraTS 2013,sample_representation,unknown,[],False
@@ -6672,9 +6591,7 @@ r-fec89a5b5c2de718,BraTS 2013,supervision,inferred,[],False
 r-fec89a5b5c2de718,BraTS 2013,target_capabilities,inferred,[],False
 r-d88ed9fe0dd748f4,BraTS 2014,access_type,unknown,[],False
 r-d88ed9fe0dd748f4,BraTS 2014,dataset_name,reported,[],False
-r-d88ed9fe0dd748f4,BraTS 2014,homepage_url,unknown,[],False
 r-d88ed9fe0dd748f4,BraTS 2014,licence,unknown,[],False
-r-d88ed9fe0dd748f4,BraTS 2014,original_tasks,unknown,[],False
 r-d88ed9fe0dd748f4,BraTS 2014,release_year,inferred,[],False
 r-d88ed9fe0dd748f4,BraTS 2014,representation,inferred,[],False
 r-d88ed9fe0dd748f4,BraTS 2014,sample_representation,unknown,[],False
@@ -6682,9 +6599,7 @@ r-d88ed9fe0dd748f4,BraTS 2014,supervision,inferred,[],False
 r-d88ed9fe0dd748f4,BraTS 2014,target_capabilities,inferred,[],False
 r-f93cf6105591be38,BraTS 2015,access_type,unknown,[],False
 r-f93cf6105591be38,BraTS 2015,dataset_name,reported,[],False
-r-f93cf6105591be38,BraTS 2015,homepage_url,unknown,[],False
 r-f93cf6105591be38,BraTS 2015,licence,unknown,[],False
-r-f93cf6105591be38,BraTS 2015,original_tasks,unknown,[],False
 r-f93cf6105591be38,BraTS 2015,release_year,inferred,[],False
 r-f93cf6105591be38,BraTS 2015,representation,inferred,[],False
 r-f93cf6105591be38,BraTS 2015,sample_representation,unknown,[],False
@@ -6692,69 +6607,45 @@ r-f93cf6105591be38,BraTS 2015,supervision,inferred,[],False
 r-f93cf6105591be38,BraTS 2015,target_capabilities,inferred,[],False
 r-813df8ecfefa7d84,BraTS 2016,access_type,unknown,[],False
 r-813df8ecfefa7d84,BraTS 2016,dataset_name,reported,[],False
-r-813df8ecfefa7d84,BraTS 2016,homepage_url,unknown,[],False
 r-813df8ecfefa7d84,BraTS 2016,licence,unknown,[],False
-r-813df8ecfefa7d84,BraTS 2016,original_tasks,unknown,[],False
 r-813df8ecfefa7d84,BraTS 2016,release_year,inferred,[],False
 r-813df8ecfefa7d84,BraTS 2016,representation,inferred,[],False
 r-813df8ecfefa7d84,BraTS 2016,sample_representation,unknown,[],False
 r-813df8ecfefa7d84,BraTS 2016,supervision,inferred,[],False
 r-813df8ecfefa7d84,BraTS 2016,target_capabilities,inferred,[],False
 r-89edee14609910df,BraTS 2017,access_type,unknown,[],False
-r-89edee14609910df,BraTS 2017,dataset_name,reported,[],False
-r-89edee14609910df,BraTS 2017,homepage_url,unknown,[],False
 r-89edee14609910df,BraTS 2017,licence,unknown,[],False
-r-89edee14609910df,BraTS 2017,original_tasks,unknown,[],False
 r-89edee14609910df,BraTS 2017,release_year,inferred,[],False
 r-89edee14609910df,BraTS 2017,representation,inferred,[],False
-r-89edee14609910df,BraTS 2017,sample_representation,unknown,[],False
 r-89edee14609910df,BraTS 2017,supervision,inferred,[],False
 r-89edee14609910df,BraTS 2017,target_capabilities,inferred,[],False
 r-51271cf519f4dd14,BraTS 2018,access_type,unknown,[],False
-r-51271cf519f4dd14,BraTS 2018,dataset_name,reported,[],False
-r-51271cf519f4dd14,BraTS 2018,homepage_url,unknown,[],False
 r-51271cf519f4dd14,BraTS 2018,licence,unknown,[],False
-r-51271cf519f4dd14,BraTS 2018,original_tasks,unknown,[],False
 r-51271cf519f4dd14,BraTS 2018,release_year,inferred,[],False
 r-51271cf519f4dd14,BraTS 2018,representation,inferred,[],False
-r-51271cf519f4dd14,BraTS 2018,sample_representation,unknown,[],False
 r-51271cf519f4dd14,BraTS 2018,supervision,inferred,[],False
 r-51271cf519f4dd14,BraTS 2018,target_capabilities,inferred,[],False
-r-320c5602722fcaf1,BraTS 2019,access_type,unknown,[],False
-r-320c5602722fcaf1,BraTS 2019,dataset_name,reported,[],False
-r-320c5602722fcaf1,BraTS 2019,homepage_url,unknown,[],False
 r-320c5602722fcaf1,BraTS 2019,licence,unknown,[],False
-r-320c5602722fcaf1,BraTS 2019,original_tasks,unknown,[],False
 r-320c5602722fcaf1,BraTS 2019,release_year,inferred,[],False
 r-320c5602722fcaf1,BraTS 2019,representation,inferred,[],False
-r-320c5602722fcaf1,BraTS 2019,sample_representation,unknown,[],False
 r-320c5602722fcaf1,BraTS 2019,supervision,inferred,[],False
 r-320c5602722fcaf1,BraTS 2019,target_capabilities,inferred,[],False
-r-feee7d07a204cbf0,BraTS 2020,access_type,unknown,[],False
-r-feee7d07a204cbf0,BraTS 2020,dataset_name,reported,[],False
-r-feee7d07a204cbf0,BraTS 2020,homepage_url,unknown,[],False
 r-feee7d07a204cbf0,BraTS 2020,licence,unknown,[],False
-r-feee7d07a204cbf0,BraTS 2020,original_tasks,unknown,[],False
 r-feee7d07a204cbf0,BraTS 2020,release_year,inferred,[],False
 r-feee7d07a204cbf0,BraTS 2020,representation,inferred,[],False
-r-feee7d07a204cbf0,BraTS 2020,sample_representation,unknown,[],False
 r-feee7d07a204cbf0,BraTS 2020,supervision,inferred,[],False
 r-feee7d07a204cbf0,BraTS 2020,target_capabilities,inferred,[],False
 r-389325d568023d7b,BraTS 2021,access_type,unknown,[],False
-r-389325d568023d7b,BraTS 2021,dataset_name,reported,[],False
 r-389325d568023d7b,BraTS 2021,homepage_url,unknown,[],False
 r-389325d568023d7b,BraTS 2021,licence,unknown,[],False
-r-389325d568023d7b,BraTS 2021,original_tasks,unknown,[],False
 r-389325d568023d7b,BraTS 2021,release_year,inferred,[],False
 r-389325d568023d7b,BraTS 2021,representation,inferred,[],False
-r-389325d568023d7b,BraTS 2021,sample_representation,unknown,[],False
 r-389325d568023d7b,BraTS 2021,supervision,inferred,[],False
 r-389325d568023d7b,BraTS 2021,target_capabilities,inferred,[],False
 r-423c2da854ccfd4f,BraTS 2022,access_type,inferred,[],False
 r-423c2da854ccfd4f,BraTS 2022,dataset_name,reported,[],False
 r-423c2da854ccfd4f,BraTS 2022,homepage_url,unknown,[],False
 r-423c2da854ccfd4f,BraTS 2022,licence,unknown,[],False
-r-423c2da854ccfd4f,BraTS 2022,original_tasks,unknown,[],False
 r-423c2da854ccfd4f,BraTS 2022,release_year,inferred,[],False
 r-423c2da854ccfd4f,BraTS 2022,representation,inferred,[],False
 r-423c2da854ccfd4f,BraTS 2022,sample_representation,unknown,[],False
@@ -6789,12 +6680,7 @@ r-c3f323eedc97d73b,MSD04 Hippocampus,access_type,inferred,[],False
 r-c3f323eedc97d73b,MSD04 Hippocampus,dataset_name,reported,[],False
 r-c3f323eedc97d73b,MSD04 Hippocampus,homepage_url,unknown,[],False
 r-c3f323eedc97d73b,MSD04 Hippocampus,licence,unknown,[],False
-r-c3f323eedc97d73b,MSD04 Hippocampus,original_tasks,unknown,[],False
 r-c3f323eedc97d73b,MSD04 Hippocampus,release_year,inferred,[],False
-r-c3f323eedc97d73b,MSD04 Hippocampus,representation,inferred,[],False
-r-c3f323eedc97d73b,MSD04 Hippocampus,sample_representation,unknown,[],False
-r-c3f323eedc97d73b,MSD04 Hippocampus,supervision,inferred,[],False
-r-c3f323eedc97d73b,MSD04 Hippocampus,target_capabilities,inferred,[],False
 r-9525468fbed74b25,MSD05 Prostate,access_type,inferred,[],False
 r-9525468fbed74b25,MSD05 Prostate,dataset_name,reported,[],False
 r-9525468fbed74b25,MSD05 Prostate,homepage_url,unknown,[],False
@@ -6809,22 +6695,12 @@ r-27135cc79ffb41ab,FeTA 2021,access_type,inferred,[],False
 r-27135cc79ffb41ab,FeTA 2021,dataset_name,reported,[],False
 r-27135cc79ffb41ab,FeTA 2021,homepage_url,unknown,[],False
 r-27135cc79ffb41ab,FeTA 2021,licence,unknown,[],False
-r-27135cc79ffb41ab,FeTA 2021,original_tasks,unknown,[],False
 r-27135cc79ffb41ab,FeTA 2021,release_year,inferred,[],False
-r-27135cc79ffb41ab,FeTA 2021,representation,inferred,[],False
-r-27135cc79ffb41ab,FeTA 2021,sample_representation,unknown,[],False
-r-27135cc79ffb41ab,FeTA 2021,supervision,inferred,[],False
-r-27135cc79ffb41ab,FeTA 2021,target_capabilities,inferred,[],False
 r-1a1667f80d94d55b,FeTA 2022,access_type,inferred,[],False
 r-1a1667f80d94d55b,FeTA 2022,dataset_name,reported,[],False
 r-1a1667f80d94d55b,FeTA 2022,homepage_url,unknown,[],False
 r-1a1667f80d94d55b,FeTA 2022,licence,unknown,[],False
-r-1a1667f80d94d55b,FeTA 2022,original_tasks,unknown,[],False
 r-1a1667f80d94d55b,FeTA 2022,release_year,inferred,[],False
-r-1a1667f80d94d55b,FeTA 2022,representation,inferred,[],False
-r-1a1667f80d94d55b,FeTA 2022,sample_representation,unknown,[],False
-r-1a1667f80d94d55b,FeTA 2022,supervision,inferred,[],False
-r-1a1667f80d94d55b,FeTA 2022,target_capabilities,inferred,[],False
 r-ec124541489bf37b,fastMR,access_type,unknown,[],False
 r-ec124541489bf37b,fastMR,dataset_name,reported,[],False
 r-ec124541489bf37b,fastMR,homepage_url,unknown,[],False
@@ -6845,9 +6721,7 @@ r-1e67a66b58401688,High Anisotropy MR,representation,inferred,[],False
 r-1e67a66b58401688,High Anisotropy MR,sample_representation,unknown,[],False
 r-1e67a66b58401688,High Anisotropy MR,supervision,inferred,[],False
 r-1e67a66b58401688,High Anisotropy MR,target_capabilities,inferred,[],False
-r-c8103e360deb62f7,1000 Functional Connectomes Project,access_type,inferred,[],False
 r-c8103e360deb62f7,1000 Functional Connectomes Project,dataset_name,reported,[],False
-r-c8103e360deb62f7,1000 Functional Connectomes Project,homepage_url,unknown,[],False
 r-c8103e360deb62f7,1000 Functional Connectomes Project,licence,unknown,[],False
 r-c8103e360deb62f7,1000 Functional Connectomes Project,original_tasks,unknown,[],False
 r-c8103e360deb62f7,1000 Functional Connectomes Project,release_year,inferred,[],False
@@ -6895,10 +6769,7 @@ r-78c5948db6fbc9ab,ACRIN 6698/I-SPY2 Breast DWI,representation,inferred,[],False
 r-78c5948db6fbc9ab,ACRIN 6698/I-SPY2 Breast DWI,sample_representation,unknown,[],False
 r-78c5948db6fbc9ab,ACRIN 6698/I-SPY2 Breast DWI,supervision,inferred,[],False
 r-78c5948db6fbc9ab,ACRIN 6698/I-SPY2 Breast DWI,target_capabilities,inferred,[],False
-r-838263c515b3336c,ADNI,access_type,inferred,[],False
-r-838263c515b3336c,ADNI,dataset_name,reported,[],False
 r-838263c515b3336c,ADNI,homepage_url,unknown,[],False
-r-838263c515b3336c,ADNI,licence,unknown,[],False
 r-838263c515b3336c,ADNI,original_tasks,unknown,[],False
 r-838263c515b3336c,ADNI,release_year,inferred,[],False
 r-838263c515b3336c,ADNI,representation,inferred,[],False
@@ -6927,7 +6798,6 @@ r-46381294a368564b,ABVIB,supervision,inferred,[],False
 r-46381294a368564b,ABVIB,target_capabilities,inferred,[],False
 r-927a5f56ebf0fb7d,AIBL,access_type,unknown,[],False
 r-927a5f56ebf0fb7d,AIBL,dataset_name,reported,[],False
-r-927a5f56ebf0fb7d,AIBL,homepage_url,unknown,[],False
 r-927a5f56ebf0fb7d,AIBL,licence,unknown,[],False
 r-927a5f56ebf0fb7d,AIBL,original_tasks,unknown,[],False
 r-927a5f56ebf0fb7d,AIBL,release_year,inferred,[],False
@@ -6965,11 +6835,7 @@ r-c9dd87a1b9fc4d07,Brain Correlates of Math Development,representation,inferred,
 r-c9dd87a1b9fc4d07,Brain Correlates of Math Development,sample_representation,unknown,[],False
 r-c9dd87a1b9fc4d07,Brain Correlates of Math Development,supervision,inferred,[],False
 r-c9dd87a1b9fc4d07,Brain Correlates of Math Development,target_capabilities,inferred,[],False
-r-0097bfec04454614,Brain Segmentation Testing Protocol,access_type,inferred,[],False
-r-0097bfec04454614,Brain Segmentation Testing Protocol,dataset_name,reported,[],False
-r-0097bfec04454614,Brain Segmentation Testing Protocol,homepage_url,unknown,[],False
 r-0097bfec04454614,Brain Segmentation Testing Protocol,licence,unknown,[],False
-r-0097bfec04454614,Brain Segmentation Testing Protocol,original_tasks,unknown,[],False
 r-0097bfec04454614,Brain Segmentation Testing Protocol,release_year,inferred,[],False
 r-0097bfec04454614,Brain Segmentation Testing Protocol,representation,inferred,[],False
 r-0097bfec04454614,Brain Segmentation Testing Protocol,sample_representation,unknown,[],False
@@ -6977,9 +6843,7 @@ r-0097bfec04454614,Brain Segmentation Testing Protocol,supervision,inferred,[],F
 r-0097bfec04454614,Brain Segmentation Testing Protocol,target_capabilities,inferred,[],False
 r-c2a7b7afd27bf03d,BrainMetShare,access_type,unknown,[],False
 r-c2a7b7afd27bf03d,BrainMetShare,dataset_name,reported,[],False
-r-c2a7b7afd27bf03d,BrainMetShare,homepage_url,unknown,[],False
 r-c2a7b7afd27bf03d,BrainMetShare,licence,unknown,[],False
-r-c2a7b7afd27bf03d,BrainMetShare,original_tasks,unknown,[],False
 r-c2a7b7afd27bf03d,BrainMetShare,release_year,inferred,[],False
 r-c2a7b7afd27bf03d,BrainMetShare,representation,inferred,[],False
 r-c2a7b7afd27bf03d,BrainMetShare,sample_representation,unknown,[],False
@@ -7026,11 +6890,9 @@ r-61ddece64d9a0f4f,Cognitive Training,sample_representation,unknown,[],False
 r-61ddece64d9a0f4f,Cognitive Training,supervision,inferred,[],False
 r-61ddece64d9a0f4f,Cognitive Training,target_capabilities,inferred,[],False
 r-16e978e1adc56942,Colin 3T/7T High-resolution Atlas,access_type,inferred,[],False
-r-16e978e1adc56942,Colin 3T/7T High-resolution Atlas,dataset_name,reported,[],False
 r-16e978e1adc56942,Colin 3T/7T High-resolution Atlas,homepage_url,unknown,[],False
 r-16e978e1adc56942,Colin 3T/7T High-resolution Atlas,licence,unknown,[],False
 r-16e978e1adc56942,Colin 3T/7T High-resolution Atlas,original_tasks,unknown,[],False
-r-16e978e1adc56942,Colin 3T/7T High-resolution Atlas,release_year,inferred,[],False
 r-16e978e1adc56942,Colin 3T/7T High-resolution Atlas,representation,inferred,[],False
 r-16e978e1adc56942,Colin 3T/7T High-resolution Atlas,sample_representation,unknown,[],False
 r-16e978e1adc56942,Colin 3T/7T High-resolution Atlas,supervision,inferred,[],False
@@ -7117,7 +6979,6 @@ r-fbb1163361c76c99,Resting State Bilinguals,supervision,inferred,[],False
 r-fbb1163361c76c99,Resting State Bilinguals,target_capabilities,inferred,[],False
 r-b581e22c370a7d47,Brain Genomics Superstruct Project (GSP),access_type,unknown,[],False
 r-b581e22c370a7d47,Brain Genomics Superstruct Project (GSP),dataset_name,reported,[],False
-r-b581e22c370a7d47,Brain Genomics Superstruct Project (GSP),homepage_url,unknown,[],False
 r-b581e22c370a7d47,Brain Genomics Superstruct Project (GSP),licence,unknown,[],False
 r-b581e22c370a7d47,Brain Genomics Superstruct Project (GSP),original_tasks,unknown,[],False
 r-b581e22c370a7d47,Brain Genomics Superstruct Project (GSP),release_year,inferred,[],False
@@ -7135,10 +6996,6 @@ r-fea2f16efb577a13,Human Connectome Project (HCP),representation,inferred,[],Fal
 r-fea2f16efb577a13,Human Connectome Project (HCP),sample_representation,unknown,[],False
 r-fea2f16efb577a13,Human Connectome Project (HCP),supervision,inferred,[],False
 r-fea2f16efb577a13,Human Connectome Project (HCP),target_capabilities,inferred,[],False
-r-b0a1aec386ed6147,IXI Dataset,access_type,unknown,[],False
-r-b0a1aec386ed6147,IXI Dataset,dataset_name,reported,[],False
-r-b0a1aec386ed6147,IXI Dataset,homepage_url,unknown,[],False
-r-b0a1aec386ed6147,IXI Dataset,licence,unknown,[],False
 r-b0a1aec386ed6147,IXI Dataset,original_tasks,unknown,[],False
 r-b0a1aec386ed6147,IXI Dataset,release_year,inferred,[],False
 r-b0a1aec386ed6147,IXI Dataset,representation,inferred,[],False
@@ -7156,8 +7013,6 @@ r-e4851526ccd2fea7,KNOAP2020,sample_representation,unknown,[],False
 r-e4851526ccd2fea7,KNOAP2020,supervision,inferred,[],False
 r-e4851526ccd2fea7,KNOAP2020,target_capabilities,inferred,[],False
 r-16b9e1113d559c18,LGG-1p19qDeletion,access_type,inferred,[],False
-r-16b9e1113d559c18,LGG-1p19qDeletion,dataset_name,reported,[],False
-r-16b9e1113d559c18,LGG-1p19qDeletion,homepage_url,unknown,[],False
 r-16b9e1113d559c18,LGG-1p19qDeletion,licence,unknown,[],False
 r-16b9e1113d559c18,LGG-1p19qDeletion,original_tasks,unknown,[],False
 r-16b9e1113d559c18,LGG-1p19qDeletion,release_year,inferred,[],False
@@ -7189,7 +7044,6 @@ r-b597e9518fe3e2a0,MIRIAD dataset,access_type,unknown,[],False
 r-b597e9518fe3e2a0,MIRIAD dataset,dataset_name,reported,[],False
 r-b597e9518fe3e2a0,MIRIAD dataset,homepage_url,unknown,[],False
 r-b597e9518fe3e2a0,MIRIAD dataset,licence,unknown,[],False
-r-b597e9518fe3e2a0,MIRIAD dataset,original_tasks,unknown,[],False
 r-b597e9518fe3e2a0,MIRIAD dataset,release_year,inferred,[],False
 r-b597e9518fe3e2a0,MIRIAD dataset,representation,inferred,[],False
 r-b597e9518fe3e2a0,MIRIAD dataset,sample_representation,unknown,[],False
@@ -7208,7 +7062,6 @@ r-2032c93538e2656c,MPI-Leipzig Mind-Brain-Body,target_capabilities,inferred,[],F
 r-9015ab2c18f77521,Cue Induced Craving MR,access_type,inferred,[],False
 r-9015ab2c18f77521,Cue Induced Craving MR,dataset_name,reported,[],False
 r-9015ab2c18f77521,Cue Induced Craving MR,homepage_url,unknown,[],False
-r-9015ab2c18f77521,Cue Induced Craving MR,licence,unknown,[],False
 r-9015ab2c18f77521,Cue Induced Craving MR,original_tasks,unknown,[],False
 r-9015ab2c18f77521,Cue Induced Craving MR,release_year,inferred,[],False
 r-9015ab2c18f77521,Cue Induced Craving MR,representation,inferred,[],False
@@ -7307,17 +7160,13 @@ r-c7d2e07549b40807,Pragmatic Language,supervision,inferred,[],False
 r-c7d2e07549b40807,Pragmatic Language,target_capabilities,inferred,[],False
 r-830c0de7ea74920e,REMBRANDT,access_type,inferred,[],False
 r-830c0de7ea74920e,REMBRANDT,dataset_name,reported,[],False
-r-830c0de7ea74920e,REMBRANDT,homepage_url,unknown,[],False
 r-830c0de7ea74920e,REMBRANDT,licence,unknown,[],False
 r-830c0de7ea74920e,REMBRANDT,original_tasks,unknown,[],False
-r-830c0de7ea74920e,REMBRANDT,release_year,inferred,[],False
 r-830c0de7ea74920e,REMBRANDT,representation,inferred,[],False
 r-830c0de7ea74920e,REMBRANDT,sample_representation,unknown,[],False
 r-830c0de7ea74920e,REMBRANDT,supervision,inferred,[],False
 r-830c0de7ea74920e,REMBRANDT,target_capabilities,inferred,[],False
 r-0ef59055fb9c40a4,SIMON Dataset,access_type,unknown,[],False
-r-0ef59055fb9c40a4,SIMON Dataset,dataset_name,reported,[],False
-r-0ef59055fb9c40a4,SIMON Dataset,homepage_url,unknown,[],False
 r-0ef59055fb9c40a4,SIMON Dataset,licence,unknown,[],False
 r-0ef59055fb9c40a4,SIMON Dataset,original_tasks,unknown,[],False
 r-0ef59055fb9c40a4,SIMON Dataset,release_year,inferred,[],False
@@ -7348,7 +7197,6 @@ r-e80b6bede4e6a505,Serum Grey Matter Cortical Thickness,target_capabilities,infe
 r-03cf100ce362e419,Speech disfluencies: Neurophysiological aspect in normal population,access_type,inferred,[],False
 r-03cf100ce362e419,Speech disfluencies: Neurophysiological aspect in normal population,dataset_name,reported,[],False
 r-03cf100ce362e419,Speech disfluencies: Neurophysiological aspect in normal population,homepage_url,unknown,[],False
-r-03cf100ce362e419,Speech disfluencies: Neurophysiological aspect in normal population,licence,unknown,[],False
 r-03cf100ce362e419,Speech disfluencies: Neurophysiological aspect in normal population,original_tasks,unknown,[],False
 r-03cf100ce362e419,Speech disfluencies: Neurophysiological aspect in normal population,release_year,inferred,[],False
 r-03cf100ce362e419,Speech disfluencies: Neurophysiological aspect in normal population,representation,inferred,[],False
@@ -7366,8 +7214,6 @@ r-08b3d9696c3c3a1b,T1 Chronotype Sleep Study,sample_representation,unknown,[],Fa
 r-08b3d9696c3c3a1b,T1 Chronotype Sleep Study,supervision,inferred,[],False
 r-08b3d9696c3c3a1b,T1 Chronotype Sleep Study,target_capabilities,inferred,[],False
 r-122c585cc8473fe7,TCGA-GBM-QI-Radiogenomics,access_type,inferred,[],False
-r-122c585cc8473fe7,TCGA-GBM-QI-Radiogenomics,dataset_name,reported,[],False
-r-122c585cc8473fe7,TCGA-GBM-QI-Radiogenomics,homepage_url,unknown,[],False
 r-122c585cc8473fe7,TCGA-GBM-QI-Radiogenomics,licence,unknown,[],False
 r-122c585cc8473fe7,TCGA-GBM-QI-Radiogenomics,original_tasks,unknown,[],False
 r-122c585cc8473fe7,TCGA-GBM-QI-Radiogenomics,release_year,inferred,[],False
@@ -7415,23 +7261,11 @@ r-b8905314f0903cd8,TCGA-Breast-Radiogenomics,representation,inferred,[],False
 r-b8905314f0903cd8,TCGA-Breast-Radiogenomics,sample_representation,unknown,[],False
 r-b8905314f0903cd8,TCGA-Breast-Radiogenomics,supervision,inferred,[],False
 r-b8905314f0903cd8,TCGA-Breast-Radiogenomics,target_capabilities,inferred,[],False
-r-e1007e75608c624f,BraTS-TCGA-GBM,access_type,inferred,[],False
-r-e1007e75608c624f,BraTS-TCGA-GBM,dataset_name,reported,[],False
-r-e1007e75608c624f,BraTS-TCGA-GBM,homepage_url,unknown,[],False
-r-e1007e75608c624f,BraTS-TCGA-GBM,licence,unknown,[],False
 r-e1007e75608c624f,BraTS-TCGA-GBM,original_tasks,unknown,[],False
-r-e1007e75608c624f,BraTS-TCGA-GBM,release_year,inferred,[],False
 r-e1007e75608c624f,BraTS-TCGA-GBM,target_capabilities,inferred,[],False
-r-850fdab39ba5d432,BraTS-TCGA-LGG,access_type,inferred,[],False
-r-850fdab39ba5d432,BraTS-TCGA-LGG,dataset_name,reported,[],False
-r-850fdab39ba5d432,BraTS-TCGA-LGG,homepage_url,unknown,[],False
-r-850fdab39ba5d432,BraTS-TCGA-LGG,licence,unknown,[],False
 r-850fdab39ba5d432,BraTS-TCGA-LGG,original_tasks,unknown,[],False
-r-850fdab39ba5d432,BraTS-TCGA-LGG,release_year,inferred,[],False
 r-850fdab39ba5d432,BraTS-TCGA-LGG,target_capabilities,inferred,[],False
 r-4f92b1645cde1316,TCGA-LGG-Mask,access_type,inferred,[],False
-r-4f92b1645cde1316,TCGA-LGG-Mask,dataset_name,reported,[],False
-r-4f92b1645cde1316,TCGA-LGG-Mask,homepage_url,unknown,[],False
 r-4f92b1645cde1316,TCGA-LGG-Mask,licence,unknown,[],False
 r-4f92b1645cde1316,TCGA-LGG-Mask,original_tasks,unknown,[],False
 r-4f92b1645cde1316,TCGA-LGG-Mask,release_year,inferred,[],False
@@ -7462,7 +7296,6 @@ r-f6c2b9bd91113fd3,Harm Avoidance Gray Matter,target_capabilities,inferred,[],Fa
 r-188fdf4916abfb04,Human Voice Areas,access_type,inferred,[],False
 r-188fdf4916abfb04,Human Voice Areas,dataset_name,reported,[],False
 r-188fdf4916abfb04,Human Voice Areas,homepage_url,unknown,[],False
-r-188fdf4916abfb04,Human Voice Areas,licence,unknown,[],False
 r-188fdf4916abfb04,Human Voice Areas,original_tasks,unknown,[],False
 r-188fdf4916abfb04,Human Voice Areas,release_year,inferred,[],False
 r-188fdf4916abfb04,Human Voice Areas,representation,inferred,[],False
@@ -7550,15 +7383,9 @@ r-ef9e292d740b5d8c,EMIDEC,sample_representation,unknown,[],False
 r-ef9e292d740b5d8c,EMIDEC,supervision,inferred,[],False
 r-ef9e292d740b5d8c,EMIDEC,target_capabilities,inferred,[],False
 r-3ae4e1e6fbd97d82,iSeg2017,access_type,unknown,[],False
-r-3ae4e1e6fbd97d82,iSeg2017,dataset_name,reported,[],False
-r-3ae4e1e6fbd97d82,iSeg2017,homepage_url,unknown,[],False
 r-3ae4e1e6fbd97d82,iSeg2017,licence,unknown,[],False
-r-3ae4e1e6fbd97d82,iSeg2017,original_tasks,unknown,[],False
 r-3ae4e1e6fbd97d82,iSeg2017,release_year,inferred,[],False
 r-3ae4e1e6fbd97d82,iSeg2017,representation,inferred,[],False
-r-3ae4e1e6fbd97d82,iSeg2017,sample_representation,unknown,[],False
-r-3ae4e1e6fbd97d82,iSeg2017,supervision,inferred,[],False
-r-3ae4e1e6fbd97d82,iSeg2017,target_capabilities,inferred,[],False
 r-b76b789ee029b02b,UW-Madison GI Tract Image Segmentation,access_type,inferred,[],False
 r-b76b789ee029b02b,UW-Madison GI Tract Image Segmentation,dataset_name,reported,[],False
 r-b76b789ee029b02b,UW-Madison GI Tract Image Segmentation,homepage_url,unknown,[],False
@@ -7580,15 +7407,9 @@ r-62dca8522006119d,MUDI2019,sample_representation,unknown,[],False
 r-62dca8522006119d,MUDI2019,supervision,inferred,[],False
 r-62dca8522006119d,MUDI2019,target_capabilities,inferred,[],False
 r-ae6386751e297b7e,iSeg-2019,access_type,unknown,[],False
-r-ae6386751e297b7e,iSeg-2019,dataset_name,reported,[],False
-r-ae6386751e297b7e,iSeg-2019,homepage_url,unknown,[],False
 r-ae6386751e297b7e,iSeg-2019,licence,unknown,[],False
-r-ae6386751e297b7e,iSeg-2019,original_tasks,unknown,[],False
 r-ae6386751e297b7e,iSeg-2019,release_year,inferred,[],False
 r-ae6386751e297b7e,iSeg-2019,representation,inferred,[],False
-r-ae6386751e297b7e,iSeg-2019,sample_representation,unknown,[],False
-r-ae6386751e297b7e,iSeg-2019,supervision,inferred,[],False
-r-ae6386751e297b7e,iSeg-2019,target_capabilities,inferred,[],False
 r-c2c74f5cf7f8e3f9,Longitudinal Multiple Sclerosis Lesion Segmentation,access_type,unknown,[],False
 r-c2c74f5cf7f8e3f9,Longitudinal Multiple Sclerosis Lesion Segmentation,dataset_name,reported,[],False
 r-c2c74f5cf7f8e3f9,Longitudinal Multiple Sclerosis Lesion Segmentation,homepage_url,unknown,[],False
@@ -7611,20 +7432,13 @@ r-6af7514ecc462435,COSMOS 2022,supervision,inferred,[],False
 r-6af7514ecc462435,COSMOS 2022,target_capabilities,inferred,[],False
 r-89e25da7b35aff9f,cSeg-2022,access_type,unknown,[],False
 r-89e25da7b35aff9f,cSeg-2022,dataset_name,reported,[],False
-r-89e25da7b35aff9f,cSeg-2022,homepage_url,unknown,[],False
 r-89e25da7b35aff9f,cSeg-2022,licence,unknown,[],False
-r-89e25da7b35aff9f,cSeg-2022,original_tasks,unknown,[],False
 r-89e25da7b35aff9f,cSeg-2022,release_year,inferred,[],False
 r-89e25da7b35aff9f,cSeg-2022,representation,inferred,[],False
-r-89e25da7b35aff9f,cSeg-2022,sample_representation,unknown,[],False
-r-89e25da7b35aff9f,cSeg-2022,supervision,inferred,[],False
-r-89e25da7b35aff9f,cSeg-2022,target_capabilities,inferred,[],False
 r-7a9fb981914f2b02,Brain Tumor Progression Prediction,access_type,inferred,[],False
 r-7a9fb981914f2b02,Brain Tumor Progression Prediction,dataset_name,reported,[],False
-r-7a9fb981914f2b02,Brain Tumor Progression Prediction,homepage_url,unknown,[],False
 r-7a9fb981914f2b02,Brain Tumor Progression Prediction,licence,unknown,[],False
 r-7a9fb981914f2b02,Brain Tumor Progression Prediction,original_tasks,unknown,[],False
-r-7a9fb981914f2b02,Brain Tumor Progression Prediction,release_year,inferred,[],False
 r-7a9fb981914f2b02,Brain Tumor Progression Prediction,representation,inferred,[],False
 r-7a9fb981914f2b02,Brain Tumor Progression Prediction,sample_representation,unknown,[],False
 r-7a9fb981914f2b02,Brain Tumor Progression Prediction,supervision,inferred,[],False
@@ -7683,7 +7497,6 @@ r-184ad65d75bb711e,RealNoiseMR 2021,access_type,inferred,[],False
 r-184ad65d75bb711e,RealNoiseMR 2021,dataset_name,reported,[],False
 r-184ad65d75bb711e,RealNoiseMR 2021,homepage_url,unknown,[],False
 r-184ad65d75bb711e,RealNoiseMR 2021,licence,unknown,[],False
-r-184ad65d75bb711e,RealNoiseMR 2021,original_tasks,unknown,[],False
 r-184ad65d75bb711e,RealNoiseMR 2021,release_year,inferred,[],False
 r-184ad65d75bb711e,RealNoiseMR 2021,representation,inferred,[],False
 r-184ad65d75bb711e,RealNoiseMR 2021,sample_representation,unknown,[],False
@@ -7693,7 +7506,6 @@ r-bb30825ca4329935,MOOD 2022-brain,access_type,unknown,[],False
 r-bb30825ca4329935,MOOD 2022-brain,dataset_name,reported,[],False
 r-bb30825ca4329935,MOOD 2022-brain,homepage_url,unknown,[],False
 r-bb30825ca4329935,MOOD 2022-brain,licence,unknown,[],False
-r-bb30825ca4329935,MOOD 2022-brain,original_tasks,unknown,[],False
 r-bb30825ca4329935,MOOD 2022-brain,release_year,inferred,[],False
 r-bb30825ca4329935,MOOD 2022-brain,representation,inferred,[],False
 r-bb30825ca4329935,MOOD 2022-brain,sample_representation,unknown,[],False
@@ -7723,7 +7535,6 @@ r-1b77cb8952b14905,MRBrainS13,access_type,unknown,[],False
 r-1b77cb8952b14905,MRBrainS13,dataset_name,reported,[],False
 r-1b77cb8952b14905,MRBrainS13,homepage_url,unknown,[],False
 r-1b77cb8952b14905,MRBrainS13,licence,unknown,[],False
-r-1b77cb8952b14905,MRBrainS13,original_tasks,unknown,[],False
 r-1b77cb8952b14905,MRBrainS13,release_year,inferred,[],False
 r-1b77cb8952b14905,MRBrainS13,representation,inferred,[],False
 r-1b77cb8952b14905,MRBrainS13,sample_representation,unknown,[],False
@@ -7740,10 +7551,8 @@ r-ea5b462c7be02b73,HARDI Reconstruction Challenge Dataset,sample_representation,
 r-ea5b462c7be02b73,HARDI Reconstruction Challenge Dataset,supervision,inferred,[],False
 r-ea5b462c7be02b73,HARDI Reconstruction Challenge Dataset,target_capabilities,inferred,[],False
 r-d51a8261aba64800,CAUSE07,access_type,inferred,[],False
-r-d51a8261aba64800,CAUSE07,dataset_name,reported,[],False
 r-d51a8261aba64800,CAUSE07,homepage_url,unknown,[],False
 r-d51a8261aba64800,CAUSE07,licence,unknown,[],False
-r-d51a8261aba64800,CAUSE07,original_tasks,unknown,[],False
 r-d51a8261aba64800,CAUSE07,release_year,inferred,[],False
 r-d51a8261aba64800,CAUSE07,representation,inferred,[],False
 r-d51a8261aba64800,CAUSE07,sample_representation,unknown,[],False
@@ -7763,7 +7572,6 @@ r-e0fc220b1672f277,Where is VALDO?,access_type,inferred,[],False
 r-e0fc220b1672f277,Where is VALDO?,dataset_name,reported,[],False
 r-e0fc220b1672f277,Where is VALDO?,homepage_url,unknown,[],False
 r-e0fc220b1672f277,Where is VALDO?,licence,unknown,[],False
-r-e0fc220b1672f277,Where is VALDO?,original_tasks,unknown,[],False
 r-e0fc220b1672f277,Where is VALDO?,release_year,inferred,[],False
 r-e0fc220b1672f277,Where is VALDO?,representation,inferred,[],False
 r-e0fc220b1672f277,Where is VALDO?,sample_representation,unknown,[],False
@@ -7771,9 +7579,7 @@ r-e0fc220b1672f277,Where is VALDO?,supervision,inferred,[],False
 r-e0fc220b1672f277,Where is VALDO?,target_capabilities,inferred,[],False
 r-1a7fa6d06e7406e9,NEATBrainS15,access_type,unknown,[],False
 r-1a7fa6d06e7406e9,NEATBrainS15,dataset_name,reported,[],False
-r-1a7fa6d06e7406e9,NEATBrainS15,homepage_url,unknown,[],False
 r-1a7fa6d06e7406e9,NEATBrainS15,licence,unknown,[],False
-r-1a7fa6d06e7406e9,NEATBrainS15,original_tasks,unknown,[],False
 r-1a7fa6d06e7406e9,NEATBrainS15,release_year,inferred,[],False
 r-1a7fa6d06e7406e9,NEATBrainS15,representation,inferred,[],False
 r-1a7fa6d06e7406e9,NEATBrainS15,sample_representation,unknown,[],False
@@ -7783,7 +7589,6 @@ r-d1b673d0d0e76733,MRBrainS18,access_type,unknown,[],False
 r-d1b673d0d0e76733,MRBrainS18,dataset_name,reported,[],False
 r-d1b673d0d0e76733,MRBrainS18,homepage_url,unknown,[],False
 r-d1b673d0d0e76733,MRBrainS18,licence,unknown,[],False
-r-d1b673d0d0e76733,MRBrainS18,original_tasks,unknown,[],False
 r-d1b673d0d0e76733,MRBrainS18,release_year,inferred,[],False
 r-d1b673d0d0e76733,MRBrainS18,representation,inferred,[],False
 r-d1b673d0d0e76733,MRBrainS18,sample_representation,unknown,[],False
@@ -7811,7 +7616,6 @@ r-fdfcf8b1eb6de88e,3T Brain-Behavior MR,supervision,inferred,[],False
 r-fdfcf8b1eb6de88e,3T Brain-Behavior MR,target_capabilities,inferred,[],False
 r-c2c1051367a37b8f,Connectivity Test-Retest MR,access_type,inferred,[],False
 r-c2c1051367a37b8f,Connectivity Test-Retest MR,dataset_name,reported,[],False
-r-c2c1051367a37b8f,Connectivity Test-Retest MR,homepage_url,unknown,[],False
 r-c2c1051367a37b8f,Connectivity Test-Retest MR,licence,unknown,[],False
 r-c2c1051367a37b8f,Connectivity Test-Retest MR,original_tasks,unknown,[],False
 r-c2c1051367a37b8f,Connectivity Test-Retest MR,release_year,inferred,[],False
@@ -7820,7 +7624,6 @@ r-c2c1051367a37b8f,Connectivity Test-Retest MR,sample_representation,unknown,[],
 r-c2c1051367a37b8f,Connectivity Test-Retest MR,supervision,inferred,[],False
 r-c2c1051367a37b8f,Connectivity Test-Retest MR,target_capabilities,inferred,[],False
 r-b07e854778dc7ff8,Mindboggle-101,access_type,unknown,[],False
-r-b07e854778dc7ff8,Mindboggle-101,dataset_name,reported,[],False
 r-b07e854778dc7ff8,Mindboggle-101,homepage_url,unknown,[],False
 r-b07e854778dc7ff8,Mindboggle-101,licence,unknown,[],False
 r-b07e854778dc7ff8,Mindboggle-101,original_tasks,unknown,[],False
@@ -7831,7 +7634,6 @@ r-b07e854778dc7ff8,Mindboggle-101,supervision,inferred,[],False
 r-b07e854778dc7ff8,Mindboggle-101,target_capabilities,inferred,[],False
 r-530be8944a4160da,Individual Brain Charting (IBC),access_type,unknown,[],False
 r-530be8944a4160da,Individual Brain Charting (IBC),dataset_name,reported,[],False
-r-530be8944a4160da,Individual Brain Charting (IBC),homepage_url,unknown,[],False
 r-530be8944a4160da,Individual Brain Charting (IBC),licence,unknown,[],False
 r-530be8944a4160da,Individual Brain Charting (IBC),original_tasks,unknown,[],False
 r-530be8944a4160da,Individual Brain Charting (IBC),release_year,inferred,[],False
@@ -7841,7 +7643,6 @@ r-530be8944a4160da,Individual Brain Charting (IBC),supervision,inferred,[],False
 r-530be8944a4160da,Individual Brain Charting (IBC),target_capabilities,inferred,[],False
 r-9cc1433e14ddc44d,Raider,access_type,inferred,[],False
 r-9cc1433e14ddc44d,Raider,dataset_name,reported,[],False
-r-9cc1433e14ddc44d,Raider,homepage_url,unknown,[],False
 r-9cc1433e14ddc44d,Raider,licence,unknown,[],False
 r-9cc1433e14ddc44d,Raider,original_tasks,unknown,[],False
 r-9cc1433e14ddc44d,Raider,release_year,inferred,[],False
@@ -7959,7 +7760,6 @@ r-4deb3d61db133e51,Generation R Pediatric MR Resources,supervision,inferred,[],F
 r-4deb3d61db133e51,Generation R Pediatric MR Resources,target_capabilities,inferred,[],False
 r-6a2d2a6dcdc9fee5,High-quality diffusion-weighted imaging of Parkinson,access_type,inferred,[],False
 r-6a2d2a6dcdc9fee5,High-quality diffusion-weighted imaging of Parkinson,dataset_name,reported,[],False
-r-6a2d2a6dcdc9fee5,High-quality diffusion-weighted imaging of Parkinson,homepage_url,unknown,[],False
 r-6a2d2a6dcdc9fee5,High-quality diffusion-weighted imaging of Parkinson,licence,unknown,[],False
 r-6a2d2a6dcdc9fee5,High-quality diffusion-weighted imaging of Parkinson,original_tasks,unknown,[],False
 r-6a2d2a6dcdc9fee5,High-quality diffusion-weighted imaging of Parkinson,release_year,inferred,[],False
@@ -7969,7 +7769,6 @@ r-6a2d2a6dcdc9fee5,High-quality diffusion-weighted imaging of Parkinson,supervis
 r-6a2d2a6dcdc9fee5,High-quality diffusion-weighted imaging of Parkinson,target_capabilities,inferred,[],False
 r-3eb2c8907b071bfc,MGH Neonatal/Pediatric ADC Atlases,access_type,inferred,[],False
 r-3eb2c8907b071bfc,MGH Neonatal/Pediatric ADC Atlases,dataset_name,reported,[],False
-r-3eb2c8907b071bfc,MGH Neonatal/Pediatric ADC Atlases,homepage_url,unknown,[],False
 r-3eb2c8907b071bfc,MGH Neonatal/Pediatric ADC Atlases,licence,unknown,[],False
 r-3eb2c8907b071bfc,MGH Neonatal/Pediatric ADC Atlases,original_tasks,unknown,[],False
 r-3eb2c8907b071bfc,MGH Neonatal/Pediatric ADC Atlases,release_year,inferred,[],False
@@ -8011,7 +7810,6 @@ r-c13fbc83916b1cea,SMILE-UHURA2023,access_type,inferred,[],False
 r-c13fbc83916b1cea,SMILE-UHURA2023,dataset_name,reported,[],False
 r-c13fbc83916b1cea,SMILE-UHURA2023,homepage_url,unknown,[],False
 r-c13fbc83916b1cea,SMILE-UHURA2023,licence,unknown,[],False
-r-c13fbc83916b1cea,SMILE-UHURA2023,original_tasks,unknown,[],False
 r-c13fbc83916b1cea,SMILE-UHURA2023,release_year,inferred,[],False
 r-c13fbc83916b1cea,SMILE-UHURA2023,representation,inferred,[],False
 r-c13fbc83916b1cea,SMILE-UHURA2023,sample_representation,unknown,[],False
@@ -8031,10 +7829,8 @@ r-37412a8c01991b70,CAS2023,access_type,unknown,[],False
 r-37412a8c01991b70,CAS2023,dataset_name,reported,[],False
 r-37412a8c01991b70,CAS2023,homepage_url,unknown,[],False
 r-37412a8c01991b70,CAS2023,licence,unknown,[],False
-r-37412a8c01991b70,CAS2023,original_tasks,unknown,[],False
 r-37412a8c01991b70,CAS2023,release_year,inferred,[],False
 r-37412a8c01991b70,CAS2023,representation,inferred,[],False
-r-37412a8c01991b70,CAS2023,sample_representation,unknown,[],False
 r-37412a8c01991b70,CAS2023,supervision,inferred,[],False
 r-37412a8c01991b70,CAS2023,target_capabilities,inferred,[],False
 r-631302363fd4afa9,CROWN2023,access_type,unknown,[],False
@@ -8051,7 +7847,6 @@ r-66bb35ca2958bfc2,QuantConn,access_type,unknown,[],False
 r-66bb35ca2958bfc2,QuantConn,dataset_name,reported,[],False
 r-66bb35ca2958bfc2,QuantConn,homepage_url,unknown,[],False
 r-66bb35ca2958bfc2,QuantConn,licence,unknown,[],False
-r-66bb35ca2958bfc2,QuantConn,original_tasks,unknown,[],False
 r-66bb35ca2958bfc2,QuantConn,release_year,inferred,[],False
 r-66bb35ca2958bfc2,QuantConn,representation,inferred,[],False
 r-66bb35ca2958bfc2,QuantConn,sample_representation,unknown,[],False
@@ -8061,7 +7856,6 @@ r-8a346d177f5f4258,BONBID-HIE2023,access_type,inferred,[],False
 r-8a346d177f5f4258,BONBID-HIE2023,dataset_name,reported,[],False
 r-8a346d177f5f4258,BONBID-HIE2023,homepage_url,unknown,[],False
 r-8a346d177f5f4258,BONBID-HIE2023,licence,unknown,[],False
-r-8a346d177f5f4258,BONBID-HIE2023,original_tasks,unknown,[],False
 r-8a346d177f5f4258,BONBID-HIE2023,release_year,inferred,[],False
 r-8a346d177f5f4258,BONBID-HIE2023,representation,inferred,[],False
 r-8a346d177f5f4258,BONBID-HIE2023,sample_representation,unknown,[],False
@@ -8128,21 +7922,15 @@ r-9206217af854590e,Mouse-Astrocytoma,sample_representation,unknown,[],False
 r-9206217af854590e,Mouse-Astrocytoma,supervision,inferred,[],False
 r-9206217af854590e,Mouse-Astrocytoma,target_capabilities,inferred,[],False
 r-f02aefb5324e15c3,GBM-MR-NER-Outcomes,access_type,unknown,[],False
-r-f02aefb5324e15c3,GBM-MR-NER-Outcomes,dataset_name,reported,[],False
-r-f02aefb5324e15c3,GBM-MR-NER-Outcomes,homepage_url,unknown,[],False
 r-f02aefb5324e15c3,GBM-MR-NER-Outcomes,licence,unknown,[],False
-r-f02aefb5324e15c3,GBM-MR-NER-Outcomes,original_tasks,unknown,[],False
 r-f02aefb5324e15c3,GBM-MR-NER-Outcomes,release_year,inferred,[],False
 r-f02aefb5324e15c3,GBM-MR-NER-Outcomes,representation,inferred,[],False
 r-f02aefb5324e15c3,GBM-MR-NER-Outcomes,sample_representation,unknown,[],False
 r-f02aefb5324e15c3,GBM-MR-NER-Outcomes,supervision,inferred,[],False
 r-f02aefb5324e15c3,GBM-MR-NER-Outcomes,target_capabilities,inferred,[],False
 r-3180689183756e97,UPENN-GBM,access_type,inferred,[],False
-r-3180689183756e97,UPENN-GBM,dataset_name,reported,[],False
-r-3180689183756e97,UPENN-GBM,homepage_url,unknown,[],False
 r-3180689183756e97,UPENN-GBM,licence,unknown,[],False
 r-3180689183756e97,UPENN-GBM,original_tasks,unknown,[],False
-r-3180689183756e97,UPENN-GBM,release_year,inferred,[],False
 r-3180689183756e97,UPENN-GBM,representation,inferred,[],False
 r-3180689183756e97,UPENN-GBM,sample_representation,unknown,[],False
 r-3180689183756e97,UPENN-GBM,supervision,inferred,[],False
@@ -8167,32 +7955,21 @@ r-286a29af3d9bf636,I-SPY2 Trial,representation,inferred,[],False
 r-286a29af3d9bf636,I-SPY2 Trial,sample_representation,unknown,[],False
 r-286a29af3d9bf636,I-SPY2 Trial,supervision,inferred,[],False
 r-286a29af3d9bf636,I-SPY2 Trial,target_capabilities,inferred,[],False
-r-2402bde25f45bbf1,IvyGAP-Radiomics,access_type,inferred,[],False
-r-2402bde25f45bbf1,IvyGAP-Radiomics,dataset_name,reported,[],False
-r-2402bde25f45bbf1,IvyGAP-Radiomics,homepage_url,unknown,[],False
-r-2402bde25f45bbf1,IvyGAP-Radiomics,licence,unknown,[],False
 r-2402bde25f45bbf1,IvyGAP-Radiomics,original_tasks,unknown,[],False
-r-2402bde25f45bbf1,IvyGAP-Radiomics,release_year,inferred,[],False
 r-2402bde25f45bbf1,IvyGAP-Radiomics,representation,inferred,[],False
 r-2402bde25f45bbf1,IvyGAP-Radiomics,sample_representation,unknown,[],False
 r-2402bde25f45bbf1,IvyGAP-Radiomics,supervision,inferred,[],False
 r-2402bde25f45bbf1,IvyGAP-Radiomics,target_capabilities,inferred,[],False
 r-b731f115f0059182,Brain-TR-GammaKnife,access_type,inferred,[],False
-r-b731f115f0059182,Brain-TR-GammaKnife,dataset_name,reported,[],False
-r-b731f115f0059182,Brain-TR-GammaKnife,homepage_url,unknown,[],False
 r-b731f115f0059182,Brain-TR-GammaKnife,licence,unknown,[],False
 r-b731f115f0059182,Brain-TR-GammaKnife,original_tasks,unknown,[],False
-r-b731f115f0059182,Brain-TR-GammaKnife,release_year,inferred,[],False
 r-b731f115f0059182,Brain-TR-GammaKnife,representation,inferred,[],False
 r-b731f115f0059182,Brain-TR-GammaKnife,sample_representation,unknown,[],False
 r-b731f115f0059182,Brain-TR-GammaKnife,supervision,inferred,[],False
 r-b731f115f0059182,Brain-TR-GammaKnife,target_capabilities,inferred,[],False
-r-b50a72b3dbb7d183,ExACT,access_type,inferred,[],False
 r-b50a72b3dbb7d183,ExACT,dataset_name,reported,[],False
 r-b50a72b3dbb7d183,ExACT,homepage_url,unknown,[],False
-r-b50a72b3dbb7d183,ExACT,licence,unknown,[],False
 r-b50a72b3dbb7d183,ExACT,original_tasks,unknown,[],False
-r-b50a72b3dbb7d183,ExACT,release_year,inferred,[],False
 r-b50a72b3dbb7d183,ExACT,representation,inferred,[],False
 r-b50a72b3dbb7d183,ExACT,sample_representation,unknown,[],False
 r-b50a72b3dbb7d183,ExACT,supervision,inferred,[],False
@@ -8207,10 +7984,6 @@ r-8c52ac3fde12a5c1,ACNS0332-Tumor-Annotations,representation,inferred,[],False
 r-8c52ac3fde12a5c1,ACNS0332-Tumor-Annotations,sample_representation,unknown,[],False
 r-8c52ac3fde12a5c1,ACNS0332-Tumor-Annotations,supervision,inferred,[],False
 r-8c52ac3fde12a5c1,ACNS0332-Tumor-Annotations,target_capabilities,inferred,[],False
-r-2e03fb9192277705,UCSF-PDGM,access_type,inferred,[],False
-r-2e03fb9192277705,UCSF-PDGM,dataset_name,reported,[],False
-r-2e03fb9192277705,UCSF-PDGM,homepage_url,unknown,[],False
-r-2e03fb9192277705,UCSF-PDGM,licence,unknown,[],False
 r-2e03fb9192277705,UCSF-PDGM,original_tasks,unknown,[],False
 r-2e03fb9192277705,UCSF-PDGM,release_year,inferred,[],False
 r-2e03fb9192277705,UCSF-PDGM,representation,inferred,[],False
@@ -8218,28 +7991,20 @@ r-2e03fb9192277705,UCSF-PDGM,sample_representation,unknown,[],False
 r-2e03fb9192277705,UCSF-PDGM,supervision,inferred,[],False
 r-2e03fb9192277705,UCSF-PDGM,target_capabilities,inferred,[],False
 r-b82dd40e6209d4ed,RHUH-GBM,access_type,inferred,[],False
-r-b82dd40e6209d4ed,RHUH-GBM,dataset_name,reported,[],False
-r-b82dd40e6209d4ed,RHUH-GBM,homepage_url,unknown,[],False
 r-b82dd40e6209d4ed,RHUH-GBM,licence,unknown,[],False
 r-b82dd40e6209d4ed,RHUH-GBM,original_tasks,unknown,[],False
-r-b82dd40e6209d4ed,RHUH-GBM,release_year,inferred,[],False
 r-b82dd40e6209d4ed,RHUH-GBM,representation,inferred,[],False
 r-b82dd40e6209d4ed,RHUH-GBM,sample_representation,unknown,[],False
 r-b82dd40e6209d4ed,RHUH-GBM,supervision,inferred,[],False
 r-b82dd40e6209d4ed,RHUH-GBM,target_capabilities,inferred,[],False
 r-8e74bb699fdc306d,RIDER Neuro MR,access_type,inferred,[],False
-r-8e74bb699fdc306d,RIDER Neuro MR,dataset_name,reported,[],False
-r-8e74bb699fdc306d,RIDER Neuro MR,homepage_url,unknown,[],False
 r-8e74bb699fdc306d,RIDER Neuro MR,licence,unknown,[],False
 r-8e74bb699fdc306d,RIDER Neuro MR,original_tasks,unknown,[],False
-r-8e74bb699fdc306d,RIDER Neuro MR,release_year,inferred,[],False
 r-8e74bb699fdc306d,RIDER Neuro MR,representation,inferred,[],False
 r-8e74bb699fdc306d,RIDER Neuro MR,sample_representation,unknown,[],False
 r-8e74bb699fdc306d,RIDER Neuro MR,supervision,inferred,[],False
 r-8e74bb699fdc306d,RIDER Neuro MR,target_capabilities,inferred,[],False
 r-67545bd480fb4a89,Meningioma-SEG-CLASS,access_type,inferred,[],False
-r-67545bd480fb4a89,Meningioma-SEG-CLASS,dataset_name,reported,[],False
-r-67545bd480fb4a89,Meningioma-SEG-CLASS,homepage_url,unknown,[],False
 r-67545bd480fb4a89,Meningioma-SEG-CLASS,licence,unknown,[],False
 r-67545bd480fb4a89,Meningioma-SEG-CLASS,original_tasks,unknown,[],False
 r-67545bd480fb4a89,Meningioma-SEG-CLASS,release_year,inferred,[],False
@@ -8268,11 +8033,8 @@ r-bc5547f8d773437b,MRQy-Quality-Measures,sample_representation,unknown,[],False
 r-bc5547f8d773437b,MRQy-Quality-Measures,supervision,inferred,[],False
 r-bc5547f8d773437b,MRQy-Quality-Measures,target_capabilities,inferred,[],False
 r-be3bea66e40757ba,DICOM-Glioma-SEG,access_type,inferred,[],False
-r-be3bea66e40757ba,DICOM-Glioma-SEG,dataset_name,reported,[],False
-r-be3bea66e40757ba,DICOM-Glioma-SEG,homepage_url,unknown,[],False
 r-be3bea66e40757ba,DICOM-Glioma-SEG,licence,unknown,[],False
 r-be3bea66e40757ba,DICOM-Glioma-SEG,original_tasks,unknown,[],False
-r-be3bea66e40757ba,DICOM-Glioma-SEG,release_year,inferred,[],False
 r-be3bea66e40757ba,DICOM-Glioma-SEG,representation,inferred,[],False
 r-be3bea66e40757ba,DICOM-Glioma-SEG,sample_representation,unknown,[],False
 r-be3bea66e40757ba,DICOM-Glioma-SEG,supervision,inferred,[],False
@@ -8281,12 +8043,8 @@ r-8a3e76d9b614f1f8,ADAM2020,access_type,unknown,[],False
 r-8a3e76d9b614f1f8,ADAM2020,dataset_name,reported,[],False
 r-8a3e76d9b614f1f8,ADAM2020,homepage_url,unknown,[],False
 r-8a3e76d9b614f1f8,ADAM2020,licence,unknown,[],False
-r-8a3e76d9b614f1f8,ADAM2020,original_tasks,unknown,[],False
 r-8a3e76d9b614f1f8,ADAM2020,release_year,inferred,[],False
 r-8a3e76d9b614f1f8,ADAM2020,representation,inferred,[],False
-r-8a3e76d9b614f1f8,ADAM2020,sample_representation,unknown,[],False
-r-8a3e76d9b614f1f8,ADAM2020,supervision,inferred,[],False
-r-8a3e76d9b614f1f8,ADAM2020,target_capabilities,inferred,[],False
 r-307db4beb615358a,CSI15,access_type,unknown,[],False
 r-307db4beb615358a,CSI15,dataset_name,reported,[],False
 r-307db4beb615358a,CSI15,homepage_url,unknown,[],False
@@ -8301,7 +8059,6 @@ r-c8ef6efc138c055f,LPBA40,access_type,inferred,[],False
 r-c8ef6efc138c055f,LPBA40,dataset_name,reported,[],False
 r-c8ef6efc138c055f,LPBA40,homepage_url,unknown,[],False
 r-c8ef6efc138c055f,LPBA40,licence,unknown,[],False
-r-c8ef6efc138c055f,LPBA40,original_tasks,unknown,[],False
 r-c8ef6efc138c055f,LPBA40,release_year,inferred,[],False
 r-c8ef6efc138c055f,LPBA40,representation,inferred,[],False
 r-c8ef6efc138c055f,LPBA40,sample_representation,unknown,[],False
@@ -8311,7 +8068,6 @@ r-2fb8fb960de88dd1,Continuous Registration ISBR18,access_type,inferred,[],False
 r-2fb8fb960de88dd1,Continuous Registration ISBR18,dataset_name,reported,[],False
 r-2fb8fb960de88dd1,Continuous Registration ISBR18,homepage_url,unknown,[],False
 r-2fb8fb960de88dd1,Continuous Registration ISBR18,licence,unknown,[],False
-r-2fb8fb960de88dd1,Continuous Registration ISBR18,original_tasks,unknown,[],False
 r-2fb8fb960de88dd1,Continuous Registration ISBR18,release_year,inferred,[],False
 r-2fb8fb960de88dd1,Continuous Registration ISBR18,representation,inferred,[],False
 r-2fb8fb960de88dd1,Continuous Registration ISBR18,sample_representation,unknown,[],False
@@ -8331,7 +8087,6 @@ r-c111ba9e41d24dc9,MGH10,access_type,inferred,[],False
 r-c111ba9e41d24dc9,MGH10,dataset_name,reported,[],False
 r-c111ba9e41d24dc9,MGH10,homepage_url,unknown,[],False
 r-c111ba9e41d24dc9,MGH10,licence,unknown,[],False
-r-c111ba9e41d24dc9,MGH10,original_tasks,unknown,[],False
 r-c111ba9e41d24dc9,MGH10,release_year,inferred,[],False
 r-c111ba9e41d24dc9,MGH10,representation,inferred,[],False
 r-c111ba9e41d24dc9,MGH10,sample_representation,unknown,[],False
@@ -8341,7 +8096,6 @@ r-b10775e547b0c154,BrainPTM 2021,access_type,inferred,[],False
 r-b10775e547b0c154,BrainPTM 2021,dataset_name,reported,[],False
 r-b10775e547b0c154,BrainPTM 2021,homepage_url,unknown,[],False
 r-b10775e547b0c154,BrainPTM 2021,licence,unknown,[],False
-r-b10775e547b0c154,BrainPTM 2021,original_tasks,unknown,[],False
 r-b10775e547b0c154,BrainPTM 2021,release_year,inferred,[],False
 r-b10775e547b0c154,BrainPTM 2021,representation,inferred,[],False
 r-b10775e547b0c154,BrainPTM 2021,sample_representation,unknown,[],False

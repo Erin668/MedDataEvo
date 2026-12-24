@@ -344,22 +344,78 @@
       ]
     }
   },
+  "brain": {
+    "nodes": 24,
+    "confirmed": 12,
+    "suspected": 0,
+    "transformations": 10,
+    "counts": {
+      "New clinical data collection": 0,
+      "Dataset expansion": 0,
+      "Re-annotation": 0,
+      "Annotation enrichment": 3,
+      "Task reformulation": 3,
+      "Multimodal integration": 1,
+      "Synthetic annotation generation": 0,
+      "Dataset combination": 2,
+      "Benchmark construction": 6,
+      "Format conversion": 1
+    },
+    "events": {
+      "neuro749": [
+        "Benchmark construction",
+        "Multimodal integration",
+        "Task reformulation"
+      ],
+      "neurogroup": [
+        "Task reformulation"
+      ],
+      "neuro879": [
+        "Annotation enrichment",
+        "Dataset combination"
+      ],
+      "neuro727": [
+        "Annotation enrichment",
+        "Benchmark construction"
+      ],
+      "neuro769": [
+        "Benchmark construction"
+      ],
+      "neuro771": [
+        "Benchmark construction"
+      ],
+      "neuro773": [
+        "Benchmark construction",
+        "Dataset combination"
+      ],
+      "neuro728": [
+        "Benchmark construction",
+        "Task reformulation"
+      ],
+      "neurotiny": [
+        "Annotation enrichment"
+      ],
+      "neuro924": [
+        "Format conversion"
+      ]
+    }
+  },
   "all": {
-    "nodes": 87,
-    "confirmed": 81,
+    "nodes": 111,
+    "confirmed": 93,
     "suspected": 6,
-    "transformations": 49,
+    "transformations": 59,
     "counts": {
       "New clinical data collection": 0,
       "Dataset expansion": 6,
       "Re-annotation": 8,
-      "Annotation enrichment": 32,
-      "Task reformulation": 29,
-      "Multimodal integration": 8,
+      "Annotation enrichment": 35,
+      "Task reformulation": 32,
+      "Multimodal integration": 9,
       "Synthetic annotation generation": 7,
-      "Dataset combination": 12,
-      "Benchmark construction": 21,
-      "Format conversion": 4
+      "Dataset combination": 14,
+      "Benchmark construction": 27,
+      "Format conversion": 5
     },
     "events": {
       "jpg": [
@@ -586,6 +642,42 @@
       "abd485": [
         "Annotation enrichment",
         "Dataset expansion"
+      ],
+      "neuro749": [
+        "Benchmark construction",
+        "Multimodal integration",
+        "Task reformulation"
+      ],
+      "neurogroup": [
+        "Task reformulation"
+      ],
+      "neuro879": [
+        "Annotation enrichment",
+        "Dataset combination"
+      ],
+      "neuro727": [
+        "Annotation enrichment",
+        "Benchmark construction"
+      ],
+      "neuro769": [
+        "Benchmark construction"
+      ],
+      "neuro771": [
+        "Benchmark construction"
+      ],
+      "neuro773": [
+        "Benchmark construction",
+        "Dataset combination"
+      ],
+      "neuro728": [
+        "Benchmark construction",
+        "Task reformulation"
+      ],
+      "neurotiny": [
+        "Annotation enrichment"
+      ],
+      "neuro924": [
+        "Format conversion"
       ]
     }
   }

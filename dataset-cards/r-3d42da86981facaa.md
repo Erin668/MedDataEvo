@@ -60,3 +60,14 @@ No verified edge recorded.
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Brain MRI screening
+
+Component · component_only · [1](https://shifts.ai/challenges)
+
+3D MRI for multiple sclerosis lesion segmentation. The companion marine task is excluded.
+
+[Shifts 2022 brain track](https://shifts.ai/challenges) — description 3D MRI for multiple sclerosis lesion segmentation. The companion marine task is excluded.
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

@@ -39,7 +39,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Access type | open | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | unverified | inferred |
+| Verification status | partial | inferred |
 | Review notes | Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,9 +54,22 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[rsfMRI_comrobidity-SmokingandSchizophrenia - OpenNeuro](https://openneuro.org/datasets/ds001461) — OpenNeuro accession confirms imaging type. Version counts still require reconciliation.
+
 - [src-cb945c92eb330e0d](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L14002)
 - [src-a7a82e8df1c22f8b](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1214)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Brain MRI screening
+
+Brain Mri · partial · [1](https://openneuro.org/datasets/ds001461)
+
+OpenNeuro accession confirms imaging type. Version counts still require reconciliation.
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

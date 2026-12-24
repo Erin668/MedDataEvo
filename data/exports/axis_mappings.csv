@@ -245,6 +245,13 @@ r-32677c53f7409ecf,target_capabilities,C3,original_tasks,Lesion segmentation,"["
 r-a1a4b9d7fc11b4bb,target_capabilities,C3,original_tasks,Tumour segmentation,"[""ev-5ea3589503562ef6""]",derived_from_verified_fields
 r-bb5703b9f30789a6,representation,A3,input_structure,Liver CT volume,"[""ev-3091707f8e433ac0""]",derived_from_verified_fields
 r-bb5703b9f30789a6,target_capabilities,C3,original_tasks,Segmentation,"[""ev-3091707f8e433ac0""]",derived_from_verified_fields
+r-60a3d3d911ce92ab,target_capabilities,C3,original_tasks,Segmentation,"[""ev-5abdc2edc5947c62""]",derived_from_verified_fields
+r-6d0e16727ad3de1e,target_capabilities,C3,original_tasks,Tumour segmentation,"[""ev-666986fd19c49a66""]",derived_from_verified_fields
+r-fec89a5b5c2de718,target_capabilities,C3,original_tasks,Tumour segmentation,"[""ev-f31242449e4c90fc""]",derived_from_verified_fields
+r-d88ed9fe0dd748f4,target_capabilities,C3,original_tasks,Tumour segmentation,"[""ev-354ec205a558d01d""]",derived_from_verified_fields
+r-f93cf6105591be38,target_capabilities,C3,original_tasks,Tumour segmentation,"[""ev-6b9386bf49245682""]",derived_from_verified_fields
+r-813df8ecfefa7d84,target_capabilities,C3,original_tasks,Tumour segmentation,"[""ev-5fe9a0672c6bc48f""]",derived_from_verified_fields
+r-423c2da854ccfd4f,target_capabilities,C3,original_tasks,Tumour segmentation,"[""ev-f42d989722d05936""]",derived_from_verified_fields
 r-1ffb6b0390e5d7ae,supervision,B4,annotation_type,instance masks,"[""ev-311f8802a2b4f30a""]",derived_from_verified_fields
 r-a66134ebe5b3f18d,supervision,B4,annotation_type,instance masks,"[""ev-750c570c1cf91bf7""]",derived_from_verified_fields
 r-203f24cfb1bd0142,supervision,B5,annotation_type,point coordinates,"[""ev-5e08859f53359c9f""]",derived_from_verified_fields

@@ -72,6 +72,15 @@ The collection contains CT. The imported modality view does not establish CT ava
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
 
+## Brain MRI screening
+
+Excluded · Source not established
+
+Imported anatomy or modality outside the brain MRI review.
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)
+
 ## Pathology screening
 
 Mixed · component_only · [1](https://www.cancerimagingarchive.net/collection/cptac-luad/)

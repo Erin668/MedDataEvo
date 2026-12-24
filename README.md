@@ -8,11 +8,15 @@ How has the evolution of medical datasets reflected and shaped the development o
 
 This research inventory follows changes in what a model observes, what supervision accompanies each sample and which capabilities researchers evaluate. It supports survey screening and evidence review. It contains metadata only.
 
-**1,143 candidate releases** · **1,005 families (3 verified)** · **457 partially checked records** · [Migration audit](docs/migration.md)
+**1,143 candidate releases** · **1,005 families (3 verified)** · **594 partially checked records** · [Migration audit](docs/migration.md)
 
 ## Dataset Evolution Graph
 
 [Comparative study](docs/evolution/README.md) · [MIMIC-CXR](docs/evolution/mimic.md) · [ISIC and HAM10000](docs/evolution/isic.md) · [Cholec80](docs/evolution/cholec.md) · [Interactive HTML download](assets/figures/evolution/all.html) · [GraphML](data/exports/evolution/all.graphml)
+
+## Brain MRI evidence review
+
+[Verification](docs/brain_mri_verification_report.md) · [Evolution](docs/brain_mri_evolution.md) · [Graph](docs/evolution/brain.md) · [Records](data/exports/brain_mri_verified.jsonl) · [Corrections](data/exports/brain_mri_corrections.csv) · [Lineage](data/exports/brain_mri_lineage.jsonl)
 
 ## Abdominal CT evidence review
 

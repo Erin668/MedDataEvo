@@ -315,7 +315,7 @@ def build(t, export, table, inventory):
     for task in t["task"]:
         if task["status"] == "original":
             tasks[task["release_id"]].append(task)
-    for name in SIX + ["abdominal_ct"]:
+    for name in SIX + ["abdominal_ct", "brain_mri"]:
         for x in map(
             json.loads, Path(OUT + name + "_verified.jsonl").read_bytes().splitlines()
         ):
@@ -429,7 +429,7 @@ def build(t, export, table, inventory):
                 ),
                 screened=bool(scope),
                 screened_in_six=any(s in SIX for s in scope),
-                **{s: scope.get(s, "not_screened") for s in SIX + ["abdominal_ct"]},
+                **{s: scope.get(s, "not_screened") for s in SIX + ["abdominal_ct", "brain_mri"]},
                 global_status=r["verification_status"],
                 unresolved_identity=not v["identity_verified"],
                 evidence_unavailable=not any(p[k].get("evidence_id") for k in g),
@@ -708,7 +708,7 @@ Of {outcome['eligible']} eligible releases, {outcome['direct']} gained directly 
 
 The strict rule requires ten directly verified fields and no open review issues. Releases with direct core coverage and open issues remain partial. Outstanding review issues count the pipeline queue before the standard review reminder.
 
-The six requested inventories contain {stats['six_screenings']} screenings across {len(six)} unique release IDs. Including the separate abdominal CT column yields {stats['screened']} screened releases. A local exclusion has no global veto. A component establishes only its stated scope. Evidence unavailable means no active release field claim. Unresolved identity means no verified name. A strict decision still depends on outstanding review issues after all core fields are established.
+The six requested inventories contain {stats['six_screenings']} screenings across {len(six)} unique release IDs. Including the abdominal CT and brain MRI columns yields {stats['screened']} screened releases. A local exclusion has no global veto. A component establishes only its stated scope. Evidence unavailable means no active release field claim. Unresolved identity means no verified name. A strict decision still depends on outstanding review issues after all core fields are established.
 
 KiTS and FLARE have explicit series membership from [KiTS organizers](https://kits-challenge.org/kits23/) and [FLARE organizers](https://github.com/JunMa11/FLARE). Family assignments are independent of [relationships](../data/processed/relationship.json). The [evolution graph](evolution/README.md) separately records reannotation, benchmark construction and shared observations. Overlap cannot establish family identity.
 

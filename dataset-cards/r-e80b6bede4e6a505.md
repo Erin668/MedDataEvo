@@ -60,3 +60,12 @@ No verified edge recorded.
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Brain MRI screening
+
+Review Queue · unresolved · Source not established
+
+Accession ds002380 needs primary evidence. Third-party indexes are insufficient.
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

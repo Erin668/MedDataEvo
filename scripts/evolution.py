@@ -80,7 +80,7 @@ def export(g, d, key):
         return {
             k: json.dumps(v, ensure_ascii=False) if isinstance(v, (dict, list)) else v
             for k, v in x.items()
-            if v != ""
+            if v is not None and v != ""
         }
 
     h = nx.DiGraph(
@@ -119,7 +119,7 @@ def report(c, g, doc, table):
     def prose(s):
         return re.sub(r"\[([A-Z]+)\]", lambda m: cite(m[1]), s)
 
-    nodes = sorted(g.nodes.values(), key=lambda n: n["year"])
+    nodes = sorted(g.nodes.values(), key=lambda n: str(n["year"]))
     edges = sorted(g.edges.values(), key=lambda e: e["id"])
 
     def name(n):

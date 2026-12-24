@@ -60,3 +60,14 @@ No verified edge recorded.
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Brain MRI screening
+
+Component · component_only · [1](https://raw.githubusercontent.com/OpenNeuroDatasets/ds000115/master/README)
+
+Defaced anatomical images. The README names missing subject IDs.
+
+[Repository documentation](https://raw.githubusercontent.com/OpenNeuroDatasets/ds000115/master/README) — description Defaced anatomical images. The README names missing subject IDs.
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

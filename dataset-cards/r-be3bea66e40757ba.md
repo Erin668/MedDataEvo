@@ -8,11 +8,11 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-be3bea66e40757ba | inferred |
 | Dataset family id | f-cfd41ec099c91bd3 | inferred |
-| Release year | 2020 | inferred |
+| Release year | 2020 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Neuroradiology | verified_present |
 | Reported anatomy | Brain | reported |
 | Organ | Brain | inferred |
 | Reported condition | Brain cancer | reported |
@@ -25,8 +25,8 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
+| Input structure | Atlas-space NIfTI labels | verified_present |
+| Output structure | Patient-space segmentations | verified_present |
 | Sample representation | Unknown | unknown |
 | Annotation type | Unknown | unknown |
 | Annotation granularity | Unknown | unknown |
@@ -39,7 +39,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Access type | open | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,9 +54,32 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[DICOM-GLIOMA-SEG - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/analysis-result/dicom-glioma-seg/) — The transformation restores patient orientation and resolution.
+
 - [src-5d35cd8de8f3b939](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L15234)
 - [src-08c9865f64c401eb](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1291)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: manual_review. Eligible analyses: none.
+
+Identity evidence: [DICOM-Glioma-SEG](https://www.cancerimagingarchive.net/analysis-result/dicom-glioma-seg/).
+
+- Task unresolved · No common active claim for task and structures · release task · ev-c886aa4c2d670efc
+
+## Brain MRI screening
+
+Brain Mri · partial · [1](https://www.cancerimagingarchive.net/analysis-result/dicom-glioma-seg/)
+
+The transformation restores patient orientation and resolution. Year uses the archive version 1 date.
+
+| Reported subset | Unit | Count |
+|---|---|---|
+| Reported cohort | subjects | 167 |
+
+- [derived_from](r-e1007e75608c624f.md) — The archive identifies both preoperative analysis sets as sources of the DICOM conversions. [Source](https://www.cancerimagingarchive.net/analysis-result/dicom-glioma-seg/)
+- [derived_from](r-850fdab39ba5d432.md) — The archive identifies both preoperative analysis sets as sources of the DICOM conversions. [Source](https://www.cancerimagingarchive.net/analysis-result/dicom-glioma-seg/)
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

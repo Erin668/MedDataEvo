@@ -32,14 +32,14 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Annotation granularity | Unknown | unknown |
 | Reported label | True | reported |
 | Reported task | Seg | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Tumour compartment segmentation | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | Unknown | unknown |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,9 +54,28 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[crossMoDA Challenge: Evolution of Cross-Modality Domain Adaptation Techniques for Vestibular Schwannoma and Cochlea Segmentation from 2021 to 2023](https://arxiv.org/abs/2506.12006) — CrossMoDA series report describes changes in target definition.
+
 - [src-6eb32ea6037ce5ea](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L12002)
 - [src-7ffd94add692f20b](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1089)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Brain MRI screening
+
+Limited Evidence · partial · [1](https://arxiv.org/abs/2506.12006)
+
+CrossMoDA series report describes changes in target definition.
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Tumour compartment segmentation | Unknown | Unknown |
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

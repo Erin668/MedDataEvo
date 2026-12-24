@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Neuroradiology | verified_present |
 | Reported anatomy | Brain | reported |
 | Organ | Brain | inferred |
 | Reported condition | Healthy young adults | reported |
@@ -39,7 +39,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Access type | Unknown | unknown |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,9 +54,32 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[1200 Subjects Data Release - Connectome](https://www.humanconnectome.org/study/hcp-young-adult/document/1200-subjects-data-release) — S1200 is a scoped Young Adult release within the HCP programme. Counts and date do not describe all HCP projects.
+
 - [src-3913f39f0f4f8c76](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L13378)
 - [src-cf21f51041f80f2c](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1175)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Brain MRI screening
+
+Brain Mri · partial · [1](https://www.humanconnectome.org/study/hcp-young-adult/document/1200-subjects-data-release) [2](https://dp.humanconnectome.org/study/hcp-young-adult/data-use-terms) [3](https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/)
+
+S1200 is a scoped Young Adult release within the HCP programme. Counts and date do not describe all HCP projects. Unverified edition dates and rights remain open where absent.
+
+[Young Adult access](https://dp.humanconnectome.org/study/hcp-young-adult/data-use-terms) — description ConnectomeDB registration and acceptance of open data terms for Young Adult imaging. Restricted fields require separate review.
+
+| Reported subset | Unit | Count |
+|---|---|---|
+| S1200 | participants | 1206 |
+| Structural MRI | participants | 1113 |
+| 7T MRI | participants | 184 |
+| 3T retest | participants | 46 |
+
+- [Documented use](https://hcp-db.humanconnectome.org/study/hcp-young-adult/document/extensively-processed-fmri-data-documentation) — S1200 group-average analyses.
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

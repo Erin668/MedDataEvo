@@ -38,8 +38,8 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Newly added information | Unknown | unknown |
 | Access type | open | inferred |
 | Licence | Unknown | unknown |
-| Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Paper url | https://www.nature.com/articles/s41398-021-01367-x | verified_present |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,9 +54,22 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[White matter deficits in cocaine use disorder: convergent evidence from in vivo diffusion tensor imaging and ex vivo proteomic analysis](https://www.nature.com/articles/s41398-021-01367-x) — Publication links the 1.0.0 accession.
+
 - [src-1474b956b832f61f](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L13970)
 - [src-de429cbd80b28080](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1212)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Brain MRI screening
+
+Limited Evidence · partial · [1](https://www.nature.com/articles/s41398-021-01367-x)
+
+Publication links the 1.0.0 accession.
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

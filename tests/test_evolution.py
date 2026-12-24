@@ -11,7 +11,16 @@ def load(path):
 
 class Evolution(unittest.TestCase):
     def test_formats(self):
-        for key in ("all", "mimic", "isic", "cholec", "chest", "ct", "abdomen"):
+        for key in (
+            "all",
+            "mimic",
+            "isic",
+            "cholec",
+            "chest",
+            "ct",
+            "abdomen",
+            "brain",
+        ):
             data = "data/exports/evolution/" + key
             art = "assets/figures/evolution/" + key
             doc = load(data + ".json")

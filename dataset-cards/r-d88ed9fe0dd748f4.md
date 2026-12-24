@@ -1,4 +1,4 @@
-# [BraTS 2014](../dataset-cards/r-d88ed9fe0dd748f4.md) [↗](https://www.smir.ch/BRATS/Start2014)
+# [BraTS 2014](../dataset-cards/r-d88ed9fe0dd748f4.md) [↗](https://www.med.upenn.edu/cbica/brats2020/data.html)
 
 [Home](../README.md) · [Interpretation](../docs/methodology.md) · [Inventory](../browse/by-year/README.md)
 
@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Neuroradiology | verified_present |
 | Reported anatomy | Brain | reported |
 | Organ | Brain | inferred |
 | Reported condition | Glioma | reported |
@@ -32,14 +32,14 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Annotation granularity | Unknown | unknown |
 | Reported label | True | reported |
 | Reported task | Seg | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Tumour segmentation | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | Unknown | unknown |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,9 +54,28 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[Multimodal Brain Tumor Segmentation Challenge 2020: Data &#124; CBICA &#124; Perelman School of Medicine at the University of Pennsylvania](https://www.med.upenn.edu/cbica/brats2020/data.html) — TCIA pre- and postoperative mixture with algorithm-fused masks. Excluded from the later curated series.
+
 - [src-00f8aa6a1093d4c5](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L12642)
 - [src-951058abab77f1c8](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1129)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Brain MRI screening
+
+Brain Mri · partial · [1](https://www.med.upenn.edu/cbica/brats2020/data.html) [2](https://www.smir.ch/BRATS/Start2014)
+
+TCIA pre- and postoperative mixture with algorithm-fused masks. Excluded from the later curated series. Unverified edition dates and rights remain open where absent.
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| Tumour segmentation | Unknown | Unknown |
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

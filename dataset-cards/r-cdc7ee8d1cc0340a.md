@@ -60,3 +60,14 @@ No verified edge recorded.
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Brain MRI screening
+
+Component · component_only · [1](https://www.nlm.nih.gov/research/visible/mri.html)
+
+NLM documents a specimen head subset. Imported view and protocol match unresolved.
+
+[Visible Human head subset](https://www.nlm.nih.gov/research/visible/mri.html) — description NLM documents a specimen head subset. Imported view and protocol match unresolved.
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

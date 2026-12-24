@@ -99,6 +99,15 @@ Unconfirmed CT scope or release identity. Check original protocol and series met
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
 
+## Brain MRI screening
+
+Excluded · Source not established
+
+No specific brain MRI component established in the imported indication.
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)
+
 ## Abdominal CT screening
 
 Review Queue · unresolved · Source not established

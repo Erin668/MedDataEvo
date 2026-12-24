@@ -60,3 +60,14 @@ No verified edge recorded.
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Brain MRI screening
+
+Component · component_only · [1](https://curious2019.grand-challenge.org/Data/)
+
+RESECT training set of 23 patients. Includes preoperative 3T contrast T1 and FLAIR. Do not sum channel views.
+
+[CuRIOUS 2019](https://curious2019.grand-challenge.org/Data/) — description RESECT training set of 23 patients. Includes preoperative 3T contrast T1 and FLAIR. Do not sum channel views.
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

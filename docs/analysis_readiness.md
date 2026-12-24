@@ -4,14 +4,14 @@ Every analysis requires an explicitly verified resource name and release year an
 
 | Analysis | Additional condition | Eligible |
 |---|---|---|
-| representation | Verified structure and a direct sample or complete derived task coverage, with no pending task in this audit | 28 |
-| supervision | Direct supervision code | 21 |
+| representation | Verified structure and a direct sample or complete derived task coverage, with no pending task in this audit | 30 |
+| supervision | Direct supervision code | 23 |
 | objective | Verified original tasks and direct capability codes | 20 |
-| scale | At least one direct patient, study, image, volume, video, frame or QA count | 20 |
-| reuse | At least one verified incident inventory edge | 23 |
+| scale | At least one direct patient, study, image, volume, video, frame or QA count | 23 |
+| reuse | At least one verified incident inventory edge | 25 |
 
 
-Evolution readiness means eligibility for at least one analysis. The union contains 35 releases. Access is independent. For scale comparisons select a common unit and avoid summing reused cohorts. For reuse studies verify the counterpart before comparing dates. These counts describe documentation coverage.
+Evolution readiness means eligibility for at least one analysis. The union contains 38 releases. Access is independent. For scale comparisons select a common unit and avoid summing reused cohorts. For reuse studies verify the counterpart before comparing dates. These counts describe documentation coverage.
 
 ![Historical eligibility](../assets/figures/analysis_readiness.svg)
 

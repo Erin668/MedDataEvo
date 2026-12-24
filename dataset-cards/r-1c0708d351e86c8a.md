@@ -60,3 +60,14 @@ No verified edge recorded.
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Brain MRI screening
+
+Component · component_only · [1](https://pubmed.ncbi.nlm.nih.gov/31425023/)
+
+Preoperative MRI to intraoperative ultrasound registration with RESECT training and ten additional test cases. Imported channel membership unresolved.
+
+[CuRIOUS 2018](https://pubmed.ncbi.nlm.nih.gov/31425023/) — description Preoperative MRI to intraoperative ultrasound registration with RESECT training and ten additional test cases. Imported channel membership unresolved.
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

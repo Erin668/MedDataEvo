@@ -70,6 +70,15 @@ Imported target or modality is outside dedicated thoracic CT. This does not excl
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
 
+## Brain MRI screening
+
+Excluded · Source not established
+
+No specific brain MRI component established in the imported indication.
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)
+
 ## Abdominal CT screening
 
 Excluded · Source not established

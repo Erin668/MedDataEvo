@@ -39,7 +39,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Access type | Unknown | unknown |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,9 +54,26 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[Longitudinal multiple sclerosis lesion segmentation data resource.](https://pubmed.ncbi.nlm.nih.gov/28491937/) — Two expert raters outlined white matter lesions.
+
 - [src-a02c2fbfc9593e71](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L14130)
 - [src-7ff30fe4372647ef](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1222)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Brain MRI screening
+
+Limited Evidence · partial · [1](https://pubmed.ncbi.nlm.nih.gov/28491937/)
+
+Two expert raters outlined white matter lesions.
+
+| Reported subset | Unit | Count |
+|---|---|---|
+| Annotated | datasets | 82 |
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

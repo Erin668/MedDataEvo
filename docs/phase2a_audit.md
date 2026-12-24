@@ -4,31 +4,31 @@ The local baseline includes the abdominal CT review on top of ffab7b2. It contai
 
 | Indicator | Before | After |
 |---|---|---|
-| access_type | 149 | 149 |
-| dataset_name | 1 | 44 |
-| homepage_url | 171 | 171 |
-| input_structure | 452 | 452 |
-| licence | 135 | 135 |
-| original_tasks | 420 | 420 |
-| output_structure | 418 | 418 |
-| release_year | 131 | 131 |
-| representation | 21 | 43 |
-| sample_representation | 21 | 25 |
-| supervision | 28 | 50 |
-| target_capabilities | 29 | 50 |
-| Outstanding review issues | 919 | 902 |
-| Derived sample releases | 0 | 333 |
+| access_type | 149 | 164 |
+| dataset_name | 1 | 91 |
+| homepage_url | 171 | 229 |
+| input_structure | 452 | 517 |
+| licence | 135 | 148 |
+| original_tasks | 420 | 470 |
+| output_structure | 418 | 447 |
+| release_year | 131 | 149 |
+| representation | 21 | 46 |
+| sample_representation | 21 | 45 |
+| supervision | 28 | 61 |
+| target_capabilities | 29 | 61 |
+| Outstanding review issues | 919 | 893 |
+| Derived sample releases | 0 | 334 |
 | Fully verified | 0 | 3 |
-| Analysis ready | 1 | 35 |
+| Analysis ready | 1 | 38 |
 | Verified families | 1 | 3 |
-| Unresolved identity | 1142 | 1099 |
+| Unresolved identity | 1142 | 1052 |
 | Missing direct core fields | 1143 | 1131 |
 | Below strict verification | 1143 | 1140 |
 
 
 ## Sample audit
 
-Of 397 eligible releases, 4 gained directly documented samples (1 with an additional unresolved task), 323 have complete derived task coverage, 10 have both derived and unresolved tasks and 60 require review throughout. The 417 derived task rows carry no additional observations.
+Of 405 eligible releases, 4 gained directly documented samples (1 with an additional unresolved task), 324 have complete derived task coverage, 10 have both derived and unresolved tasks and 67 require review throughout. The 418 derived task rows carry no additional observations.
 
 ## Direct core coverage
 
@@ -52,7 +52,7 @@ Of 397 eligible releases, 4 gained directly documented samples (1 with an additi
 
 The strict rule requires ten directly verified fields and no open review issues. Releases with direct core coverage and open issues remain partial. Outstanding review issues count the pipeline queue before the standard review reminder.
 
-The six requested inventories contain 1034 screenings across 843 unique release IDs. Including the separate abdominal CT column yields 867 screened releases. A local exclusion has no global veto. A component establishes only its stated scope. Evidence unavailable means no active release field claim. Unresolved identity means no verified name. A strict decision still depends on outstanding review issues after all core fields are established.
+The six requested inventories contain 1034 screenings across 843 unique release IDs. Including the abdominal CT and brain MRI columns yields 1110 screened releases. A local exclusion has no global veto. A component establishes only its stated scope. Evidence unavailable means no active release field claim. Unresolved identity means no verified name. A strict decision still depends on outstanding review issues after all core fields are established.
 
 KiTS and FLARE have explicit series membership from [KiTS organizers](https://kits-challenge.org/kits23/) and [FLARE organizers](https://github.com/JunMa11/FLARE). Family assignments are independent of [relationships](../data/processed/relationship.json). The [evolution graph](evolution/README.md) separately records reannotation, benchmark construction and shared observations. Overlap cannot establish family identity.
 

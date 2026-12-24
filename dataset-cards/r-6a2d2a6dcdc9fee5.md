@@ -12,20 +12,20 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Neuroradiology | verified_present |
 | Reported anatomy | Brain | reported |
 | Organ | Brain | inferred |
 | Reported condition | Parkinson's disease | reported |
 | Clinical procedure | Unknown | unknown |
 | Reported modality | MR | reported |
 | Reported scale | 53 | reported |
-| Number of patients | Unknown | unknown |
+| Number of patients | 27 | verified_present |
 | Number of images | Unknown | unknown |
 | Number of volumes | Unknown | unknown |
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
+| Input structure | Diffusion MRI | verified_present |
 | Output structure | Unknown | unknown |
 | Sample representation | Unknown | unknown |
 | Annotation type | Unknown | unknown |
@@ -39,7 +39,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Access type | open | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,9 +54,27 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[NITRC: High-quality diffusion-weighted imaging of Parkinson's disease: Tool/Resource Info](https://www.nitrc.org/projects/parktdi) — Matched controls are distinct from patients.
+
 - [src-fcb2d9574231db84](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L14738)
 - [src-ce08fbeea5830f2a](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1260)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Brain MRI screening
+
+Brain Mri · partial · [1](https://www.nitrc.org/projects/parktdi)
+
+Matched controls are distinct from patients.
+
+| Reported subset | Unit | Count |
+|---|---|---|
+| Study | subjects | 53 |
+| Matched | controls | 26 |
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

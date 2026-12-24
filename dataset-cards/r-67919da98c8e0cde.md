@@ -70,6 +70,15 @@ Imported target is non-thoracic or phantom-only. No clinical chest cohort counte
 
 [Methods and open questions](../docs/chest_ct_verification_report.md)
 
+## Brain MRI screening
+
+Excluded · Source not established
+
+Imported anatomy or modality outside the brain MRI review.
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)
+
 ## Abdominal CT screening
 
 Review Queue · unresolved · Source not established

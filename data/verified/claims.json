@@ -26745,5 +26745,4076 @@
       "sample_representation": "Prior frontal radiograph + Current frontal radiograph + Progression class | Sentence 1 + Sentence 2 + Paraphrase or contradiction"
     },
     "evidence_description": "MS-CXR-T: Learning to Exploit Temporal Structure for Biomedical Vision-Language Processing v1.0.0. Prior frontal radiograph + Current frontal radiograph + Progression class | Sentence 1 + Sentence 2 + Paraphrase or contradiction"
+  },
+  {
+    "evidence_id": "ev-666986fd19c49a66",
+    "verification_scope": "release",
+    "target_id": "r-6d0e16727ad3de1e",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.med.upenn.edu/cbica/brats2020/data.html",
+    "source_title": "Multimodal Brain Tumor Segmentation Challenge 2020: Data | CBICA | Perelman School of Medicine at the University of Pennsylvania",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioma"
+      ],
+      "homepage_url": "https://www.med.upenn.edu/cbica/brats2020/data.html",
+      "annotation_method": "Clinical expert delineation",
+      "original_tasks": [
+        "Tumour segmentation"
+      ]
+    },
+    "evidence_description": "Expert contours reused in later editions."
+  },
+  {
+    "evidence_id": "ev-f31242449e4c90fc",
+    "verification_scope": "release",
+    "target_id": "r-fec89a5b5c2de718",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.med.upenn.edu/cbica/brats2020/data.html",
+    "source_title": "Multimodal Brain Tumor Segmentation Challenge 2020: Data | CBICA | Perelman School of Medicine at the University of Pennsylvania",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioma"
+      ],
+      "homepage_url": "https://www.med.upenn.edu/cbica/brats2020/data.html",
+      "annotation_method": "Clinical expert delineation",
+      "original_tasks": [
+        "Tumour segmentation"
+      ]
+    },
+    "evidence_description": "Expert contours reused in later editions."
+  },
+  {
+    "evidence_id": "ev-354ec205a558d01d",
+    "verification_scope": "release",
+    "target_id": "r-d88ed9fe0dd748f4",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.med.upenn.edu/cbica/brats2020/data.html",
+    "source_title": "Multimodal Brain Tumor Segmentation Challenge 2020: Data | CBICA | Perelman School of Medicine at the University of Pennsylvania",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioma"
+      ],
+      "homepage_url": "https://www.med.upenn.edu/cbica/brats2020/data.html",
+      "annotation_method": "Fusion of algorithm predictions",
+      "original_tasks": [
+        "Tumour segmentation"
+      ]
+    },
+    "evidence_description": "TCIA pre- and postoperative mixture with algorithm-fused masks. Excluded from the later curated series."
+  },
+  {
+    "evidence_id": "ev-6b9386bf49245682",
+    "verification_scope": "release",
+    "target_id": "r-f93cf6105591be38",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.med.upenn.edu/cbica/brats2020/data.html",
+    "source_title": "Multimodal Brain Tumor Segmentation Challenge 2020: Data | CBICA | Perelman School of Medicine at the University of Pennsylvania",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioma"
+      ],
+      "homepage_url": "https://www.med.upenn.edu/cbica/brats2020/data.html",
+      "annotation_method": "Fusion of algorithm predictions",
+      "original_tasks": [
+        "Tumour segmentation"
+      ]
+    },
+    "evidence_description": "TCIA pre- and postoperative mixture with algorithm-fused masks. Excluded from the later curated series."
+  },
+  {
+    "evidence_id": "ev-5fe9a0672c6bc48f",
+    "verification_scope": "release",
+    "target_id": "r-813df8ecfefa7d84",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.med.upenn.edu/cbica/brats2020/data.html",
+    "source_title": "Multimodal Brain Tumor Segmentation Challenge 2020: Data | CBICA | Perelman School of Medicine at the University of Pennsylvania",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioma"
+      ],
+      "homepage_url": "https://www.med.upenn.edu/cbica/brats2020/data.html",
+      "annotation_method": "Fusion of algorithm predictions",
+      "original_tasks": [
+        "Tumour segmentation"
+      ]
+    },
+    "evidence_description": "TCIA pre- and postoperative mixture with algorithm-fused masks. Excluded from the later curated series."
+  },
+  {
+    "evidence_id": "ev-e90c24c98b0e2a29",
+    "verification_scope": "release",
+    "target_id": "r-89edee14609910df",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.med.upenn.edu/sbia/brats2017/data.html",
+    "source_title": "BraTS 2017",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioma"
+      ],
+      "homepage_url": "https://www.med.upenn.edu/sbia/brats2017/data.html",
+      "input_structure": "T1, T1Gd, T2 and FLAIR volumes",
+      "output_structure": "Tumour masks | Survival in days",
+      "sample_representation": "T1, T1Gd, T2 and FLAIR volumes + Tumour masks | T1, T1Gd, T2 and FLAIR volumes + Survival in days",
+      "original_tasks": [
+        "Tumour subregion segmentation",
+        "Overall survival prediction"
+      ],
+      "annotation_type": [
+        "Tumour masks",
+        "Survival in days"
+      ],
+      "annotation_granularity": "Voxel and case",
+      "annotation_method": "Manual segmentation with neuroradiology review",
+      "dataset_name": "BraTS 2017"
+    },
+    "evidence_description": "Task eligibility varies. No pooling across tasks or editions."
+  },
+  {
+    "evidence_id": "ev-33e43d76d0350a69",
+    "verification_scope": "release",
+    "target_id": "r-51271cf519f4dd14",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.med.upenn.edu/cbica/brats2018/data.html",
+    "source_title": "Multimodal Brain Tumor Segmentation Challenge 2018 | CBICA | Perelman School of Medicine at the University of Pennsylvania",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioma"
+      ],
+      "homepage_url": "https://www.med.upenn.edu/cbica/brats2018/data.html",
+      "input_structure": "T1, T1Gd, T2 and FLAIR volumes",
+      "output_structure": "Tumour masks | Survival in days",
+      "sample_representation": "T1, T1Gd, T2 and FLAIR volumes + Tumour masks | T1, T1Gd, T2 and FLAIR volumes + Survival in days",
+      "original_tasks": [
+        "Tumour subregion segmentation",
+        "Overall survival prediction"
+      ],
+      "annotation_type": [
+        "Tumour masks",
+        "Survival in days"
+      ],
+      "annotation_granularity": "Voxel and case",
+      "annotation_method": "Manual segmentation with neuroradiology review",
+      "dataset_name": "BraTS 2018",
+      "data_format": "NIfTI"
+    },
+    "evidence_description": "Task eligibility varies. No pooling across tasks or editions."
+  },
+  {
+    "evidence_id": "ev-e25e14ebc71d9e0c",
+    "verification_scope": "release",
+    "target_id": "r-320c5602722fcaf1",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.med.upenn.edu/cbica/brats2019/data.html",
+    "source_title": "BraTS 2019",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioma"
+      ],
+      "homepage_url": "https://www.med.upenn.edu/cbica/brats2019/data.html",
+      "input_structure": "T1, T1Gd, T2 and FLAIR volumes",
+      "output_structure": "Tumour masks | Survival in days",
+      "sample_representation": "T1, T1Gd, T2 and FLAIR volumes + Tumour masks | T1, T1Gd, T2 and FLAIR volumes + Survival in days",
+      "annotation_type": [
+        "Tumour masks",
+        "Survival in days"
+      ],
+      "annotation_granularity": "Voxel and case",
+      "annotation_method": "Manual segmentation with neuroradiology review",
+      "dataset_name": "BraTS 2019",
+      "data_format": "NIfTI",
+      "access_type": "Historical challenge registration"
+    },
+    "evidence_description": "Task eligibility varies. No pooling across tasks or editions."
+  },
+  {
+    "evidence_id": "ev-e6dfefb6da1c0e86",
+    "verification_scope": "release",
+    "target_id": "r-feee7d07a204cbf0",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.med.upenn.edu/cbica/brats2020/data.html",
+    "source_title": "Multimodal Brain Tumor Segmentation Challenge 2020: Data | CBICA | Perelman School of Medicine at the University of Pennsylvania",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioma"
+      ],
+      "homepage_url": "https://www.med.upenn.edu/cbica/brats2020/data.html",
+      "input_structure": "T1, T1Gd, T2 and FLAIR volumes",
+      "output_structure": "Tumour masks | Survival in days",
+      "sample_representation": "T1, T1Gd, T2 and FLAIR volumes + Tumour masks | T1, T1Gd, T2 and FLAIR volumes + Survival in days",
+      "annotation_type": [
+        "Tumour masks",
+        "Survival in days"
+      ],
+      "annotation_granularity": "Voxel and case",
+      "annotation_method": "Manual segmentation with neuroradiology review",
+      "dataset_name": "BraTS 2020",
+      "data_format": "NIfTI",
+      "access_type": "Historical challenge registration"
+    },
+    "evidence_description": "Task eligibility varies. No pooling across tasks or editions."
+  },
+  {
+    "evidence_id": "ev-87303b61d46a8004",
+    "verification_scope": "release",
+    "target_id": "r-389325d568023d7b",
+    "verified_at": "2026-12-24",
+    "source_url": "https://arxiv.org/abs/2107.02314",
+    "source_title": "[2107.02314] The RSNA-ASNR-MICCAI BraTS 2021 Benchmark on Brain Tumor Segmentation and Radiogenomic Classification",
+    "source_type": "publication",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioma"
+      ],
+      "input_structure": "Multiparametric MRI",
+      "output_structure": "Tumour masks | MGMT promoter methylation status",
+      "sample_representation": "Multiparametric MRI + Tumour masks | Multiparametric MRI + MGMT promoter methylation status",
+      "original_tasks": [
+        "Tumour subregion segmentation",
+        "MGMT classification"
+      ],
+      "annotation_type": [
+        "Tumour masks",
+        "MGMT promoter methylation status"
+      ],
+      "annotation_granularity": "Voxel and case",
+      "publication_year": 2021,
+      "paper_url": "https://arxiv.org/abs/2107.02314",
+      "dataset_name": "BraTS 2021"
+    },
+    "evidence_description": "Task eligibility varies. No pooling across tasks or editions."
+  },
+  {
+    "evidence_id": "ev-f42d989722d05936",
+    "verification_scope": "release",
+    "target_id": "r-423c2da854ccfd4f",
+    "verified_at": "2026-12-24",
+    "source_url": "https://zenodo.org/records/6362180/files/TheBrainTumorSegmentationChallenge%282022ContinuousUpdates%26GeneralizabilityAssessment%29_03-16-2022_10-27-47.pdf?download=1#page=19",
+    "source_title": "The Brain Tumor Segmentation Challenge (2022 Continuous Updates & Generalizability Assessment)",
+    "source_type": "publication",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Diffuse glioma"
+      ],
+      "original_tasks": [
+        "Tumour segmentation"
+      ]
+    },
+    "evidence_description": "Protocol specifies 2021 training data and independent evaluation cohorts. Planned evaluation is not evidence of delivery."
+  },
+  {
+    "evidence_id": "ev-b6d4115910bcc5ca",
+    "verification_scope": "release",
+    "target_id": "r-743de744bac02da8",
+    "verified_at": "2026-12-24",
+    "source_url": "https://arxiv.org/pdf/2106.05735",
+    "source_title": "The Medical Segmentation Decathlon",
+    "source_type": "publication",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioma"
+      ]
+    },
+    "evidence_description": "The challenge describes 750 multiparametric examples across 19 institutions."
+  },
+  {
+    "evidence_id": "ev-b4b4663e2f641593",
+    "verification_scope": "release",
+    "target_id": "r-c3f323eedc97d73b",
+    "verified_at": "2026-12-24",
+    "source_url": "https://arxiv.org/pdf/2106.05735",
+    "source_title": "The Medical Segmentation Decathlon",
+    "source_type": "publication",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "input_structure": "T1 hippocampal volume",
+      "output_structure": "Anterior and posterior hippocampal masks",
+      "sample_representation": "T1 hippocampal volume + Anterior and posterior hippocampal masks",
+      "original_tasks": [
+        "Segmentation"
+      ],
+      "annotation_type": [
+        "Anterior and posterior hippocampal masks"
+      ],
+      "annotation_granularity": "Voxel",
+      "number_of_volumes": 394,
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ],
+      "representation": [
+        "A3"
+      ]
+    },
+    "evidence_description": "The text reports 195 source images. Table counts refer to hippocampal volumes."
+  },
+  {
+    "evidence_id": "ev-b9dc84a498c9f881",
+    "verification_scope": "release",
+    "target_id": "r-9e0dc3a1ac34744d",
+    "verified_at": "2026-12-24",
+    "source_url": "https://arxiv.org/pdf/2112.04489",
+    "source_title": "Learn2Reg",
+    "source_type": "publication",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "number_of_volumes": 416,
+      "input_structure": "Moving and fixed MR volumes",
+      "output_structure": "Spatial transformation",
+      "sample_representation": "Moving and fixed MR volumes + Anatomical labels for evaluation",
+      "original_tasks": [
+        "Registration"
+      ],
+      "annotation_type": [
+        "Anatomical region labels"
+      ],
+      "annotation_granularity": "Voxel"
+    },
+    "evidence_description": "Labels assess correspondence between subjects. Pairs are not independent participants."
+  },
+  {
+    "evidence_id": "ev-f84ecb2db3622954",
+    "verification_scope": "release",
+    "target_id": "r-70bdbad50fb56cae",
+    "verified_at": "2026-12-24",
+    "source_url": "https://arxiv.org/pdf/2112.04489",
+    "source_title": "Learn2Reg",
+    "source_type": "publication",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "number_of_volumes": 394,
+      "input_structure": "Moving and fixed MR volumes",
+      "output_structure": "Spatial transformation",
+      "sample_representation": "Moving and fixed MR volumes + Anatomical labels for evaluation",
+      "original_tasks": [
+        "Registration"
+      ],
+      "annotation_type": [
+        "Anatomical region labels"
+      ],
+      "annotation_granularity": "Voxel"
+    },
+    "evidence_description": "Labels assess correspondence between subjects. Pairs are not independent participants."
+  },
+  {
+    "evidence_id": "ev-0427c969d13323a2",
+    "verification_scope": "release",
+    "target_id": "r-bb080ec13730ca35",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/17714011/",
+    "source_title": "Open Access Series of Imaging Studies (OASIS): cross-sectional MRI data in young, middle aged, nondemented, and demented older adults - PubMed",
+    "source_type": "publication",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Alzheimer disease"
+      ],
+      "publication_year": 2007,
+      "paper_url": "https://pubmed.ncbi.nlm.nih.gov/17714011/",
+      "input_structure": "Repeated T1 MRI within one visit"
+    },
+    "evidence_description": "Three or four within-session T1 acquisitions per participant."
+  },
+  {
+    "evidence_id": "ev-11055a590731af1f",
+    "verification_scope": "release",
+    "target_id": "r-10f8601c1ba13fe3",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/19929323/",
+    "source_title": "Open access series of imaging studies: longitudinal MRI data in nondemented and demented older adults.",
+    "source_type": "publication",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Dementia"
+      ],
+      "publication_year": 2010,
+      "paper_url": "https://pubmed.ncbi.nlm.nih.gov/19929323/",
+      "input_structure": "Serial MRI",
+      "output_structure": "Clinical Dementia Rating",
+      "annotation_granularity": "Clinical assessment"
+    },
+    "evidence_description": "At least two visits per participant separated by at least one year."
+  },
+  {
+    "evidence_id": "ev-5bdc4aa693f1f8ef",
+    "verification_scope": "release",
+    "target_id": "r-00db7d2d668c6e7d",
+    "verified_at": "2026-12-24",
+    "source_url": "https://sites.wustl.edu/oasisbrains/home/oasis-3/",
+    "source_title": "OASIS Brains",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI",
+        "PET"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Cognitive decline"
+      ],
+      "input_structure": "Longitudinal imaging with relative dates",
+      "dataset_name": "OASIS-3"
+    },
+    "evidence_description": "Knight ADRC retrospective compilation. The site subgroup counts sum to 1377, one below the headline."
+  },
+  {
+    "evidence_id": "ev-e944ebcc2e74e14a",
+    "verification_scope": "release",
+    "target_id": "r-838263c515b3336c",
+    "verified_at": "2026-12-24",
+    "source_url": "https://adni.loni.usc.edu/data-samples/adni-data/neuroimaging/mri/",
+    "source_title": "ADNI |  MRI",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Alzheimer disease"
+      ],
+      "input_structure": "Longitudinal brain MRI",
+      "data_format": "DICOM",
+      "access_type": "Qualified IDA users",
+      "dataset_name": "ADNI"
+    },
+    "evidence_description": "ADNI1 structural protocols differ from later phases. Qualified users access QC-passing scans through IDA."
+  },
+  {
+    "evidence_id": "ev-9f72f8be9c2cba97",
+    "verification_scope": "release",
+    "target_id": "r-b2e3f1f0b2699937",
+    "verified_at": "2026-12-24",
+    "source_url": "https://arxiv.org/pdf/1805.03909",
+    "source_title": "TADPOLE protocol",
+    "source_type": "publication",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI",
+        "PET"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Alzheimer disease"
+      ],
+      "publication_year": 2018,
+      "paper_url": "https://arxiv.org/pdf/1805.03909",
+      "input_structure": "ADNI visit features",
+      "output_structure": "Future diagnosis | Future ADAS-Cog13 | Future ventricular volume",
+      "sample_representation": "ADNI visit features + Future diagnosis | ADNI visit features + Future ADAS-Cog13 | ADNI visit features + Future ventricular volume",
+      "original_tasks": [
+        "Diagnostic forecasting",
+        "Cognitive forecasting",
+        "Anatomical forecasting"
+      ],
+      "annotation_type": [
+        "Future diagnosis",
+        "Future ADAS-Cog13",
+        "Future ventricular volume"
+      ],
+      "annotation_granularity": "Participant and month",
+      "dataset_name": "TADPOLE"
+    },
+    "evidence_description": "Forecasts use historical observations. D4 size was prospective in this protocol."
+  },
+  {
+    "evidence_id": "ev-bedf699e400d8f97",
+    "verification_scope": "release",
+    "target_id": "r-b0a1aec386ed6147",
+    "verified_at": "2026-12-24",
+    "source_url": "https://brain-development.org/ixi-dataset/",
+    "source_title": "IXI Dataset – Brain Development",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "homepage_url": "https://brain-development.org/ixi-dataset/",
+      "input_structure": "Multisequence MRI of healthy volunteers",
+      "licence": "CC BY-SA 3.0",
+      "access_type": "Public download",
+      "dataset_name": "IXI Dataset"
+    },
+    "evidence_description": "Nearly 600 MR images is approximate. Channels include T1, T2, PD, angiography and diffusion."
+  },
+  {
+    "evidence_id": "ev-a8e3cc2b74f816d2",
+    "verification_scope": "release",
+    "target_id": "r-fea2f16efb577a13",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.humanconnectome.org/study/hcp-young-adult/document/1200-subjects-data-release",
+    "source_title": "1200 Subjects Data Release - Connectome",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ]
+    },
+    "evidence_description": "S1200 is a scoped Young Adult release within the HCP programme. Counts and date do not describe all HCP projects."
+  },
+  {
+    "evidence_id": "ev-ec45239924f55450",
+    "verification_scope": "release",
+    "target_id": "r-8e2097b0c78e9cec",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/acrin-dsc-mr-brain/",
+    "source_title": "ACRIN-DSC-MR-Brain (ACRIN 6677)",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI",
+        "CT"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioblastoma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/acrin-dsc-mr-brain/",
+      "release_year": 2019,
+      "dataset_name": "ACRIN-DSC-MR-Brain (ACRIN 6677)"
+    },
+    "evidence_description": "Archive subjects across all listed components. MRI subset size may differ. Release year uses the archive version 1 date."
+  },
+  {
+    "evidence_id": "ev-663e2dcfb6dbcb71",
+    "verification_scope": "release",
+    "target_id": "r-0fcd11c5d786320b",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/acrin-fmiso-brain/",
+    "source_title": "ACRIN-FMISO-Brain (ACRIN 6684)",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI",
+        "PET",
+        "CT"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioblastoma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/acrin-fmiso-brain/",
+      "dataset_name": "ACRIN-FMISO-Brain (ACRIN 6684)"
+    },
+    "evidence_description": "Archive subjects across all listed components. MRI subset size may differ."
+  },
+  {
+    "evidence_id": "ev-fb53ee1c5a48ea61",
+    "verification_scope": "release",
+    "target_id": "r-6a5c5043b2dacf21",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/tcga-gbm/",
+    "source_title": "TCGA-GBM",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI",
+        "CT",
+        "DX"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioblastoma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/tcga-gbm/",
+      "dataset_name": "TCGA-GBM"
+    },
+    "evidence_description": "Archive subjects across all listed components. MRI subset size may differ."
+  },
+  {
+    "evidence_id": "ev-e3accfe5222c1654",
+    "verification_scope": "release",
+    "target_id": "r-b2a7d156d7b0a104",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/tcga-lgg/",
+    "source_title": "TCGA-LGG - The Cancer Imaging Archive (TCIA)",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI",
+        "CT"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Low grade glioma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/tcga-lgg/",
+      "access_type": "NIH Controlled Data Access Policy",
+      "dataset_name": "TCGA-LGG"
+    },
+    "evidence_description": "Archive subjects across all listed components. MRI subset size may differ."
+  },
+  {
+    "evidence_id": "ev-0e3a1cbde571077d",
+    "verification_scope": "release",
+    "target_id": "r-37e8d76849d14b98",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/cptac-gbm/",
+    "source_title": "CPTAC-GBM",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI",
+        "CT",
+        "Whole slide imaging"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioblastoma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/cptac-gbm/",
+      "dataset_name": "CPTAC-GBM"
+    },
+    "evidence_description": "Archive subjects across all listed components. MRI subset size may differ."
+  },
+  {
+    "evidence_id": "ev-7b6d40b69fa46168",
+    "verification_scope": "release",
+    "target_id": "r-48ea85f66cb5bcda",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/glis-rt/",
+    "source_title": "GLIS-RT",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI",
+        "CT"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/glis-rt/",
+      "release_year": 2021,
+      "dataset_name": "GLIS-RT"
+    },
+    "evidence_description": "Archive subjects across all listed components. MRI subset size may differ. Release year uses the archive version 1 date."
+  },
+  {
+    "evidence_id": "ev-127ac3ffa50aea4d",
+    "verification_scope": "release",
+    "target_id": "r-9b5edf094f7fc3c9",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/vestibular-schwannoma-seg/",
+    "source_title": "Vestibular-Schwannoma-SEG",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Vestibular schwannoma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/vestibular-schwannoma-seg/",
+      "release_year": 2021,
+      "dataset_name": "Vestibular-Schwannoma-SEG"
+    },
+    "evidence_description": "Archive subjects across all listed components. MRI subset size may differ. Release year uses the archive version 1 date."
+  },
+  {
+    "evidence_id": "ev-58bb22b2e9780210",
+    "verification_scope": "release",
+    "target_id": "r-fafb9593620f594b",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/burdenko-gbm-progression/",
+    "source_title": "Burdenko-GBM-Progression",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI",
+        "CT"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioblastoma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/burdenko-gbm-progression/",
+      "dataset_name": "Burdenko-GBM-Progression"
+    },
+    "evidence_description": "Archive subjects across all listed components. MRI subset size may differ."
+  },
+  {
+    "evidence_id": "ev-2cefd2ab2fbb1191",
+    "verification_scope": "release",
+    "target_id": "r-eda586547cf9d474",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/gammaknife-hippocampal/",
+    "source_title": "GammaKnife-Hippocampal",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI",
+        "CT"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Mixed indications"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/gammaknife-hippocampal/"
+    },
+    "evidence_description": "Archive subjects across all listed components. MRI subset size may differ."
+  },
+  {
+    "evidence_id": "ev-3f313021e9e23dc9",
+    "verification_scope": "release",
+    "target_id": "r-c58ab1db3647428d",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/ivygap/",
+    "source_title": "Ivy Glioblastoma Atlas Project (IvyGAP)",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioblastoma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/ivygap/",
+      "release_year": 2016,
+      "dataset_name": "Ivy Glioblastoma Atlas Project (IvyGAP)"
+    },
+    "evidence_description": "Archive subjects across all listed components. MRI subset size may differ. Release year uses the archive version 1 date."
+  },
+  {
+    "evidence_id": "ev-3cb4c6e6ddff41b8",
+    "verification_scope": "release",
+    "target_id": "r-831023f2596dee8a",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/qin-gbm-treatment-response/",
+    "source_title": "QIN GBM Treatment Response",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioblastoma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/qin-gbm-treatment-response/",
+      "release_year": 2015,
+      "dataset_name": "QIN GBM Treatment Response"
+    },
+    "evidence_description": "Archive subjects across all listed components. MRI subset size may differ. Release year uses the archive version 1 date."
+  },
+  {
+    "evidence_id": "ev-a976ff02fe892752",
+    "verification_scope": "release",
+    "target_id": "r-50a180b4f762132f",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/qin-brain-dsc-mri/",
+    "source_title": "QIN-BRAIN-DSC-MR",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/qin-brain-dsc-mri/",
+      "release_year": 2015,
+      "dataset_name": "QIN-BRAIN-DSC-MR"
+    },
+    "evidence_description": "Archive subjects across all listed components. MRI subset size may differ. Release year uses the archive version 1 date."
+  },
+  {
+    "evidence_id": "ev-3c0b9421b4a8c1ee",
+    "verification_scope": "release",
+    "target_id": "r-830c0de7ea74920e",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/rembrandt/",
+    "source_title": "REMBRANDT",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/rembrandt/",
+      "release_year": 2014
+    },
+    "evidence_description": "Archive subjects across all listed components. MRI subset size may differ. Release year uses the archive version 1 date."
+  },
+  {
+    "evidence_id": "ev-1d9d9733a36e6116",
+    "verification_scope": "release",
+    "target_id": "r-e1007e75608c624f",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/",
+    "source_title": "BraTS-TCGA-GBM",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioblastoma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/",
+      "licence": "CC BY 3.0",
+      "access_type": "Public analysis outputs",
+      "number_of_patients": 135,
+      "release_year": 2017,
+      "dataset_name": "BraTS-TCGA-GBM"
+    },
+    "evidence_description": "Preoperative MRI with segmentation labels and radiomic features. Release year uses the archive version 1 date."
+  },
+  {
+    "evidence_id": "ev-3d3e5455272ef4be",
+    "verification_scope": "release",
+    "target_id": "r-850fdab39ba5d432",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/",
+    "source_title": "BraTS-TCGA-LGG",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Low grade glioma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/",
+      "licence": "CC BY 3.0",
+      "access_type": "Public analysis outputs",
+      "number_of_patients": 108,
+      "release_year": 2017,
+      "dataset_name": "BraTS-TCGA-LGG"
+    },
+    "evidence_description": "Preoperative MRI with segmentation labels and radiomic features. Release year uses the archive version 1 date."
+  },
+  {
+    "evidence_id": "ev-a26957ca96c36e2f",
+    "verification_scope": "release",
+    "target_id": "r-7a9fb981914f2b02",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/brain-tumor-progression/",
+    "source_title": "Brain Tumor Progression Prediction",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioblastoma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/brain-tumor-progression/",
+      "input_structure": "Two MRI exams per patient",
+      "number_of_patients": 20,
+      "release_year": 2018
+    },
+    "evidence_description": "Archive subjects across all listed components. MRI subset size may differ. Release year uses the archive version 1 date."
+  },
+  {
+    "evidence_id": "ev-e8c53250e65f822a",
+    "verification_scope": "release",
+    "target_id": "r-3180689183756e97",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/upenn-gbm/",
+    "source_title": "UPENN-GBM",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI",
+        "Whole slide imaging"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioblastoma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/upenn-gbm/",
+      "release_year": 2022,
+      "dataset_name": "UPENN-GBM"
+    },
+    "evidence_description": "Archive subjects across all listed components. MRI subset size may differ. Release year uses the archive version 1 date."
+  },
+  {
+    "evidence_id": "ev-2a55258e3a2bc4a9",
+    "verification_scope": "release",
+    "target_id": "r-2402bde25f45bbf1",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/ivygap-radiomics/",
+    "source_title": "IvyGAP-Radiomics",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioblastoma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/analysis-result/ivygap-radiomics/",
+      "licence": "CC BY 3.0",
+      "access_type": "Public analysis outputs",
+      "number_of_patients": 37,
+      "input_structure": "Coregistered multiparametric MRI",
+      "output_structure": "Paired segmentations and radiomic features",
+      "annotation_granularity": "Voxel and region",
+      "release_year": 2020,
+      "dataset_name": "IvyGAP-Radiomics"
+    },
+    "evidence_description": "Preoperative MRI with segmentation labels and radiomic features. Release year uses the archive version 1 date."
+  },
+  {
+    "evidence_id": "ev-a1bd5421511594b3",
+    "verification_scope": "release",
+    "target_id": "r-b731f115f0059182",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/brain-tr-gammaknife/",
+    "source_title": "Brain-TR-GammaKnife",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Brain cancer"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/brain-tr-gammaknife/",
+      "release_year": 2023,
+      "dataset_name": "Brain-TR-GammaKnife"
+    },
+    "evidence_description": "Archive subjects across all listed components. MRI subset size may differ. Release year uses the archive version 1 date."
+  },
+  {
+    "evidence_id": "ev-3db345078b9de8db",
+    "verification_scope": "release",
+    "target_id": "r-2e03fb9192277705",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/ucsf-pdgm/",
+    "source_title": "UCSF-PDGM",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/ucsf-pdgm/",
+      "licence": "CC BY 4.0",
+      "access_type": "TCIA download",
+      "dataset_name": "UCSF-PDGM"
+    },
+    "evidence_description": "Archive subjects across all listed components. MRI subset size may differ."
+  },
+  {
+    "evidence_id": "ev-c8ff771915f14dbc",
+    "verification_scope": "release",
+    "target_id": "r-b82dd40e6209d4ed",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/rhuh-gbm/",
+    "source_title": "RHUH-GBM",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioblastoma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/rhuh-gbm/",
+      "release_year": 2023,
+      "dataset_name": "RHUH-GBM"
+    },
+    "evidence_description": "Archive subjects across all listed components. MRI subset size may differ. Release year uses the archive version 1 date."
+  },
+  {
+    "evidence_id": "ev-8294b87667daa307",
+    "verification_scope": "release",
+    "target_id": "r-8e74bb699fdc306d",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/rider-neuro-mri/",
+    "source_title": "RIDER Neuro MR",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Brain cancer"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/rider-neuro-mri/",
+      "release_year": 2011,
+      "dataset_name": "RIDER Neuro MR"
+    },
+    "evidence_description": "Archive subjects across all listed components. MRI subset size may differ. Release year uses the archive version 1 date."
+  },
+  {
+    "evidence_id": "ev-200bcc96592a04b4",
+    "verification_scope": "release",
+    "target_id": "r-927139589ba35f8f",
+    "verified_at": "2026-12-24",
+    "source_url": "https://abcs.mgh.harvard.edu/index.php/data/data-description",
+    "source_title": "ABCs",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI",
+        "CT"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioma"
+      ],
+      "homepage_url": "https://abcs.mgh.harvard.edu/index.php/data/data-description",
+      "input_structure": "Planning CT, contrast T1 and T2 FLAIR",
+      "data_format": "MHA",
+      "annotation_method": "Manual segmentation"
+    },
+    "evidence_description": "Postoperative MRI and planning CT for brain radiotherapy."
+  },
+  {
+    "evidence_id": "ev-6de9c2e3e7a79a99",
+    "verification_scope": "release",
+    "target_id": "r-b6f2ae337c43f421",
+    "verified_at": "2026-12-24",
+    "source_url": "https://bivl2ab.uis.edu.co/challenges/apis",
+    "source_title": "ISBI2023 challenge - APIS",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "CT",
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Stroke"
+      ],
+      "homepage_url": "https://bivl2ab.uis.edu.co/challenges/apis"
+    },
+    "evidence_description": "The challenge distinguishes CT localization from MRI delineation."
+  },
+  {
+    "evidence_id": "ev-d67751d0bcd62abd",
+    "verification_scope": "release",
+    "target_id": "r-1e8de7c678f433f5",
+    "verified_at": "2026-12-24",
+    "source_url": "https://camcan-archive.mrc-cbu.cam.ac.uk/dataaccess/",
+    "source_title": "Projects and Datasets",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI",
+        "MEG"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "homepage_url": "https://camcan-archive.mrc-cbu.cam.ac.uk/dataaccess/"
+    },
+    "evidence_description": "Phase 2 includes MRI, MEG, physiology and cognitive measures."
+  },
+  {
+    "evidence_id": "ev-f53976e4b3b7619d",
+    "verification_scope": "release",
+    "target_id": "r-c8103e360deb62f7",
+    "verified_at": "2026-12-24",
+    "source_url": "https://fcon_1000.projects.nitrc.org/fcpClassic/FcpTable.html",
+    "source_title": "FCP Classic Data Table",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "homepage_url": "https://fcon_1000.projects.nitrc.org/fcpClassic/FcpTable.html",
+      "input_structure": "Resting-state fMRI",
+      "access_type": "Public download"
+    },
+    "evidence_description": "Over 1200 resting-state datasets from 33 sites."
+  },
+  {
+    "evidence_id": "ev-4f06c194d0165481",
+    "verification_scope": "release",
+    "target_id": "r-927a5f56ebf0fb7d",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.aibl.csiro.au/adni/index.html",
+    "source_title": "AIBL",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI",
+        "PET"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Alzheimer disease"
+      ],
+      "homepage_url": "https://www.aibl.csiro.au/adni/index.html"
+    },
+    "evidence_description": "The AIBL imaging subset uses ADNI infrastructure. Hosting does not establish ADNI subject reuse."
+  },
+  {
+    "evidence_id": "ev-4f73c4bb9af3c81c",
+    "verification_scope": "release",
+    "target_id": "r-0097bfec04454614",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.nitrc.org/projects/bstp/",
+    "source_title": "Brain Segmentation Testing Protocol",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "homepage_url": "https://www.nitrc.org/projects/bstp/",
+      "original_tasks": [
+        "Segmentation evaluation"
+      ],
+      "access_type": "Public download",
+      "dataset_name": "Brain Segmentation Testing Protocol"
+    },
+    "evidence_description": "Assessment of accuracy, reproducibility and sensitivity."
+  },
+  {
+    "evidence_id": "ev-0c3a217f61ca22e2",
+    "verification_scope": "release",
+    "target_id": "r-b581e22c370a7d47",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.neuroinfo.org/gsp",
+    "source_title": "Open Data Release — Neuroinformatics Research Group",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "homepage_url": "https://www.neuroinfo.org/gsp",
+      "input_structure": "High resolution MRI and resting-state acquisitions"
+    },
+    "evidence_description": "Over 1500 participants with behavioral and imaging measures."
+  },
+  {
+    "evidence_id": "ev-9372784d7f2cd38a",
+    "verification_scope": "release",
+    "target_id": "r-0ef59055fb9c40a4",
+    "verified_at": "2026-12-24",
+    "source_url": "https://doi.org/10.15387/fcp_indi.retro.simon",
+    "source_title": "SIMON Dataset",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "homepage_url": "https://doi.org/10.15387/fcp_indi.retro.simon",
+      "input_structure": "Repeated anatomical T1 with variable additional sequences",
+      "dataset_name": "SIMON Dataset"
+    },
+    "evidence_description": "One healthy volunteer scanned across sites."
+  },
+  {
+    "evidence_id": "ev-359fb0e0efd78054",
+    "verification_scope": "release",
+    "target_id": "r-3ae4e1e6fbd97d82",
+    "verified_at": "2026-12-24",
+    "source_url": "https://iseg2017.web.unc.edu/",
+    "source_title": "iSeg2017",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "homepage_url": "https://iseg2017.web.unc.edu/",
+      "input_structure": "Infant MRI",
+      "output_structure": "Infant brain segmentation",
+      "sample_representation": "Infant MRI + Infant brain segmentation",
+      "original_tasks": [
+        "Segmentation"
+      ],
+      "annotation_type": [
+        "Infant brain segmentation"
+      ],
+      "annotation_granularity": "Voxel",
+      "dataset_name": "iSeg2017",
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ]
+    },
+    "evidence_description": "Six-month infant cohort."
+  },
+  {
+    "evidence_id": "ev-5fd68201e92bf603",
+    "verification_scope": "release",
+    "target_id": "r-ae6386751e297b7e",
+    "verified_at": "2026-12-24",
+    "source_url": "https://iseg2019.web.unc.edu/",
+    "source_title": "iSeg-2019",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "homepage_url": "https://iseg2019.web.unc.edu/",
+      "input_structure": "Infant MRI",
+      "output_structure": "WM, GM and CSF masks",
+      "sample_representation": "Infant MRI + WM, GM and CSF masks",
+      "original_tasks": [
+        "Segmentation"
+      ],
+      "annotation_type": [
+        "WM, GM and CSF masks"
+      ],
+      "annotation_granularity": "Voxel",
+      "dataset_name": "iSeg-2019",
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ]
+    },
+    "evidence_description": "Six-month infant cohort."
+  },
+  {
+    "evidence_id": "ev-76af13cb392055fb",
+    "verification_scope": "release",
+    "target_id": "r-89e25da7b35aff9f",
+    "verified_at": "2026-12-24",
+    "source_url": "https://tarheels.live/cseg2022/",
+    "source_title": "cSeg-2022",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "homepage_url": "https://tarheels.live/cseg2022/",
+      "input_structure": "Infant MRI",
+      "output_structure": "Cerebellum segmentation",
+      "sample_representation": "Infant MRI + Cerebellum segmentation",
+      "original_tasks": [
+        "Segmentation"
+      ],
+      "annotation_type": [
+        "Cerebellum segmentation"
+      ],
+      "annotation_granularity": "Voxel",
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ]
+    },
+    "evidence_description": "Cross-time-point cerebellum challenge."
+  },
+  {
+    "evidence_id": "ev-da0031d6297dabbe",
+    "verification_scope": "release",
+    "target_id": "r-c2c1051367a37b8f",
+    "verified_at": "2026-12-24",
+    "source_url": "https://fcon_1000.projects.nitrc.org/indi/CoRR/html/bnu_1.html",
+    "source_title": "BNU 1 - Beijing Normal University (He, Lin) — Consortium for Reliability and Reproducibility (CoRR) documentation",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "homepage_url": "https://fcon_1000.projects.nitrc.org/indi/CoRR/html/bnu_1.html",
+      "input_structure": "Two MRI sessions"
+    },
+    "evidence_description": "BNU-1 subset of C-BIRD with approximately six weeks between sessions."
+  },
+  {
+    "evidence_id": "ev-4499b5fd55ab9ca1",
+    "verification_scope": "release",
+    "target_id": "r-530be8944a4160da",
+    "verified_at": "2026-12-24",
+    "source_url": "https://project.inria.fr/IBC/",
+    "source_title": "Individual Brain Charting (IBC)",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "homepage_url": "https://project.inria.fr/IBC/",
+      "input_structure": "Functional MRI"
+    },
+    "evidence_description": "High-resolution functional cognitive mapping."
+  },
+  {
+    "evidence_id": "ev-2d8d193d82df1757",
+    "verification_scope": "release",
+    "target_id": "r-6a2d2a6dcdc9fee5",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.nitrc.org/projects/parktdi",
+    "source_title": "NITRC: High-quality diffusion-weighted imaging of Parkinson's disease: Tool/Resource Info",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Parkinson disease"
+      ],
+      "homepage_url": "https://www.nitrc.org/projects/parktdi",
+      "input_structure": "Diffusion MRI",
+      "number_of_patients": 27
+    },
+    "evidence_description": "Matched controls are distinct from patients."
+  },
+  {
+    "evidence_id": "ev-44e4383cc375419c",
+    "verification_scope": "release",
+    "target_id": "r-3eb2c8907b071bfc",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.nitrc.org/projects/mgh_adcatlases/",
+    "source_title": "MGH Neonatal/Pediatric ADC Atlases",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "homepage_url": "https://www.nitrc.org/projects/mgh_adcatlases/",
+      "input_structure": "Age-stratified apparent diffusion coefficient atlases"
+    },
+    "evidence_description": "Ten age groups. Derived atlases are not individual observations."
+  },
+  {
+    "evidence_id": "ev-7993c0901a7bce93",
+    "verification_scope": "release",
+    "target_id": "r-6eb63a0c48cb918d",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.nature.com/articles/s41597-022-01875-5",
+    "source_title": "ISLES 2022: A multi-center magnetic resonance imaging stroke lesion segmentation dataset",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Ischaemic stroke"
+      ],
+      "publication_year": 2022,
+      "paper_url": "https://www.nature.com/articles/s41597-022-01875-5",
+      "input_structure": "Stroke MRI",
+      "output_structure": "Stroke lesion masks",
+      "sample_representation": "Stroke MRI + Stroke lesion masks",
+      "original_tasks": [
+        "Lesion segmentation"
+      ],
+      "annotation_type": [
+        "Stroke lesion masks"
+      ],
+      "annotation_granularity": "Voxel",
+      "dataset_name": "ISLES 2022",
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ]
+    },
+    "evidence_description": "Acute and subacute stroke segmentation."
+  },
+  {
+    "evidence_id": "ev-c3fb6cb4709bb168",
+    "verification_scope": "release",
+    "target_id": "r-b07e854778dc7ff8",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2012.00171/full",
+    "source_title": "Frontiers | 101 Labeled Brain Images and a Consistent Human Cortical Labeling Protocol",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "number_of_images": 101,
+      "input_structure": "T1 MRI",
+      "output_structure": "Cortical labels",
+      "publication_year": 2012,
+      "paper_url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2012.00171/full",
+      "dataset_name": "Mindboggle-101"
+    },
+    "evidence_description": "Includes 20 OASIS reliability subjects and five newly scanned participants."
+  },
+  {
+    "evidence_id": "ev-e35bc28ebb7e705c",
+    "verification_scope": "release",
+    "target_id": "r-e60170cbdf0b6d84",
+    "verified_at": "2026-12-24",
+    "source_url": "https://arxiv.org/abs/2201.02831",
+    "source_title": "[2201.02831] CrossMoDA 2021 challenge: Benchmark of Cross-Modality Domain Adaptation techniques for Vestibular Schwannoma and Cochlea Segmentation",
+    "source_type": "publication",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Vestibular schwannoma"
+      ],
+      "input_structure": "Labelled ceT1 and unlabelled high-resolution T2",
+      "output_structure": "Schwannoma and cochlea masks",
+      "original_tasks": [
+        "Cross-modality segmentation"
+      ],
+      "publication_year": 2022,
+      "paper_url": "https://arxiv.org/abs/2201.02831",
+      "dataset_name": "CrossMoDA2021"
+    },
+    "evidence_description": "Training contrasts are unpaired. Only ceT1 has training labels."
+  },
+  {
+    "evidence_id": "ev-820b754edd194ed4",
+    "verification_scope": "release",
+    "target_id": "r-27135cc79ffb41ab",
+    "verified_at": "2026-12-24",
+    "source_url": "https://arxiv.org/abs/2204.09573",
+    "source_title": "[2204.09573] Fetal Brain Tissue Annotation and Segmentation Challenge Results",
+    "source_type": "publication",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "input_structure": "Fetal brain MRI",
+      "output_structure": "Seven tissue masks",
+      "sample_representation": "Fetal brain MRI + Seven tissue masks",
+      "original_tasks": [
+        "Segmentation"
+      ],
+      "annotation_type": [
+        "Seven tissue masks"
+      ],
+      "annotation_granularity": "Voxel",
+      "publication_year": 2022,
+      "paper_url": "https://arxiv.org/abs/2204.09573",
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ],
+      "representation": [
+        "A3"
+      ]
+    },
+    "evidence_description": "Single-centre fetal segmentation."
+  },
+  {
+    "evidence_id": "ev-8b8bb22022d55c03",
+    "verification_scope": "release",
+    "target_id": "r-1a1667f80d94d55b",
+    "verified_at": "2026-12-24",
+    "source_url": "https://arxiv.org/abs/2402.09463",
+    "source_title": "[2402.09463] Multi-Center Fetal Brain Tissue Annotation (FeTA) Challenge 2022 Results",
+    "source_type": "publication",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "input_structure": "Fetal brain MRI",
+      "output_structure": "Multiclass tissue masks",
+      "sample_representation": "Fetal brain MRI + Multiclass tissue masks",
+      "original_tasks": [
+        "Segmentation"
+      ],
+      "annotation_type": [
+        "Multiclass tissue masks"
+      ],
+      "annotation_granularity": "Voxel",
+      "publication_year": 2024,
+      "paper_url": "https://arxiv.org/abs/2402.09463",
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ],
+      "representation": [
+        "A3"
+      ]
+    },
+    "evidence_description": "Two training centres and two additional unseen test centres."
+  },
+  {
+    "evidence_id": "ev-9bd6031dabc3a750",
+    "verification_scope": "release",
+    "target_id": "r-320c5602722fcaf1",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.med.upenn.edu/cbica/brats2019/tasks.html",
+    "source_title": "Multimodal Brain Tumor Segmentation Challenge 2019: Tasks | CBICA | Perelman School of Medicine at the University of Pennsylvania",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "original_tasks": [
+        "Tumour subregion segmentation",
+        "Overall survival prediction",
+        "Segmentation uncertainty estimation"
+      ]
+    },
+    "evidence_description": "Uncertainty maps are model outputs evaluated against segmentation references. Survival eligibility is separate."
+  },
+  {
+    "evidence_id": "ev-5e5a14d835f10b70",
+    "verification_scope": "release",
+    "target_id": "r-feee7d07a204cbf0",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.med.upenn.edu/cbica/brats2020/tasks.html",
+    "source_title": "Multimodal Brain Tumor Segmentation Challenge 2020: Tasks | CBICA | Perelman School of Medicine at the University of Pennsylvania",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "original_tasks": [
+        "Tumour subregion segmentation",
+        "Overall survival prediction",
+        "Segmentation uncertainty estimation"
+      ]
+    },
+    "evidence_description": "Uncertainty maps are model outputs evaluated against segmentation references. Survival eligibility is separate."
+  },
+  {
+    "evidence_id": "ev-dff291fb471fe500",
+    "verification_scope": "release",
+    "target_id": "r-838263c515b3336c",
+    "verified_at": "2026-12-24",
+    "source_url": "https://adni.loni.usc.edu/about/",
+    "source_title": "ADNI |  About ADNI",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "original_data_source": "ADNI longitudinal biomarker study"
+    },
+    "evidence_description": "ADNI1 structural protocols differ from later phases. Qualified users access QC-passing scans through IDA."
+  },
+  {
+    "evidence_id": "ev-4ce7024714cc36e9",
+    "verification_scope": "release",
+    "target_id": "r-b597e9518fe3e2a0",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/26275383/",
+    "source_title": "Assessing atrophy measurement techniques in dementia: Results from the MIRIAD atrophy challenge.",
+    "source_type": "publication",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Alzheimer disease"
+      ],
+      "number_of_patients": 46,
+      "input_structure": "Repeated structural MRI",
+      "original_tasks": [
+        "Atrophy measurement"
+      ]
+    },
+    "evidence_description": "Repeated scans over nine visits in the atrophy challenge."
+  },
+  {
+    "evidence_id": "ev-4b42ae83a063631f",
+    "verification_scope": "release",
+    "target_id": "r-2140db96f80ab8c7",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.nature.com/articles/s41597-021-00870-6",
+    "source_title": "The Amsterdam Open MRI Collection, a set of multimodal MRI datasets for individual difference analyses",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "input_structure": "Multimodal 3T MRI"
+    },
+    "evidence_description": "ID1000 is only one of three Amsterdam datasets."
+  },
+  {
+    "evidence_id": "ev-b51ec800e9e80c10",
+    "verification_scope": "release",
+    "target_id": "r-2aa1f9fff1da7bbf",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/34563682/",
+    "source_title": "Multiple sclerosis lesions segmentation from multiple experts: The MICCAI 2016 challenge dataset.",
+    "source_type": "publication",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Multiple sclerosis"
+      ],
+      "number_of_patients": 53,
+      "number_of_annotators": 7,
+      "input_structure": "FLAIR MRI",
+      "output_structure": "Consensus lesion masks",
+      "sample_representation": "FLAIR MRI + Consensus lesion masks",
+      "original_tasks": [
+        "Lesion segmentation"
+      ],
+      "annotation_type": [
+        "Consensus lesion masks"
+      ],
+      "annotation_granularity": "Voxel",
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ]
+    },
+    "evidence_description": "Seven experts delineated lesions with T2 checks."
+  },
+  {
+    "evidence_id": "ev-ae9a1637bc8e39fa",
+    "verification_scope": "release",
+    "target_id": "r-93e3fa1fb0f25ee0",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/42168373/",
+    "source_title": "Performances of experts and automated methods on new multiple sclerosis lesions detection: insights from the MSSeg2 challenge.",
+    "source_type": "publication",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Multiple sclerosis"
+      ],
+      "input_structure": "Serial FLAIR MRI pair",
+      "output_structure": "New lesion delineations",
+      "sample_representation": "Serial FLAIR MRI pair + New lesion delineations",
+      "original_tasks": [
+        "New lesion detection"
+      ],
+      "annotation_type": [
+        "New lesion delineations"
+      ],
+      "annotation_granularity": "Voxel",
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ]
+    },
+    "evidence_description": "New lesions require paired time points."
+  },
+  {
+    "evidence_id": "ev-6f196ddd57c074f6",
+    "verification_scope": "release",
+    "target_id": "r-fce90d488d7a76ec",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30908194/",
+    "source_title": "Standardized Assessment of Automatic Segmentation of White Matter Hyperintensities and Results of the WMH Segmentation Challenge.",
+    "source_type": "publication",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "White matter hyperintensities"
+      ],
+      "input_structure": "T1 and FLAIR MRI",
+      "output_structure": "White matter hyperintensity masks",
+      "sample_representation": "T1 and FLAIR MRI + White matter hyperintensity masks",
+      "original_tasks": [
+        "Segmentation"
+      ],
+      "annotation_type": [
+        "White matter hyperintensity masks"
+      ],
+      "annotation_granularity": "Voxel",
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ]
+    },
+    "evidence_description": "Manual training masks and multi-scanner testing."
+  },
+  {
+    "evidence_id": "ev-5abdc2edc5947c62",
+    "verification_scope": "release",
+    "target_id": "r-60a3d3d911ce92ab",
+    "verified_at": "2026-12-24",
+    "source_url": "https://arxiv.org/abs/2506.12006",
+    "source_title": "crossMoDA Challenge: Evolution of Cross-Modality Domain Adaptation Techniques for Vestibular Schwannoma and Cochlea Segmentation from 2021 to 2023",
+    "source_type": "publication",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "anatomical_region": [
+        "Brain"
+      ],
+      "disease": [
+        "Vestibular schwannoma"
+      ],
+      "original_tasks": [
+        "Segmentation",
+        "Koos grading"
+      ]
+    },
+    "evidence_description": "CrossMoDA series report describes changes in target definition."
+  },
+  {
+    "evidence_id": "ev-7489e636a25550d2",
+    "verification_scope": "release",
+    "target_id": "r-ef7dfd65bd2f21ed",
+    "verified_at": "2026-12-24",
+    "source_url": "https://arxiv.org/abs/2506.12006",
+    "source_title": "crossMoDA Challenge: Evolution of Cross-Modality Domain Adaptation Techniques for Vestibular Schwannoma and Cochlea Segmentation from 2021 to 2023",
+    "source_type": "publication",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "anatomical_region": [
+        "Brain"
+      ],
+      "disease": [
+        "Vestibular schwannoma"
+      ],
+      "original_tasks": [
+        "Tumour compartment segmentation"
+      ]
+    },
+    "evidence_description": "CrossMoDA series report describes changes in target definition."
+  },
+  {
+    "evidence_id": "ev-f72ebf11c0131f54",
+    "verification_scope": "release",
+    "target_id": "r-35f4d13d352886dd",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/27475911/",
+    "source_title": "ISLES 2015 - A public evaluation benchmark for ischemic stroke lesion segmentation from multispectral MRI.",
+    "source_type": "publication",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Ischaemic stroke"
+      ],
+      "original_tasks": [
+        "Subacute lesion segmentation",
+        "Stroke perfusion estimation"
+      ]
+    },
+    "evidence_description": "Distinct SISS and SPES subchallenges."
+  },
+  {
+    "evidence_id": "ev-67cf8df607847932",
+    "verification_scope": "release",
+    "target_id": "r-87f3d274c5811d97",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30271370/",
+    "source_title": "ISLES 2016 and 2017-Benchmarking Ischemic Stroke Lesion Outcome Prediction Based on Multispectral MRI.",
+    "source_type": "publication",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Ischaemic stroke"
+      ],
+      "publication_year": 2018,
+      "paper_url": "https://pubmed.ncbi.nlm.nih.gov/30271370/",
+      "original_tasks": [
+        "Lesion outcome prediction"
+      ]
+    },
+    "evidence_description": "Multispectral outcome prediction benchmark."
+  },
+  {
+    "evidence_id": "ev-0fbdddfb9efc9e9f",
+    "verification_scope": "release",
+    "target_id": "r-2bda49b8992f6294",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30271370/",
+    "source_title": "ISLES 2016 and 2017-Benchmarking Ischemic Stroke Lesion Outcome Prediction Based on Multispectral MRI.",
+    "source_type": "publication",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Ischaemic stroke"
+      ],
+      "publication_year": 2018,
+      "paper_url": "https://pubmed.ncbi.nlm.nih.gov/30271370/",
+      "original_tasks": [
+        "Lesion outcome prediction"
+      ]
+    },
+    "evidence_description": "Multispectral outcome prediction benchmark."
+  },
+  {
+    "evidence_id": "ev-02b1fb558109b830",
+    "verification_scope": "release",
+    "target_id": "r-2032c93538e2656c",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/30747911/",
+    "source_title": "A mind-brain-body dataset of MRI, EEG, cognition, emotion, and peripheral physiology in young and old adults.",
+    "source_type": "publication",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI",
+        "EEG"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ]
+    },
+    "evidence_description": "Cross-sectional Leipzig sample. Version-specific completeness unresolved."
+  },
+  {
+    "evidence_id": "ev-6527c64e0070b6f4",
+    "verification_scope": "release",
+    "target_id": "r-c2c74f5cf7f8e3f9",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/28491937/",
+    "source_title": "Longitudinal multiple sclerosis lesion segmentation data resource.",
+    "source_type": "publication",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "number_of_annotators": 2,
+      "disease": [
+        "Multiple sclerosis"
+      ],
+      "annotation_method": "Manual lesion segmentation"
+    },
+    "evidence_description": "Two expert raters outlined white matter lesions."
+  },
+  {
+    "evidence_id": "ev-6a955adc9d898930",
+    "verification_scope": "release",
+    "target_id": "r-8a3e76d9b614f1f8",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/34052465/",
+    "source_title": "Comparing methods of detecting and segmenting unruptured intracranial aneurysms on TOF-MRAS: The ADAM challenge.",
+    "source_type": "publication",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Unruptured intracranial aneurysm"
+      ],
+      "input_structure": "TOF-MRA and structural MRI",
+      "output_structure": "Aneurysm centre voxels | Aneurysm masks",
+      "sample_representation": "TOF-MRA and structural MRI + Aneurysm centre voxels | TOF-MRA and structural MRI + Aneurysm masks",
+      "original_tasks": [
+        "Detection",
+        "Segmentation"
+      ],
+      "annotation_type": [
+        "Aneurysm centre voxels",
+        "Aneurysm masks"
+      ],
+      "annotation_granularity": "Voxel",
+      "supervision": [
+        "B4"
+      ],
+      "target_capabilities": [
+        "C3"
+      ]
+    },
+    "evidence_description": "Image pairs include structural MRI and TOF angiography."
+  },
+  {
+    "evidence_id": "ev-9dbe52b84a3ce828",
+    "verification_scope": "release",
+    "target_id": "r-2402c29e3e05e0a6",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/34270123/",
+    "source_title": "MASiVar: Multisite, multiscanner, and multisubject acquisitions for studying variability in diffusion weighted MRI.",
+    "source_type": "publication",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "input_structure": "Diffusion MRI"
+    },
+    "evidence_description": "Three sites and four scanners."
+  },
+  {
+    "evidence_id": "ev-485f0b6f6c2f912e",
+    "verification_scope": "release",
+    "target_id": "r-b94babd602ee226a",
+    "verified_at": "2026-12-24",
+    "source_url": "https://openneuro.org/datasets/ds003604/",
+    "source_title": "A longitudinal neuroimaging dataset on language processing in children ages 5, 7, and 9 years old - OpenNeuro",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ]
+    },
+    "evidence_description": "OpenNeuro accession confirms imaging type. Version counts still require reconciliation."
+  },
+  {
+    "evidence_id": "ev-c58b39f155be1b10",
+    "verification_scope": "release",
+    "target_id": "r-e628ce91a3c6fadf",
+    "verified_at": "2026-12-24",
+    "source_url": "https://openneuro.org/datasets/ds003798/versions/1.0.5",
+    "source_title": "Caltech Conte Center - A multimodal data resource for exploring social cognition and decision-making. - OpenNeuro",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ]
+    },
+    "evidence_description": "OpenNeuro accession confirms imaging type. Version counts still require reconciliation."
+  },
+  {
+    "evidence_id": "ev-82773aaa4eb249b0",
+    "verification_scope": "release",
+    "target_id": "r-61ddece64d9a0f4f",
+    "verified_at": "2026-12-24",
+    "source_url": "https://openneuro.org/datasets/ds002843/versions/1.0.1",
+    "source_title": "Cognitive Training - OpenNeuro",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ]
+    },
+    "evidence_description": "OpenNeuro accession confirms imaging type. Version counts still require reconciliation."
+  },
+  {
+    "evidence_id": "ev-3811679450a92cc1",
+    "verification_scope": "release",
+    "target_id": "r-669b61bc57679ee5",
+    "verified_at": "2026-12-24",
+    "source_url": "https://openneuro.org/datasets/ds003653/versions/1.0.0",
+    "source_title": "Cortical myelin measured by the T1w/T2w ratio in individuals with depressive disorders and healthy controls - OpenNeuro",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ]
+    },
+    "evidence_description": "OpenNeuro accession confirms imaging type. Version counts still require reconciliation."
+  },
+  {
+    "evidence_id": "ev-8152cb0b5fb7f099",
+    "verification_scope": "release",
+    "target_id": "r-a24dc1ce6c99b065",
+    "verified_at": "2026-12-24",
+    "source_url": "https://openneuro.org/datasets/ds002320/versions/1.1.0/1.1.0",
+    "source_title": "Dynamic_Passive_Threat - OpenNeuro",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ]
+    },
+    "evidence_description": "OpenNeuro accession confirms imaging type. Version counts still require reconciliation."
+  },
+  {
+    "evidence_id": "ev-f987c7d7b0248b11",
+    "verification_scope": "release",
+    "target_id": "r-fbb1163361c76c99",
+    "verified_at": "2026-12-24",
+    "source_url": "https://openneuro.org/datasets/ds001747/versions/1.1.0/metadata",
+    "source_title": "Exploring the Resting State Neural Activity of Monolinguals and Late and Early Bilinguals - OpenNeuro",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ]
+    },
+    "evidence_description": "OpenNeuro accession confirms imaging type. Version counts still require reconciliation."
+  },
+  {
+    "evidence_id": "ev-0bc867070e577dbe",
+    "verification_scope": "release",
+    "target_id": "r-9c19810f8663de18",
+    "verified_at": "2026-12-24",
+    "source_url": "https://openneuro.org/datasets/ds003592/versions/1.0.10",
+    "source_title": "Neurocognitive aging data release with behavioral, structural, and multi-echo functional MRI measures - OpenNeuro",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ]
+    },
+    "evidence_description": "OpenNeuro accession confirms imaging type. Version counts still require reconciliation."
+  },
+  {
+    "evidence_id": "ev-8c398673525b0ff3",
+    "verification_scope": "release",
+    "target_id": "r-2b87f046951ee2cf",
+    "verified_at": "2026-12-24",
+    "source_url": "https://openneuro.org/datasets/ds003346/versions/1.1.1",
+    "source_title": "SUDMEX_CONN: The Mexican dataset of cocaine use disorder patients. - OpenNeuro",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ]
+    },
+    "evidence_description": "OpenNeuro accession confirms imaging type. Version counts still require reconciliation."
+  },
+  {
+    "evidence_id": "ev-96ced4ea77ff3749",
+    "verification_scope": "release",
+    "target_id": "r-f05ea2bd34e9d5eb",
+    "verified_at": "2026-12-24",
+    "source_url": "https://openneuro.org/datasets/ds001461",
+    "source_title": "rsfMRI_comrobidity-SmokingandSchizophrenia - OpenNeuro",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ]
+    },
+    "evidence_description": "OpenNeuro accession confirms imaging type. Version counts still require reconciliation."
+  },
+  {
+    "evidence_id": "ev-11ecfd8af09b1203",
+    "verification_scope": "release",
+    "target_id": "r-c9dd87a1b9fc4d07",
+    "verified_at": "2026-12-24",
+    "source_url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds001486/master/README",
+    "source_title": "ds001486 OpenNeuro README",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "input_structure": "Task BOLD imaging"
+    },
+    "evidence_description": "Repository README describes acquisition. Release snapshot not independently matched."
+  },
+  {
+    "evidence_id": "ev-fd5d66f402e53d6f",
+    "verification_scope": "release",
+    "target_id": "r-d0dca17bf5fbfdb5",
+    "verified_at": "2026-12-24",
+    "source_url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds000258/master/README",
+    "source_title": "ds000258 OpenNeuro README",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "input_structure": "Four-echo resting-state BOLD MRI"
+    },
+    "evidence_description": "Repository README describes acquisition. Release snapshot not independently matched."
+  },
+  {
+    "evidence_id": "ev-76e575694009b0bf",
+    "verification_scope": "release",
+    "target_id": "r-6e1f7769149b77c5",
+    "verified_at": "2026-12-24",
+    "source_url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds002345/master/README",
+    "source_title": "ds002345 OpenNeuro README",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "input_structure": "Auditory story-listening fMRI"
+    },
+    "evidence_description": "Repository README describes acquisition. Release snapshot not independently matched."
+  },
+  {
+    "evidence_id": "ev-7759c44dbabfd589",
+    "verification_scope": "release",
+    "target_id": "r-08b3d9696c3c3a1b",
+    "verified_at": "2026-12-24",
+    "source_url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds003826/master/README",
+    "source_title": "ds003826 OpenNeuro README",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "input_structure": "Structural T1 MRI"
+    },
+    "evidence_description": "Repository README describes acquisition. Release snapshot not independently matched."
+  },
+  {
+    "evidence_id": "ev-4a81a2a08e7c67f8",
+    "verification_scope": "release",
+    "target_id": "r-fdee3eb64e35adb2",
+    "verified_at": "2026-12-24",
+    "source_url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds000201/master/README",
+    "source_title": "ds000201 OpenNeuro README",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "input_structure": "Task fMRI"
+    },
+    "evidence_description": "Repository README describes acquisition. Release snapshot not independently matched."
+  },
+  {
+    "evidence_id": "ev-9c2d68dbf6b4c1ed",
+    "verification_scope": "release",
+    "target_id": "r-f6c2b9bd91113fd3",
+    "verified_at": "2026-12-24",
+    "source_url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds000202/master/README",
+    "source_title": "ds000202 OpenNeuro README",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "input_structure": "Anatomical T1 MRI"
+    },
+    "evidence_description": "Repository README describes acquisition. Release snapshot not independently matched."
+  },
+  {
+    "evidence_id": "ev-aa6401d26fe62e90",
+    "verification_scope": "release",
+    "target_id": "r-fe4311546ab147cb",
+    "verified_at": "2026-12-24",
+    "source_url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds000243/master/README",
+    "source_title": "ds000243 OpenNeuro README",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "input_structure": "Functional MRI"
+    },
+    "evidence_description": "Repository README describes acquisition. Release snapshot not independently matched."
+  },
+  {
+    "evidence_id": "ev-ebf1d382f69f4c32",
+    "verification_scope": "release",
+    "target_id": "r-3ace89f8f1057c4c",
+    "verified_at": "2026-12-24",
+    "source_url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds003949/master/README",
+    "source_title": "ds003949 OpenNeuro README",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Brain aneurysm"
+      ],
+      "number_of_patients": 157,
+      "input_structure": "Time-of-flight MR angiography"
+    },
+    "evidence_description": "Lausanne University Hospital. The control group is counted separately."
+  },
+  {
+    "evidence_id": "ev-325bb3c9e258b013",
+    "verification_scope": "release",
+    "target_id": "r-2032c93538e2656c",
+    "verified_at": "2026-12-24",
+    "source_url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds000221/master/README",
+    "source_title": "ds000221 OpenNeuro README",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "input_structure": "Quantitative T1 and 15-minute resting-state fMRI"
+    },
+    "evidence_description": "The paper and repository describe different populations. No date-based inference of expansion."
+  },
+  {
+    "evidence_id": "ev-a7e341aa37e96828",
+    "verification_scope": "release",
+    "target_id": "r-b8dc0a5e7afe0a13",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/acns0332/",
+    "source_title": "ACNS0332 - The Cancer Imaging Archive (TCIA)",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI",
+        "CT"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Medulloblastoma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/acns0332/",
+      "dataset_name": "ACNS0332"
+    },
+    "evidence_description": "Source-specific archive or analysis population. No cross-study deduplication."
+  },
+  {
+    "evidence_id": "ev-3d87b2636780fe06",
+    "verification_scope": "release",
+    "target_id": "r-16b9e1113d559c18",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/lgg-1p19qdeletion/",
+    "source_title": "LGG-1P19QDELETION - The Cancer Imaging Archive (TCIA)",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Low grade glioma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/lgg-1p19qdeletion/",
+      "annotation_type": [
+        "FISH 1p/19q result",
+        "Segmentation"
+      ],
+      "dataset_name": "LGG-1p19qDeletion"
+    },
+    "evidence_description": "Source-specific archive or analysis population. No cross-study deduplication."
+  },
+  {
+    "evidence_id": "ev-7d44cef97e58242e",
+    "verification_scope": "release",
+    "target_id": "r-122c585cc8473fe7",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/tcga-gbm-qi-radiogenomics/",
+    "source_title": "TCGA-GBM-QI-RADIOGENOMICS - The Cancer Imaging Archive (TCIA)",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioblastoma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/analysis-result/tcga-gbm-qi-radiogenomics/",
+      "number_of_patients": 55,
+      "annotation_type": [
+        "Tumour segmentation"
+      ],
+      "dataset_name": "TCGA-GBM-QI-Radiogenomics"
+    },
+    "evidence_description": "Source-specific archive or analysis population. No cross-study deduplication."
+  },
+  {
+    "evidence_id": "ev-e4975f47116e605f",
+    "verification_scope": "release",
+    "target_id": "r-4f92b1645cde1316",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/tcga-lgg-mask/",
+    "source_title": "TCGA-LGG-MASK - The Cancer Imaging Archive (TCIA)",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Low grade glioma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/analysis-result/tcga-lgg-mask/",
+      "number_of_patients": 108,
+      "data_format": "MATLAB",
+      "output_structure": "Tumour ROI masks",
+      "dataset_name": "TCGA-LGG-Mask"
+    },
+    "evidence_description": "Source-specific archive or analysis population. No cross-study deduplication."
+  },
+  {
+    "evidence_id": "ev-571bd50c12e63c94",
+    "verification_scope": "release",
+    "target_id": "r-f02aefb5324e15c3",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/gbm-mr-ner-outcomes/",
+    "source_title": "GBM-MR-NER-OUTCOMES - The Cancer Imaging Archive (TCIA)",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioblastoma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/analysis-result/gbm-mr-ner-outcomes/",
+      "original_tasks": [
+        "Outcome prediction"
+      ],
+      "dataset_name": "GBM-MR-NER-Outcomes"
+    },
+    "evidence_description": "Source-specific archive or analysis population. No cross-study deduplication."
+  },
+  {
+    "evidence_id": "ev-d5f02e0f2bd80127",
+    "verification_scope": "release",
+    "target_id": "r-67545bd480fb4a89",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/meningioma-seg-class/",
+    "source_title": "MENINGIOMA-SEG-CLASS - The Cancer Imaging Archive (TCIA)",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Meningioma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/collection/meningioma-seg-class/",
+      "number_of_patients": 96,
+      "dataset_name": "Meningioma-SEG-CLASS"
+    },
+    "evidence_description": "Source-specific archive or analysis population. No cross-study deduplication."
+  },
+  {
+    "evidence_id": "ev-c886aa4c2d670efc",
+    "verification_scope": "release",
+    "target_id": "r-be3bea66e40757ba",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/dicom-glioma-seg/",
+    "source_title": "DICOM-GLIOMA-SEG - The Cancer Imaging Archive (TCIA)",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Glioma"
+      ],
+      "homepage_url": "https://www.cancerimagingarchive.net/analysis-result/dicom-glioma-seg/",
+      "data_format": "DICOM SEG",
+      "input_structure": "Atlas-space NIfTI labels",
+      "output_structure": "Patient-space segmentations",
+      "release_year": 2020,
+      "dataset_name": "DICOM-Glioma-SEG"
+    },
+    "evidence_description": "The transformation restores patient orientation and resolution."
+  },
+  {
+    "evidence_id": "ev-815479586f9ef48f",
+    "verification_scope": "release",
+    "target_id": "r-8c52ac3fde12a5c1",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/acns0332-tumor-annotations/",
+    "source_title": "ACNS0332-TUMOR-ANNOTATIONS - The Cancer Imaging Archive (TCIA)",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "anatomical_region": [
+        "Brain",
+        "Spine"
+      ],
+      "annotation_type": [
+        "Segmentations",
+        "Seed points",
+        "Negative findings"
+      ],
+      "data_format": "DICOM SEG and RTSTRUCT"
+    },
+    "evidence_description": "Longitudinal paediatric tumour annotations. Removed files are not a reference count."
+  },
+  {
+    "evidence_id": "ev-61d5eabba32bf96e",
+    "verification_scope": "release",
+    "target_id": "r-1b77cb8952b14905",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4680055/",
+    "source_title": "MRBrainS Challenge: Online Evaluation Framework for Brain Image Segmentation in 3T MRI Scans",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "original_tasks": [
+        "Brain segmentation"
+      ]
+    },
+    "evidence_description": "Online segmentation evaluation in 3T MRI."
+  },
+  {
+    "evidence_id": "ev-a0449652294ed681",
+    "verification_scope": "release",
+    "target_id": "r-d1b673d0d0e76733",
+    "verified_at": "2026-12-24",
+    "source_url": "https://mrbrains18.isi.uu.nl/index.html",
+    "source_title": "MR Brain Segmentation Challenge 2018 Data",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "annotation_type": [
+        "Manual anatomical segmentation"
+      ],
+      "original_tasks": [
+        "Brain segmentation"
+      ]
+    },
+    "evidence_description": "The challenge describes revision and extension of MRBrainS13."
+  },
+  {
+    "evidence_id": "ev-bd0b15cb56714b54",
+    "verification_scope": "release",
+    "target_id": "r-e0fc220b1672f277",
+    "verified_at": "2026-12-24",
+    "source_url": "https://arxiv.org/abs/2208.07167",
+    "source_title": "Where is VALDO? VAscular Lesions Detection and segmentatiOn challenge at MICCAI 2021",
+    "source_type": "publication",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "anatomical_region": [
+        "Brain"
+      ],
+      "original_tasks": [
+        "Perivascular space assessment",
+        "Microbleed assessment",
+        "Lacune assessment"
+      ]
+    },
+    "evidence_description": "VALDO separates three vascular lesion targets."
+  },
+  {
+    "evidence_id": "ev-c7b13b6554fa1114",
+    "verification_scope": "release",
+    "target_id": "r-c13fbc83916b1cea",
+    "verified_at": "2026-12-24",
+    "source_url": "https://arxiv.org/abs/2411.09593",
+    "source_title": "SMILE-UHURA Challenge -- Small Vessel Segmentation at Mesoscopic Scale from Ultra-High Resolution 7T Magnetic Resonance Angiograms",
+    "source_type": "publication",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "input_structure": "7T MR angiography",
+      "original_tasks": [
+        "Small vessel segmentation"
+      ]
+    },
+    "evidence_description": "Separate hidden 7T evaluation set."
+  },
+  {
+    "evidence_id": "ev-8817b6b227a69ebe",
+    "verification_scope": "release",
+    "target_id": "r-0646ba6a9af7aebc",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.isles-challenge.org/ISLES2018/",
+    "source_title": "ISLES: Ischemic Stroke Lesion Segmentation Challenge 2018",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "CT",
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Stroke"
+      ],
+      "number_of_patients": 103,
+      "annotation_type": [
+        "Expert segmentation"
+      ]
+    },
+    "evidence_description": "Diffusion MRI informs the reference. Do not treat all available modalities as predictors."
+  },
+  {
+    "evidence_id": "ev-6e06b441ce856c5f",
+    "verification_scope": "release",
+    "target_id": "r-7622242540ddf041",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.nature.com/articles/s41597-019-0113-7",
+    "source_title": "fMRI data of mixed gambles from the Neuroimaging Analysis Replication and Prediction Study",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "input_structure": "Task fMRI"
+    },
+    "evidence_description": "Mixed-gambles experiment."
+  },
+  {
+    "evidence_id": "ev-320ed0ed9f4318ea",
+    "verification_scope": "release",
+    "target_id": "r-ec396a371de5d929",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.nature.com/articles/s41597-020-00680-2",
+    "source_title": "A naturalistic neuroimaging database for understanding the brain using ecological stimuli",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "input_structure": "Naturalistic movie fMRI"
+    },
+    "evidence_description": "Film viewing with behavioural testing."
+  },
+  {
+    "evidence_id": "ev-8c7d992bc8c7fb2b",
+    "verification_scope": "release",
+    "target_id": "r-8a346d177f5f4258",
+    "verified_at": "2026-12-24",
+    "source_url": "https://bonbid-hie2023.grand-challenge.org/data/",
+    "source_title": "Hypoxic Ischemic Encephalopathy Lesion Segmentation Challenge - Grand Challenge",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "input_structure": "Skull-stripped ADC map",
+      "original_tasks": [
+        "Lesion prediction"
+      ]
+    },
+    "evidence_description": "Challenge provides skull-stripped ADC maps."
+  },
+  {
+    "evidence_id": "ev-2710dda9b9a424db",
+    "verification_scope": "release",
+    "target_id": "r-b10775e547b0c154",
+    "verified_at": "2026-12-24",
+    "source_url": "https://brainptm-2021.grand-challenge.org/",
+    "source_title": "BrainPTM 2021 - Grand Challenge",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "original_tasks": [
+        "Tract mapping"
+      ]
+    },
+    "evidence_description": "Presurgical white matter tract mapping."
+  },
+  {
+    "evidence_id": "ev-a564aea37072d59d",
+    "verification_scope": "release",
+    "target_id": "r-fc1023f7c3366e4b",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/analysis-result/tcga-gbm-radiogenomics/",
+    "source_title": "TCGA-GBM-RADIOGENOMICS - The Cancer Imaging Archive (TCIA)",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "disease": [
+        "Glioblastoma"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "annotation_type": [
+        "Radiologist image feature assessment"
+      ]
+    },
+    "evidence_description": "Radiologist assessments linked to TCGA-GBM."
+  },
+  {
+    "evidence_id": "ev-3f1de5a16d66a652",
+    "verification_scope": "release",
+    "target_id": "r-e282c4ea945773a5",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/34237442/",
+    "source_title": "On the generalizability of diffusion MRI signal representations across acquisition parameters, sequences and tissue types: Chronicles of the MEMENTO challenge.",
+    "source_type": "publication",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "input_structure": "Subsampled diffusion MRI",
+      "output_structure": "Held-out signal measurements"
+    },
+    "evidence_description": "Predict held-out diffusion signals across encoding parameters."
+  },
+  {
+    "evidence_id": "ev-08a42b1b8665ca2e",
+    "verification_scope": "release",
+    "target_id": "r-d51a8261aba64800",
+    "verified_at": "2026-12-24",
+    "source_url": "https://cause07.grand-challenge.org/",
+    "source_title": "CAUSE07 - Grand Challenge",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "original_tasks": [
+        "Caudate segmentation"
+      ],
+      "dataset_name": "CAUSE07"
+    },
+    "evidence_description": "Caudate segmentation challenge."
+  },
+  {
+    "evidence_id": "ev-355a1543ca6d2c79",
+    "verification_scope": "release",
+    "target_id": "r-0ee616ee4e1f8d21",
+    "verified_at": "2026-12-24",
+    "source_url": "https://tianchi.aliyun.com/dataset/127459",
+    "source_title": "braimMRI_数据集-阿里云天池",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "dataset_name": "braimMRI",
+      "homepage_url": "https://tianchi.aliyun.com/dataset/127459"
+    },
+    "evidence_description": "Catalogue name only. The page did not establish anatomy, labels or a cohort count."
+  },
+  {
+    "evidence_id": "ev-1658588587e5fac9",
+    "verification_scope": "release",
+    "target_id": "r-6c26baa8381ab00c",
+    "verified_at": "2026-12-24",
+    "source_url": "https://curious2022.grand-challenge.org/data/",
+    "source_title": "Brain shift with Intraoperative Ultrasound - Segmentation tasks - Grand Challenge",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI",
+        "Ultrasound"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Brain tumour"
+      ],
+      "input_structure": "Preoperative contrast T1 and FLAIR with intraoperative ultrasound",
+      "output_structure": "Ultrasound tumour and resection cavity masks",
+      "data_format": "NIfTI-1"
+    },
+    "evidence_description": "Shared coordinate frame. MRI and ultrasound category views must not be summed."
+  },
+  {
+    "evidence_id": "ev-0210a99e6c4d9c34",
+    "verification_scope": "release",
+    "target_id": "r-a3050ef01cf0ddb7",
+    "verified_at": "2026-12-24",
+    "source_url": "https://curious2022.grand-challenge.org/data/",
+    "source_title": "Brain shift with Intraoperative Ultrasound - Segmentation tasks - Grand Challenge",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI",
+        "Ultrasound"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Brain tumour"
+      ],
+      "input_structure": "Preoperative contrast T1 and FLAIR with intraoperative ultrasound",
+      "output_structure": "Ultrasound tumour and resection cavity masks",
+      "data_format": "NIfTI-1"
+    },
+    "evidence_description": "Shared coordinate frame. MRI and ultrasound category views must not be summed."
+  },
+  {
+    "evidence_id": "ev-24e89c7719f8b6a7",
+    "verification_scope": "release",
+    "target_id": "r-16e978e1adc56942",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.nitrc.org/frs/?group_id=825",
+    "source_title": "NITRC: Colin 3T/7T High-resolution Atlas: Tool/Resource Filelist",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "dataset_name": "Colin 3T/7T High-resolution Atlas",
+      "imaging_modality": [
+        "MRI"
+      ],
+      "release_year": 2014,
+      "input_structure": "3T and 7T MR images"
+    },
+    "evidence_description": "File release dated 5 June 2014."
+  },
+  {
+    "evidence_id": "ev-9ce0912b9db0b186",
+    "verification_scope": "release",
+    "target_id": "r-184ad65d75bb711e",
+    "verified_at": "2026-12-24",
+    "source_url": "https://realnoisemri.grand-challenge.org/",
+    "source_title": "RealNoiseMRI - Grand Challenge",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "input_structure": "Brain images and k-space",
+      "original_tasks": [
+        "MRI reconstruction"
+      ]
+    },
+    "evidence_description": "Protocol describes planned motion degradation for testing robustness."
+  },
+  {
+    "evidence_id": "ev-644ef9347d870102",
+    "verification_scope": "release",
+    "target_id": "r-fdfcf8b1eb6de88e",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.nitrc.org/projects/confrep2014",
+    "source_title": "NITRC: 3T MRI data set on structural brain-behavior correlations: Tool/Resource Info",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "input_structure": "3T T1 and diffusion MRI"
+    },
+    "evidence_description": "Structural imaging and behavioural data."
+  },
+  {
+    "evidence_id": "ev-fb8beff5fb0c2fcf",
+    "verification_scope": "release",
+    "target_id": "r-b50a72b3dbb7d183",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.cancerimagingarchive.net/collection/exact/",
+    "source_title": "EXACT - The Cancer Imaging Archive (TCIA)",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "licence": "CC BY 4.0",
+      "data_format": "DICOM",
+      "number_of_images": 6400,
+      "number_of_studies": 30,
+      "release_year": 2023,
+      "access_type": "TCIA Data Retriever"
+    },
+    "evidence_description": "The version 1 table includes 30 subjects. Verify anatomical coverage separately."
+  },
+  {
+    "evidence_id": "ev-e784b1aa24dc5a51",
+    "verification_scope": "release",
+    "target_id": "r-c8ef6efc138c055f",
+    "verified_at": "2026-12-24",
+    "source_url": "https://continuousregistration.grand-challenge.org/data/",
+    "source_title": "Continuous Registration - Grand Challenge",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "original_tasks": [
+        "Registration"
+      ],
+      "annotation_type": [
+        "Regional segmentation"
+      ]
+    },
+    "evidence_description": "Registration evaluation with anatomical labels."
+  },
+  {
+    "evidence_id": "ev-71f44b45da1b4c4f",
+    "verification_scope": "release",
+    "target_id": "r-2fb8fb960de88dd1",
+    "verified_at": "2026-12-24",
+    "source_url": "https://continuousregistration.grand-challenge.org/data/",
+    "source_title": "Continuous Registration - Grand Challenge",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "original_tasks": [
+        "Registration"
+      ],
+      "annotation_type": [
+        "Regional segmentation"
+      ]
+    },
+    "evidence_description": "Registration evaluation with anatomical labels."
+  },
+  {
+    "evidence_id": "ev-299d5a44175a7483",
+    "verification_scope": "release",
+    "target_id": "r-c111ba9e41d24dc9",
+    "verified_at": "2026-12-24",
+    "source_url": "https://continuousregistration.grand-challenge.org/data/",
+    "source_title": "Continuous Registration - Grand Challenge",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "original_tasks": [
+        "Registration"
+      ],
+      "annotation_type": [
+        "Regional segmentation"
+      ]
+    },
+    "evidence_description": "Registration evaluation with anatomical labels."
+  },
+  {
+    "evidence_id": "ev-4931b4b48d511e41",
+    "verification_scope": "release",
+    "target_id": "r-9015ab2c18f77521",
+    "verified_at": "2026-12-24",
+    "source_url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds003242/master/dataset_description.json",
+    "source_title": "raw.githubusercontent.com",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "licence": "CC0",
+      "imaging_modality": [
+        "MRI"
+      ],
+      "input_structure": "MRI during cue-induced craving task"
+    },
+    "evidence_description": "Within-subject craving experiment."
+  },
+  {
+    "evidence_id": "ev-5aee4d88cf6b601f",
+    "verification_scope": "release",
+    "target_id": "r-03cf100ce362e419",
+    "verified_at": "2026-12-24",
+    "source_url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds003469/master/dataset_description.json",
+    "source_title": "Speech disfluencies: Neurophysiological aspect in normal population",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "licence": "CC0"
+    },
+    "evidence_description": "OpenNeuro BIDS dataset description, version 1.0.0."
+  },
+  {
+    "evidence_id": "ev-6e6673283e16d57e",
+    "verification_scope": "release",
+    "target_id": "r-188fdf4916abfb04",
+    "verified_at": "2026-12-24",
+    "source_url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds000158/master/dataset_description.json",
+    "source_title": "Human Voice Areas",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "licence": "PDDL"
+    },
+    "evidence_description": "OpenNeuro BIDS dataset description, version 1.0.0."
+  },
+  {
+    "evidence_id": "ev-d9d25a34561f998e",
+    "verification_scope": "release",
+    "target_id": "r-d1312f099f6f9c65",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pure.royalholloway.ac.uk/en/publications/functional-organisation-for-verb-generation-in-children-with-deve/",
+    "source_title": "Functional organisation for verb generation in children with developmental language disorder",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "paper_url": "https://pure.royalholloway.ac.uk/en/publications/functional-organisation-for-verb-generation-in-children-with-deve/"
+    },
+    "evidence_description": "The study links the OpenNeuro accession. Cohort counts are not transferred."
+  },
+  {
+    "evidence_id": "ev-e35b733f6c62968e",
+    "verification_scope": "release",
+    "target_id": "r-490b6f2468f2646d",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.nature.com/articles/s41467-022-28323-7",
+    "source_title": "Constructing neural network models from brain data reveals representational transformations linked to adaptive behavior",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "paper_url": "https://www.nature.com/articles/s41467-022-28323-7"
+    },
+    "evidence_description": "The study links the OpenNeuro accession. Cohort counts are not transferred."
+  },
+  {
+    "evidence_id": "ev-3e5041d33a49589e",
+    "verification_scope": "release",
+    "target_id": "r-1a7fa6d06e7406e9",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.isi.uu.nl/research/challenges/neatbrains/",
+    "source_title": "NEATBrainS15",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "homepage_url": "https://www.isi.uu.nl/research/challenges/neatbrains/",
+      "original_tasks": [
+        "Brain segmentation"
+      ]
+    },
+    "evidence_description": "Comparison of neonatal and adult segmentation tasks."
+  },
+  {
+    "evidence_id": "ev-01d02fd20ed67234",
+    "verification_scope": "release",
+    "target_id": "r-9cc1433e14ddc44d",
+    "verified_at": "2026-12-24",
+    "source_url": "https://github.com/HaxbyLab/raiders_data",
+    "source_title": "Raider",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "homepage_url": "https://github.com/HaxbyLab/raiders_data",
+      "input_structure": "Movie viewing fMRI"
+    },
+    "evidence_description": "Naturalistic audiovisual stimulation in healthy adults."
+  },
+  {
+    "evidence_id": "ev-ba86da2f1ab082f5",
+    "verification_scope": "release",
+    "target_id": "r-4deb3d61db133e51",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.nitrc.org/projects/genr",
+    "source_title": "Generation R Pediatric MR Resources",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "input_structure": "Paediatric T1 template"
+    },
+    "evidence_description": "Age-specific T1 template. A template is not a scan per child."
+  },
+  {
+    "evidence_id": "ev-1c3520acb19d0964",
+    "verification_scope": "release",
+    "target_id": "r-c2a7b7afd27bf03d",
+    "verified_at": "2026-12-24",
+    "source_url": "https://aimi.stanford.edu/datasets/brainmetshare",
+    "source_title": "BrainMetShare | Center for Artificial Intelligence in Medicine & Imaging",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Brain metastases"
+      ],
+      "homepage_url": "https://aimi.stanford.edu/datasets/brainmetshare",
+      "number_of_studies": 156,
+      "input_structure": "Pre- and post-contrast brain MRI",
+      "original_tasks": [
+        "Metastasis detection",
+        "Metastasis segmentation"
+      ]
+    },
+    "evidence_description": "156 whole-brain studies. A study is not necessarily a distinct patient."
+  },
+  {
+    "evidence_id": "ev-aeff5c110b97120a",
+    "verification_scope": "release",
+    "target_id": "r-b6996e280ea5a920",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8452307/",
+    "source_title": "Developmental change in prefrontal cortex recruitment supports the emergence of value-guided memory",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8452307/"
+    },
+    "evidence_description": "Study links the OpenNeuro accession."
+  },
+  {
+    "evidence_id": "ev-93e19a02f1ed6dac",
+    "verification_scope": "release",
+    "target_id": "r-a7ac01e3859e2bcc",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.nature.com/articles/s41398-021-01367-x",
+    "source_title": "White matter deficits in cocaine use disorder: convergent evidence from in vivo diffusion tensor imaging and ex vivo proteomic analysis",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "paper_url": "https://www.nature.com/articles/s41398-021-01367-x"
+    },
+    "evidence_description": "Publication links the 1.0.0 accession."
+  },
+  {
+    "evidence_id": "ev-b07b1c0112aeb1d9",
+    "verification_scope": "release",
+    "target_id": "r-bb30825ca4329935",
+    "verified_at": "2026-12-24",
+    "source_url": "https://zenodo.org/records/6362313",
+    "source_title": "Medical Out-of-Distribution Analysis Challenge 2022",
+    "source_type": "publication",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "original_tasks": [
+        "Anomaly detection"
+      ]
+    },
+    "evidence_description": "Protocol proposes more than 600 scans per modality. Delivery and actual counts remain unresolved."
+  },
+  {
+    "evidence_id": "ev-522775a5212781b8",
+    "verification_scope": "release",
+    "target_id": "r-37412a8c01991b70",
+    "verified_at": "2026-12-24",
+    "source_url": "https://zenodo.org/records/7839970",
+    "source_title": "Cerebral artery segmentation Challenge",
+    "source_type": "publication",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "disease": [
+        "Intracranial arterial stenosis"
+      ],
+      "input_structure": "3D time-of-flight MR angiography",
+      "output_structure": "Arterial masks",
+      "sample_representation": "3D time-of-flight MR angiography + Arterial masks",
+      "original_tasks": [
+        "Cerebral artery segmentation"
+      ],
+      "annotation_type": [
+        "Arterial masks"
+      ],
+      "annotation_granularity": "Voxel"
+    },
+    "evidence_description": "Challenge design targets patients with symptomatic intracranial stenosis."
+  },
+  {
+    "evidence_id": "ev-656d0d4d27870835",
+    "verification_scope": "release",
+    "target_id": "r-66bb35ca2958bfc2",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39606717/",
+    "source_title": "MICCAI-CDMRI 2023 QuantConn Challenge Findings on Achieving Robust Quantitative Connectivity through Harmonized Preprocessing of Diffusion MRI.",
+    "source_type": "publication",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "imaging_modality": [
+        "MRI"
+      ],
+      "anatomical_region": [
+        "Brain"
+      ],
+      "medical_specialty": [
+        "Neuroradiology"
+      ],
+      "input_structure": "Diffusion MRI",
+      "original_tasks": [
+        "Quantitative connectivity harmonisation"
+      ],
+      "paper_url": "https://pubmed.ncbi.nlm.nih.gov/39606717/"
+    },
+    "evidence_description": "The challenge evaluates harmonisation of diffusion processing."
+  },
+  {
+    "evidence_id": "ev-a9af1a16ab8e8c09",
+    "verification_scope": "release",
+    "target_id": "r-bb080ec13730ca35",
+    "verified_at": "2026-12-24",
+    "source_url": "https://sites.wustl.edu/oasisbrains/request-access/",
+    "source_title": "Request Access | Open Access Series of Imaging Studies (OASIS) | Washington University in St. Louis",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "dataset_name": "OASIS-1",
+      "access_type": "Research request",
+      "licence": "OASIS Data Use Terms",
+      "licence_url": "https://sites.wustl.edu/oasisbrains/request-access/"
+    },
+    "evidence_description": "Three or four within-session T1 acquisitions per participant. Unverified edition dates and rights remain open where absent."
+  },
+  {
+    "evidence_id": "ev-0e012a49d6772e74",
+    "verification_scope": "release",
+    "target_id": "r-10f8601c1ba13fe3",
+    "verified_at": "2026-12-24",
+    "source_url": "https://sites.wustl.edu/oasisbrains/request-access/",
+    "source_title": "Request Access | Open Access Series of Imaging Studies (OASIS) | Washington University in St. Louis",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "dataset_name": "OASIS-2",
+      "access_type": "Research request",
+      "licence": "OASIS Data Use Terms",
+      "licence_url": "https://sites.wustl.edu/oasisbrains/request-access/"
+    },
+    "evidence_description": "At least two visits per participant separated by at least one year. Unverified edition dates and rights remain open where absent."
+  },
+  {
+    "evidence_id": "ev-1be1dc1d8d790ca6",
+    "verification_scope": "release",
+    "target_id": "r-00db7d2d668c6e7d",
+    "verified_at": "2026-12-24",
+    "source_url": "https://sites.wustl.edu/oasisbrains/request-access/",
+    "source_title": "Request Access | Open Access Series of Imaging Studies (OASIS) | Washington University in St. Louis",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "access_type": "Research request and NITRC account",
+      "licence": "OASIS Data Use Terms",
+      "licence_url": "https://sites.wustl.edu/oasisbrains/request-access/"
+    },
+    "evidence_description": "Knight ADRC retrospective compilation. The site subgroup counts sum to 1377, one below the headline. Unverified edition dates and rights remain open where absent."
+  },
+  {
+    "evidence_id": "ev-f0a8763e8c3b698b",
+    "verification_scope": "release",
+    "target_id": "r-00db7d2d668c6e7d",
+    "verified_at": "2026-12-24",
+    "source_url": "https://www.medrxiv.org/content/10.1101/2019.12.13.19014902v1.full.pdf#page=19",
+    "source_title": "OASIS-3: Longitudinal Neuroimaging, Clinical, and Cognitive Dataset for Normal Aging and Alzheimer Disease",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "publication_year": 2019,
+      "paper_url": "https://www.medrxiv.org/content/10.1101/2019.12.13.19014902v1.full.pdf#page=19"
+    },
+    "evidence_description": "Knight ADRC retrospective compilation. The site subgroup counts sum to 1377, one below the headline. Unverified edition dates and rights remain open where absent."
+  },
+  {
+    "evidence_id": "ev-6fa003c41a3683ce",
+    "verification_scope": "release",
+    "target_id": "r-838263c515b3336c",
+    "verified_at": "2026-12-24",
+    "source_url": "https://adni.loni.usc.edu/data-samples/adni-data/",
+    "source_title": "ADNI |  ADNI Data",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "licence": "ADNI Data Use Agreement",
+      "licence_url": "https://adni.loni.usc.edu/data-samples/adni-data/"
+    },
+    "evidence_description": "ADNI1 structural protocols differ from later phases. Qualified users access QC-passing scans through IDA. Unverified edition dates and rights remain open where absent."
+  },
+  {
+    "evidence_id": "ev-19c4bf9e1942328a",
+    "verification_scope": "release",
+    "target_id": "r-838263c515b3336c",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/",
+    "source_title": "A generalizable foundation model for analysis of human brain MRI",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Source for brain MRI foundation model research"
+      ]
+    },
+    "evidence_description": "ADNI1 structural protocols differ from later phases. Qualified users access QC-passing scans through IDA. Unverified edition dates and rights remain open where absent."
+  },
+  {
+    "evidence_id": "ev-59dd3e6f72e8fbf5",
+    "verification_scope": "release",
+    "target_id": "r-bb080ec13730ca35",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/",
+    "source_title": "A generalizable foundation model for analysis of human brain MRI",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Source for brain MRI foundation model research"
+      ]
+    },
+    "evidence_description": "Three or four within-session T1 acquisitions per participant. Unverified edition dates and rights remain open where absent."
+  },
+  {
+    "evidence_id": "ev-62a8f9e387e75ea3",
+    "verification_scope": "release",
+    "target_id": "r-10f8601c1ba13fe3",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/",
+    "source_title": "A generalizable foundation model for analysis of human brain MRI",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Source for brain MRI foundation model research"
+      ]
+    },
+    "evidence_description": "At least two visits per participant separated by at least one year. Unverified edition dates and rights remain open where absent."
+  },
+  {
+    "evidence_id": "ev-c51620d85bfd1283",
+    "verification_scope": "release",
+    "target_id": "r-00db7d2d668c6e7d",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/",
+    "source_title": "A generalizable foundation model for analysis of human brain MRI",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Source for brain MRI foundation model research"
+      ]
+    },
+    "evidence_description": "Knight ADRC retrospective compilation. The site subgroup counts sum to 1377, one below the headline. Unverified edition dates and rights remain open where absent."
+  },
+  {
+    "evidence_id": "ev-768902f5a7c28885",
+    "verification_scope": "release",
+    "target_id": "r-b597e9518fe3e2a0",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/",
+    "source_title": "A generalizable foundation model for analysis of human brain MRI",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Source for brain MRI foundation model research"
+      ]
+    },
+    "evidence_description": "Repeated scans over nine visits in the atrophy challenge."
+  },
+  {
+    "evidence_id": "ev-64493f90aa4692c3",
+    "verification_scope": "release",
+    "target_id": "r-3180689183756e97",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/",
+    "source_title": "A generalizable foundation model for analysis of human brain MRI",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Source for brain MRI foundation model research"
+      ]
+    },
+    "evidence_description": "Archive subjects across all listed components. MRI subset size may differ. Year uses the archive version 1 date."
+  },
+  {
+    "evidence_id": "ev-a84514cba9ae152a",
+    "verification_scope": "release",
+    "target_id": "r-2e03fb9192277705",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/",
+    "source_title": "A generalizable foundation model for analysis of human brain MRI",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Source for brain MRI foundation model research"
+      ]
+    },
+    "evidence_description": "Archive subjects across all listed components. MRI subset size may differ."
+  },
+  {
+    "evidence_id": "ev-f82fc4a174eed0be",
+    "verification_scope": "release",
+    "target_id": "r-2140db96f80ab8c7",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/",
+    "source_title": "A generalizable foundation model for analysis of human brain MRI",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Source for brain MRI foundation model research"
+      ]
+    },
+    "evidence_description": "ID1000 is only one of three Amsterdam datasets."
+  },
+  {
+    "evidence_id": "ev-7da9e9c40bf2be1a",
+    "verification_scope": "release",
+    "target_id": "r-b0a1aec386ed6147",
+    "verified_at": "2026-12-24",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/",
+    "source_title": "A generalizable foundation model for analysis of human brain MRI",
+    "source_type": "official_documentation",
+    "verification_method": "Review of source text (indexed excerpt)",
+    "verified_fields": {
+      "subsequent_tasks": [
+        "Source for brain MRI foundation model research"
+      ]
+    },
+    "evidence_description": "Nearly 600 MR images is approximate. Channels include T1, T2, PD, angiography and diffusion. Unverified edition dates and rights remain open where absent."
+  },
+  {
+    "evidence_id": "ev-1865550d2b707e01",
+    "verification_scope": "release",
+    "target_id": "r-27a8ccce7cc98ee7",
+    "verified_at": "2026-12-24",
+    "source_url": "https://github.com/OpenNeuroDatasets/ds002620",
+    "source_title": "GitHub - OpenNeuroDatasets/ds002620: OpenNeuro dataset · GitHub",
+    "source_type": "official_documentation",
+    "verification_method": "Review of article or official documentation",
+    "verified_fields": {
+      "paper_url": "https://doi.org/10.1101/867689"
+    },
+    "evidence_description": "The OpenNeuro README explicitly identifies the reappraisal preprint."
   }
 ]

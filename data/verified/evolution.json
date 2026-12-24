@@ -387,6 +387,98 @@
     "ZU": {
       "title": "FLARE21 data sources",
       "url": "https://flare.grand-challenge.org/Data/"
+    },
+    "Noaa": {
+      "title": "ADNI |  About ADNI",
+      "url": "https://adni.loni.usc.edu/about/"
+    },
+    "Ntp2": {
+      "title": "TADPOLE protocol",
+      "url": "https://arxiv.org/pdf/1805.03909"
+    },
+    "Ntr": {
+      "title": "[2001.09016] TADPOLE Challenge: Accurate Alzheimer's disease prediction through crowdsourced forecasting of future data",
+      "url": "https://arxiv.org/abs/2001.09016"
+    },
+    "Nh": {
+      "title": "1200 Subjects Data Release - Connectome",
+      "url": "https://www.humanconnectome.org/study/hcp-young-adult/document/1200-subjects-data-release"
+    },
+    "Nmg": {
+      "title": "Extensively Processed fMRI Data - Connectome",
+      "url": "https://hcp-db.humanconnectome.org/study/hcp-young-adult/document/extensively-processed-fmri-data-documentation"
+    },
+    "Nop": {
+      "title": "Open Access Series of Imaging Studies (OASIS): cross-sectional MRI data in young, middle aged, nondemented, and demented older adults - PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17714011/"
+    },
+    "Nmb1": {
+      "title": "Frontiers | 101 Labeled Brain Images and a Consistent Human Cortical Labeling Protocol",
+      "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2012.00171/full"
+    },
+    "Nlr": {
+      "title": "Learn2Reg",
+      "url": "https://arxiv.org/pdf/2112.04489"
+    },
+    "No2a": {
+      "title": "Open access series of imaging studies: longitudinal MRI data in nondemented and demented older adults.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19929323/"
+    },
+    "Nb": {
+      "title": "Multimodal Brain Tumor Segmentation Challenge 2020: Data | CBICA | Perelman School of Medicine at the University of Pennsylvania",
+      "url": "https://www.med.upenn.edu/cbica/brats2020/data.html"
+    },
+    "Nbr20": {
+      "title": "Multimodal Brain Tumor Segmentation Challenge 2020: Tasks | CBICA | Perelman School of Medicine at the University of Pennsylvania",
+      "url": "https://www.med.upenn.edu/cbica/brats2020/tasks.html"
+    },
+    "Ns": {
+      "title": "[2107.02314] The RSNA-ASNR-MICCAI BraTS 2021 Benchmark on Brain Tumor Segmentation and Radiogenomic Classification",
+      "url": "https://arxiv.org/abs/2107.02314"
+    },
+    "Nbb": {
+      "title": "The Brain Tumor Segmentation Challenge (2022 Continuous Updates & Generalizability Assessment)",
+      "url": "https://zenodo.org/records/6362180/files/TheBrainTumorSegmentationChallenge%282022ContinuousUpdates%26GeneralizabilityAssessment%29_03-16-2022_10-27-47.pdf?download=1#page=19"
+    },
+    "Nm": {
+      "title": "The Medical Segmentation Decathlon",
+      "url": "https://arxiv.org/pdf/2106.05735"
+    },
+    "N766": {
+      "title": "BraTS 2017",
+      "url": "https://www.med.upenn.edu/sbia/brats2017/data.html"
+    },
+    "Nb3": {
+      "title": "BraTS-PEDs 2023",
+      "url": "https://arxiv.org/pdf/2305.17033"
+    },
+    "Ni": {
+      "title": "IXI Dataset – Brain Development",
+      "url": "https://brain-development.org/ixi-dataset/"
+    },
+    "Nix": {
+      "title": "Medical image datasets - TorchIO",
+      "url": "https://docs.torchio.org/latest/datasets/"
+    },
+    "N838": {
+      "title": "BraTS-TCGA-GBM",
+      "url": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-gbm/"
+    },
+    "Nq924": {
+      "title": "DICOM-GLIOMA-SEG - The Cancer Imaging Archive (TCIA)",
+      "url": "https://www.cancerimagingarchive.net/analysis-result/dicom-glioma-seg/"
+    },
+    "N839": {
+      "title": "BraTS-TCGA-LGG",
+      "url": "https://www.cancerimagingarchive.net/analysis-result/brats-tcga-lgg/"
+    },
+    "No3y": {
+      "title": "OASIS-3: Longitudinal Neuroimaging, Clinical, and Cognitive Dataset for Normal Aging and Alzheimer Disease",
+      "url": "https://www.medrxiv.org/content/10.1101/2019.12.13.19014902v1.full.pdf#page=19"
+    },
+    "Noa3": {
+      "title": "OASIS Brains",
+      "url": "https://sites.wustl.edu/oasisbrains/home/oasis-3/"
     }
   },
   "cases": [
@@ -558,6 +650,42 @@
         "Which exact scans are shared by the two liver releases [ZB] [ZC]?",
         "How do the 20,460 volumes in the publication map to the 9,262 in distribution 1.1 [ZN] [ZO]?",
         "Which AMOS identifiers persist in the expanded challenge [ZL] [ZM]?"
+      ]
+    },
+    {
+      "id": "brain",
+      "title": "Brain MRI from repeated measurements to supervision",
+      "members": [
+        "neuro786",
+        "neuro749",
+        "neuro809",
+        "neurogroup",
+        "neuro724",
+        "neuro879",
+        "neuro727",
+        "neuro725",
+        "neuro761",
+        "neuro769",
+        "neuro770",
+        "neuro771",
+        "neuro765",
+        "neuro773",
+        "neuro766",
+        "neuro772",
+        "neuro775",
+        "neuro728",
+        "neuro810",
+        "neurotiny",
+        "neuro838",
+        "neuro924",
+        "neuro839",
+        "neuro726"
+      ],
+      "history": "ADNI tracked biomarkers [Noaa]. TADPOLE evaluated predictions against subsequent observations [Ntr]. The OASIS reliability series contributed to a cortical labelling resource [Nmb1]. The glioma benchmark reused selected early annotations while changing its tasks [Nb]. IXI and its compact teaching derivative are undated here [Ni] [Nix].",
+      "questions": [
+        "Which subjects recur across OASIS releases [Nop] [No2a]?",
+        "Which BraTS cases recur in the Decathlon [Nm]?",
+        "Which IXI scans were omitted from IXITiny [Nix]?"
       ]
     }
   ],
@@ -2324,6 +2452,489 @@
         2,
         4
       ]
+    },
+    {
+      "id": "neuro786",
+      "name": "ADNI",
+      "year": 2004,
+      "event": "Study launch",
+      "origin": "Longitudinal biomarker study",
+      "sample": "Serial MRI and clinical measures",
+      "supervision": "Cognitive assessments",
+      "objective": "Track disease progression",
+      "capability": "Track disease progression",
+      "observations": "ADNI1 structural protocols differ from later phases. Qualified users access QC-passing scans through IDA. Unverified edition dates and rights remain open where absent.",
+      "references": [
+        "Noaa"
+      ],
+      "inventory_release": "r-838263c515b3336c",
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "neuro749",
+      "name": "TADPOLE",
+      "year": 2018,
+      "event": "Protocol preprint",
+      "origin": "ADNI visits",
+      "sample": "Visit feature history",
+      "supervision": "Subsequent clinical and volumetric measures",
+      "objective": "Forecast progression",
+      "capability": "Forecast progression",
+      "observations": "Forecasts use historical observations. D4 size was prospective in this protocol. Unverified edition dates and rights remain open where absent.",
+      "references": [
+        "Ntp2",
+        "Ntr"
+      ],
+      "inventory_release": "r-b2e3f1f0b2699937",
+      "position": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "neuro809",
+      "name": "HCP S1200",
+      "year": 2017,
+      "event": "Release",
+      "origin": "Healthy young adults",
+      "sample": "Structural and functional scans",
+      "supervision": "Behaviour and retest data",
+      "objective": "Characterise connectivity",
+      "capability": "Characterise connectivity",
+      "observations": "S1200 is a scoped Young Adult release within the HCP programme. Counts and date do not describe all HCP projects. Unverified edition dates and rights remain open where absent.",
+      "references": [
+        "Nh"
+      ],
+      "inventory_release": "r-fea2f16efb577a13",
+      "position": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "neurogroup",
+      "name": "HCP group averages",
+      "year": 2017,
+      "event": "Release",
+      "origin": "S1200",
+      "sample": "Group maps",
+      "supervision": "Effect sizes and connectivity",
+      "objective": "Population mapping",
+      "capability": "Population mapping",
+      "observations": "Different denominators across summaries",
+      "references": [
+        "Nmg"
+      ],
+      "inventory_release": null,
+      "position": [
+        3,
+        0
+      ]
+    },
+    {
+      "id": "neuro724",
+      "name": "OASIS-1",
+      "year": 2007,
+      "event": "Publication",
+      "origin": "Ageing cohort",
+      "sample": "Within-visit T1 repeats",
+      "supervision": "Clinical status",
+      "objective": "Cross-sectional analysis",
+      "capability": "Cross-sectional analysis",
+      "observations": "Three or four within-session T1 acquisitions per participant. Unverified edition dates and rights remain open where absent.",
+      "references": [
+        "Nop"
+      ],
+      "inventory_release": "r-bb080ec13730ca35",
+      "position": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "neuro879",
+      "name": "Mindboggle-101",
+      "year": 2012,
+      "event": "Publication",
+      "origin": "Multiple sources",
+      "sample": "T1 brain",
+      "supervision": "Cortical labels",
+      "objective": "Anatomical labelling",
+      "capability": "Anatomical labelling",
+      "observations": "Includes 20 OASIS reliability subjects and five newly scanned participants.",
+      "references": [
+        "Nmb1"
+      ],
+      "inventory_release": "r-b07e854778dc7ff8",
+      "position": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "neuro727",
+      "name": "Learn2Reg OASIS",
+      "year": 2021,
+      "event": "Challenge",
+      "origin": "OASIS cross-sectional",
+      "sample": "Pairs of brains",
+      "supervision": "35 structures",
+      "objective": "Registration",
+      "capability": "Registration",
+      "observations": "Labels assess correspondence between subjects. Pairs are not independent participants.",
+      "references": [
+        "Nlr"
+      ],
+      "inventory_release": "r-9e0dc3a1ac34744d",
+      "position": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "neuro725",
+      "name": "OASIS-2",
+      "year": 2010,
+      "event": "Publication",
+      "origin": "Older adults",
+      "sample": "Repeated MRI visits",
+      "supervision": "Clinical Dementia Rating",
+      "objective": "Longitudinal comparison",
+      "capability": "Longitudinal comparison",
+      "observations": "At least two visits per participant separated by at least one year. Unverified edition dates and rights remain open where absent.",
+      "references": [
+        "No2a"
+      ],
+      "inventory_release": "r-10f8601c1ba13fe3",
+      "position": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "neuro761",
+      "name": "BraTS 2012",
+      "year": 2012,
+      "event": "Challenge",
+      "origin": "Glioma imaging",
+      "sample": "MRI",
+      "supervision": "Expert masks",
+      "objective": "Tumour segmentation",
+      "capability": "Tumour segmentation",
+      "observations": "Expert contours reused in later editions. Unverified edition dates and rights remain open where absent.",
+      "references": [
+        "Nb"
+      ],
+      "inventory_release": "r-6d0e16727ad3de1e",
+      "position": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "neuro769",
+      "name": "BraTS 2020",
+      "year": 2020,
+      "event": "Challenge",
+      "origin": "Multisite glioma imaging",
+      "sample": "Four MRI sequences",
+      "supervision": "Masks and survival subset",
+      "objective": "Delineation, prognosis and uncertainty",
+      "capability": "Delineation, prognosis and uncertainty",
+      "observations": "Uncertainty maps are model outputs evaluated against segmentation references. Survival eligibility is separate. Unverified edition dates and rights remain open where absent.",
+      "references": [
+        "Nb",
+        "Nbr20"
+      ],
+      "inventory_release": "r-feee7d07a204cbf0",
+      "position": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "neuro770",
+      "name": "BraTS 2021",
+      "year": 2021,
+      "event": "Challenge",
+      "origin": "Multisite glioma imaging",
+      "sample": "Multiparametric MRI",
+      "supervision": "Masks or MGMT status",
+      "objective": "Segmentation and molecular classification",
+      "capability": "Segmentation and molecular classification",
+      "observations": "Task eligibility varies. No pooling across tasks or editions. Unverified edition dates and rights remain open where absent.",
+      "references": [
+        "Ns"
+      ],
+      "inventory_release": "r-389325d568023d7b",
+      "position": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "neuro771",
+      "name": "BraTS 2022 protocol",
+      "year": 2022,
+      "event": "Plan",
+      "origin": "2021 data and external cohorts",
+      "sample": "MRI",
+      "supervision": "Tumour labels",
+      "objective": "Assess transfer",
+      "capability": "Assess transfer",
+      "observations": "Protocol specifies 2021 training data and independent evaluation cohorts. Planned evaluation is not evidence of delivery. Unverified edition dates and rights remain open where absent.",
+      "references": [
+        "Nbb"
+      ],
+      "inventory_release": "r-423c2da854ccfd4f",
+      "position": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "neuro765",
+      "name": "BraTS 2016",
+      "year": 2016,
+      "event": "Challenge",
+      "origin": "TCIA",
+      "sample": "MRI",
+      "supervision": "Algorithm fusion",
+      "objective": "Tumour segmentation",
+      "capability": "Tumour segmentation",
+      "observations": "TCIA pre- and postoperative mixture with algorithm-fused masks. Excluded from the later curated series. Unverified edition dates and rights remain open where absent.",
+      "references": [
+        "Nb"
+      ],
+      "inventory_release": "r-813df8ecfefa7d84",
+      "position": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "neuro773",
+      "name": "MSD Brain",
+      "year": 2021,
+      "event": "Preprint",
+      "origin": "BraTS subsets",
+      "sample": "Four MRI sequences",
+      "supervision": "Subregion masks",
+      "objective": "General segmentation",
+      "capability": "General segmentation",
+      "observations": "The challenge describes 750 multiparametric examples across 19 institutions.",
+      "references": [
+        "Nm"
+      ],
+      "inventory_release": "r-743de744bac02da8",
+      "position": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "neuro766",
+      "name": "BraTS 2017",
+      "year": 2017,
+      "event": "Challenge",
+      "origin": "Multisite glioma imaging",
+      "sample": "Four MRI sequences",
+      "supervision": "Contours and survival",
+      "objective": "Segmentation and prognosis",
+      "capability": "Segmentation and prognosis",
+      "observations": "Task eligibility varies. No pooling across tasks or editions. Unverified edition dates and rights remain open where absent.",
+      "references": [
+        "N766"
+      ],
+      "inventory_release": "r-89edee14609910df",
+      "position": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "neuro772",
+      "name": "BraTS-PEDs",
+      "year": 2023,
+      "event": "Preprint",
+      "origin": "Paediatric centres",
+      "sample": "Structural MRI",
+      "supervision": "Tumour regions",
+      "objective": "Paediatric segmentation",
+      "capability": "Paediatric segmentation",
+      "observations": "Paediatric high-grade glioma segmentation on pre- and post-contrast T1, T2 and FLAIR. No extrapolation to adult tracks. Unverified edition dates and rights remain open where absent.",
+      "references": [
+        "Nb3"
+      ],
+      "inventory_release": "r-364332e2efdba5ca",
+      "position": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "neuro775",
+      "name": "MSD Hippocampus",
+      "year": 2021,
+      "event": "Preprint",
+      "origin": "Vanderbilt",
+      "sample": "T1 region",
+      "supervision": "Anterior and posterior masks",
+      "objective": "Segmentation",
+      "capability": "Segmentation",
+      "observations": "The text reports 195 source images. Table counts refer to hippocampal volumes.",
+      "references": [
+        "Nm"
+      ],
+      "inventory_release": "r-c3f323eedc97d73b",
+      "position": [
+        0,
+        4
+      ]
+    },
+    {
+      "id": "neuro728",
+      "name": "Learn2Reg Hippo",
+      "year": 2020,
+      "event": "Challenge",
+      "origin": "MSD hippocampus",
+      "sample": "Pairs of regions",
+      "supervision": "Anatomical labels",
+      "objective": "Registration",
+      "capability": "Registration",
+      "observations": "Labels assess correspondence between subjects. Pairs are not independent participants.",
+      "references": [
+        "Nlr"
+      ],
+      "inventory_release": "r-70bdbad50fb56cae",
+      "position": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "neuro810",
+      "name": "IXI",
+      "year": "Undated",
+      "event": "Documentation",
+      "origin": "Healthy volunteers",
+      "sample": "Multisequence MRI",
+      "supervision": "No target established",
+      "objective": "Acquisition resource",
+      "capability": "Acquisition resource",
+      "observations": "Nearly 600 MR images is approximate. Channels include T1, T2, PD, angiography and diffusion. Unverified edition dates and rights remain open where absent.",
+      "references": [
+        "Ni"
+      ],
+      "inventory_release": "r-b0a1aec386ed6147",
+      "position": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "neurotiny",
+      "name": "IXITiny",
+      "year": "Undated",
+      "event": "Documentation",
+      "origin": "IXI",
+      "sample": "Reduced T1 image",
+      "supervision": "Brain mask",
+      "objective": "Brain segmentation",
+      "capability": "Brain segmentation",
+      "observations": "566 T1 images",
+      "references": [
+        "Nix"
+      ],
+      "inventory_release": null,
+      "position": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "neuro838",
+      "name": "BraTS-TCGA-GBM",
+      "year": 2017,
+      "event": "Archive version 1",
+      "origin": "TCGA glioma analyses",
+      "sample": "Coregistered preoperative MRI",
+      "supervision": "Corrected labels and radiomics",
+      "objective": "Tumour phenotyping",
+      "capability": "Spatial localisation",
+      "observations": "Preoperative MRI with segmentation labels and radiomic features. Year uses the archive version 1 date.",
+      "references": [
+        "N838"
+      ],
+      "inventory_release": "r-e1007e75608c624f",
+      "position": [
+        0,
+        -1
+      ]
+    },
+    {
+      "id": "neuro924",
+      "name": "DICOM-Glioma-SEG",
+      "year": 2020,
+      "event": "Archive version 1",
+      "origin": "TCGA glioma analyses",
+      "sample": "Patient-space masks",
+      "supervision": "DICOM SEG",
+      "objective": "Restore source coordinates",
+      "capability": "Spatial localisation",
+      "observations": "The transformation restores patient orientation and resolution. Year uses the archive version 1 date.",
+      "references": [
+        "Nq924"
+      ],
+      "inventory_release": "r-be3bea66e40757ba",
+      "position": [
+        1,
+        -1
+      ]
+    },
+    {
+      "id": "neuro839",
+      "name": "BraTS-TCGA-LGG",
+      "year": 2017,
+      "event": "Archive version 1",
+      "origin": "TCGA glioma analyses",
+      "sample": "Coregistered preoperative MRI",
+      "supervision": "Corrected labels and radiomics",
+      "objective": "Tumour phenotyping",
+      "capability": "Spatial localisation",
+      "observations": "Preoperative MRI with segmentation labels and radiomic features. Year uses the archive version 1 date.",
+      "references": [
+        "N839"
+      ],
+      "inventory_release": "r-850fdab39ba5d432",
+      "position": [
+        2,
+        -1
+      ]
+    },
+    {
+      "id": "neuro726",
+      "name": "OASIS-3",
+      "year": 2019,
+      "event": "Preprint",
+      "origin": "Knight ADRC projects",
+      "sample": "Serial MRI and PET",
+      "supervision": "Clinical ratings and structural segmentations",
+      "objective": "Study ageing and dementia",
+      "capability": "Longitudinal phenotyping",
+      "observations": "2168 MR sessions in the preprint. Site inventory reports 2842.",
+      "references": [
+        "No3y",
+        "Noa3"
+      ],
+      "inventory_release": "r-00db7d2d668c6e7d",
+      "position": [
+        3,
+        -1
+      ]
     }
   ],
   "edges": [
@@ -3666,6 +4277,181 @@
         "ZU"
       ],
       "evidence": "The challenge lists this source among its adapted datasets."
+    },
+    {
+      "id": "E88",
+      "source": "neuro786",
+      "target": "neuro749",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Task reformulation",
+        "Multimodal integration",
+        "Benchmark construction"
+      ],
+      "references": [
+        "Ntr"
+      ],
+      "evidence": "ADNI histories support forecasts evaluated against newly observed visits."
+    },
+    {
+      "id": "E89",
+      "source": "neuro809",
+      "target": "neurogroup",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Task reformulation"
+      ],
+      "references": [
+        "Nmg"
+      ],
+      "evidence": "S1200 imaging is aggregated into group maps. No additional scans are implied."
+    },
+    {
+      "id": "E90",
+      "source": "neuro724",
+      "target": "neuro879",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Dataset combination"
+      ],
+      "references": [
+        "Nmb1"
+      ],
+      "evidence": "The authors identify 20 OASIS reliability subjects among several sources."
+    },
+    {
+      "id": "E91",
+      "source": "neuro724",
+      "target": "neuro727",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment",
+        "Benchmark construction"
+      ],
+      "references": [
+        "Nlr"
+      ],
+      "evidence": "Cross-sectional MRI is paired for registration with corrected regional labels."
+    },
+    {
+      "id": "E92",
+      "source": "neuro761",
+      "target": "neuro769",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Benchmark construction"
+      ],
+      "references": [
+        "Nb"
+      ],
+      "evidence": "The organisers document reuse of expert-labelled 2012 and 2013 data in the later series. The intersection is unquantified."
+    },
+    {
+      "id": "E93",
+      "source": "neuro770",
+      "target": "neuro771",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Benchmark construction"
+      ],
+      "references": [
+        "Nbb"
+      ],
+      "evidence": "The protocol specifies 2021 training data. Execution and participant overlap remain unverified."
+    },
+    {
+      "id": "E94",
+      "source": "neuro765",
+      "target": "neuro773",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Dataset combination",
+        "Benchmark construction"
+      ],
+      "references": [
+        "Nm"
+      ],
+      "evidence": "The authors report a subset of the 2016 and 2017 challenge data."
+    },
+    {
+      "id": "E95",
+      "source": "neuro766",
+      "target": "neuro773",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Dataset combination",
+        "Benchmark construction"
+      ],
+      "references": [
+        "Nm"
+      ],
+      "evidence": "The Decathlon draws on 2016 and 2017 data, without a case map."
+    },
+    {
+      "id": "E96",
+      "source": "neuro775",
+      "target": "neuro728",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Task reformulation",
+        "Benchmark construction"
+      ],
+      "references": [
+        "Nlr"
+      ],
+      "evidence": "The registration paper explicitly identifies prior Decathlon use. Publication dates differ from task dates."
+    },
+    {
+      "id": "E97",
+      "source": "neuro810",
+      "target": "neurotiny",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Annotation enrichment"
+      ],
+      "references": [
+        "Nix"
+      ],
+      "evidence": "TorchIO describes 566 reduced T1 images with brain segmentations."
+    },
+    {
+      "id": "E98",
+      "source": "neuro838",
+      "target": "neuro924",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Format conversion"
+      ],
+      "references": [
+        "Nq924"
+      ],
+      "evidence": "The archive identifies both preoperative analysis sets as sources of the DICOM conversions."
+    },
+    {
+      "id": "E99",
+      "source": "neuro839",
+      "target": "neuro924",
+      "relation": "derivation",
+      "status": "confirmed",
+      "types": [
+        "Format conversion"
+      ],
+      "references": [
+        "Nq924"
+      ],
+      "evidence": "The archive identifies both preoperative analysis sets as sources of the DICOM conversions."
     }
   ]
 }

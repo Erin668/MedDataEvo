@@ -15986,6 +15986,348 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-4e62bfdea57fd12c",
+    "release_id": "r-e60170cbdf0b6d84",
+    "subset_id": null,
+    "objective": "Cross-modality segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2201.02831",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2cef8850a7c17703",
+    "release_id": "r-60a3d3d911ce92ab",
+    "subset_id": null,
+    "objective": "Koos grading",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2506.12006",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-792481a7532cd647",
+    "release_id": "r-60a3d3d911ce92ab",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2506.12006",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-90fef486c3401310",
+    "release_id": "r-ef7dfd65bd2f21ed",
+    "subset_id": null,
+    "objective": "Tumour compartment segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2506.12006",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-7dc9b2565ca9ff54",
+    "release_id": "r-bb080ec13730ca35",
+    "subset_id": null,
+    "objective": "Source for brain MRI foundation model research",
+    "status": "subsequent",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-824c151d60147507",
+    "release_id": "r-10f8601c1ba13fe3",
+    "subset_id": null,
+    "objective": "Source for brain MRI foundation model research",
+    "status": "subsequent",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b33d8b32b708f811",
+    "release_id": "r-00db7d2d668c6e7d",
+    "subset_id": null,
+    "objective": "Source for brain MRI foundation model research",
+    "status": "subsequent",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-dc81d21e0ec334f7",
+    "release_id": "r-9e0dc3a1ac34744d",
+    "subset_id": null,
+    "objective": "Registration",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/2112.04489",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-8780800acf98baa0",
+    "release_id": "r-70bdbad50fb56cae",
+    "subset_id": null,
+    "objective": "Registration",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/2112.04489",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1f227ff52abd71a6",
+    "release_id": "r-b2e3f1f0b2699937",
+    "subset_id": null,
+    "objective": "Anatomical forecasting",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/1805.03909",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-02a0088f41cbdce1",
+    "release_id": "r-b2e3f1f0b2699937",
+    "subset_id": null,
+    "objective": "Cognitive forecasting",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/1805.03909",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-d539af20af69348c",
+    "release_id": "r-b2e3f1f0b2699937",
+    "subset_id": null,
+    "objective": "Diagnostic forecasting",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/1805.03909",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-aee94746c5e54875",
+    "release_id": "r-93e3fa1fb0f25ee0",
+    "subset_id": null,
+    "objective": "New lesion detection",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42168373/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f2b748fa6002a86d",
+    "release_id": "r-2aa1f9fff1da7bbf",
+    "subset_id": null,
+    "objective": "Lesion segmentation",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34563682/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-624797f6d70edddf",
+    "release_id": "r-35f4d13d352886dd",
+    "subset_id": null,
+    "objective": "Stroke perfusion estimation",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27475911/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-28fff5e41c8c0bd2",
+    "release_id": "r-35f4d13d352886dd",
+    "subset_id": null,
+    "objective": "Subacute lesion segmentation",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/27475911/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-7ad7b97ac932a9a7",
+    "release_id": "r-87f3d274c5811d97",
+    "subset_id": null,
+    "objective": "Lesion outcome prediction",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30271370/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b214d890bc815bcf",
+    "release_id": "r-2bda49b8992f6294",
+    "subset_id": null,
+    "objective": "Lesion outcome prediction",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30271370/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-506d7cf37930151b",
+    "release_id": "r-6eb63a0c48cb918d",
+    "subset_id": null,
+    "objective": "Lesion segmentation",
+    "status": "original",
+    "source": "https://www.nature.com/articles/s41597-022-01875-5",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3f72855348a017a9",
+    "release_id": "r-fce90d488d7a76ec",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30908194/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-0bcf6ba23325ed2f",
+    "release_id": "r-6d0e16727ad3de1e",
+    "subset_id": null,
+    "objective": "Tumour segmentation",
+    "status": "original",
+    "source": "https://www.med.upenn.edu/cbica/brats2020/data.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-4fd82167d9f20cc2",
+    "release_id": "r-fec89a5b5c2de718",
+    "subset_id": null,
+    "objective": "Tumour segmentation",
+    "status": "original",
+    "source": "https://www.med.upenn.edu/cbica/brats2020/data.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b99660d321128406",
+    "release_id": "r-d88ed9fe0dd748f4",
+    "subset_id": null,
+    "objective": "Tumour segmentation",
+    "status": "original",
+    "source": "https://www.med.upenn.edu/cbica/brats2020/data.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-43d673114bc6c129",
+    "release_id": "r-f93cf6105591be38",
+    "subset_id": null,
+    "objective": "Tumour segmentation",
+    "status": "original",
+    "source": "https://www.med.upenn.edu/cbica/brats2020/data.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-00a2822bb019e0c1",
+    "release_id": "r-813df8ecfefa7d84",
+    "subset_id": null,
+    "objective": "Tumour segmentation",
+    "status": "original",
+    "source": "https://www.med.upenn.edu/cbica/brats2020/data.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-a41fa34d1120519b",
+    "release_id": "r-89edee14609910df",
+    "subset_id": null,
+    "objective": "Overall survival prediction",
+    "status": "original",
+    "source": "https://www.med.upenn.edu/sbia/brats2017/data.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-132a382bcb387175",
+    "release_id": "r-89edee14609910df",
+    "subset_id": null,
+    "objective": "Tumour subregion segmentation",
+    "status": "original",
+    "source": "https://www.med.upenn.edu/sbia/brats2017/data.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3db49999edc39de0",
+    "release_id": "r-51271cf519f4dd14",
+    "subset_id": null,
+    "objective": "Overall survival prediction",
+    "status": "original",
+    "source": "https://www.med.upenn.edu/cbica/brats2018/data.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-088b3dabc7214803",
+    "release_id": "r-51271cf519f4dd14",
+    "subset_id": null,
+    "objective": "Tumour subregion segmentation",
+    "status": "original",
+    "source": "https://www.med.upenn.edu/cbica/brats2018/data.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3bfb19be2258275c",
+    "release_id": "r-320c5602722fcaf1",
+    "subset_id": null,
+    "objective": "Overall survival prediction",
+    "status": "original",
+    "source": "https://www.med.upenn.edu/cbica/brats2019/tasks.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-0aaab54b9f6c4ac2",
+    "release_id": "r-320c5602722fcaf1",
+    "subset_id": null,
+    "objective": "Segmentation uncertainty estimation",
+    "status": "original",
+    "source": "https://www.med.upenn.edu/cbica/brats2019/tasks.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-77c49eb9e6febb60",
+    "release_id": "r-320c5602722fcaf1",
+    "subset_id": null,
+    "objective": "Tumour subregion segmentation",
+    "status": "original",
+    "source": "https://www.med.upenn.edu/cbica/brats2019/tasks.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ec4adf15f00cb924",
+    "release_id": "r-feee7d07a204cbf0",
+    "subset_id": null,
+    "objective": "Overall survival prediction",
+    "status": "original",
+    "source": "https://www.med.upenn.edu/cbica/brats2020/tasks.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-df8c6330e76bfc0f",
+    "release_id": "r-feee7d07a204cbf0",
+    "subset_id": null,
+    "objective": "Segmentation uncertainty estimation",
+    "status": "original",
+    "source": "https://www.med.upenn.edu/cbica/brats2020/tasks.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1f428498f5ea69e9",
+    "release_id": "r-feee7d07a204cbf0",
+    "subset_id": null,
+    "objective": "Tumour subregion segmentation",
+    "status": "original",
+    "source": "https://www.med.upenn.edu/cbica/brats2020/tasks.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-74b6094a48779768",
+    "release_id": "r-389325d568023d7b",
+    "subset_id": null,
+    "objective": "MGMT classification",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2107.02314",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-a5b6347e23474bc8",
+    "release_id": "r-389325d568023d7b",
+    "subset_id": null,
+    "objective": "Tumour subregion segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2107.02314",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c8a7a14ffccdbbb2",
+    "release_id": "r-423c2da854ccfd4f",
+    "subset_id": null,
+    "objective": "Tumour segmentation",
+    "status": "original",
+    "source": "https://zenodo.org/records/6362180/files/TheBrainTumorSegmentationChallenge%282022ContinuousUpdates%26GeneralizabilityAssessment%29_03-16-2022_10-27-47.pdf?download=1#page=19",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-b00631b39cc32fde",
     "release_id": "r-743de744bac02da8",
     "subset_id": "sub-a6233766c4ea3cda",
@@ -15995,6 +16337,330 @@
     "subset_ids": [
       "sub-a6233766c4ea3cda"
     ]
+  },
+  {
+    "task_id": "t-2827d5b365494407",
+    "release_id": "r-c3f323eedc97d73b",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/2106.05735",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b831f69b522ee6f6",
+    "release_id": "r-27135cc79ffb41ab",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2204.09573",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-60bd0f8e8c912be4",
+    "release_id": "r-1a1667f80d94d55b",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2402.09463",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1b07341d04d46ed1",
+    "release_id": "r-838263c515b3336c",
+    "subset_id": null,
+    "objective": "Source for brain MRI foundation model research",
+    "status": "subsequent",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-385fef92f2b7c45d",
+    "release_id": "r-2140db96f80ab8c7",
+    "subset_id": null,
+    "objective": "Source for brain MRI foundation model research",
+    "status": "subsequent",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-31a5c28f026332e4",
+    "release_id": "r-0097bfec04454614",
+    "subset_id": null,
+    "objective": "Segmentation evaluation",
+    "status": "original",
+    "source": "https://www.nitrc.org/projects/bstp/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-262ec5ee2a84b570",
+    "release_id": "r-c2a7b7afd27bf03d",
+    "subset_id": null,
+    "objective": "Metastasis detection",
+    "status": "original",
+    "source": "https://aimi.stanford.edu/datasets/brainmetshare",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-bbef6a64117e03d1",
+    "release_id": "r-c2a7b7afd27bf03d",
+    "subset_id": null,
+    "objective": "Metastasis segmentation",
+    "status": "original",
+    "source": "https://aimi.stanford.edu/datasets/brainmetshare",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-002d1bd80fc778db",
+    "release_id": "r-b0a1aec386ed6147",
+    "subset_id": null,
+    "objective": "Source for brain MRI foundation model research",
+    "status": "subsequent",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c6bcda3efbfc41e6",
+    "release_id": "r-b597e9518fe3e2a0",
+    "subset_id": null,
+    "objective": "Atrophy measurement",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26275383/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-34ceee264db630f8",
+    "release_id": "r-b597e9518fe3e2a0",
+    "subset_id": null,
+    "objective": "Source for brain MRI foundation model research",
+    "status": "subsequent",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-05a42f844ce23245",
+    "release_id": "r-3ae4e1e6fbd97d82",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://iseg2017.web.unc.edu/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-bb6230bae643fb80",
+    "release_id": "r-ae6386751e297b7e",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://iseg2019.web.unc.edu/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-02071295362bf749",
+    "release_id": "r-89e25da7b35aff9f",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://tarheels.live/cseg2022/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-27f9119720f61171",
+    "release_id": "r-184ad65d75bb711e",
+    "subset_id": null,
+    "objective": "MRI reconstruction",
+    "status": "original",
+    "source": "https://realnoisemri.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-a8a006b17002e8f8",
+    "release_id": "r-bb30825ca4329935",
+    "subset_id": null,
+    "objective": "Anomaly detection",
+    "status": "original",
+    "source": "https://zenodo.org/records/6362313",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-d61e8b80a9886368",
+    "release_id": "r-1b77cb8952b14905",
+    "subset_id": null,
+    "objective": "Brain segmentation",
+    "status": "original",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4680055/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-0b313dba81345a88",
+    "release_id": "r-d51a8261aba64800",
+    "subset_id": null,
+    "objective": "Caudate segmentation",
+    "status": "original",
+    "source": "https://cause07.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1eee623c12a0ba33",
+    "release_id": "r-e0fc220b1672f277",
+    "subset_id": null,
+    "objective": "Lacune assessment",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2208.07167",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f0e1230250933413",
+    "release_id": "r-e0fc220b1672f277",
+    "subset_id": null,
+    "objective": "Microbleed assessment",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2208.07167",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ae88a814e225ed65",
+    "release_id": "r-e0fc220b1672f277",
+    "subset_id": null,
+    "objective": "Perivascular space assessment",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2208.07167",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-9f3c9aee0c2b44db",
+    "release_id": "r-1a7fa6d06e7406e9",
+    "subset_id": null,
+    "objective": "Brain segmentation",
+    "status": "original",
+    "source": "https://www.isi.uu.nl/research/challenges/neatbrains/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c192a20f58b42ef1",
+    "release_id": "r-d1b673d0d0e76733",
+    "subset_id": null,
+    "objective": "Brain segmentation",
+    "status": "original",
+    "source": "https://mrbrains18.isi.uu.nl/index.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-8224b96ebad8df07",
+    "release_id": "r-c13fbc83916b1cea",
+    "subset_id": null,
+    "objective": "Small vessel segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2411.09593",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-6924d78ce7ecae42",
+    "release_id": "r-37412a8c01991b70",
+    "subset_id": null,
+    "objective": "Cerebral artery segmentation",
+    "status": "original",
+    "source": "https://zenodo.org/records/7839970",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-da6d5916f7de04b1",
+    "release_id": "r-66bb35ca2958bfc2",
+    "subset_id": null,
+    "objective": "Quantitative connectivity harmonisation",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39606717/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-78be2f8658424e01",
+    "release_id": "r-8a346d177f5f4258",
+    "subset_id": null,
+    "objective": "Lesion prediction",
+    "status": "original",
+    "source": "https://bonbid-hie2023.grand-challenge.org/data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f7497dff23b2b4af",
+    "release_id": "r-f02aefb5324e15c3",
+    "subset_id": null,
+    "objective": "Outcome prediction",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/analysis-result/gbm-mr-ner-outcomes/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-d2a0aa5ef9e2da23",
+    "release_id": "r-3180689183756e97",
+    "subset_id": null,
+    "objective": "Source for brain MRI foundation model research",
+    "status": "subsequent",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3c856b103bd23d57",
+    "release_id": "r-2e03fb9192277705",
+    "subset_id": null,
+    "objective": "Source for brain MRI foundation model research",
+    "status": "subsequent",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e41d652b26ac375c",
+    "release_id": "r-8a3e76d9b614f1f8",
+    "subset_id": null,
+    "objective": "Detection",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34052465/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-381e35113d41c29c",
+    "release_id": "r-8a3e76d9b614f1f8",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34052465/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-bce90885ec84188d",
+    "release_id": "r-c8ef6efc138c055f",
+    "subset_id": null,
+    "objective": "Registration",
+    "status": "original",
+    "source": "https://continuousregistration.grand-challenge.org/data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-4740db00d46bcced",
+    "release_id": "r-2fb8fb960de88dd1",
+    "subset_id": null,
+    "objective": "Registration",
+    "status": "original",
+    "source": "https://continuousregistration.grand-challenge.org/data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-5e456b9b67beb7d5",
+    "release_id": "r-c111ba9e41d24dc9",
+    "subset_id": null,
+    "objective": "Registration",
+    "status": "original",
+    "source": "https://continuousregistration.grand-challenge.org/data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-9393b7ce61bf33e8",
+    "release_id": "r-b10775e547b0c154",
+    "subset_id": null,
+    "objective": "Tract mapping",
+    "status": "original",
+    "source": "https://brainptm-2021.grand-challenge.org/",
+    "subset_ids": []
   },
   {
     "task_id": "t-345c2425b3fffc1f",

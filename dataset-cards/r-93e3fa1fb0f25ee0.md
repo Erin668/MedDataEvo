@@ -12,7 +12,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
-| Medical specialty | Unknown | unknown |
+| Medical specialty | Neuroradiology | verified_present |
 | Reported anatomy | Brain | reported |
 | Organ | Brain | inferred |
 | Reported condition | Multiple sclerosis | reported |
@@ -25,28 +25,28 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
-| Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Input structure | Serial FLAIR MRI pair | verified_present |
+| Output structure | New lesion delineations | verified_present |
+| Sample representation | Serial FLAIR MRI pair + New lesion delineations | verified_present |
+| Annotation type | New lesion delineations | verified_present |
+| Annotation granularity | Voxel | verified_present |
 | Reported label | True | reported |
 | Reported task | Seg | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | New lesion detection | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | Unknown | unknown |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
-| Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
+| Verification status | partial | inferred |
+| Review notes | Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
 
 - Three-dimensional medical volumes (inferred)
-- Other or unknown supervision (inferred)
-- Segmentation (inferred)
+- Pixel-level or voxel-level masks (verified_present)
+- Segmentation (verified_present)
 
 ## Lineage
 
@@ -54,9 +54,32 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[Performances of experts and automated methods on new multiple sclerosis lesions detection: insights from the MSSeg2 challenge.](https://pubmed.ncbi.nlm.nih.gov/42168373/) — New lesions require paired time points.
+
 - [src-8982bb45cb1a8c86](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L12434)
 - [src-92858cf4d75bfe3e](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1116)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: none.
+
+## Brain MRI screening
+
+Brain Mri · partial · [1](https://pubmed.ncbi.nlm.nih.gov/42168373/)
+
+New lesions require paired time points.
+
+| Reported subset | Unit | Count |
+|---|---|---|
+| Study | FLAIR pairs | 100 |
+
+Task scope
+
+| Objective | Annotation | Sample scope |
+|---|---|---|
+| New lesion detection | New lesion delineations | Unknown |
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

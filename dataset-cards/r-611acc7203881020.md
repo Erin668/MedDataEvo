@@ -60,3 +60,14 @@ No verified edge recorded.
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Brain MRI screening
+
+Component · component_only · [1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/)
+
+PETfrog is listed among sources for a brain MRI pool. File-level PET/MRI pairing remains unresolved.
+
+[Foundation model study](https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/) — description PETfrog is listed among sources for a brain MRI pool. File-level PET/MRI pairing remains unresolved.
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)

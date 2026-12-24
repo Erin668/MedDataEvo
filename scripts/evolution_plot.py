@@ -6,6 +6,7 @@ from pipeline import write
 
 # Bend coordinates are in grid units, independent of event dates.
 BENDS = {
+    ("neuro724", "neuro727"): [(0, 0.58), (2, 0.58)],
     ("nih8", "79"): [(3, -0.43), (1.4, -0.43)],
     ("nih8", "chexmask"): [(2.5, 0.5), (1.41, 0.5), (1.41, 1.39), (1, 1.39)],
     ("cx", "130"): [(2, 4.31), (0, 4.31)],
@@ -35,7 +36,8 @@ def draw(doc, cases):
         }
     ):
         heights = [
-            12.9 if c["id"] in ("chest", "ct", "abdomen") else 7.25 for c in cases
+            12.9 if c["id"] in ("chest", "ct", "abdomen", "brain") else 7.25
+            for c in cases
         ]
         fig, axes = plt.subplots(
             len(cases),
@@ -67,9 +69,11 @@ def draw(doc, cases):
 def panel(ax, d, c):
     from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
 
-    ax.set_xlim(-0.63, 3.55 if c["id"] in ("isic", "chest", "ct", "abdomen") else 2.55)
-    top = -1 if c["id"] in ("chest", "ct", "abdomen") else 0
-    bottom = 4 if c["id"] in ("chest", "ct", "abdomen") else 2
+    ax.set_xlim(
+        -0.63, 3.55 if c["id"] in ("isic", "chest", "ct", "abdomen", "brain") else 2.55
+    )
+    top = -1 if c["id"] in ("chest", "ct", "abdomen", "brain") else 0
+    bottom = 4 if c["id"] in ("chest", "ct", "abdomen", "brain") else 2
     ax.set_ylim(bottom + 0.61, top - 1.03)
     ax.axis("off")
     ink = "#172e45"

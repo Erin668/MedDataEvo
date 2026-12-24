@@ -85,6 +85,15 @@ Metastatic melanoma xenograft imaging. Twenty mouse subjects are not twenty pati
 
 - [Source](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) Version 1 appeared in May 2020. Version 2 contains MR and structured report objects. The row year also matches the update, so the edition remains ambiguous. {"first_release_year": 2020, "v2_dicom_objects": 3509, "v2_studies": 115}
 
+## Brain MRI screening
+
+Excluded · Source not established
+
+Imported anatomy or modality outside the brain MRI review.
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)
+
 ## Abdominal CT screening
 
 Excluded · Source not established

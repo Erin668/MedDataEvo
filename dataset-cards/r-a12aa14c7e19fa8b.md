@@ -68,6 +68,15 @@ Latest verified release field: 2026-12-22
 - Mitotic figure detection · Whole-slide image + cell locations · release task · ev-c3a521725376be08
 - Proliferation assessment · Whole-slide image + proliferation score · release task · ev-c3a521725376be08
 
+## Brain MRI screening
+
+Excluded · Source not established
+
+Imported anatomy or modality outside the brain MRI review.
+
+
+[Methods and open questions](../docs/brain_mri_verification_report.md)
+
 ## Pathology screening
 
 Pathology · partial · [1](https://tupac.grand-challenge.org/TUPAC/)
