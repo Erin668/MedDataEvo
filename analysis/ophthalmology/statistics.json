@@ -55,10 +55,10 @@
     "subsequent_tasks": 6,
     "access_type": 16,
     "licence": 17,
-    "dataset_name": 0,
+    "dataset_name": 5,
     "representation": 1,
-    "supervision": 0,
-    "target_capabilities": 0,
-    "sample_representation": 0
+    "supervision": 1,
+    "target_capabilities": 1,
+    "sample_representation": 1
   }
 }

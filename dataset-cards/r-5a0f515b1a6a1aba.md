@@ -69,6 +69,10 @@ Latest verified release field: 2026-12-22
 
 - Barrett mucosa classification · Images + Mucosal classes · release task · ev-beeba8aa8b2a5a0a
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Endoscopy screening
 
 Endoscopy · partial · [1](https://aidasub-clebarrett.grand-challenge.org/home/)

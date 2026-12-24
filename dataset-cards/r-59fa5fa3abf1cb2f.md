@@ -78,6 +78,10 @@ Identity evidence: [KiTS21](https://kits-challenge.org/kits23/).
 
 - Segmentation · Kidney CT volume + Multiple delineations per instance · release task · ev-ccdd0b88adc7e3c6
 
+## Global screening
+
+CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Chest CT screening
 
 Excluded · Source not established

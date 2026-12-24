@@ -37,7 +37,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | open | inferred |
-| Licence | Unknown | unknown |
+| Licence | CC0 | verified_present |
 | Paper url | Unknown | unknown |
 | Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
@@ -58,6 +58,8 @@ Latest verified release field: 2026-12-24
 
 [Caltech Conte Center - A multimodal data resource for exploring social cognition and decision-making. - OpenNeuro](https://openneuro.org/datasets/ds003798/versions/1.0.5) — OpenNeuro accession confirms imaging type. Version counts still require reconciliation.
 
+[Caltech Conte Center study or documentation](https://raw.githubusercontent.com/OpenNeuroDatasets/ds003798/1.0.5/dataset_description.json) — OpenNeuro dataset description. Caltech Conte Center - A multimodal data resource for exploring social cognition and decision-making.. Version matched to accession.
+
 - [src-83d57b4c0c72153a](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L13186)
 - [src-addda324be2f1ccc](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1163)
 
@@ -65,9 +67,15 @@ Latest verified release field: 2026-12-24
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
 
+Identity evidence: [Caltech Conte Center](https://raw.githubusercontent.com/OpenNeuroDatasets/ds003798/1.0.5/dataset_description.json).
+
+## Global screening
+
+MRI · field evidence. OpenNeuro dataset description. Caltech Conte Center - A multimodal data resource for exploring social cognition and decision-making.. Version matched to accession. [Methods](../docs/phase2_verification.md)
+
 ## Brain MRI screening
 
-Brain Mri · partial · [1](https://openneuro.org/datasets/ds003798/versions/1.0.5)
+Brain Mri · partial · [1](https://openneuro.org/datasets/ds003798/versions/1.0.5) [2](https://raw.githubusercontent.com/OpenNeuroDatasets/ds003798/1.0.5/dataset_description.json)
 
 OpenNeuro accession confirms imaging type. Version counts still require reconciliation.
 

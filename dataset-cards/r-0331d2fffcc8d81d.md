@@ -61,6 +61,10 @@ No verified edge recorded.
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
 
+## Global screening
+
+Cross-specialty · unresolved. The linked page returned no usable descriptive text. Check the archive or author publication. [Methods](../docs/phase2_verification.md)
+
 ## Pathology screening
 
 Candidate · unresolved · [1](https://bioimage.ucsb.edu/research/bio-segmentation)

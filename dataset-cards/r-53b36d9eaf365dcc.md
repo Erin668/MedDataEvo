@@ -61,6 +61,10 @@ No verified edge recorded.
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
 
+## Global screening
+
+Cross-specialty · unresolved. The linked page returned no usable descriptive text. Check the archive or author publication. [Methods](../docs/phase2_verification.md)
+
 ## Endoscopy screening
 
 Uncertain · unresolved · [1](https://www.synapse.org/Synapse:syn25127311/wiki/608840) [2](https://repo-prod.prod.sagebase.org/repo/v1/entity/syn25127311/wiki)

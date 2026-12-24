@@ -12170,6 +12170,24 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-fe9737d3cd4e14a0",
+    "release_id": "r-db1ba9faf4d3cd1e",
+    "subset_id": null,
+    "objective": "Classification",
+    "status": "original",
+    "source": "https://mira.rsna.org/dataset/1",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-8817c9e2e9763523",
+    "release_id": "r-db1ba9faf4d3cd1e",
+    "subset_id": null,
+    "objective": "Detection",
+    "status": "original",
+    "source": "https://mira.rsna.org/dataset/1",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-8561ec0278070481",
     "release_id": "r-e0333e0869de0ca5",
     "subset_id": null,
@@ -12212,6 +12230,24 @@
     "objective": "DermaMNIST split leakage and duplicate analysis",
     "status": "subsequent",
     "source": "https://www.nature.com/articles/s41597-025-04382-5",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-5bceb3ab2b6255f3",
+    "release_id": "r-785d5b32e224b3bf",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://www.kaggle.com/api/v1/datasets/view/vbookshelf/computed-tomography-ct-images",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-eb895427818cfdf6",
+    "release_id": "r-0a76dcf008e2a501",
+    "subset_id": null,
+    "objective": "Perceptual quality assessment",
+    "status": "original",
+    "source": "https://ldctiqac2023.grand-challenge.org/ldctiqac2023/",
     "subset_ids": []
   },
   {
@@ -12329,6 +12365,33 @@
     "objective": "Three-class classification",
     "status": "original",
     "source": "https://data.mendeley.com/datasets/jctsfj2sfn/1",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-5db31012519a222a",
+    "release_id": "r-dd23ac8ba8f561e5",
+    "subset_id": null,
+    "objective": "Outcome prediction",
+    "status": "original",
+    "source": "https://knoap2020.grand-challenge.org/Home/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-5afe39cc6de1e1e8",
+    "release_id": "r-86ca53b46a1353e0",
+    "subset_id": null,
+    "objective": "COVID-19 detection",
+    "status": "original",
+    "source": "https://www.kaggle.com/api/v1/datasets/view/pranavraikokte/covid19-image-dataset",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-57b177a101fd3184",
+    "release_id": "r-29b55c75aa9e06d9",
+    "subset_id": null,
+    "objective": "Classification",
+    "status": "original",
+    "source": "https://stanfordmlgroup.github.io/competitions/mura/",
     "subset_ids": []
   },
   {
@@ -12485,6 +12548,15 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-957d1fdc20e44976",
+    "release_id": "r-bb2d3d8f7406c50e",
+    "subset_id": null,
+    "objective": "Classification",
+    "status": "original",
+    "source": "https://www.idpoisson.fr/tcbchallenge/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-1bffe3852625347e",
     "release_id": "r-d056a3f530f42d64",
     "subset_id": null,
@@ -12584,12 +12656,84 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-d2875352a32c9db6",
+    "release_id": "r-8e26574f23eb4d55",
+    "subset_id": null,
+    "objective": "Classification",
+    "status": "original",
+    "source": "https://dentex.grand-challenge.org/data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-7a49f8e5c6168270",
+    "release_id": "r-8e26574f23eb4d55",
+    "subset_id": null,
+    "objective": "Detection",
+    "status": "original",
+    "source": "https://dentex.grand-challenge.org/data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-add309e049d174e5",
+    "release_id": "r-71eadc71f7a28d0d",
+    "subset_id": null,
+    "objective": "Landmark detection",
+    "status": "original",
+    "source": "https://cl-detection2023.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-91bc2ffb2a50f5a9",
+    "release_id": "r-367769178ec35f3b",
+    "subset_id": null,
+    "objective": "Landmark detection",
+    "status": "original",
+    "source": "http://vision.seecs.edu.pk/CEPHA29/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ca8fc6b15017c13f",
+    "release_id": "r-08556ee7794836d9",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://arcade.grand-challenge.org/arcade/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e00301cea3d6610b",
+    "release_id": "r-fb71d41480f6484f",
+    "subset_id": null,
+    "objective": "Few-shot medical image classification",
+    "status": "original",
+    "source": "https://medfm2023.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-437e2787c07a034c",
+    "release_id": "r-56b883b4e409fd57",
+    "subset_id": null,
+    "objective": "Coronary artery reconstruction",
+    "status": "original",
+    "source": "https://coronare.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-a2a3db93684a0638",
     "release_id": "r-c85457b5a9611bca",
     "subset_id": null,
     "objective": "Anatomical segmentation",
     "status": "original",
     "source": "https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3e9a2abd33306ad8",
+    "release_id": "r-b902ee374080d7d1",
+    "subset_id": null,
+    "objective": "Regression",
+    "status": "original",
+    "source": "https://www.rsna.org/rsnai/ai-image-challenge/rsna-pediatric-bone-age-challenge-2017",
     "subset_ids": []
   },
   {
@@ -13628,6 +13772,15 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-a4030b03cfdeb4d7",
+    "release_id": "r-2265d168fde7d1e4",
+    "subset_id": null,
+    "objective": "Classification",
+    "status": "original",
+    "source": "https://github.com/basveeling/pcam/blob/master/README.md?plain=1",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-f1f803a3b14f73a6",
     "release_id": "r-cafde5da9e4f68bb",
     "subset_id": null,
@@ -13778,6 +13931,33 @@
     "objective": "Tissue classification",
     "status": "original",
     "source": "https://api.datacite.org/dois/10.5281/zenodo.53169",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-993a2b6f3224e525",
+    "release_id": "r-b7911c648c9a1081",
+    "subset_id": null,
+    "objective": "Classification",
+    "status": "original",
+    "source": "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2e0343c28e2d628b",
+    "release_id": "r-3b3d4d57d9e2035e",
+    "subset_id": null,
+    "objective": "Classification",
+    "status": "original",
+    "source": "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-232fcce58756e421",
+    "release_id": "r-e6b666cb1cb61dbc",
+    "subset_id": null,
+    "objective": "Classification",
+    "status": "original",
+    "source": "https://web.inf.ufpr.br/vri/databases/breast-cancer-histopathological-database-breakhis/",
     "subset_ids": []
   },
   {
@@ -14105,6 +14285,33 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-41b4a9e987fc0c57",
+    "release_id": "r-678d0a2b4de1afca",
+    "subset_id": null,
+    "objective": "Head circumference measurement",
+    "status": "original",
+    "source": "https://zenodo.org/records/1327317",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-57481f9ddbf94ea6",
+    "release_id": "r-155385df26a7611e",
+    "subset_id": null,
+    "objective": "Classification",
+    "status": "original",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6906728/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-0d18586d42b60c91",
+    "release_id": "r-155385df26a7611e",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6906728/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-c90e156f40474b9c",
     "release_id": "r-4afcef733acec7ca",
     "subset_id": null,
@@ -14201,6 +14408,87 @@
     "objective": "Participant evaluation of modality classification using engineered features and convolutional networks",
     "status": "subsequent",
     "source": "https://ceur-ws.org/Vol-1609/16090304.pdf",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-50190648e6779130",
+    "release_id": "r-98a679bfa4622ca8",
+    "subset_id": null,
+    "objective": "Binary classification",
+    "status": "original",
+    "source": "https://raw.githubusercontent.com/MedMNIST/MedMNIST/main/medmnist/info.py",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-d52087511c334218",
+    "release_id": "r-9b0df03ee4a17d8c",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://www.kaggle.com/c/ultrasound-nerve-segmentation/data/?select=sample_submission.csv",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-8efe44bc131640f6",
+    "release_id": "r-50dbda6aff15cc7d",
+    "subset_id": null,
+    "objective": "Classification",
+    "status": "original",
+    "source": "https://tn-scui2020.grand-challenge.org/Home/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-8cb42113937ea2a5",
+    "release_id": "r-50dbda6aff15cc7d",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://tn-scui2020.grand-challenge.org/Home/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f5ab66a34184e226",
+    "release_id": "r-c4d71ef6bcbd4a23",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://ps-fh-aop-2023.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-de3f3faf42825f78",
+    "release_id": "r-95e25bdb47239e69",
+    "subset_id": null,
+    "objective": "Image enhancement",
+    "status": "original",
+    "source": "https://ultrasoundenhance2023.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-bf44951da8ca10af",
+    "release_id": "r-b67042d87c54342a",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://github.com/haifangong/TRFE-Net-for-thyroid-nodule-segmentation",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-7d41caf9c8b219b1",
+    "release_id": "r-0ec51d368ad4d9c9",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30802851/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-d9cd9b51399cc615",
+    "release_id": "r-0ea8712a00dde656",
+    "subset_id": null,
+    "objective": "Evaluation of thyroid nodule segmentation",
+    "status": "subsequent",
+    "source": "https://github.com/haifangong/TRFE-Net-for-thyroid-nodule-segmentation",
     "subset_ids": []
   },
   {
@@ -14888,6 +15176,15 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-18a9987b062254a1",
+    "release_id": "r-6021f5c489fbebc5",
+    "subset_id": null,
+    "objective": "Classification",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/32119094/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-cafcee5f38c6768b",
     "release_id": "r-8a2a67e267d55339",
     "subset_id": null,
@@ -14903,6 +15200,42 @@
     "objective": "Vessel segmentation",
     "status": "original",
     "source": "https://arxiv.org/abs/2007.05201",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-9d178115d5c94dbf",
+    "release_id": "r-e00a868eff831b82",
+    "subset_id": null,
+    "objective": "Classification",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/cmmd/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ccfd42dcdb187da3",
+    "release_id": "r-22ae267f33c5bef0",
+    "subset_id": null,
+    "objective": "Classification",
+    "status": "original",
+    "source": "https://www.kaggle.com/api/v1/datasets/view/shivam17299/oral-cancer-lips-and-tongue-images",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-abb8ffc5e72f9caf",
+    "release_id": "r-c2a340d9cc1a2f41",
+    "subset_id": null,
+    "objective": "Classification",
+    "status": "original",
+    "source": "https://www.kaggle.com/api/v1/datasets/view/salmansajid05/oral-diseases",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1610feaddbee6146",
+    "release_id": "r-c2a340d9cc1a2f41",
+    "subset_id": null,
+    "objective": "Detection",
+    "status": "original",
+    "source": "https://www.kaggle.com/api/v1/datasets/view/salmansajid05/oral-diseases",
     "subset_ids": []
   },
   {
@@ -14930,6 +15263,24 @@
     "objective": "Nuclear atypia grading",
     "status": "original",
     "source": "https://mitos-atypia-14.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2e8f9b2f08bea604",
+    "release_id": "r-4e5f070dbde02dce",
+    "subset_id": null,
+    "objective": "Classification",
+    "status": "original",
+    "source": "https://physionet.org/content/vindr-mammo/1.0.0/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-cf5ca582abd46b30",
+    "release_id": "r-4e5f070dbde02dce",
+    "subset_id": null,
+    "objective": "Detection",
+    "status": "original",
+    "source": "https://physionet.org/content/vindr-mammo/1.0.0/",
     "subset_ids": []
   },
   {
@@ -15038,6 +15389,51 @@
     "objective": "Peripheral blood cell classification",
     "status": "original",
     "source": "https://api.datacite.org/dois/10.17632/snkd93bnjr.1",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2000929cfec97803",
+    "release_id": "r-6b292a5d2dc36e8d",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37795137/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b0aaa46c7c5d6cb1",
+    "release_id": "r-a3cacf203dc6d7b9",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://autopet.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-5ed3e4dedb632a08",
+    "release_id": "r-b10ff5178a534a31",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://autopet-ii.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-7eb382bdd7d3ae0a",
+    "release_id": "r-e5cd5b47690d0f89",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://uls23.grand-challenge.org/uls23/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e10dd3894844617a",
+    "release_id": "r-bd39d3adf1204f8d",
+    "subset_id": null,
+    "objective": "Detection",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/30035154/",
     "subset_ids": []
   },
   {
@@ -15209,6 +15605,15 @@
     "objective": "Segmentation",
     "status": "original",
     "source": "https://zenodo.org/records/3431873",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e71ad552bd2d4eee",
+    "release_id": "r-282f0ace85b9372b",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://chaos.grand-challenge.org/",
     "subset_ids": []
   },
   {
@@ -15500,6 +15905,60 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-8cb8b0fa664050ca",
+    "release_id": "r-d72d68f9ce1c3d67",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://instance.grand-challenge.org/Instance2022/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-294337514f1ea9d4",
+    "release_id": "r-5c8c4347796b47c7",
+    "subset_id": null,
+    "objective": "Infarct prediction",
+    "status": "original",
+    "source": "https://github.com/ezequieldlrosa/isles24",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-05366f73eea4641c",
+    "release_id": "r-ebae820a7a185ce0",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://han-seg2023.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-58985a5520f56f88",
+    "release_id": "r-e4ae5ebf311540e0",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://segrap2023.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-dffc4ae0322623a6",
+    "release_id": "r-f15397500abe60db",
+    "subset_id": null,
+    "objective": "Structure segmentation for radiotherapy planning",
+    "status": "original",
+    "source": "https://structseg2019.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-cf7eda8badc15dae",
+    "release_id": "r-f22ce5a1d69ef020",
+    "subset_id": null,
+    "objective": "Structure segmentation for radiotherapy planning",
+    "status": "original",
+    "source": "https://structseg2019.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-e0199b58ad674146",
     "release_id": "r-f58dec11c3b6eb74",
     "subset_id": null,
@@ -15560,6 +16019,60 @@
     "objective": "Lung registration",
     "status": "original",
     "source": "https://empire10.grand-challenge.org/Details/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-0c8d253568037192",
+    "release_id": "r-d9657b32fc80c686",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://link.springer.com/book/10.1007/978-3-030-67194-5",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b14fd73cfc9ca9b4",
+    "release_id": "r-687a98250bf59de3",
+    "subset_id": null,
+    "objective": "Recurrence-free survival prediction",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37195050/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-30777dddfad7b98a",
+    "release_id": "r-687a98250bf59de3",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37195050/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-19fa9b4a739e0344",
+    "release_id": "r-773655dec54155ee",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://verse2019.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-64474da0d05bc625",
+    "release_id": "r-8d8071dc4668d604",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://verse2020.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-6f761c61484aee55",
+    "release_id": "r-d55b5e4f42a5c339",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://github.com/MIRACLE-Center/CTSpine1K",
     "subset_ids": []
   },
   {
@@ -15869,12 +16382,30 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-2c9a7f49ab8c6a1e",
+    "release_id": "r-1e3f559f8652bad9",
+    "subset_id": null,
+    "objective": "Dose prediction",
+    "status": "original",
+    "source": "https://www.aapm.org/GrandChallenge/OpenKBP/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-b8093b78a307d21c",
     "release_id": "r-d00a4cba05706b4e",
     "subset_id": null,
     "objective": "Motion analysis",
     "status": "original",
     "source": "https://www.cancerimagingarchive.net/collection/4d-lung/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c4ec2e2ea74a31be",
+    "release_id": "r-69f5221a9804907a",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://www.kaggle.com/api/v1/datasets/view/kmader/finding-lungs-in-ct-data",
     "subset_ids": []
   },
   {
@@ -15959,6 +16490,24 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-ec1abf561b21aec1",
+    "release_id": "r-8af6914ecf9db3a3",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://multicenteraorta.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-51cf597e3ce4d790",
+    "release_id": "r-33c8710eb8eae591",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://pengwin.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-b30b12d46290efdc",
     "release_id": "r-b08acb9e8046f102",
     "subset_id": null,
@@ -15983,6 +16532,132 @@
     "objective": "Prognosis",
     "status": "original",
     "source": "https://som-shahlab.github.io/inspect-website/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-87bac82e48d3e9cf",
+    "release_id": "r-99c7e9ee666fa0f8",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://zenodo.org/records/22688334",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-641b37569226822c",
+    "release_id": "r-63c7051904b8ae3d",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://www.creatis.insa-lyon.fr/Challenge/acdc/databasesTraining.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e1d65a0cb700fbdc",
+    "release_id": "r-f1b957f17252bbbf",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://diposit.ub.edu/server/api/core/bitstreams/f2f7dc43-becc-4554-910d-360ed7fd339c/content#page=10",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2cccf64a445046af",
+    "release_id": "r-8efc717bc071052d",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://www.ub.edu/mnms-2/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-713bcd742affaf04",
+    "release_id": "r-05fc48d989be3528",
+    "subset_id": null,
+    "objective": "Left atrial segmentation",
+    "status": "original",
+    "source": "https://zmiclab.github.io/projects/lascarqs22/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-04cb2e405ea418a4",
+    "release_id": "r-05fc48d989be3528",
+    "subset_id": null,
+    "objective": "Scar quantification",
+    "status": "original",
+    "source": "https://zmiclab.github.io/projects/lascarqs22/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-adc881cf60b807f7",
+    "release_id": "r-f53493f8a61f993b",
+    "subset_id": null,
+    "objective": "Left atrial segmentation",
+    "status": "original",
+    "source": "https://www.zmic.org.cn/care_2024/track2/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-44c8638a37659762",
+    "release_id": "r-f53493f8a61f993b",
+    "subset_id": null,
+    "objective": "Scar quantification",
+    "status": "original",
+    "source": "https://www.zmic.org.cn/care_2024/track2/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-73010996e81a9c46",
+    "release_id": "r-d5fb1099fd17d783",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37087838/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-063ec2c6dd506a2f",
+    "release_id": "r-bdb79f4b1df9d5ec",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://www.zmic.org.cn/care_2024/track4/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-7b164c4c9eea3185",
+    "release_id": "r-5bbc88a1762b69a3",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://www.zmic.org.cn/care_2024/track5/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1c1828145328be48",
+    "release_id": "r-5d688721cddf3825",
+    "subset_id": null,
+    "objective": "Image registration",
+    "status": "original",
+    "source": "https://curious2018.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-6e7e22f1fab46217",
+    "release_id": "r-e86d3e2ca41ce006",
+    "subset_id": null,
+    "objective": "Image registration",
+    "status": "original",
+    "source": "https://curious2018.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1fa634ae71c66d42",
+    "release_id": "r-55bfb7dbc36ba2d7",
+    "subset_id": null,
+    "objective": "Image registration",
+    "status": "original",
+    "source": "https://curious2018.grand-challenge.org/",
     "subset_ids": []
   },
   {
@@ -16064,6 +16739,87 @@
     "objective": "Registration",
     "status": "original",
     "source": "https://arxiv.org/pdf/2112.04489",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-2e36d7a100e876a6",
+    "release_id": "r-80db79fc9a5cabbb",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://www.na-mic.org/wiki/2009_prostate_segmentation_challenge_MICCAI",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ece711e91c4e8cf2",
+    "release_id": "r-df4a906863a65695",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/24418598/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-bd9b451de41dbee8",
+    "release_id": "r-ed2e99d3118b3725",
+    "subset_id": null,
+    "objective": "Lesion grading",
+    "status": "original",
+    "source": "https://www.aapm.org/GrandChallenge/PROSTATEx-2/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-5b1d98893c62f8d0",
+    "release_id": "r-a39d516caedef73a",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://liuquande.github.io/SAML/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-499d046189fa4c66",
+    "release_id": "r-021a0de0b30a2d5d",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/analysis-result/prostatex-seg-zones/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-a1f63d9eb285bd87",
+    "release_id": "r-7c7371c9c7b0746a",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/analysis-result/prostatex-seg-hires/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-13ba713ea4a15325",
+    "release_id": "r-a9bbd09b75b09081",
+    "subset_id": null,
+    "objective": "Clinically significant prostate cancer detection",
+    "status": "original",
+    "source": "https://pi-cai.grand-challenge.org/PI-CAI/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-20047ec2ee65ed53",
+    "release_id": "r-f892a99de7fdc0cd",
+    "subset_id": null,
+    "objective": "Image registration",
+    "status": "original",
+    "source": "https://muregpro.github.io/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-88fbaa76d55d3dba",
+    "release_id": "r-525bce73f01d1aef",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://ski10.grand-challenge.org/Home/",
     "subset_ids": []
   },
   {
@@ -16154,6 +16910,15 @@
     "objective": "Lesion segmentation",
     "status": "original",
     "source": "https://www.nature.com/articles/s41597-022-01875-5",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-7fc82181e145e711",
+    "release_id": "r-075a2b7776e95601",
+    "subset_id": null,
+    "objective": "Infarct prediction",
+    "status": "original",
+    "source": "https://github.com/ezequieldlrosa/isles24",
     "subset_ids": []
   },
   {
@@ -16339,8 +17104,26 @@
     ]
   },
   {
+    "task_id": "t-558f88d972092b1b",
+    "release_id": "r-ab0d8f8dae8c4484",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/2106.05735",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-2827d5b365494407",
     "release_id": "r-c3f323eedc97d73b",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/pdf/2106.05735",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-eb10dd27033e9d56",
+    "release_id": "r-9525468fbed74b25",
     "subset_id": null,
     "objective": "Segmentation",
     "status": "original",
@@ -16420,6 +17203,15 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-57adeeba18dcde74",
+    "release_id": "r-e4851526ccd2fea7",
+    "subset_id": null,
+    "objective": "Outcome prediction",
+    "status": "original",
+    "source": "https://knoap2020.grand-challenge.org/Home/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-c6bcda3efbfc41e6",
     "release_id": "r-b597e9518fe3e2a0",
     "subset_id": null,
@@ -16438,12 +17230,84 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-0f4b3fabae0d6095",
+    "release_id": "r-9ebd083fc3280f26",
+    "subset_id": null,
+    "objective": "Disc localization",
+    "status": "original",
+    "source": "https://ivdm3seg.weebly.com/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-562caa4df1fc1890",
+    "release_id": "r-9ebd083fc3280f26",
+    "subset_id": null,
+    "objective": "Disc segmentation",
+    "status": "original",
+    "source": "https://ivdm3seg.weebly.com/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-7bc9d66c4623c883",
+    "release_id": "r-6aff6aa4dc3c8cbf",
+    "subset_id": null,
+    "objective": "ACL tear classification",
+    "status": "original",
+    "source": "https://stanfordmlgroup.github.io/competitions/mrnet/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-d00371f206e52e5c",
+    "release_id": "r-6aff6aa4dc3c8cbf",
+    "subset_id": null,
+    "objective": "Abnormality detection",
+    "status": "original",
+    "source": "https://stanfordmlgroup.github.io/competitions/mrnet/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-140cd228cb7af137",
+    "release_id": "r-6aff6aa4dc3c8cbf",
+    "subset_id": null,
+    "objective": "Meniscal tear classification",
+    "status": "original",
+    "source": "https://stanfordmlgroup.github.io/competitions/mrnet/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1b8f001c0c4c1d9e",
+    "release_id": "r-ef9e292d740b5d8c",
+    "subset_id": null,
+    "objective": "Classification",
+    "status": "original",
+    "source": "https://emidec.com/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-df8784b0f840f784",
+    "release_id": "r-ef9e292d740b5d8c",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://emidec.com/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-05a42f844ce23245",
     "release_id": "r-3ae4e1e6fbd97d82",
     "subset_id": null,
     "objective": "Segmentation",
     "status": "original",
     "source": "https://iseg2017.web.unc.edu/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-92a92595cce6b7da",
+    "release_id": "r-b76b789ee029b02b",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://www.kaggle.com/c/uw-madison-gi-tract-image-segmentation/data",
     "subset_ids": []
   },
   {
@@ -16456,12 +17320,39 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-b5584e1b7b0f546a",
+    "release_id": "r-6af7514ecc462435",
+    "subset_id": null,
+    "objective": "Diagnosis",
+    "status": "original",
+    "source": "https://vessel-wall-segmentation-2022.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-db5e372d07413220",
+    "release_id": "r-6af7514ecc462435",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://vessel-wall-segmentation-2022.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-02071295362bf749",
     "release_id": "r-89e25da7b35aff9f",
     "subset_id": null,
     "objective": "Segmentation",
     "status": "original",
     "source": "https://tarheels.live/cseg2022/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-83814fbeed4dc5e0",
+    "release_id": "r-1dd7654164f05f17",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://www.cardiacatlas.org/atriaseg2018-challenge/",
     "subset_ids": []
   },
   {
@@ -16480,6 +17371,15 @@
     "objective": "Anomaly detection",
     "status": "original",
     "source": "https://zenodo.org/records/6362313",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1a93f43e4330153c",
+    "release_id": "r-e3fb455325b0762d",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "http://segchd.csail.mit.edu/data.html",
     "subset_ids": []
   },
   {
@@ -16546,12 +17446,57 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-3f978993a28a019e",
+    "release_id": "r-7e77052cd331d94b",
+    "subset_id": null,
+    "objective": "Cardiac motion tracking",
+    "status": "original",
+    "source": "https://www.cardiacatlas.org/motion-tracking-2011-challenge/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-f5097a4c4da48bad",
+    "release_id": "r-439a4eba793944d7",
+    "subset_id": null,
+    "objective": "Quality assessment",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2210.06385",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-5b26a8e05f7b93bb",
+    "release_id": "r-439a4eba793944d7",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://arxiv.org/abs/2210.06385",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-601d902a3285c242",
+    "release_id": "r-b8e8cadb8d798d95",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://atlas-challenge.u-bourgogne.fr/dataset",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-8224b96ebad8df07",
     "release_id": "r-c13fbc83916b1cea",
     "subset_id": null,
     "objective": "Small vessel segmentation",
     "status": "original",
     "source": "https://arxiv.org/abs/2411.09593",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-377c9fc2f98e44c7",
+    "release_id": "r-db256d4a2eb510f7",
+    "subset_id": null,
+    "objective": "Image reconstruction",
+    "status": "original",
+    "source": "https://www.nature.com/articles/s41597-024-03525-4",
     "subset_ids": []
   },
   {
@@ -16579,6 +17524,15 @@
     "objective": "Lesion prediction",
     "status": "original",
     "source": "https://bonbid-hie2023.grand-challenge.org/data/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-b85adb2e3b28c62d",
+    "release_id": "r-937b0a9f38500af6",
+    "subset_id": null,
+    "objective": "Lesion classification",
+    "status": "original",
+    "source": "https://github.com/LMMMEng/LLD-MMRI2023",
     "subset_ids": []
   },
   {
@@ -16663,12 +17617,165 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-b8f3d0962a136cb4",
+    "release_id": "r-effc6b20cec03a3a",
+    "subset_id": null,
+    "objective": "PET segmentation variability assessment",
+    "status": "original",
+    "source": "https://www.cancerimagingarchive.net/collection/qin-pet-phantom/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-7f051daf95610f83",
+    "release_id": "r-e47c2942894a9957",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://autopet.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-6305a112296ccbac",
+    "release_id": "r-1a06c5a65bc64b39",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://autopet-ii.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-e591255fb5c52dff",
+    "release_id": "r-3d1419ffd8232988",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://link.springer.com/book/10.1007/978-3-030-67194-5",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-6db5ecde510c2569",
+    "release_id": "r-23f8c143af497173",
+    "subset_id": null,
+    "objective": "Recurrence-free survival prediction",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37195050/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-ea45160dd8770864",
+    "release_id": "r-23f8c143af497173",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/37195050/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-345c2425b3fffc1f",
     "release_id": "r-edf3c44f416c270c",
     "subset_id": null,
     "objective": "Longitudinal CT analysis of subcutaneous fat and tumour volumes",
     "status": "subsequent",
     "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11901343/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-10be416cb32409ca",
+    "release_id": "r-70eac69a2b93196d",
+    "subset_id": null,
+    "objective": "Lesion detection",
+    "status": "original",
+    "source": "https://fastpet-ld.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-79d9f839c6b5be3b",
+    "release_id": "r-825eefe3c2cf6d50",
+    "subset_id": null,
+    "objective": "Classification",
+    "status": "original",
+    "source": "https://tdsc-abus2023.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-0798d52bd99c05a4",
+    "release_id": "r-825eefe3c2cf6d50",
+    "subset_id": null,
+    "objective": "Detection",
+    "status": "original",
+    "source": "https://tdsc-abus2023.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-68f2187612e9d3d1",
+    "release_id": "r-825eefe3c2cf6d50",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://tdsc-abus2023.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-da68dd56fc99746b",
+    "release_id": "r-0496a7654a6587bd",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/26625409/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-4da8f353bfa0e2f8",
+    "release_id": "r-53ac4959e0dbf455",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://zenodo.org/records/7844870",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-4f48fc948de28ba2",
+    "release_id": "r-7b8fc4232b32dd1b",
+    "subset_id": null,
+    "objective": "Image registration",
+    "status": "original",
+    "source": "https://curious2018.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-994f6d4f7f6d6718",
+    "release_id": "r-1c0708d351e86c8a",
+    "subset_id": null,
+    "objective": "Image registration",
+    "status": "original",
+    "source": "https://curious2018.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-01be4c2de2bfe680",
+    "release_id": "r-35548ceaf83b0db6",
+    "subset_id": null,
+    "objective": "Image registration",
+    "status": "original",
+    "source": "https://curious2018.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-0f1b6dade1f5fc10",
+    "release_id": "r-aed45860d9003975",
+    "subset_id": null,
+    "objective": "Image registration",
+    "status": "original",
+    "source": "https://muregpro.github.io/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-50f8962f481b9a53",
+    "release_id": "r-5ac6d88fa2f4871f",
+    "subset_id": null,
+    "objective": "Cardiac motion tracking",
+    "status": "original",
+    "source": "https://www.cardiacatlas.org/motion-tracking-2011-challenge/",
     "subset_ids": []
   },
   {
@@ -16708,6 +17815,51 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-692894ec3f8ec143",
+    "release_id": "r-3ae4450854d44768",
+    "subset_id": null,
+    "objective": "Detection",
+    "status": "original",
+    "source": "https://cada.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c1aefdcbe9ba3e1d",
+    "release_id": "r-50e0d96e8e28fa2c",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://resourcecenter.ieee.org/conferences/isbi-2023/spsisbi23vid0161",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3bee71d812cb67a7",
+    "release_id": "r-ea7e6927926c3956",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://cada-as.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-af1d4268a4c2ba74",
+    "release_id": "r-d6e38cf6e855bee7",
+    "subset_id": null,
+    "objective": "Classification",
+    "status": "original",
+    "source": "https://cada-rre.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-fc0c6f19ff130b71",
+    "release_id": "r-e438129205a3f103",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://xpress.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-c7a29144144de87b",
     "release_id": "r-968c226d1fe7d7ab",
     "subset_id": null,
@@ -16723,6 +17875,15 @@
     "objective": "Deformable registration",
     "status": "original",
     "source": "https://www.cancerimagingarchive.net/collection/pancreatic-ct-cbct-seg/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-65404705bfeb81f5",
+    "release_id": "r-7e58c60285f01493",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://toothfairy.grand-challenge.org/toothfairy/",
     "subset_ids": []
   },
   {
@@ -17023,6 +18184,15 @@
     "subset_ids": []
   },
   {
+    "task_id": "t-1ed08751d239028a",
+    "release_id": "r-46a56d60e885b7f7",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://www.kaggle.com/api/v1/datasets/view/xiaoweixumedicalai/cardiacudc-dataset",
+    "subset_ids": []
+  },
+  {
     "task_id": "t-2670a57278980dd0",
     "release_id": "r-9b0c18e520fc7586",
     "subset_id": null,
@@ -17146,6 +18316,24 @@
     "objective": "Tool detection",
     "status": "original",
     "source": "https://ai.stanford.edu/~syyeung/tooldetection.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c2c21ecc62b17135",
+    "release_id": "r-9c7eee18898d4104",
+    "subset_id": null,
+    "objective": "Detection",
+    "status": "original",
+    "source": "https://a-afma.grand-challenge.org/",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-c8010da42da59c16",
+    "release_id": "r-9c7eee18898d4104",
+    "subset_id": null,
+    "objective": "Localization",
+    "status": "original",
+    "source": "https://a-afma.grand-challenge.org/",
     "subset_ids": []
   },
   {
@@ -17695,6 +18883,42 @@
     "objective": "Task recognition",
     "status": "original",
     "source": "https://opencas.dkfz.de/endovis/wp-content/uploads/2024/05/39-Endoscopic-Vision-Challenge-2024.pdf",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-1c8c54d43ddd60ee",
+    "release_id": "r-bdf88b11747b28b7",
+    "subset_id": null,
+    "objective": "Detection",
+    "status": "original",
+    "source": "https://github.com/Fujiry0/EgoSurgery",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-3427a7e5e1209de5",
+    "release_id": "r-bdf88b11747b28b7",
+    "subset_id": null,
+    "objective": "Phase recognition",
+    "status": "original",
+    "source": "https://github.com/Fujiry0/EgoSurgery",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-0af17cb23bdcf65b",
+    "release_id": "r-e6ce6acff7c361d4",
+    "subset_id": null,
+    "objective": "Regression",
+    "status": "original",
+    "source": "https://echonet.github.io/dynamic/index.html",
+    "subset_ids": []
+  },
+  {
+    "task_id": "t-30ddf63f73889818",
+    "release_id": "r-e6ce6acff7c361d4",
+    "subset_id": null,
+    "objective": "Segmentation",
+    "status": "original",
+    "source": "https://echonet.github.io/dynamic/index.html",
     "subset_ids": []
   },
   {

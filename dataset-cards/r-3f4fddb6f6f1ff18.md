@@ -69,6 +69,10 @@ Latest verified release field: 2026-12-22
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: none.
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Dermatology review
 
 Three named clinical disease benchmarks in one imported row. Separate counts below. The catalogue URL points to an unrelated workshop. No combined image total or inferred release date. The imported workshop URL cannot establish the release date.

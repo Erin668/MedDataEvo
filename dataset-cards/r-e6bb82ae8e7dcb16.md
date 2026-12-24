@@ -74,6 +74,10 @@ Latest verified release field: 2026-12-22
 - Nucleus classification · Histology image + cell classes · release task · ev-ed23f97b95ead2ba
 - Nucleus segmentation · Histology image + instance masks · release task · ev-ed23f97b95ead2ba
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Pathology screening
 
 Pathology · partial · [1](https://monusac-2020.grand-challenge.org/) [2](https://doi.org/10.1109/tmi.2021.3085712) [3](https://monusac-2020.grand-challenge.org/Data/)

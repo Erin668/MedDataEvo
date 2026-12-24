@@ -1,4 +1,4 @@
-# [ATLAS2023](../dataset-cards/r-b8e8cadb8d798d95.md) [↗](https://atlas-challenge.u-bourgogne.fr/)
+# [ATLAS2023](../dataset-cards/r-b8e8cadb8d798d95.md) [↗](https://atlas-challenge.u-bourgogne.fr/dataset)
 
 [Home](../README.md) · [Interpretation](../docs/methodology.md) · [Inventory](../browse/by-year/README.md)
 
@@ -25,28 +25,28 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
-| Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Input structure | Liver MRI | verified_present |
+| Output structure | Liver and tumour masks | verified_present |
+| Sample representation | Liver MRI + Liver and tumour masks | verified_present |
+| Annotation type | Liver and tumour masks | verified_present |
+| Annotation granularity | Voxel | verified_present |
 | Reported label | True | reported |
 | Reported task | Seg | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Segmentation | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
-| Access type | Unknown | unknown |
+| Access type | Registration required | verified_present |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
-| Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
+| Verification status | partial | inferred |
+| Review notes | Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
 
 - Three-dimensional medical volumes (inferred)
-- Other or unknown supervision (inferred)
-- Segmentation (inferred)
+- Pixel-level or voxel-level masks (verified_present)
+- Segmentation (verified_present)
 
 ## Lineage
 
@@ -54,12 +54,24 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[ATLAS2023 study or documentation](https://atlas-challenge.u-bourgogne.fr/dataset) — Labelled training set from the ATLAS challenge.
+
 - [src-9630ec1d4335f886](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L14802)
 - [src-1ce5ca61f538781f](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1264)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: none.
+
+Identity evidence: [ATLAS2023](https://atlas-challenge.u-bourgogne.fr/dataset).
+
+## Global screening
+
+MRI · field evidence. Labelled training set from the ATLAS challenge. [Methods](../docs/phase2_verification.md)
+
+- [Training](https://atlas-challenge.u-bourgogne.fr/dataset) — 60 patients
 
 ## Brain MRI screening
 

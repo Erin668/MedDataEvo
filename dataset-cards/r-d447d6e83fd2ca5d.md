@@ -61,6 +61,10 @@ No verified edge recorded.
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
 
+## Global screening
+
+Cross-specialty · unresolved. The landing page did not establish the required edition-specific fields. Check the paper and release manifest. [Methods](../docs/phase2_verification.md)
+
 ## Ophthalmology screening
 
 Candidate · unresolved · [1](https://www.nature.com/articles/s41598-024-84922-y)

@@ -61,6 +61,10 @@ No verified edge recorded.
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
 
+## Global screening
+
+CT and X-ray · component only. The linked page returned no usable descriptive text. Check the archive or author publication. [Methods](../docs/phase2_verification.md)
+
 ## Chest X-ray screening
 
 Mixed Collection · component_only · [1](https://lhncbc.nlm.nih.gov/LHC-publications/PDF/pub9356.pdf)

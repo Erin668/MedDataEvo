@@ -77,6 +77,10 @@ Latest verified release field: 2026-12-22
 
 - Polyp segmentation · Images + Polyp masks · release task · ev-5b10db30a5e27ab2
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Endoscopy screening
 
 Endoscopy · partial · [1](https://datasets.simula.no/kvasir-seg/) [2](https://doi.org/10.1007/978-3-030-37734-2_37)

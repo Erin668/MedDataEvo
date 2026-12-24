@@ -67,6 +67,10 @@ Latest verified release field: 2026-12-22
 
 - Retinal disease classification · Retinal OCT image + Four classes · Train, validation and test folders · ev-c481ce9cdb64d25b
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://www.kaggle.com/api/v1/datasets/view/paultimothymooney/kermany2018) [2](https://data.mendeley.com/datasets/rscbjbr9sj/3)

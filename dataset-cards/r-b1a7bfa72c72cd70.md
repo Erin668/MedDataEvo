@@ -37,9 +37,9 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | open | inferred |
-| Licence | Unknown | unknown |
+| Licence | CC0 | verified_present |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,12 +54,22 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[UCLA Consortium for Neuropsychiatric Phenomics LA5c Study study or documentation](https://raw.githubusercontent.com/OpenNeuroDatasets/ds000030/1.0.0/dataset_description.json) — OpenNeuro dataset description. UCLA Consortium for Neuropsychiatric Phenomics LA5c Study. Version matched to accession.
+
 - [src-de30227d50fbb648](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L13938)
 - [src-2c317e3c49f27130](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1210)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+Identity evidence: [UCLA Consortium for Neuropsychiatric Phenomics LA5c Study](https://raw.githubusercontent.com/OpenNeuroDatasets/ds000030/1.0.0/dataset_description.json).
+
+## Global screening
+
+MRI · field evidence. OpenNeuro dataset description. UCLA Consortium for Neuropsychiatric Phenomics LA5c Study. Version matched to accession. [Methods](../docs/phase2_verification.md)
 
 ## Brain MRI screening
 

@@ -69,6 +69,10 @@ Latest verified release field: 2026-12-24
 
 Identity evidence: [BraTS 2020](https://www.med.upenn.edu/cbica/brats2020/data.html).
 
+## Global screening
+
+MRI · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Brain MRI screening
 
 Brain Mri · partial · [1](https://www.med.upenn.edu/cbica/brats2020/data.html) [2](https://www.med.upenn.edu/cbica/brats2020/tasks.html) [3](https://arxiv.org/pdf/2112.10074#page=9)

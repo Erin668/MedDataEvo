@@ -67,6 +67,10 @@ Latest verified release field: 2026-12-22
 
 - Lymphocyte detection · Immunohistochemistry image + cell locations · release task · ev-cd7e9cbe326e1e14
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Pathology screening
 
 Pathology · partial · [1](https://lyon19.grand-challenge.org/Data/)

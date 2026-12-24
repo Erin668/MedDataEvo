@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-ab0a4dfc81ddce1b | inferred |
 | Dataset family id | f-0b0a787ca9cb1d28 | inferred |
-| Release year | 2016 | inferred |
+| Release year | 2014 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -20,7 +20,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Reported modality | CR/CT/MR | reported |
 | Reported scale | 2654 | reported |
 | Number of patients | Unknown | unknown |
-| Number of images | Unknown | unknown |
+| Number of images | 192581 | verified_present |
 | Number of volumes | Unknown | unknown |
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
@@ -36,10 +36,10 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
-| Access type | open | inferred |
-| Licence | Unknown | unknown |
+| Access type | TCIA download under stated file licence | verified_present |
+| Licence | CC BY 3.0 | verified_present |
 | Paper url | Unknown | unknown |
-| Verification status | unverified | inferred |
+| Verification status | partial | inferred |
 | Review notes | Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,12 +54,32 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[TCGA-KIRC - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/tcga-kirc/) — TCGA-KIRC archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities.
+
 - [src-e6732b376fc57c52](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L9202)
 - [src-6db63b86b332ce8a](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L901)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: scale.
+
+Identity evidence: [TCGA-KIRC](https://www.cancerimagingarchive.net/collection/tcga-kirc/).
+
+## Global screening
+
+CT and X-ray · field evidence. TCGA-KIRC archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. [Methods](../docs/phase2_verification.md)
+
+- [TCGA-KIRC archive total](https://www.cancerimagingarchive.net/collection/tcga-kirc/) — 267 Human subjects
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/tcga-kirc/) — 439 studies
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/tcga-kirc/) — 2,654 series
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/tcga-kirc/) — 192,581 images
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/tcga-kirc/) — 267 subjects
 
 ## Chest CT screening
 

@@ -67,6 +67,10 @@ Latest verified release field: 2026-12-22
 
 - Artery and vein segmentation · Infrared reflectance imaging image + pixel masks · release task · ev-aa1fa5ed915cf90a
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://ravir.grand-challenge.org/)

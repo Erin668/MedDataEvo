@@ -25,7 +25,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
+| Input structure | Cross-sectional images | verified_present |
 | Output structure | Unknown | unknown |
 | Sample representation | Unknown | unknown |
 | Annotation type | Unknown | unknown |
@@ -36,10 +36,10 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
-| Access type | Unknown | unknown |
-| Licence | Unknown | unknown |
+| Access type | Public | verified_present |
+| Licence | Public domain | verified_present |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Shared name; Shared url; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,12 +54,24 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[The National Library of Medicine's Visible Human Project](https://www.nlm.nih.gov/research/visible/visible_human.html) — NLM describes public-domain cross-sections from two cadavers. The modality views overlap.
+
 - [src-38bb868cf68f8b1f](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L2210)
 - [src-2e7cdd5f9d1d9a3d](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L354)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+Identity evidence: [The Visible Human Project](https://www.nlm.nih.gov/research/visible/visible_human.html).
+
+## Global screening
+
+MRI · field evidence. NLM describes public-domain cross-sections from two cadavers. The modality views overlap. [Methods](../docs/phase2_verification.md)
+
+- [VHP across views](https://www.nlm.nih.gov/research/visible/visible_human.html) — 2 cadavers
 
 ## Brain MRI screening
 

@@ -12,13 +12,18 @@ r-b3a55f87b0a7aa22,target_capabilities,C1,original_tasks,Attribute recognition,"
 r-1e9b93948edf6add,target_capabilities,C1,original_tasks,Attribute recognition,"[""ev-e11660ff07541d6f""]",derived_from_verified_fields
 r-304d2b4fd4bec6af,target_capabilities,C1,original_tasks,Attribute recognition,"[""ev-f055ea6ab3f1e6cb""]",derived_from_verified_fields
 r-d5f3ce7404774afd,target_capabilities,C1,original_tasks,Attribute recognition,"[""ev-38f1132c42dc3cc6""]",derived_from_verified_fields
+r-db1ba9faf4d3cd1e,target_capabilities,C1,original_tasks,Classification,"[""ev-e92e92f25f5b4e54""]",derived_from_verified_fields
 r-1bee3311faaca48b,target_capabilities,C1,original_tasks,Multi-label classification,"[""ev-be3ab4e5e9d48d3d""]",derived_from_verified_fields
 r-fefbdd1d913f8206,representation,A2,input_structure,Chest radiograph,"[""ev-65a7ee6a8ed9e6f3""]",derived_from_verified_fields
+r-86ca53b46a1353e0,representation,A2,input_structure,Chest radiograph,"[""ev-5c404882f7a6dfee""]",derived_from_verified_fields
 r-f25f0e130c945a51,representation,A2,input_structure,Chest radiograph,"[""ev-51c37866410f5741""]",derived_from_verified_fields
 r-f25f0e130c945a51,supervision,B2,annotation_type,Class label,"[""ev-51c37866410f5741""]",derived_from_verified_fields
 r-6f7cb3a02d8ac530,target_capabilities,C2,original_tasks,Nodule detection,"[""ev-e529893242a7f4b8""]",derived_from_verified_fields
+r-bb2d3d8f7406c50e,target_capabilities,C1,original_tasks,Classification,"[""ev-a158585656a56a60""]",derived_from_verified_fields
 r-d67aa9898a9fd357,representation,A2,input_structure,Chest radiograph,"[""ev-06fbadeebf43f0be""]",derived_from_verified_fields
 r-259bd33b08cabbe0,supervision,B3,annotation_type,Bounding boxes,"[""ev-41cc23cd96bed18e""]",derived_from_verified_fields
+r-8e26574f23eb4d55,target_capabilities,C1,original_tasks,Classification,"[""ev-f295a664192de7ab""]",derived_from_verified_fields
+r-08556ee7794836d9,target_capabilities,C3,original_tasks,Segmentation,"[""ev-e09da9634ae48e27""]",derived_from_verified_fields
 r-6925dbdd2667505e,representation,A2,input_structure,Fundus photography image,"[""ev-ed4d0950c8b1ef87""]",derived_from_verified_fields
 r-6925dbdd2667505e,supervision,B4,annotation_type,pixel masks,"[""ev-ed4d0950c8b1ef87""]",derived_from_verified_fields
 r-7a858910acc10812,representation,A2,input_structure,Fundus photography image,"[""ev-61e0ed56cf2740e9""]",derived_from_verified_fields
@@ -60,7 +65,6 @@ r-f3833e5e5430c1d8,supervision,B2,annotation_type,image label,"[""ev-aa4dde6a05d
 r-f91216012d37cfd4,representation,A2,input_structure,Fundus photography image,"[""ev-6e8d23f2ef7a86b2""]",derived_from_verified_fields
 r-eaf9b7f468f2096b,target_capabilities,C3,original_tasks,Vessel segmentation,"[""ev-58fc422832af59d3""]",derived_from_verified_fields
 r-32f6cf67dc9a0291,representation,A2,input_structure,Fundus photography image,"[""ev-e70b3c2d08d38b36""]",derived_from_verified_fields
-r-32f6cf67dc9a0291,target_capabilities,C1,original_tasks,Classification,"[""ev-e70b3c2d08d38b36""]",derived_from_verified_fields
 r-89246e0cbd3d0ab5,representation,A2,input_structure,Fundus photography image,"[""ev-9f861050c9333845""]",derived_from_verified_fields
 r-fb7204ac4ec60d6b,representation,A2,input_structure,Fundus photography image,"[""ev-9c8cc189e4f70a0c""]",derived_from_verified_fields
 r-99e448f0c2a8f504,representation,A2,input_structure,Fundus photography image,"[""ev-e6a5d1d662f3990d""]",derived_from_verified_fields
@@ -124,6 +128,7 @@ r-63cffefd9c318070,representation,A2,input_structure,Histology image,"[""ev-9553
 r-63cffefd9c318070,supervision,B4,annotation_type,instance masks,"[""ev-9553b7b117402c7d""]",derived_from_verified_fields
 r-84503767a2cab2cc,target_capabilities,C3,original_tasks,Nucleus segmentation,"[""ev-c83faea3bf2cf6fa""]",derived_from_verified_fields
 r-84503767a2cab2cc,target_capabilities,C1,original_tasks,Nucleus classification,"[""ev-c83faea3bf2cf6fa""]",derived_from_verified_fields
+r-2265d168fde7d1e4,target_capabilities,C1,original_tasks,Classification,"[""ev-f4c380d70051fe4f""]",derived_from_verified_fields
 r-cafde5da9e4f68bb,representation,A2,input_structure,Histology image,"[""ev-53d5f8fa4191d16b""]",derived_from_verified_fields
 r-fa98f62c1452bd5e,representation,A2,input_structure,Histology image,"[""ev-3e2895e66f841f62""]",derived_from_verified_fields
 r-818b2293d0e28d79,representation,A2,input_structure,Whole-slide image,"[""ev-f10708d0aae85a5f""]",derived_from_verified_fields
@@ -187,7 +192,6 @@ r-884e332c51734c29,supervision,B3,annotation_type,Bounding boxes,"[""ev-1b1b2ba5
 r-b78022e807972b25,target_capabilities,C2,original_tasks,Polyp detection,"[""ev-6bca82f7912131c5""]",derived_from_verified_fields
 r-f58a63b2c9b304ed,supervision,B4,annotation_type,Instrument masks,"[""ev-6bab92b7406c3c8e""]",derived_from_verified_fields
 r-f58a63b2c9b304ed,target_capabilities,C3,original_tasks,Instrument segmentation,"[""ev-6bab92b7406c3c8e""]",derived_from_verified_fields
-r-dc158d30aaf502a0,target_capabilities,C3,original_tasks,Semantic segmentation,"[""ev-8d30e8c7a2387790""]",derived_from_verified_fields
 r-f32e885f79fab35e,supervision,B4,annotation_type,Instrument masks,"[""ev-fc9ddbac651496cd""]",derived_from_verified_fields
 r-4764542acb7dbc64,target_capabilities,C3,original_tasks,Semantic segmentation,"[""ev-277e4e7b2ecd7039""]",derived_from_verified_fields
 r-4131746ec0011d7b,target_capabilities,C10,original_tasks,Visual question answering,"[""ev-6f169afce8ee56e2""]",derived_from_verified_fields
@@ -203,8 +207,8 @@ r-9aea25b7c7bc6fe3,representation,A2,input_structure,Microscopy image,"[""ev-cf0
 r-9aea25b7c7bc6fe3,supervision,B3,annotation_type,bounding boxes,"[""ev-cf0ba5404f1f4900""]",derived_from_verified_fields
 r-bb69cd5a2f4d89ef,representation,A2,input_structure,Whole-slide image,"[""ev-e2074632219983da""]",derived_from_verified_fields
 r-8a2a67e267d55339,supervision,B4,annotation_type,Polyp masks,"[""ev-e9791a653b7e55e0""]",derived_from_verified_fields
-r-8a2a67e267d55339,target_capabilities,C3,original_tasks,Polyp segmentation,"[""ev-e9791a653b7e55e0""]",derived_from_verified_fields
 r-169647254adaf6ab,target_capabilities,C3,original_tasks,Vessel segmentation,"[""ev-712bd3052c2da496""]",derived_from_verified_fields
+r-c2a340d9cc1a2f41,target_capabilities,C1,original_tasks,Classification,"[""ev-bfde33c061105729""]",derived_from_verified_fields
 r-3bd75d86e26f9cbd,target_capabilities,C1,original_tasks,Attribute recognition,"[""ev-e1af47efeae3d06d""]",derived_from_verified_fields
 r-ad54b8bf1f595cc2,representation,A2,input_structure,Histology image,"[""ev-f5c9b3c03acb02a4""]",derived_from_verified_fields
 r-f04d4215a0a0db6a,target_capabilities,C1,original_tasks,Disease classification,"[""ev-37279f95db2a5637""]",derived_from_verified_fields
@@ -234,6 +238,7 @@ r-414bc10a7bb29c47,target_capabilities,C2,original_tasks,Nodule detection,"[""ev
 r-b2aba8f511fdbb54,target_capabilities,C4,original_tasks,Image registration,"[""ev-d2482328fe11eea1""]",derived_from_verified_fields
 r-5d0c7c8070ec09ca,representation,A3,input_structure,Abdomen CT volume,"[""ev-42c17257879052d2""]",derived_from_verified_fields
 r-5d0c7c8070ec09ca,target_capabilities,C4,original_tasks,Image registration,"[""ev-42c17257879052d2""]",derived_from_verified_fields
+r-687a98250bf59de3,target_capabilities,C3,original_tasks,Segmentation,"[""ev-d418adf4a11d67b7""]",derived_from_verified_fields
 r-2dda9da1b6531312,target_capabilities,C3,original_tasks,Segmentation,"[""ev-22a3d383196a702f""]",derived_from_verified_fields
 r-6cc77189496164a5,representation,A3,input_structure,Abdomen CT volume,"[""ev-e06dc6168e8f44c6""]",derived_from_verified_fields
 r-6cc77189496164a5,target_capabilities,C3,original_tasks,Segmentation,"[""ev-e06dc6168e8f44c6""]",derived_from_verified_fields
@@ -252,8 +257,14 @@ r-d88ed9fe0dd748f4,target_capabilities,C3,original_tasks,Tumour segmentation,"["
 r-f93cf6105591be38,target_capabilities,C3,original_tasks,Tumour segmentation,"[""ev-6b9386bf49245682""]",derived_from_verified_fields
 r-813df8ecfefa7d84,target_capabilities,C3,original_tasks,Tumour segmentation,"[""ev-5fe9a0672c6bc48f""]",derived_from_verified_fields
 r-423c2da854ccfd4f,target_capabilities,C3,original_tasks,Tumour segmentation,"[""ev-f42d989722d05936""]",derived_from_verified_fields
+r-6af7514ecc462435,target_capabilities,C3,original_tasks,Segmentation,"[""ev-ff2b27591ee0b251""]",derived_from_verified_fields
+r-439a4eba793944d7,target_capabilities,C3,original_tasks,Segmentation,"[""ev-bf828995f370a6a9""]",derived_from_verified_fields
+r-23f8c143af497173,target_capabilities,C3,original_tasks,Segmentation,"[""ev-b97b207bbdea642d""]",derived_from_verified_fields
 r-1ffb6b0390e5d7ae,supervision,B4,annotation_type,instance masks,"[""ev-311f8802a2b4f30a""]",derived_from_verified_fields
 r-a66134ebe5b3f18d,supervision,B4,annotation_type,instance masks,"[""ev-750c570c1cf91bf7""]",derived_from_verified_fields
+r-ea7e6927926c3956,target_capabilities,C3,original_tasks,Segmentation,"[""ev-285980fb18fafff6""]",derived_from_verified_fields
+r-d6e38cf6e855bee7,target_capabilities,C1,original_tasks,Classification,"[""ev-c7d449cd91d85470""]",derived_from_verified_fields
+r-e438129205a3f103,target_capabilities,C3,original_tasks,Segmentation,"[""ev-93f0c6862e1a132e""]",derived_from_verified_fields
 r-203f24cfb1bd0142,supervision,B5,annotation_type,point coordinates,"[""ev-5e08859f53359c9f""]",derived_from_verified_fields
 r-203f24cfb1bd0142,supervision,B4,annotation_type,pixel masks,"[""ev-5e08859f53359c9f""]",derived_from_verified_fields
 r-2ee21de58616f075,target_capabilities,C1,original_tasks,Disease classification,"[""ev-50b20e6f804cbc19""]",derived_from_verified_fields
@@ -318,6 +329,8 @@ r-a8878d24dd6044b9,representation,A4,input_structure,Videos,"[""ev-5b66ae208e0b1
 r-a8878d24dd6044b9,supervision,B4,annotation_type,Instrument masks,"[""ev-5b66ae208e0b1849""]",derived_from_verified_fields
 r-a8878d24dd6044b9,target_capabilities,C3,original_tasks,Instrument segmentation,"[""ev-5b66ae208e0b1849""]",derived_from_verified_fields
 r-5cbca508a6fb72dc,representation,A4,input_structure,Videos,"[""ev-fe636c51ebb85663""]",derived_from_verified_fields
+r-bdf88b11747b28b7,target_capabilities,C1,original_tasks,Phase recognition,"[""ev-75d1b270fabdf796""]",derived_from_verified_fields
+r-e6ce6acff7c361d4,target_capabilities,C3,original_tasks,Segmentation,"[""ev-c4393e2bf014f5c6""]",derived_from_verified_fields
 r-977305d930862bc3,representation,A4,input_structure,Videos,"[""ev-1eaa96171b76d55b""]",derived_from_verified_fields
 r-ee17729748444c30,representation,A4,input_structure,Ophthalmic surgical video sequence,"[""ev-811ec1ca3527345e""]",derived_from_verified_fields
 r-ee17729748444c30,target_capabilities,C1,original_tasks,Phase recognition,"[""ev-811ec1ca3527345e""]",derived_from_verified_fields

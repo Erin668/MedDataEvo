@@ -25,21 +25,21 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
-| Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Input structure | Echocardiogram video | verified_present |
+| Output structure | Ejection fraction, volumes and ventricular contours | verified_present |
+| Sample representation | Echocardiogram video + Ejection fraction, volumes and ventricular contours | verified_present |
+| Annotation type | Ejection fraction, volumes and ventricular contours | verified_present |
+| Annotation granularity | Video and selected frames | verified_present |
 | Reported label | True | reported |
 | Reported task | Measurement | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Regression, Segmentation | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | Unknown | unknown |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,12 +54,24 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[EchoNet-Dynamic study or documentation](https://echonet.github.io/dynamic/index.html) — Expert measurements and ventricular tracings.
+
 - [src-eff3ea3d05e0676a](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L18258)
 - [src-450307a9cede2d80](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1536)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: none.
+
+Identity evidence: [EchoNet-Dynamic](https://echonet.github.io/dynamic/index.html).
+
+## Global screening
+
+Cross-specialty · field evidence. Expert measurements and ventricular tracings. [Methods](../docs/phase2_verification.md)
+
+- [Dataset](https://echonet.github.io/dynamic/index.html) — 10,030 videos
 
 ## Endoscopy screening
 

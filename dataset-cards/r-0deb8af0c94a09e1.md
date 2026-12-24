@@ -61,6 +61,10 @@ No verified edge recorded.
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
 
+## Global screening
+
+Cross-specialty · unresolved. FUND has no import URL. Obtain a paper or accession before matching a retinal collection. [Methods](../docs/phase2_verification.md)
+
 ## Ophthalmology screening
 
 Unresolved · Source not established

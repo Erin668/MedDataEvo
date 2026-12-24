@@ -73,6 +73,10 @@ Latest verified release field: 2026-12-23
 - Severity scoring · Chest CT + Severity · release task · ev-a8be816595c27956
 - Tuberculosis typing · Chest CT + TB type · release task · ev-a8be816595c27956
 
+## Global screening
+
+CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Chest CT screening
 
 Thoracic Ct · partial · [1](https://www.imageclef.org/2018/tuberculosis)

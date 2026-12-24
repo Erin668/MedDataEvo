@@ -68,6 +68,10 @@ Latest verified release field: 2026-12-22
 - Mitotic figure detection · Whole-slide image + cell locations · release task · ev-c3a521725376be08
 - Proliferation assessment · Whole-slide image + proliferation score · release task · ev-c3a521725376be08
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Brain MRI screening
 
 Excluded · Source not established

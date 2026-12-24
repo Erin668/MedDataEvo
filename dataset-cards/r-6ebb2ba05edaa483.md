@@ -61,6 +61,10 @@ No verified edge recorded.
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
 
+## Global screening
+
+MRI · unresolved. The landing page did not establish the required edition-specific fields. Check the paper and release manifest. [Methods](../docs/phase2_verification.md)
+
 ## Brain MRI screening
 
 Excluded · Source not established

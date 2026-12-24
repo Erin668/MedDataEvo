@@ -67,6 +67,10 @@ Latest verified release field: 2026-12-23
 
 - Pulmonary artery segmentation · Chest CT + Pulmonary artery masks · release task · ev-a4b6a54345fcc327
 
+## Global screening
+
+CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Chest CT screening
 
 Thoracic Ct · partial · [1](https://parse2022.grand-challenge.org/)

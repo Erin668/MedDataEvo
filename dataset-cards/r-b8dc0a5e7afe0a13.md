@@ -67,6 +67,10 @@ Latest verified release field: 2026-12-24
 
 Identity evidence: [ACNS0332](https://www.cancerimagingarchive.net/collection/acns0332/).
 
+## Global screening
+
+CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Chest CT screening
 
 Excluded · Source not established

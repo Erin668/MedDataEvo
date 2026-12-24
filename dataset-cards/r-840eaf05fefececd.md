@@ -71,6 +71,10 @@ Latest verified release field: 2026-12-22
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
 
+## Global screening
+
+CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Dermatology review
 
 DermaMNIST component of MedMNIST v1 only. Other components are outside the scope. The imported MedMNIST records describe the same benchmark in several categories. Never sum these rows.

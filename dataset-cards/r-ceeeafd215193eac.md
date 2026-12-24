@@ -71,6 +71,10 @@ Latest verified release field: 2026-12-22
 
 - Layer segmentation · Spectral-domain OCT image + boundary traces · release task · ev-89235b9148156f42
 
+## Global screening
+
+Other imaging · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://people.duke.edu/~sf59/software.html) [2](https://doi.org/10.1016/j.ophtha.2013.07.013)

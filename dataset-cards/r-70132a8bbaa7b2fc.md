@@ -71,6 +71,10 @@ Latest verified release field: 2026-12-22
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: none.
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Dermatology review
 
 MED-NODE digital clinical photographs. Formal licence, patient identities and first release year were not established.

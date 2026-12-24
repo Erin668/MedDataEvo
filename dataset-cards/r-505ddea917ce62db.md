@@ -69,6 +69,10 @@ Latest verified release field: 2026-12-22
 
 - Multi-label classification · Fundus photography image + diagnostic labels · release task · ev-c76ad854cc666a3a
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://odir2019.grand-challenge.org/dataset/)

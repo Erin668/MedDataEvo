@@ -56,7 +56,7 @@ The review used accessible author pages, repository metadata, article abstracts,
 | subsequent_tasks | 4 |
 | access_type | 17 |
 | licence | 15 |
-| dataset_name | 10 |
+| dataset_name | 11 |
 | representation | 7 |
 | supervision | 7 |
 | target_capabilities | 6 |
@@ -105,7 +105,7 @@ Follow each card for task denominators and the JSONL for source-specific gaps. B
 | [JSRT](../dataset-cards/r-7a91f4fcf86c0671.md) | chest radiography | partial | 13 | Original reader study. Readers are not distinct patients. | [1](https://pubmed.ncbi.nlm.nih.gov/10628457/) [2](https://node21.grand-challenge.org/Data/) |
 | [Synthetic COVID-19 CXR](../dataset-cards/r-a4bb476fc9246db7.md) | synthetic | partial | 12 | Image synthesis. No clinical patient total inferred. | [1](https://github.com/hasibzunair/synthetic-covid-cxr-dataset) [2](https://arxiv.org/abs/2106.09759) |
 | [MIDRC-RICORD-1c](../dataset-cards/r-e0b0ac20e2d0fa0c.md) | chest radiography | partial | 13 | TCIA release table distinguishes 998 studies and 1257 DICOM images. Challenge descriptions may round to 1000. | [1](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230281) |
-| [VinDr-PCXR](../dataset-cards/r-f04d4215a0a0db6a.md) | chest radiography | partial | 14 | Vietnamese pediatric cohort under ten years of age. 36 critical findings and 15 diseases. | [1](https://physionet.org/content/vindr-pcxr/1.0.0/) |
+| [VinDr-PCXR](../dataset-cards/r-f04d4215a0a0db6a.md) | chest radiography | partial | 15 | Vietnamese pediatric cohort under ten years of age. 36 critical findings and 15 diseases. | [1](https://physionet.org/content/vindr-pcxr/1.0.0/) [2](https://www.physionet.org/content/vindr-pcxr/1.0.0/) |
 | [VinDr-CXR](../dataset-cards/r-5acc218b1843cb36.md) | chest radiography | partial | 14 | Two hospitals in Vietnam. 22 local and six global labels. Test adjudication differs from training. | [1](https://physionet.org/content/vindr-cxr/1.0.0/) [2](https://physionet.org/content/chexmask-cxr-segmentation-data/0.1/) [3](https://physionet.org/content/chexmask-cxr-segmentation-data/1.0.0/) |
 | [MedMNIST](../dataset-cards/r-5b581482ff4244e1.md) | mixed collection | component_only | 0 | ChestMNIST and PneumoniaMNIST are distinct components. No parent totals transferred. | [1](https://medmnist.com/v1) |
 | [MedMNIST](../dataset-cards/r-840eaf05fefececd.md) | mixed collection | component_only | 0 | ChestMNIST and PneumoniaMNIST are distinct components. No parent totals transferred. | [1](https://medmnist.com/v1) |

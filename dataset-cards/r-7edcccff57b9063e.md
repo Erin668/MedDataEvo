@@ -77,6 +77,20 @@ Identity evidence: [NSCLC-Radiomics-Genomics](https://www.cancerimagingarchive.n
 
 - Radiogenomic association · Preoperative CT and gene expression + Molecular profiles · release task · ev-41ea4f383233a062
 
+## Global screening
+
+CT and X-ray · field evidence. NSCLC-RADIOMICS-GENOMICS archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. [Methods](../docs/phase2_verification.md)
+
+- [NSCLC-RADIOMICS-GENOMICS archive total](https://www.cancerimagingarchive.net/collection/nsclc-radiomics-genomics/) — 89 Human subjects
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/nsclc-radiomics-genomics/) — 89 studies
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/nsclc-radiomics-genomics/) — 89 series
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/nsclc-radiomics-genomics/) — 13,482 images
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/nsclc-radiomics-genomics/) — 89 subjects
+
 ## Chest CT screening
 
 Thoracic Ct · partial · [1](https://www.cancerimagingarchive.net/collection/nsclc-radiomics-genomics/) [2](https://www.nature.com/articles/ncomms5006)

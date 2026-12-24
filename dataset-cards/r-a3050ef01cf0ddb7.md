@@ -67,6 +67,10 @@ Latest verified release field: 2026-12-24
 
 - Task unresolved · No common active claim for task and structures · release task · ev-0210a99e6c4d9c34
 
+## Global screening
+
+Ultrasound · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Brain MRI screening
 
 Multiple Modalities · partial · [1](https://curious2022.grand-challenge.org/data/)

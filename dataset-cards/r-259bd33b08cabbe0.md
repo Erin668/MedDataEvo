@@ -76,6 +76,10 @@ Latest verified release field: 2026-12-23
 - Abnormality detection · NIH chest radiograph + Bounding boxes · release task · ev-41cc23cd96bed18e
 - Region delineation · NIH chest radiograph + Polygons · release task · ev-41cc23cd96bed18e
 
+## Global screening
+
+CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Chest X-ray screening
 
 Chest Radiography · partial · [1](https://github.com/Deepwise-AILab/ChestX-Det-Dataset) [2](https://arxiv.org/abs/2104.10326)

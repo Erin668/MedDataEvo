@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-7ec2aaccc909fa4e | inferred |
 | Dataset family id | f-15cfa0e92f6cbb6b | inferred |
-| Release year | 2022 | inferred |
+| Release year | 2022 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -36,10 +36,10 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
-| Access type | open | inferred |
-| Licence | Unknown | unknown |
+| Access type | TCIA download under stated file licence | verified_present |
+| Licence | CC BY 4.0 | verified_present |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Shared name; Shared url; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,12 +54,32 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[CT-VS-PET-VENTILATION-IMAGING - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/ct-vs-pet-ventilation-imaging/) — CT-VS-PET-VENTILATION-IMAGING archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. Repeated inventory view. Do not pool.
+
 - [src-c7f3793ba3475f29](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L16210)
 - [src-09a8da27d8d6d24a](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1365)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+Identity evidence: [CT-vs-PET-Ventilation-Imaging](https://www.cancerimagingarchive.net/collection/ct-vs-pet-ventilation-imaging/).
+
+## Global screening
+
+PET · field evidence. CT-VS-PET-VENTILATION-IMAGING archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. Repeated inventory view. Do not pool. [Methods](../docs/phase2_verification.md)
+
+- [CT-VS-PET-VENTILATION-IMAGING archive total](https://www.cancerimagingarchive.net/collection/ct-vs-pet-ventilation-imaging/) — 20 Human subjects
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/ct-vs-pet-ventilation-imaging/) — 22 studies
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/ct-vs-pet-ventilation-imaging/) — 119 series
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/ct-vs-pet-ventilation-imaging/) — 29,491 images
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/ct-vs-pet-ventilation-imaging/) — 20 subjects
 
 ## Chest CT screening
 

@@ -67,6 +67,10 @@ Latest verified release field: 2026-12-22
 
 - Attribute recognition · Infrared eye photography image + gender · release task · ev-e1af47efeae3d06d
 
+## Global screening
+
+Other imaging · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Ophthalmology screening
 
 Adjacent · partial · [1](https://mrl.cs.vsb.cz/eyedataset.html)

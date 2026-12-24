@@ -70,6 +70,10 @@ Latest verified release field: 2026-12-22
 - Skill assessment · Videos + Skill scores · release task · ev-06399a1cadfd8295
 - Tool presence detection · Videos + Tool labels · release task · ev-06399a1cadfd8295
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Abdominal CT screening
 
 Excluded · Source not established

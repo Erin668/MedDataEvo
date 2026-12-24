@@ -67,6 +67,10 @@ Latest verified release field: 2026-12-22
 
 - RPE morphology classification · Phase contrast microscopy image + patch class · 1862 subwindows · ev-9ff7dcff37e2fd12
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Pathology screening
 
 Excluded · [1](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0149399)

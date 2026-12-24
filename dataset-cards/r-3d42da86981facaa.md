@@ -61,6 +61,10 @@ No verified edge recorded.
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
 
+## Global screening
+
+MRI · component only. Multiple sclerosis track only. The other challenge track is nonmedical. [Methods](../docs/phase2_verification.md)
+
 ## Brain MRI screening
 
 Component · component_only · [1](https://shifts.ai/challenges)

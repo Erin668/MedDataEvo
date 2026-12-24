@@ -36,8 +36,8 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
-| Access type | open | inferred |
-| Licence | Unknown | unknown |
+| Access type | Controlled access | verified_present |
+| Licence | NIH Controlled Data Access Policy | verified_present |
 | Paper url | Unknown | unknown |
 | Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
@@ -58,6 +58,8 @@ Latest verified release field: 2026-12-24
 
 [GLIS-RT](https://www.cancerimagingarchive.net/collection/glis-rt/) — Archive subjects across all listed components. MRI subset size may differ. Release year uses the archive version 1 date.
 
+[GLIS-RT - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/glis-rt/) — GLIS-RT archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities.
+
 - [src-8622ad2e17f2c380](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L10050)
 - [src-dc68c64609abb25d](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L954)
 
@@ -66,6 +68,20 @@ Latest verified release field: 2026-12-24
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
 
 Identity evidence: [GLIS-RT](https://www.cancerimagingarchive.net/collection/glis-rt/).
+
+## Global screening
+
+CT and X-ray · field evidence. GLIS-RT archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. [Methods](../docs/phase2_verification.md)
+
+- [GLIS-RT archive total](https://www.cancerimagingarchive.net/collection/glis-rt/) — 230 Human subjects
+
+- [Images, Image Registrations, and Radiation Therapy Structures (component)](https://www.cancerimagingarchive.net/collection/glis-rt/) — 468 studies
+
+- [Images, Image Registrations, and Radiation Therapy Structures (component)](https://www.cancerimagingarchive.net/collection/glis-rt/) — 1,915 series
+
+- [Images, Image Registrations, and Radiation Therapy Structures (component)](https://www.cancerimagingarchive.net/collection/glis-rt/) — 78,311 images
+
+- [Images, Image Registrations, and Radiation Therapy Structures (component)](https://www.cancerimagingarchive.net/collection/glis-rt/) — 230 subjects
 
 ## Chest CT screening
 

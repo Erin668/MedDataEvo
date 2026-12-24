@@ -67,6 +67,10 @@ Latest verified release field: 2026-12-22
 
 - Immunohistochemical stain generation · H&E image + paired target image · 4873 pairs · ev-9bed21534aef7842
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Pathology screening
 
 Pathology · partial · [1](https://bci.grand-challenge.org/)

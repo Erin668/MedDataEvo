@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-f4cc892abbdae0c5 | inferred |
 | Dataset family id | f-a2e4f0aca204bfec | inferred |
-| Release year | 2020 | inferred |
+| Release year | 2020 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -36,10 +36,10 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
-| Access type | open | inferred |
-| Licence | Unknown | unknown |
+| Access type | TCIA download under stated file licence | verified_present |
+| Licence | CC BY 4.0 | verified_present |
 | Paper url | Unknown | unknown |
-| Verification status | unverified | inferred |
+| Verification status | partial | inferred |
 | Review notes | Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,12 +54,32 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[COVID-19-AR - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/covid-19-ar/) — COVID-19-AR archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities.
+
 - [src-99e5097a9a6cc4b0](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L8130)
 - [src-a7b7aa44b035a505](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L834)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+Identity evidence: [COVID-19-AR](https://www.cancerimagingarchive.net/collection/covid-19-ar/).
+
+## Global screening
+
+CT and X-ray · field evidence. COVID-19-AR archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. [Methods](../docs/phase2_verification.md)
+
+- [COVID-19-AR archive total](https://www.cancerimagingarchive.net/collection/covid-19-ar/) — 105 Human subjects
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/covid-19-ar/) — 256 studies
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/covid-19-ar/) — 461 series
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/covid-19-ar/) — 31,935 images
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/covid-19-ar/) — 105 subjects
 
 ## Chest X-ray screening
 

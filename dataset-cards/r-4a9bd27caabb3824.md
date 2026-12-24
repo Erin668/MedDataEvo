@@ -37,9 +37,9 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | open | inferred |
-| Licence | Unknown | unknown |
+| Licence | CC0 | verified_present |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,12 +54,20 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[CAMR Rat Brain MR Data study or documentation](https://raw.githubusercontent.com/OpenNeuroDatasets/ds002870/1.0.1/dataset_description.json) — OpenNeuro dataset description. CAMRI Rat Brain MRI Data. Version matched to accession.
+
 - [src-cf5ffa1117b23be5](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L13170)
 - [src-715ce5f51757fa42](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1162)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Global screening
+
+MRI · field evidence. OpenNeuro dataset description. CAMRI Rat Brain MRI Data. Version matched to accession. [Methods](../docs/phase2_verification.md)
 
 ## Brain MRI screening
 

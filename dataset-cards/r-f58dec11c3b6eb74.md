@@ -69,6 +69,10 @@ Latest verified release field: 2026-12-23
 
 - Organ at risk segmentation · Radiotherapy planning CT + Organ at risk contours · 50 shared training patients, 10 test patients per task · ev-d1f95662087d6c1f
 
+## Global screening
+
+CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Chest CT screening
 
 Thoracic Ct · partial · [1](https://structseg2019.grand-challenge.org/)

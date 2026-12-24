@@ -68,6 +68,10 @@ Latest verified release field: 2026-12-22
 - Mitotic figure detection · Histology image + cell locations · release task · ev-f5c9b3c03acb02a4
 - Nuclear atypia grading · Histology image + atypia grade · release task · ev-f5c9b3c03acb02a4
 
+## Global screening
+
+Other imaging · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Pathology screening
 
 Pathology · partial · [1](https://mitos-atypia-14.grand-challenge.org/)

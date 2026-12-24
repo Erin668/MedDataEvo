@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-db9ce831e9a2e83a | inferred |
 | Dataset family id | f-36a38e99065848cd | inferred |
-| Release year | 2022 | inferred |
+| Release year | 2022 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -54,9 +54,11 @@ No verified edge recorded.
 
 ## Evidence
 
-Latest verified release field: 2026-12-22
+Latest verified release field: 2026-12-24
 
 [CMB-GEC — www.cancerimagingarchive.net](https://www.cancerimagingarchive.net/collection/cmb-gec/) — Cancer Moonshot Biobank collection with whole-slide and radiology data. Current tissue subset shown separately.
+
+[CMB-GEC - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/cmb-gec/) — CMB-GEC archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. Repeated inventory view. Do not pool.
 
 - [src-6ce8340ace4c811f](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L4434)
 - [src-70f6dfb7fb8c9fae](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L519)
@@ -64,6 +66,34 @@ Latest verified release field: 2026-12-22
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+Identity evidence: [CMB-GEC](https://www.cancerimagingarchive.net/collection/cmb-gec/).
+
+## Global screening
+
+Cross-specialty · field evidence. CMB-GEC archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. Repeated inventory view. Do not pool. [Methods](../docs/phase2_verification.md)
+
+- [CMB-GEC archive total](https://www.cancerimagingarchive.net/collection/cmb-gec/) — 27 Human subjects
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/cmb-gec/) — 42 studies
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/cmb-gec/) — 251 series
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/cmb-gec/) — 38,709 images
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/cmb-gec/) — 12 subjects
+
+- [Images of the head (see Restricted License) (component)](https://www.cancerimagingarchive.net/collection/cmb-gec/) — 10 studies
+
+- [Images of the head (see Restricted License) (component)](https://www.cancerimagingarchive.net/collection/cmb-gec/) — 30 series
+
+- [Images of the head (see Restricted License) (component)](https://www.cancerimagingarchive.net/collection/cmb-gec/) — 5,733 images
+
+- [Images of the head (see Restricted License) (component)](https://www.cancerimagingarchive.net/collection/cmb-gec/) — 5 subjects
+
+- [Tissue Slide Images, Pathology Metadata (component)](https://www.cancerimagingarchive.net/collection/cmb-gec/) — 32 images
+
+- [Tissue Slide Images, Pathology Metadata (component)](https://www.cancerimagingarchive.net/collection/cmb-gec/) — 26 subjects
 
 ## Brain MRI screening
 

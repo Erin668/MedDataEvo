@@ -78,6 +78,10 @@ Latest verified release field: 2026-12-23
 
 - Three-class classification · PA image with metadata + COVID-19, pneumonia or normal · release task · ev-14310fa74da92024
 
+## Global screening
+
+CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Chest X-ray screening
 
 Chest Radiography · partial · [1](https://data.mendeley.com/datasets/jctsfj2sfn/1)

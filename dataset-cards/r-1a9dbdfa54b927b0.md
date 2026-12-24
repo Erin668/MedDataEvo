@@ -54,11 +54,13 @@ No verified edge recorded.
 
 ## Evidence
 
-Latest verified release field: 2026-12-22
+Latest verified release field: 2026-12-24
 
 [ROD — www.kaggle.com](https://www.kaggle.com/api/v1/datasets/view/gracemariabinu/retinal-occlusion-dataset) — ROD — medical_specialty, disease
 
 [ROD — www.kaggle.com](https://www.kaggle.com/api/v1/datasets/view/gracemariabinu/retinal-occlusion-dataset) — Kaggle version 1 creation date for this upload only.
+
+[ROD study or documentation](https://www.kaggle.com/api/v1/datasets/view/gracemariabinu/retinal-occlusion-dataset) — Kaggle record Retinal Occlusion Dataset. Version 1 dates this distribution only. Terms describe the hosted files.
 
 - [src-c924df8b59799094](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L3554)
 - [src-63d4d3d264a69f8e](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L451)
@@ -66,6 +68,12 @@ Latest verified release field: 2026-12-22
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+Identity evidence: [ROD](https://www.kaggle.com/api/v1/datasets/view/gracemariabinu/retinal-occlusion-dataset).
+
+## Global screening
+
+Cross-specialty · field evidence. Kaggle record Retinal Occlusion Dataset. Version 1 dates this distribution only. Terms describe the hosted files. [Methods](../docs/phase2_verification.md)
 
 ## Ophthalmology screening
 

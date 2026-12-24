@@ -76,6 +76,10 @@ Latest verified release field: 2026-12-23
 - False positive reduction · Alternative inputs or conditional labels · release task · ev-6c15dc67df1f123e
 - Nodule detection · Alternative inputs or conditional labels · release task · ev-6c15dc67df1f123e
 
+## Global screening
+
+CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Chest CT screening
 
 Thoracic Ct · partial · [1](https://luna16.grand-challenge.org/Data/) [2](https://zenodo.org/records/3723295) [3](https://pubmed.ncbi.nlm.nih.gov/28732268/) [4](https://luna16.grand-challenge.org/program/)

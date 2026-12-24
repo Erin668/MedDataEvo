@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-6d2dc417cbc2ae15 | inferred |
 | Dataset family id | f-132221c74f855249 | inferred |
-| Release year | 2022 | inferred |
+| Release year | 2022 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -20,7 +20,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Reported modality | US/CR/CT/MR | reported |
 | Reported scale | 294 | reported |
 | Number of patients | Unknown | unknown |
-| Number of images | Unknown | unknown |
+| Number of images | 364082 | verified_present |
 | Number of volumes | Unknown | unknown |
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
@@ -36,10 +36,10 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
-| Access type | open | inferred |
-| Licence | Unknown | unknown |
+| Access type | Controlled access | verified_present |
+| Licence | NIH Controlled Data Access Policy | verified_present |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Shared name; Shared url; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,12 +54,32 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[AREN0533 - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/aren0533/) — AREN0533 archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. Repeated inventory view. Do not pool.
+
 - [src-805edab3debed3d3](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L16482)
 - [src-8f9a52ae3058fa51](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1395)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: scale.
+
+Identity evidence: [AREN0533](https://www.cancerimagingarchive.net/collection/aren0533/).
+
+## Global screening
+
+Ultrasound · field evidence. AREN0533 archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. Repeated inventory view. Do not pool. [Methods](../docs/phase2_verification.md)
+
+- [AREN0533 archive total](https://www.cancerimagingarchive.net/collection/aren0533/) — 294 Human subjects
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/aren0533/) — 845 studies
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/aren0533/) — 4,761 series
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/aren0533/) — 364,082 images
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/aren0533/) — 294 subjects
 
 ## Brain MRI screening
 

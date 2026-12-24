@@ -61,6 +61,10 @@ No verified edge recorded.
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
 
+## Global screening
+
+Cross-specialty · unresolved. The linked page returned no usable descriptive text. Check the archive or author publication. [Methods](../docs/phase2_verification.md)
+
 ## Ophthalmology screening
 
 Candidate · unresolved · [1](https://www.mdpi.com/2079-9292/13/18/3701)

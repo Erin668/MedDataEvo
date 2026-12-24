@@ -1,5 +1,7 @@
 # Specialty reviews and engineering status
 
+[Global review](docs/phase2_verification.md) · [Screening ledger](data/exports/global_screening_ledger.csv) · [Verification backlog](data/exports/verification_backlog.csv)
+
 [Phase 2A audit](docs/phase2a_audit.md) · [Analysis readiness](docs/analysis_readiness.md) · [Eligible releases](browse/by-readiness/README.md)
 
 The existing inventory now supports scoped evidence, independent family membership, source registration, page ownership checks and per-field coverage. Review the [quality report](QUALITY_REPORT.md) and [verification workflow](docs/verification_workflow.md).

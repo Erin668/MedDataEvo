@@ -61,6 +61,10 @@ No verified edge recorded.
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
 
+## Global screening
+
+CT and X-ray · unresolved. Source retrieval was rate limited. Retry the official record. [Methods](../docs/phase2_verification.md)
+
 ## Chest CT screening
 
 Excluded · Source not established

@@ -4,31 +4,31 @@ The local baseline includes the abdominal CT review on top of ffab7b2. It contai
 
 | Indicator | Before | After |
 |---|---|---|
-| access_type | 149 | 164 |
-| dataset_name | 1 | 91 |
-| homepage_url | 171 | 229 |
-| input_structure | 452 | 517 |
-| licence | 135 | 148 |
-| original_tasks | 420 | 470 |
-| output_structure | 418 | 447 |
-| release_year | 131 | 149 |
+| access_type | 149 | 358 |
+| dataset_name | 1 | 496 |
+| homepage_url | 171 | 544 |
+| input_structure | 452 | 633 |
+| licence | 135 | 370 |
+| original_tasks | 420 | 584 |
+| output_structure | 418 | 545 |
+| release_year | 131 | 393 |
 | representation | 21 | 46 |
-| sample_representation | 21 | 45 |
-| supervision | 28 | 61 |
-| target_capabilities | 29 | 61 |
-| Outstanding review issues | 919 | 893 |
-| Derived sample releases | 0 | 334 |
+| sample_representation | 21 | 144 |
+| supervision | 28 | 129 |
+| target_capabilities | 29 | 144 |
+| Outstanding review issues | 919 | 856 |
+| Derived sample releases | 0 | 332 |
 | Fully verified | 0 | 3 |
-| Analysis ready | 1 | 38 |
+| Analysis ready | 1 | 155 |
 | Verified families | 1 | 3 |
-| Unresolved identity | 1142 | 1052 |
+| Unresolved identity | 1142 | 647 |
 | Missing direct core fields | 1143 | 1131 |
 | Below strict verification | 1143 | 1140 |
 
 
 ## Sample audit
 
-Of 405 eligible releases, 4 gained directly documented samples (1 with an additional unresolved task), 324 have complete derived task coverage, 10 have both derived and unresolved tasks and 67 require review throughout. The 418 derived task rows carry no additional observations.
+Of 404 eligible releases, 4 gained directly documented samples (1 with an additional unresolved task), 322 have complete derived task coverage, 10 have both derived and unresolved tasks and 68 require review throughout. The 416 derived task rows carry no additional observations.
 
 ## Direct core coverage
 

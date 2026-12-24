@@ -67,6 +67,10 @@ Latest verified release field: 2026-12-22
 
 - Ganglion cell segmentation · Adaptive optics OCT image + individual cells · release task · ev-27417449edc6652f
 
+## Global screening
+
+Other imaging · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://people.duke.edu/~sf59/Soltanian_Optica_2021.htm)

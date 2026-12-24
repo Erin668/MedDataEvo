@@ -67,6 +67,10 @@ Latest verified release field: 2026-12-22
 
 - Vessel segmentation · Fundus photography image + pixel masks · release task · ev-575cbb0286f477ba
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://www.nature.com/articles/s41597-022-01564-3)

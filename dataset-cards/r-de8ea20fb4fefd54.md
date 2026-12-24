@@ -69,6 +69,10 @@ Latest verified release field: 2026-12-22
 
 - Retinal segmentation · OCT image + manual and automated markings · release task · ev-096a7eb0d0301269
 
+## Global screening
+
+Other imaging · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://people.duke.edu/~sf59/Chiu_BOE_2014_dataset.htm) [2](https://people.duke.edu/~sf59/software.html)

@@ -71,6 +71,10 @@ Latest verified release field: 2026-12-22
 
 - Anatomical segmentation · Images + Organ masks · release task · ev-890c298aed16adcb
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Abdominal CT screening
 
 Excluded · Source not established

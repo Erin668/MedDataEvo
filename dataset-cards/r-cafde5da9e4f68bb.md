@@ -67,6 +67,10 @@ Latest verified release field: 2026-12-22
 
 - Tissue classification · Histology image + five classes · release task · ev-53d5f8fa4191d16b
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Abdominal CT screening
 
 Excluded · Source not established

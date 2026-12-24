@@ -71,6 +71,10 @@ Latest verified release field: 2026-12-22
 
 - Gastric tissue classification · Images + Normal or abnormal regions · release task · ev-9a0683df25937bdd
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Abdominal CT screening
 
 Excluded · Source not established

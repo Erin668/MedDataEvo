@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-2efe81be39f275ac | inferred |
 | Dataset family id | f-cfc865a7c0f1528a | inferred |
-| Release year | 2011 | inferred |
+| Release year | 2011 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -36,10 +36,10 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
-| Access type | open | inferred |
-| Licence | Unknown | unknown |
+| Access type | TCIA download under stated file licence | verified_present |
+| Licence | CC BY 3.0 | verified_present |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Shared name; Shared url; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,12 +54,32 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[BREAST-DIAGNOSIS - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/breast-diagnosis/) — BREAST-DIAGNOSIS archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. Repeated inventory view. Do not pool.
+
 - [src-700de37081978ad6](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L10002)
 - [src-4a70a37e72b1b267](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L951)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+Identity evidence: [BREAST-DIAGNOSIS](https://www.cancerimagingarchive.net/collection/breast-diagnosis/).
+
+## Global screening
+
+CT and X-ray · field evidence. BREAST-DIAGNOSIS archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. Repeated inventory view. Do not pool. [Methods](../docs/phase2_verification.md)
+
+- [BREAST-DIAGNOSIS archive total](https://www.cancerimagingarchive.net/collection/breast-diagnosis/) — 88 Human subjects
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/breast-diagnosis/) — 148 studies
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/breast-diagnosis/) — 429 series
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/breast-diagnosis/) — 105,050 images
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/breast-diagnosis/) — 88 subjects
 
 ## Chest CT screening
 

@@ -67,6 +67,10 @@ Latest verified release field: 2026-12-23
 
 - Tuberculosis classification · Shenzhen Hospital chest radiograph + TB status · release task · ev-fa4b05cdde76bca7
 
+## Global screening
+
+CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Chest X-ray screening
 
 Chest Radiography · partial · [1](https://lhncbc.nlm.nih.gov/LHC-publications/PDF/pub9356.pdf) [2](https://arxiv.org/abs/1803.01199) [3](https://arxiv.org/pdf/1803.01199)

@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-ae4a89eeb373ae47 | inferred |
 | Dataset family id | f-2db5ec6f251c2045 | inferred |
-| Release year | 2018 | inferred |
+| Release year | 2018 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -39,7 +39,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Access type | open | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Shared name; Shared url; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,12 +54,44 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[CPTAC-LSCC - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/cptac-lscc/) — CPTAC-LSCC archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. Repeated inventory view. Do not pool.
+
 - [src-81c29da1e9e18087](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L9490)
 - [src-0fab39f1a3095d7b](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L919)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+Identity evidence: [CPTAC-LSCC](https://www.cancerimagingarchive.net/collection/cptac-lscc/).
+
+## Global screening
+
+CT and X-ray · field evidence. CPTAC-LSCC archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. Repeated inventory view. Do not pool. [Methods](../docs/phase2_verification.md)
+
+- [CPTAC-LSCC archive total](https://www.cancerimagingarchive.net/collection/cptac-lscc/) — 212 Human subjects
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/cptac-lscc/) — 43 studies
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/cptac-lscc/) — 233 series
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/cptac-lscc/) — 51,000 images
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/cptac-lscc/) — 36 subjects
+
+- [Images including the head (see Restricted License) (component)](https://www.cancerimagingarchive.net/collection/cptac-lscc/) — 1 studies
+
+- [Images including the head (see Restricted License) (component)](https://www.cancerimagingarchive.net/collection/cptac-lscc/) — 5 series
+
+- [Images including the head (see Restricted License) (component)](https://www.cancerimagingarchive.net/collection/cptac-lscc/) — 1,019 images
+
+- [Images including the head (see Restricted License) (component)](https://www.cancerimagingarchive.net/collection/cptac-lscc/) — 1 subjects
+
+- [Tissue Slide Images (component)](https://www.cancerimagingarchive.net/collection/cptac-lscc/) — 1,081 images
+
+- [Tissue Slide Images (component)](https://www.cancerimagingarchive.net/collection/cptac-lscc/) — 212 subjects
 
 ## Chest X-ray screening
 

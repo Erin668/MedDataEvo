@@ -32,21 +32,21 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Annotation granularity | Unknown | unknown |
 | Reported label | True | reported |
 | Reported task | Reg | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Image registration | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | registration | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Shared name; Shared url; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
 
 - Three-dimensional medical volumes (inferred)
 - Other or unknown supervision (inferred)
-- Other or unknown objectives (inferred)
+- Registration and reconstruction (verified_present)
 
 ## Lineage
 
@@ -54,12 +54,20 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[Home - CuRIOUS 2018 - Grand Challenge](https://curious2018.grand-challenge.org/) — CuRIOUS 2018 cross-modality registration. Channel-specific scope is retained in the imported metadata.
+
 - [src-431dd1da537b6a3a](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L11874)
 - [src-baf62b00e1237f70](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1081)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+## Global screening
+
+MRI · field evidence. CuRIOUS 2018 cross-modality registration. Channel-specific scope is retained in the imported metadata. [Methods](../docs/phase2_verification.md)
 
 ## Brain MRI screening
 

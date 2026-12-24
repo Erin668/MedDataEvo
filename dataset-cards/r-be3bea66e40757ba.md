@@ -69,6 +69,22 @@ Identity evidence: [DICOM-Glioma-SEG](https://www.cancerimagingarchive.net/analy
 
 - Task unresolved · No common active claim for task and structures · release task · ev-c886aa4c2d670efc
 
+## Global screening
+
+MRI · field evidence. DICOM-GLIOMA-SEG archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. [Methods](../docs/phase2_verification.md)
+
+- [DICOM-GLIOMA-SEG archive total](https://www.cancerimagingarchive.net/analysis-result/dicom-glioma-seg/) — 167 Human subjects
+
+- [Segmentations (component)](https://www.cancerimagingarchive.net/analysis-result/dicom-glioma-seg/) — 168 studies
+
+- [Segmentations (component)](https://www.cancerimagingarchive.net/analysis-result/dicom-glioma-seg/) — 1,304 series
+
+- [Segmentations (component)](https://www.cancerimagingarchive.net/analysis-result/dicom-glioma-seg/) — 1,304 images
+
+- [Segmentations (component)](https://www.cancerimagingarchive.net/analysis-result/dicom-glioma-seg/) — 167 subjects
+
+- [DCMQI Metadata (component)](https://www.cancerimagingarchive.net/analysis-result/dicom-glioma-seg/) — 102 subjects
+
 ## Brain MRI screening
 
 Brain Mri · partial · [1](https://www.cancerimagingarchive.net/analysis-result/dicom-glioma-seg/)

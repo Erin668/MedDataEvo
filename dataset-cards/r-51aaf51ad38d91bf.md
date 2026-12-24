@@ -64,6 +64,8 @@ Latest verified release field: 2026-12-24
 
 [MIDRC-RICORD-1B](https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/) — MIDRC-RICORD-1B denotes MIDRC-RICORD-1B. Catalogue spelling retained. This identifies the resource and does not certify a particular file revision.
 
+[MIDRC-RICORD-1B - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/) — MIDRC-RICORD-1B archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities.
+
 - [src-0be46f6a4349454d](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L8242)
 - [src-a63fc4ffcf10de9c](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L841)
 
@@ -74,6 +76,20 @@ Latest verified release field: 2026-12-24
 Identity evidence: [MIDRC-RICORD-1B](https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/).
 
 - Negative control evaluation · Negative thoracic CT + COVID-negative status · release task · ev-e43fb944ea9c052e
+
+## Global screening
+
+CT and X-ray · field evidence. MIDRC-RICORD-1B archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. [Methods](../docs/phase2_verification.md)
+
+- [MIDRC-RICORD-1B archive total](https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/) — 117 Human subjects
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/) — 120 studies
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/) — 120 series
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/) — 21,220 images
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/midrc-ricord-1b/) — 117 subjects
 
 ## Chest CT screening
 

@@ -69,6 +69,10 @@ Latest verified release field: 2026-12-22
 
 - Leakage segmentation · Fluorescein angiography image + lesion regions · release task · ev-ff00159ca0fb936b
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://people.duke.edu/~sf59/software.html)

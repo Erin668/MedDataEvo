@@ -67,6 +67,10 @@ Latest verified release field: 2026-12-23
 
 - Three-class classification · Chest radiograph + COVID-19, pneumonia or healthy · release task · ev-65a7ee6a8ed9e6f3
 
+## Global screening
+
+CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Chest X-ray screening
 
 Chest Radiography · partial · [1](https://cxr-covid19.grand-challenge.org/CXR-COVID19/)

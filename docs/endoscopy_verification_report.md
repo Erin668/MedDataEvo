@@ -50,11 +50,11 @@ The review used accessible author pages, repository metadata, article abstracts,
 | subsequent_tasks | 6 |
 | access_type | 23 |
 | licence | 13 |
-| dataset_name | 0 |
+| dataset_name | 2 |
 | representation | 2 |
-| supervision | 1 |
-| target_capabilities | 1 |
-| sample_representation | 2 |
+| supervision | 2 |
+| target_capabilities | 3 |
+| sample_representation | 4 |
 | number_of_qa_pairs | 1 |
 | number_of_annotators | 4 |
 | official_split | 12 |
@@ -99,7 +99,7 @@ Follow each card for task denominators and the JSONL for source-specific gaps. B
 | [EndoVis2023-Syn-ISS](../dataset-cards/r-8a5c1a63a9d6a61d.md) | simulation or transfer | partial | 6 | Shaft, wrist and jaws. Two virtual sets with approximately 1200 and 1800 scenes. Approximate counts are not clinical cases. | [1](https://repo-prod.prod.sagebase.org/repo/v1/entity/syn50908388/wiki/623004) [2](https://repo-prod.prod.sagebase.org/repo/v1/entity/syn50908388/wiki/623360) |
 | [P2ILF](../dataset-cards/r-3b995cbc5f9f492f.md) | endoscopy | partial | 11 | Laparoscopic images paired with preoperative liver models. Paper year records first arXiv posting (2024). | [1](https://arxiv.org/abs/2401.15753) [2](https://p2ilf.grand-challenge.org/) |
 | [EndoVis2023-SurgRIPE](../dataset-cards/r-77910a5618322d4a.md) | endoscopy | partial | 7 | RGB, masks and 3D models for two robotic tools. | [1](https://repo-prod.prod.sagebase.org/repo/v1/entity/syn51471789/wiki/622266) [2](https://www.sciencedirect.com/science/article/pii/S136184152500221X) |
-| [m2caiSeg](../dataset-cards/r-dc158d30aaf502a0.md) | endoscopy | partial | 12 | Annotated frames counted once, separately from masks. Licence applies to Kaggle listing. Paper year records first arXiv posting (2020). | [1](https://arxiv.org/abs/2008.10134) [2](https://www.kaggle.com/api/v1/datasets/view/salmanmaq/m2caiseg) |
+| [m2caiSeg](../dataset-cards/r-dc158d30aaf502a0.md) | endoscopy | partial | 16 | Annotated frames counted once, separately from masks. Licence applies to Kaggle listing. Paper year records first arXiv posting (2020). | [1](https://arxiv.org/abs/2008.10134) [2](https://www.kaggle.com/api/v1/datasets/view/salmanmaq/m2caiseg) |
 | [CVC-EndoSceneStill](../dataset-cards/r-1accd2aa40fe82c9.md) | uncertain | unresolved | 0 | Name suggests EndoSceneStill (912 images, 44 sequences, 36 patients). Link describes PICCOLO (3433 images, 40 patients). Neither count transferred. | [1](https://www.bioef.eus/es/actividad/necesitas-al-sistema-sanitario/) [2](https://pmc.ncbi.nlm.nih.gov/articles/PMC5549472/) |
 | [Endo-FM](../dataset-cards/r-32e745cd136e030f.md) | endoscopy | partial | 8 | Aggregated pretraining streams. Clips are not procedures. Paper year records first arXiv posting (2023). | [1](https://arxiv.org/pdf/2306.16741) [2](https://arxiv.org/abs/2306.16741) |
 | [SegSTRONG-C](../dataset-cards/r-f32e885f79fab35e.md) | endoscopy | partial | 9 | Paired clean and corrupted replays. Imported project link does not establish release identity. Paper year records first arXiv posting (2024). | [1](https://arxiv.org/abs/2407.11906) [2](https://github.com/hding2455/CaRTS) |
@@ -108,7 +108,7 @@ Follow each card for task denominators and the JSONL for source-specific gaps. B
 | [ColonINST](../dataset-cards/r-c34a1b63e1e7e42d.md) | endoscopy | partial | 8 | ColonINST versions require separate denominators. | [1](https://arxiv.org/abs/2410.17241) [2](https://doi.org/10.1007/s11633-025-1597-6) [3](https://huggingface.co/ai4colonoscopy/ColonGPT-stg1) |
 | [ColonVQA](../dataset-cards/r-4131746ec0011d7b.md) | endoscopy | partial | 12 | 76 findings across 18 tasks. Questions can reuse images. Paper year records first arXiv posting (2025). | [1](https://arxiv.org/pdf/2512.03667) [2](https://arxiv.org/abs/2512.03667) |
 | [Intel & MobileODT Cervical Cancer Screening](../dataset-cards/r-4bc3c616831c19d7.md) | excluded | excluded | 0 | Colposcopy outside luminal and operative scope. No endoscopic stream identified in screening. |  |
-| [KvasirCapsule-SEG](../dataset-cards/r-8a2a67e267d55339.md) | endoscopy | partial | 11 | Capsule frames, imported under colposcopy. | [1](https://github.com/DebeshJha/Kvasircapsule-SEG) |
+| [KvasirCapsule-SEG](../dataset-cards/r-8a2a67e267d55339.md) | endoscopy | partial | 14 | Capsule frames, imported under colposcopy. | [1](https://github.com/DebeshJha/Kvasircapsule-SEG) [2](https://www.kaggle.com/api/v1/datasets/view/debeshjha1/kvasircapsuleseg) |
 | [UniMedVL-5M](../dataset-cards/r-a349f0f6b3ad42a4.md) | uncertain | unresolved | 0 | Mixed vision-language collection. Endoscopic subset not established. |  |
 | [SegTHOR](../dataset-cards/r-60105cd9528d2c64.md) | excluded | excluded | 0 | Radiology including virtual views. No endoscopic stream identified in screening. | [1](https://competitions.codalab.org/competitions/21145) |
 | [CT COLONOGRAPHY](../dataset-cards/r-b2294bee1df89c43.md) | excluded | excluded | 0 | Radiology including virtual views. No endoscopic stream identified in screening. | [1](https://www.cancerimagingarchive.net/collection/ct-colonography/) |

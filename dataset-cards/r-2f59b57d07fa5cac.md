@@ -1,4 +1,4 @@
-# [Head-Neck-CT-Atlas](../dataset-cards/r-2f59b57d07fa5cac.md) [↗](https://doi.org/10.7937/K9/TCIA.2017.umz8dv6s)
+# [Head-Neck-CT-Atlas](../dataset-cards/r-2f59b57d07fa5cac.md) [↗](https://www.cancerimagingarchive.net/analysis-result/head-neck-ct-atlas/)
 
 [Home](../README.md) · [Interpretation](../docs/methodology.md) · [Inventory](../browse/by-year/README.md)
 
@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-2f59b57d07fa5cac | inferred |
 | Dataset family id | f-fb15f57f1071e96e | inferred |
-| Release year | 2017 | inferred |
+| Release year | 2019 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -39,7 +39,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Access type | Unknown | unknown |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,12 +54,34 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[HEAD-NECK-CT-ATLAS - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/analysis-result/head-neck-ct-atlas/) — HEAD-NECK-CT-ATLAS archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities.
+
 - [src-3d5adf378a3901f0](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L11218)
 - [src-24716573517ebe3a](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1027)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+Identity evidence: [Head-Neck-CT-Atlas](https://www.cancerimagingarchive.net/analysis-result/head-neck-ct-atlas/).
+
+## Global screening
+
+CT and X-ray · field evidence. HEAD-NECK-CT-ATLAS archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. [Methods](../docs/phase2_verification.md)
+
+- [HEAD-NECK-CT-ATLAS archive total](https://www.cancerimagingarchive.net/analysis-result/head-neck-ct-atlas/) — 215 Human subjects
+
+- [Head-Neck-CT-Atlas Images and Radiation Therapy Structures (component)](https://www.cancerimagingarchive.net/analysis-result/head-neck-ct-atlas/) — 765 studies
+
+- [Head-Neck-CT-Atlas Images and Radiation Therapy Structures (component)](https://www.cancerimagingarchive.net/analysis-result/head-neck-ct-atlas/) — 3,222 series
+
+- [Head-Neck-CT-Atlas Images and Radiation Therapy Structures (component)](https://www.cancerimagingarchive.net/analysis-result/head-neck-ct-atlas/) — 433,381 images
+
+- [Head-Neck-CT-Atlas Images and Radiation Therapy Structures (component)](https://www.cancerimagingarchive.net/analysis-result/head-neck-ct-atlas/) — 215 subjects
+
+- [Head-Neck-CT-Atlas Clinical Data (component)](https://www.cancerimagingarchive.net/analysis-result/head-neck-ct-atlas/) — 215 subjects
 
 ## Chest CT screening
 

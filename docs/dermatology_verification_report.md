@@ -14,7 +14,7 @@ The review covered **56 JSON rows, 47 release candidates and 36 dataset IDs**. S
 | Multi-track ISIC editions | 4 |
 | ISIC task records across five editions | 14 |
 | Release merges | 0 |
-| Checked release / publication dates | 37 / 30 |
+| Checked release / publication dates | 38 / 30 |
 | Candidates with a cited subsequent use | 29 |
 
 ## Selection and interpretation
@@ -73,7 +73,7 @@ An em dash means unverified at the release level. The publication date refers to
 | [Anti-PD-1 Immunotherapy Melanoma](../dataset-cards/r-cc0433994b86efce.md) | 86efce | melanoma oncology | 2018 | — | 47 | 234113 | partial |
 | [Anti-PD-1 Immunotherapy Melanoma](../dataset-cards/r-edf3c44f416c270c.md) | 6c270c | melanoma oncology | 2018 | — | 47 | 234113 | partial |
 | [CATCH](../dataset-cards/r-4a346a7aefd67746.md) | d67746 | comparative pathology | 2022 | 2022 | — | 350 | partial |
-| [PDMR-425362-245-T](../dataset-cards/r-2bafd39c2f0c44e9.md) | 0c44e9 | preclinical melanoma | — | — | — | — | partial |
+| [PDMR-425362-245-T](../dataset-cards/r-2bafd39c2f0c44e9.md) | 0c44e9 | preclinical melanoma | 2020 | — | — | — | partial |
 
 ## Unresolved identity
 

@@ -61,6 +61,10 @@ No verified edge recorded.
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
 
+## Global screening
+
+Cross-specialty · unresolved. The landing page did not establish the required edition-specific fields. Check the paper and release manifest. [Methods](../docs/phase2_verification.md)
+
 ## Endoscopy screening
 
 Uncertain · unresolved · [1](https://www.bioef.eus/es/actividad/necesitas-al-sistema-sanitario/) [2](https://pmc.ncbi.nlm.nih.gov/articles/PMC5549472/)

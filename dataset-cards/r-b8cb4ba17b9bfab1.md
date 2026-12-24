@@ -71,6 +71,10 @@ Latest verified release field: 2026-12-22
 
 - Stain normalization · Microscopy image + reference appearance · release task · ev-2552b7e5c3e45655
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Pathology screening
 
 Pathology · partial · [1](https://www.cancerimagingarchive.net/collection/sn-am/) [2](https://doi.org/10.1016/j.media.2020.101788)

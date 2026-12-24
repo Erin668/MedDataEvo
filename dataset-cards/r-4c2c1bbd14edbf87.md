@@ -69,6 +69,10 @@ Latest verified release field: 2026-12-22
 
 - Cone segmentation · Adaptive optics scanning laser ophthalmoscopy image + cell markings · release task · ev-2f2ce80f9f627355
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://people.duke.edu/~sf59/Chiu_BOE_2013_dataset.htm) [2](https://people.duke.edu/~sf59/software.html)

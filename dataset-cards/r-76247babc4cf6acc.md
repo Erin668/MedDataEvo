@@ -36,7 +36,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | QIN lung input to the segmentation comparison | verified_present |
-| Access type | open | inferred |
+| Access type | TCIA download under stated file licence | verified_present |
 | Licence | CC BY 3.0 | verified_present |
 | Paper url | Unknown | unknown |
 | Verification status | partial | inferred |
@@ -59,7 +59,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 
 ## Evidence
 
-Latest verified release field: 2026-12-23
+Latest verified release field: 2026-12-24
 
 [QIN-LungCT-Seg — www.cancerimagingarchive.net](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) — Documented medical specialty = &#91;'Radiology'&#93;, imaging modality = &#91;'Chest CT', 'Phantom CT'&#93;, anatomical region = &#91;'Chest'&#93;, input structure = Clinical and phantom CT, output structure = Repeated DICOM segmentations, annotation type = &#91;'Repeated DICOM segmentations'&#93;, annotation granularity = Tumour and algorithm, original tasks = &#91;'Segmentation reproducibility'&#93;, disease = &#91;'Non-small cell lung cancer'&#93;
 
@@ -73,14 +73,40 @@ Latest verified release field: 2026-12-23
 
 [QIN-LungCT-Seg — www.cancerimagingarchive.net](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) — Documented original data source = LIDC, RIDER, Stanford, Moffitt and phantom inputs
 
+[QIN-LUNGCT-SEG - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) — QIN-LUNGCT-SEG archive. Human, Physical Phantom. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities.
+
 - [src-28c6687ce1b3560b](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L9826)
 - [src-8ef4b15043fe8e1b](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L940)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: representation, reuse.
+
+Identity evidence: [QIN-LungCT-Seg](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/).
 
 - Segmentation reproducibility · Clinical and phantom CT + Repeated DICOM segmentations · release task · ev-61253de2ddf731f2
+
+## Global screening
+
+CT and X-ray · field evidence. QIN-LUNGCT-SEG archive. Human, Physical Phantom. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. [Methods](../docs/phase2_verification.md)
+
+- [QIN-LUNGCT-SEG archive total](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) — 31 Human, Physical Phantom entries
+
+- [Segmentations (component)](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) — 31 studies
+
+- [Segmentations (component)](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) — 378 series
+
+- [Segmentations (component)](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) — 378 images
+
+- [Segmentations (component)](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) — 31 subjects
+
+- [CT Images & Segmentations Combined (component)](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) — 31 studies
+
+- [CT Images & Segmentations Combined (component)](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) — 409 series
+
+- [CT Images & Segmentations Combined (component)](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) — 7,192 images
+
+- [CT Images & Segmentations Combined (component)](https://www.cancerimagingarchive.net/analysis-result/qin-lungct-seg/) — 31 subjects
 
 ## Chest CT screening
 

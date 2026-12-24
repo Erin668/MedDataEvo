@@ -61,6 +61,10 @@ No verified edge recorded.
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
 
+## Global screening
+
+MRI · component only. The linked page returned no usable descriptive text. Check the archive or author publication. [Methods](../docs/phase2_verification.md)
+
 ## Brain MRI screening
 
 Component · component_only · [1](https://pmc.ncbi.nlm.nih.gov/articles/PMC6413299/)

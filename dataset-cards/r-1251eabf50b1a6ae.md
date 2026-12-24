@@ -67,6 +67,10 @@ Latest verified release field: 2026-12-22
 
 - Tumor-infiltrating lymphocyte scoring · Whole-slide image + slide score · release task · ev-c11f9d866d34d190
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Pathology screening
 
 Pathology · partial · [1](https://tiger.grand-challenge.org/Data/)

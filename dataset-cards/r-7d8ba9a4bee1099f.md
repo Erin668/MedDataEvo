@@ -67,6 +67,10 @@ Latest verified release field: 2026-12-22
 
 - Tissue classification · Histology image + patch labels · 100000 training patches · ev-24f0994b413dd2e1
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Abdominal CT screening
 
 Excluded · Source not established

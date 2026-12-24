@@ -74,6 +74,10 @@ Identity evidence: [FLARE23](https://github.com/JunMa11/FLARE).
 - Organ segmentation · Task output is not isolated in the verified claim · release task · ev-06d5c16054101b0d
 - Tumour segmentation · Task output is not isolated in the verified claim · release task · ev-06d5c16054101b0d
 
+## Global screening
+
+CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Chest CT screening
 
 Excluded · Source not established

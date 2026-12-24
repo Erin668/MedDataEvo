@@ -1,4 +1,4 @@
-# [Head-Neck-PET-CT](../dataset-cards/r-da673e9ad7e3d85d.md) [↗](https://wiki.cancerimagingarchive.net/display/Public/Head-Neck-PET-CT)
+# [Head-Neck-PET-CT](../dataset-cards/r-da673e9ad7e3d85d.md) [↗](https://www.cancerimagingarchive.net/collection/head-neck-pet-ct/)
 
 [Home](../README.md) · [Interpretation](../docs/methodology.md) · [Inventory](../browse/by-year/README.md)
 
@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-da673e9ad7e3d85d | inferred |
 | Dataset family id | f-a8db81ea58810dc2 | inferred |
-| Release year | 2017 | inferred |
+| Release year | 2017 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -39,7 +39,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Access type | open | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Shared name; Shared url; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,12 +54,36 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[HEAD-NECK-PET-CT - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/head-neck-pet-ct/) — HEAD-NECK-PET-CT archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. Repeated inventory view. Do not pool.
+
 - [src-c4476fb1817dfeef](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L16034)
 - [src-cc352c434c6e3d01](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1354)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+Identity evidence: [Head-Neck-PET-CT](https://www.cancerimagingarchive.net/collection/head-neck-pet-ct/).
+
+## Global screening
+
+PET · field evidence. HEAD-NECK-PET-CT archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. Repeated inventory view. Do not pool. [Methods](../docs/phase2_verification.md)
+
+- [HEAD-NECK-PET-CT archive total](https://www.cancerimagingarchive.net/collection/head-neck-pet-ct/) — 298 Human subjects
+
+- [Images and Radiation Therapy Structures (component)](https://www.cancerimagingarchive.net/collection/head-neck-pet-ct/) — 504 studies
+
+- [Images and Radiation Therapy Structures (component)](https://www.cancerimagingarchive.net/collection/head-neck-pet-ct/) — 2,661 series
+
+- [Images and Radiation Therapy Structures (component)](https://www.cancerimagingarchive.net/collection/head-neck-pet-ct/) — 123,271 images
+
+- [Images and Radiation Therapy Structures (component)](https://www.cancerimagingarchive.net/collection/head-neck-pet-ct/) — 298 subjects
+
+- [Clinical Data (component)](https://www.cancerimagingarchive.net/collection/head-neck-pet-ct/) — 300 subjects
+
+- [Names of GTV contours (component)](https://www.cancerimagingarchive.net/collection/head-neck-pet-ct/) — 298 subjects
 
 ## Chest CT screening
 

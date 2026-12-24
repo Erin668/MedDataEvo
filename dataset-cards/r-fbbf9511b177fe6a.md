@@ -1,4 +1,4 @@
-# [CMB-CRC](../dataset-cards/r-fbbf9511b177fe6a.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=93257955)
+# [CMB-CRC](../dataset-cards/r-fbbf9511b177fe6a.md) [↗](https://www.cancerimagingarchive.net/collection/cmb-crc/)
 
 [Home](../README.md) · [Interpretation](../docs/methodology.md) · [Inventory](../browse/by-year/README.md)
 
@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-fbbf9511b177fe6a | inferred |
 | Dataset family id | f-1dd95e7f45c2a54d | inferred |
-| Release year | 2022 | inferred |
+| Release year | 2022 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -39,7 +39,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Access type | open | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Shared name; Shared url; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,12 +54,44 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[CMB-CRC - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/cmb-crc/) — CMB-CRC archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. Repeated inventory view. Do not pool.
+
 - [src-ea0d367a7fb04780](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L6978)
 - [src-0858822f7569508a](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L730)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+Identity evidence: [CMB-CRC](https://www.cancerimagingarchive.net/collection/cmb-crc/).
+
+## Global screening
+
+PET · field evidence. CMB-CRC archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. Repeated inventory view. Do not pool. [Methods](../docs/phase2_verification.md)
+
+- [CMB-CRC archive total](https://www.cancerimagingarchive.net/collection/cmb-crc/) — 102 Human subjects
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/cmb-crc/) — 369 studies
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/cmb-crc/) — 2,537 series
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/cmb-crc/) — 269,002 images
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/cmb-crc/) — 62 subjects
+
+- [Images of the head (see Restricted License) (component)](https://www.cancerimagingarchive.net/collection/cmb-crc/) — 72 studies
+
+- [Images of the head (see Restricted License) (component)](https://www.cancerimagingarchive.net/collection/cmb-crc/) — 411 series
+
+- [Images of the head (see Restricted License) (component)](https://www.cancerimagingarchive.net/collection/cmb-crc/) — 71,126 images
+
+- [Images of the head (see Restricted License) (component)](https://www.cancerimagingarchive.net/collection/cmb-crc/) — 20 subjects
+
+- [Tissue Slide Images, Pathology Metadata (component)](https://www.cancerimagingarchive.net/collection/cmb-crc/) — 206 images
+
+- [Tissue Slide Images, Pathology Metadata (component)](https://www.cancerimagingarchive.net/collection/cmb-crc/) — 102 subjects
 
 ## Abdominal CT screening
 

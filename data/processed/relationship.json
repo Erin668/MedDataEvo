@@ -1234,5 +1234,113 @@
     "evidence_description": "KiTS23 documents reuse of the KNIGHT training and test partitions.",
     "verification_status": "verified",
     "newly_added_information": "KiTS23 documents reuse of the KNIGHT training and test partitions."
+  },
+  {
+    "relationship_id": "edge-bf6f904c0a3502d2",
+    "source_release_id": "r-021a0de0b30a2d5d",
+    "target_release_id": "r-aef3240b1e9e02b3",
+    "source_dataset_id": "d-ba04e9477b4fa507",
+    "target_dataset_id": "d-08e8d118f6ba68fd",
+    "relationship_type": "derived_from",
+    "evidence_url": "https://www.cancerimagingarchive.net/analysis-result/prostatex-seg-zones/",
+    "evidence_description": "Random selection from PROSTATEx with new delineations.",
+    "verification_status": "verified",
+    "newly_added_information": "Four-class zonal masks"
+  },
+  {
+    "relationship_id": "edge-4176646d22a7b8eb",
+    "source_release_id": "r-7c7371c9c7b0746a",
+    "target_release_id": "r-aef3240b1e9e02b3",
+    "source_dataset_id": "d-49521788e470116d",
+    "target_dataset_id": "d-08e8d118f6ba68fd",
+    "relationship_type": "derived_from",
+    "evidence_url": "https://www.cancerimagingarchive.net/analysis-result/prostatex-seg-hires/",
+    "evidence_description": "Random selection from PROSTATEx with new delineations.",
+    "verification_status": "verified",
+    "newly_added_information": "High resolution prostate masks"
+  },
+  {
+    "relationship_id": "edge-153945c8fdf7a16f",
+    "source_release_id": "r-a9bbd09b75b09081",
+    "target_release_id": "r-aef3240b1e9e02b3",
+    "source_dataset_id": "d-dc1872f1cce2de31",
+    "target_dataset_id": "d-08e8d118f6ba68fd",
+    "relationship_type": "derived_from",
+    "evidence_url": "https://pi-cai.grand-challenge.org/DATA/",
+    "evidence_description": "Public development cohort includes 328 ProstateX cases. Licence applies to the public training distribution.",
+    "verification_status": "verified",
+    "newly_added_information": "Additional cases and AI lesion delineations"
+  },
+  {
+    "relationship_id": "edge-6523833b2edf3882",
+    "source_release_id": "r-98a679bfa4622ca8",
+    "target_release_id": "r-155385df26a7611e",
+    "source_dataset_id": "d-93397a1dd82dae6d",
+    "target_dataset_id": "d-30d95887ceca667a",
+    "relationship_type": "derived_from",
+    "evidence_url": "https://arxiv.org/pdf/2110.14795",
+    "evidence_description": "The MedMNIST paper identifies the Al-Dhabyani dataset and the collapsed classes.",
+    "verification_status": "verified",
+    "newly_added_information": "Resized ultrasound images, binary target and fixed partitions"
+  },
+  {
+    "relationship_id": "edge-3c055c1828ba611f",
+    "source_release_id": "r-687a98250bf59de3",
+    "target_release_id": "r-9530a5ba125e7156",
+    "source_dataset_id": "d-51d359a4f54223d9",
+    "target_dataset_id": "d-5863154020610222",
+    "relationship_type": "derived_from",
+    "evidence_url": "https://hecktor.grand-challenge.org/",
+    "evidence_description": "The organisers describe transfer of the 2021 test set into 2022 training. The earlier announcement approximates 882 cases. Use the final overview for totals.",
+    "verification_status": "verified",
+    "newly_added_information": "Earlier test cases moved to training with additional sites"
+  },
+  {
+    "relationship_id": "edge-efa9013c65447b45",
+    "source_release_id": "r-23f8c143af497173",
+    "target_release_id": "r-d0722d4839c2188a",
+    "source_dataset_id": "d-51d359a4f54223d9",
+    "target_dataset_id": "d-5863154020610222",
+    "relationship_type": "derived_from",
+    "evidence_url": "https://hecktor.grand-challenge.org/",
+    "evidence_description": "The organisers describe transfer of the 2021 test set into 2022 training. The earlier announcement approximates 882 cases. Use the final overview for totals.",
+    "verification_status": "verified",
+    "newly_added_information": "Earlier test cases moved to training with additional sites"
+  },
+  {
+    "relationship_id": "edge-c1c6f44f7ea203e9",
+    "source_release_id": "r-0b4b91f503d243e3",
+    "target_release_id": "r-b901d7bc56b1cf0b",
+    "source_dataset_id": "d-ea4f7d8bad15a496",
+    "target_dataset_id": "d-3d66f0aa3ee46348",
+    "relationship_type": "derived_from",
+    "evidence_url": "https://www.cancerimagingarchive.net/analysis-result/calgb50303-tumor-annotations/",
+    "evidence_description": "Archive explicitly describes annotations derived from CALGB50303.",
+    "verification_status": "verified",
+    "newly_added_information": "Longitudinal tumour annotations"
+  },
+  {
+    "relationship_id": "edge-4cdc4b231b8c3992",
+    "source_release_id": "r-f9c500ce2f9d3a53",
+    "target_release_id": "r-93c95405f4c3e6a5",
+    "source_dataset_id": "d-8845a9d52815786f",
+    "target_dataset_id": "d-65a0d9a5e1cf1520",
+    "relationship_type": "derived_from",
+    "evidence_url": "https://www.cancerimagingarchive.net/analysis-result/ahod0831-tumor-annotations/",
+    "evidence_description": "TCIA documents derivation from the AHOD0831 trial. The modality views repeat one annotation resource.",
+    "verification_status": "verified",
+    "newly_added_information": "Reviewed tumour annotations"
+  },
+  {
+    "relationship_id": "edge-d5c2bd5a6a913c24",
+    "source_release_id": "r-f5ee7e4b893717ae",
+    "target_release_id": "r-c7ee7033ac8e1999",
+    "source_dataset_id": "d-8845a9d52815786f",
+    "target_dataset_id": "d-65a0d9a5e1cf1520",
+    "relationship_type": "derived_from",
+    "evidence_url": "https://www.cancerimagingarchive.net/analysis-result/ahod0831-tumor-annotations/",
+    "evidence_description": "TCIA documents derivation from the AHOD0831 trial. The modality views repeat one annotation resource.",
+    "verification_status": "verified",
+    "newly_added_information": "Reviewed tumour annotations"
   }
 ]

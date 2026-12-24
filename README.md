@@ -1,5 +1,7 @@
 # MedDataEvo
 
+[Global review](docs/phase2_verification.md) · [Screening ledger](data/exports/global_screening_ledger.csv) · [Verification backlog](data/exports/verification_backlog.csv)
+
 [Phase 2A audit](docs/phase2a_audit.md) · [Analysis readiness](docs/analysis_readiness.md) · [Eligible releases](browse/by-readiness/README.md)
 
 ## The Evolution of Medical AI Through the Lens of Datasets
@@ -8,7 +10,7 @@ How has the evolution of medical datasets reflected and shaped the development o
 
 This research inventory follows changes in what a model observes, what supervision accompanies each sample and which capabilities researchers evaluate. It supports survey screening and evidence review. It contains metadata only.
 
-**1,143 candidate releases** · **1,005 families (3 verified)** · **594 partially checked records** · [Migration audit](docs/migration.md)
+**1,143 candidate releases** · **1,005 families (3 verified)** · **950 partially checked records** · [Migration audit](docs/migration.md)
 
 ## Dataset Evolution Graph
 

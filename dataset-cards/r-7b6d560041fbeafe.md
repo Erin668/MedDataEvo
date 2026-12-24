@@ -73,6 +73,10 @@ Latest verified release field: 2026-12-22
 - Lymphocyte quantification · Alternative inputs or conditional labels · release task · ev-f01e95ee71bca288
 - Virtual staining · Alternative inputs or conditional labels · release task · ev-f01e95ee71bca288
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Pathology screening
 
 Pathology · partial · [1](https://www.cancerimagingarchive.net/collection/hnscc-mif-mihc-comparison/) [2](https://doi.org/10.1007/978-3-031-43987-2_68)

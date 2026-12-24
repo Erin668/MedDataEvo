@@ -72,6 +72,10 @@ Latest verified release field: 2026-12-22
 - Disease identification · Fundus photography image + multi-label vector · release task · ev-6a78b353380a9a30
 - Disease risk classification · Fundus photography image + image label · release task · ev-6a78b353380a9a30
 
+## Global screening
+
+Other imaging · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://www.mdpi.com/2306-5729/6/2/14)

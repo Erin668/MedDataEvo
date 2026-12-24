@@ -79,6 +79,10 @@ Latest verified release field: 2026-12-22
 
 - Video polyp segmentation · Sequences + Polyp masks · release task · ev-3100e03eb6e5f324
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Abdominal CT screening
 
 Excluded · Source not established

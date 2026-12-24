@@ -67,6 +67,10 @@ Latest verified release field: 2026-12-22
 
 - Glaucoma screening · Fundus photography image + image label · release task · ev-a675efbc105d1ef3
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://github.com/smilell/AG-CNN)

@@ -61,6 +61,10 @@ No verified edge recorded.
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
 
+## Global screening
+
+MRI · component only. Paediatric track only. Other tracks require separate sources. [Methods](../docs/phase2_verification.md)
+
 ## Brain MRI screening
 
 Component · component_only · [1](https://arxiv.org/pdf/2305.17033) [2](https://pmc.ncbi.nlm.nih.gov/articles/PMC13061609/)

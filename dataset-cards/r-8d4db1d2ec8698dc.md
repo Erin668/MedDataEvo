@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-8d4db1d2ec8698dc | inferred |
 | Dataset family id | f-b82d21f8f136b805 | inferred |
-| Release year | 2016 | inferred |
+| Release year | 2016 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -36,10 +36,10 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
-| Access type | open | inferred |
-| Licence | Unknown | unknown |
+| Access type | TCIA download under stated file licence | verified_present |
+| Licence | CC BY 3.0 | verified_present |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Shared name; Shared url; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,12 +54,38 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[PROSTATE-FUSED-MRI-PATHOLOGY - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/) — PROSTATE-FUSED-MRI-PATHOLOGY archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. Repeated inventory view. Do not pool.
+
 - [src-802f34f31119005b](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L2306)
 - [src-ffc33db7753f98ea](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L360)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+Identity evidence: [Prostate Fused-MRI-Pathology](https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/).
+
+## Global screening
+
+MRI · field evidence. PROSTATE-FUSED-MRI-PATHOLOGY archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. Repeated inventory view. Do not pool. [Methods](../docs/phase2_verification.md)
+
+- [PROSTATE-FUSED-MRI-PATHOLOGY archive total](https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/) — 28 Human subjects
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/) — 28 studies
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/) — 324 series
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/) — 32,508 images
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/) — 28 subjects
+
+- [Digitally Reconstructed Pseudo-whole-mount Sections (component)](https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/) — 114 images
+
+- [Digitally Reconstructed Pseudo-whole-mount Sections (component)](https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/) — 16 subjects
+
+- [Fused Rad-Path Matlab Files (component)](https://www.cancerimagingarchive.net/collection/prostate-fused-mri-pathology/) — 15 subjects
 
 ## Brain MRI screening
 

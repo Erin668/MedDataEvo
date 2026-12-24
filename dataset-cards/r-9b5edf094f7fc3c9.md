@@ -36,8 +36,8 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
-| Access type | open | inferred |
-| Licence | Unknown | unknown |
+| Access type | TCIA download under stated file licence | verified_present |
+| Licence | CC BY 4.0 | verified_present |
 | Paper url | Unknown | unknown |
 | Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
@@ -58,6 +58,8 @@ Latest verified release field: 2026-12-24
 
 [Vestibular-Schwannoma-SEG](https://www.cancerimagingarchive.net/collection/vestibular-schwannoma-seg/) — Archive subjects across all listed components. MRI subset size may differ. Release year uses the archive version 1 date.
 
+[VESTIBULAR-SCHWANNOMA-SEG - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/vestibular-schwannoma-seg/) — VESTIBULAR-SCHWANNOMA-SEG archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities.
+
 - [src-26320c62a2909016](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L10354)
 - [src-a2c53713a03d9cca](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L973)
 
@@ -66,6 +68,20 @@ Latest verified release field: 2026-12-24
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
 
 Identity evidence: [Vestibular-Schwannoma-SEG](https://www.cancerimagingarchive.net/collection/vestibular-schwannoma-seg/).
+
+## Global screening
+
+CT and X-ray · field evidence. VESTIBULAR-SCHWANNOMA-SEG archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. [Methods](../docs/phase2_verification.md)
+
+- [VESTIBULAR-SCHWANNOMA-SEG archive total](https://www.cancerimagingarchive.net/collection/vestibular-schwannoma-seg/) — 242 Human subjects
+
+- [Images and Radiation Therapy Structures (component)](https://www.cancerimagingarchive.net/collection/vestibular-schwannoma-seg/) — 242 studies
+
+- [Images and Radiation Therapy Structures (component)](https://www.cancerimagingarchive.net/collection/vestibular-schwannoma-seg/) — 1,936 series
+
+- [Images and Radiation Therapy Structures (component)](https://www.cancerimagingarchive.net/collection/vestibular-schwannoma-seg/) — 48,582 images
+
+- [Images and Radiation Therapy Structures (component)](https://www.cancerimagingarchive.net/collection/vestibular-schwannoma-seg/) — 242 subjects
 
 ## Chest CT screening
 

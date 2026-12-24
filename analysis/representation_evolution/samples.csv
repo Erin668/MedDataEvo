@@ -1,44 +1,133 @@
 release_year,sample_representation,release_count
+2009,Prostate MRI + Prostate contour,1
+2010,Knee MRI + Bone and cartilage masks,1
+2012,Multicentre prostate MRI + Prostate mask,1
 2013,"Dermoscopic image + Manual segmentation, diagnosis and structure descriptors",1
+2014,Real-time 3D echocardiography + Left ventricular border,1
 2015,Non-dermoscopic photograph + Melanoma or naevus,1
+2016,3D cardiovascular MRI + Blood pool and ventricular myocardium masks,1
+2016,Bone radiograph + Osteoporosis class,1
+2016,Breast tumour microscopy image + Benign or malignant class,4
 2016,Dermoscopic image + Binary lesion mask | Dermoscopic image + Superpixels + Globule and streak indicators | Dermoscopic image + Globule and streak masks | Dermoscopic image + Malignancy label | Dermoscopic image + Lesion mask + Malignancy label,1
 2016,FLAIR MRI + Consensus lesion masks,1
+2016,Neck ultrasound image + Brachial plexus mask,1
+2016,Screening mammogram + Cancer status,1
+2017,2D and 3D lung images + Manual lung masks,1
 2017,ADNI visit features + Future diagnosis | ADNI visit features + Future ADAS-Cog13 | ADNI visit features + Future ventricular volume,1
+2017,Cardiac MRI + Cardiac structure masks,1
 2017,Dermoscopic image + Binary lesion mask | Dermoscopic image + Superpixels + Four feature indicators | Dermoscopic image + Lesion diagnosis,1
+2017,Hand radiograph + Bone age,1
 2017,Infant MRI + Infant brain segmentation,1
 2017,Multi-sequence volume + Voxel mask and radiomic features,2
+2017,Prostate lesion MRI + Gleason Grade Group 1 to 5,1
 2017,T1 and FLAIR MRI + White matter hyperintensity masks,1
 2017,"T1, T1Gd, T2 and FLAIR volumes + Tumour masks | T1, T1Gd, T2 and FLAIR volumes + Survival in days",1
+2018,2D fetal ultrasound and pixel size + Head circumference,1
+2018,3D multi-contrast Dixon MRI + Disc positions and masks,1
+2018,CT slice + Lesion measurements,1
 2018,Clinical and dermoscopic images + Metadata + Checklist criteria and diagnosis,1
 2018,Dermoscopic image + Binary lesion mask | Dermoscopic image + Five attribute masks | Dermoscopic image + Seven-class diagnosis,1
+2018,Fundus photograph + 39-category label,1
+2018,Gadolinium-enhanced cardiac MRI + Atrial masks,1
 2018,Image + Seven-class diagnosis,1
 2018,Multi-sequence volume + Voxel mask,1
+2018,"Multisequence knee MRI exam + Abnormality, ACL tear and meniscal tear labels",1
+2018,Single-phase cardiac MR volume + Left atrial mask,1
 2018,T1 hippocampal volume + Anterior and posterior hippocampal masks,1
 2018,"T1, T1Gd, T2 and FLAIR volumes + Tumour masks | T1, T1Gd, T2 and FLAIR volumes + Survival in days",1
+2018,T2 and ADC channels + Peripheral and transition zone masks,1
+2019,Abdominal MR images + Abdominal organ masks,1
+2019,Brain CT + Acute haemorrhage presence and subtype,1
+2019,"Breast ultrasound image + Normal, benign or malignant class and lesion mask",1
 2019,"Dermoscopic image + Diagnostic category with out-of-training option | Dermoscopic image + Age, sex and site + Diagnostic category with out-of-training option",1
+2019,Head CT JPEG slices + Diagnosis CSV and masks for a subset,1
 2019,"Infant MRI + WM, GM and CSF masks",1
 2019,One or more DICOM views + One radiology report,1
+2019,Spine CT + Vertebral masks,1
 2019,"T1, T1Gd, T2 and FLAIR volumes + Tumour masks | T1, T1Gd, T2 and FLAIR volumes + Survival in days",1
+2019,Two- and four-chamber echocardiographic acquisitions + Cardiac contours,1
+2020,Cerebral angiographic volume + Aneurysm mask,1
+2020,Cerebral angiographic volume + Cerebral aneurysm location,1
+2020,Cerebral angiographic volume + Rupture status,1
+2020,Contoured CT + Dose distribution,1
+2020,Delayed-enhancement cardiac MRI + Myocardial masks or normal versus pathological status,1
 2020,Dermoscopic image + Patient context + Malignant status,1
+2020,"Echocardiogram video + Ejection fraction, volumes and ventricular contours",1
 2020,Foot photograph + Ulcer bounding boxes,1
+2020,Head and neck PET/CT + Tumour masks,2
 2020,Image + Question + Answer,1
 2020,Image + Segmentation mask,1
+2020,"Knee MRI, radiograph and clinical variables + Incident symptomatic radiographic osteoarthritis",2
+2020,Laparoscopic image + Semantic mask,1
+2020,Lip or tongue photograph + Cancerous or non-cancerous,1
+2020,Lung CT + Binary opacity and consolidation masks for a subset,1
 2020,Moving and fixed MR volumes + Anatomical labels for evaluation,2
+2020,"Multicentre cardiac MRI + LV, myocardium and RV contours",1
+2020,Prostate MRI + Four-class zonal masks,1
 2020,Smartphone photo + Up to 22 clinical features + Lesion diagnosis,1
+2020,Spine CT + Vertebral masks,1
 2020,"T1, T1Gd, T2 and FLAIR volumes + Tumour masks | T1, T1Gd, T2 and FLAIR volumes + Survival in days",1
+2020,T2 prostate MRI + High resolution prostate masks,1
+2020,T2 prostate MRI + Prostate mask,1
 2020,TOF-MRA and structural MRI + Aneurysm centre voxels | TOF-MRA and structural MRI + Aneurysm masks,1
+2020,Three aligned cardiac sequences + Myocardial scar and oedema masks,1
+2020,Thyroid ultrasound image + Benign or malignant class and nodule outline,1
+2020,Transrectal ultrasound with MRI targets where available + Biopsy coordinates and pathology,2
 2021,Clinical atlas photograph + Condition and Fitzpatrick type,1
 2021,Clinical photograph + Disease category,1
 2021,Colour lesion image + Class label and lesion mask,1
+2021,Contrast-enhanced spectral mammography + Annotations and reports,1
 2021,Fetal brain MRI + Seven tissue masks,1
+2021,Mammogram + Benign or malignant diagnosis,1
 2021,Multiparametric MRI + Tumour masks | Multiparametric MRI + MGMT promoter methylation status,1
+2021,Multiview cardiac MRI + Right ventricular masks,1
+2021,Musculoskeletal radiographic study + Normal or abnormal,1
+2021,Polyp image + Mask and bounding box,1
 2021,Serial FLAIR MRI pair + New lesion delineations,1
+2021,Single-channel breast ultrasound image + Binary malignancy class,1
+2021,Spinal CT + Vertebral masks,1
+2021,Thyroid ultrasound image + Nodule mask,1
+2022,3D rotational angiography + Internal carotid artery and aneurysm segmentation,1
+2022,CT examination + Masks of 104 structures,1
 2022,Canine histology slide + Tissue polygons,1
+2022,Carotid vessel wall imaging + Vessel wall mask and atherosclerosis diagnosis,1
+2022,Cephalogram + Landmarks,1
 2022,Chest radiograph + Finding sentence + Bounding box,1
+2022,Dental image with condition class,1
+2022,FDG PET/CT with clinical data + Tumour mask or recurrence-free survival,2
 2022,Fetal brain MRI + Multiclass tissue masks,1
+2022,Four DICOM mammograms + BI-RADS ratings and finding boxes,1
 2022,Infant MRI + Cerebellum segmentation,1
+2022,Late gadolinium enhancement cardiac MRI + Left atrial or scar masks,1
+2022,Noncontrast head CT + Intracranial haemorrhage mask,1
+2022,Serial abdominal MRI slices grouped by case and day + Gastrointestinal organ masks,1
 2022,Stroke MRI + Stroke lesion masks,1
+2022,Whole-body FDG PET/CT + Tumour lesion masks,2
+2023,"3D automated breast ultrasound + Tumour location, mask and class",1
 2023,3D time-of-flight MR angiography + Arterial masks,1
+2023,3D transesophageal echocardiographic volume + Mitral valve leaflet masks,1
+2023,CT + Lesion mask,1
+2023,CT angiography + Aortic mask,1
+2023,Coronary angiogram + Coronary segmentation,1
+2023,Dental CBCT + Inferior alveolar canal mask,1
+2023,Four echocardiogram views per patient + View-specific cardiac masks,1
+2023,Head and neck CT and MRI + Organ-at-risk contours,1
+2023,Intrapartum ultrasound + Pubic symphysis and fetal head masks,1
+2023,Lateral cephalogram + Cephalometric landmarks,1
+2023,Liver MR volume or lesion crop + Lesion box and type,1
+2023,Liver MRI + Liver and tumour masks,1
+2023,Low-quality ultrasound image + High-quality ultrasound image,1
+2023,Nasopharyngeal CT + Organ-at-risk and gross tumour masks,1
+2023,Panoramic dental radiograph + Tooth enumeration and diagnosis,1
 2023,Prior frontal radiograph + Current frontal radiograph + Progression class | Sentence 1 + Sentence 2 + Paraphrase or contradiction,1
+2023,Prostate MRI and transrectal ultrasound + Spatial alignment,2
 2023,Video + Surgical action triplets,1
+2023,Whole-body FDG PET/CT + Tumour lesion masks,2
+2023,X-ray imaging + Skeleton-guided segmentation,1
+2024,Cardiac CT or MR volume + Seven cardiac structure masks,1
 2024,Chest radiograph + Question + Answer,1
+2024,Clinical MR image + Masks for 50 anatomical structures,1
+2024,Egocentric surgical video + Phase labels and tool or hand boxes,1
+2024,Late gadolinium enhancement cardiac MRI + Left atrial or scar masks,1
+2024,Pelvic CT + Pelvic fragment masks,1
+2024,"Variable combinations of LGE, T2 and bSSFP + Myocardial pathology masks",1

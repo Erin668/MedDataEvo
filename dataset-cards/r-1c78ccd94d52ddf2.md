@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-1c78ccd94d52ddf2 | inferred |
 | Dataset family id | f-1e44da8794e2353b | inferred |
-| Release year | 2018 | inferred |
+| Release year | 2018 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -36,10 +36,10 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
-| Access type | open | inferred |
-| Licence | Unknown | unknown |
+| Access type | TCIA download under stated file licence | verified_present |
+| Licence | CC BY 4.0 | verified_present |
 | Paper url | Unknown | unknown |
-| Verification status | unverified | inferred |
+| Verification status | partial | inferred |
 | Review notes | Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,12 +54,48 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[CPTAC-CCRCC - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/cptac-ccrcc/) — CPTAC-CCRCC archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities.
+
 - [src-f34a9130851fd20d](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L9426)
 - [src-aa2025e047dc22ba](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L915)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+Identity evidence: [CPTAC-CCRCC](https://www.cancerimagingarchive.net/collection/cptac-ccrcc/).
+
+## Global screening
+
+CT and X-ray · field evidence. CPTAC-CCRCC archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. [Methods](../docs/phase2_verification.md)
+
+- [CPTAC-CCRCC archive total](https://www.cancerimagingarchive.net/collection/cptac-ccrcc/) — 262 Human subjects
+
+- [Radiology Images (component)](https://www.cancerimagingarchive.net/collection/cptac-ccrcc/) — 85 studies
+
+- [Radiology Images (component)](https://www.cancerimagingarchive.net/collection/cptac-ccrcc/) — 727 series
+
+- [Radiology Images (component)](https://www.cancerimagingarchive.net/collection/cptac-ccrcc/) — 99,098 images
+
+- [Radiology Images (component)](https://www.cancerimagingarchive.net/collection/cptac-ccrcc/) — 65 subjects
+
+- [Tissue Slide Images (component)](https://www.cancerimagingarchive.net/collection/cptac-ccrcc/) — 783 images
+
+- [Tissue Slide Images (component)](https://www.cancerimagingarchive.net/collection/cptac-ccrcc/) — 222 subjects
+
+- [non-CCRCC / Rare Kidney Tumor Radiology Images (component)](https://www.cancerimagingarchive.net/collection/cptac-ccrcc/) — 12 studies
+
+- [non-CCRCC / Rare Kidney Tumor Radiology Images (component)](https://www.cancerimagingarchive.net/collection/cptac-ccrcc/) — 139 series
+
+- [non-CCRCC / Rare Kidney Tumor Radiology Images (component)](https://www.cancerimagingarchive.net/collection/cptac-ccrcc/) — 14,261 images
+
+- [non-CCRCC / Rare Kidney Tumor Radiology Images (component)](https://www.cancerimagingarchive.net/collection/cptac-ccrcc/) — 6 subjects
+
+- [non-CCRCC / Rare Kidney Tumor Tissue Slide Images (component)](https://www.cancerimagingarchive.net/collection/cptac-ccrcc/) — 128 images
+
+- [non-CCRCC / Rare Kidney Tumor Tissue Slide Images (component)](https://www.cancerimagingarchive.net/collection/cptac-ccrcc/) — 39 subjects
 
 ## Chest CT screening
 

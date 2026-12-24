@@ -68,6 +68,10 @@ Latest verified release field: 2026-12-22
 - Fluid detection · OCT volume + fluid presence · release task · ev-458e8ddf90a4dde0
 - Fluid segmentation · OCT volume + voxel masks · release task · ev-458e8ddf90a4dde0
 
+## Global screening
+
+Other imaging · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://optima.meduniwien.ac.at/wp-content/uploads/2021/12/2019_HBogunovic_RETOUCH_IEEETransactions_preprint.pdf)

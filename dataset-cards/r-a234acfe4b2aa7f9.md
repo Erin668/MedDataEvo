@@ -61,6 +61,10 @@ No verified edge recorded.
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
 
+## Global screening
+
+Cross-specialty · unresolved. The landing page did not establish the required edition-specific fields. Check the paper and release manifest. [Methods](../docs/phase2_verification.md)
+
 ## Endoscopy screening
 
 Excluded · [1](https://www.synapse.org/Synapse:syn54123724/wiki/626561) [2](https://repo-prod.prod.sagebase.org/repo/v1/entity/syn54123724/wiki/626578)

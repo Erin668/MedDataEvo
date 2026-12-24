@@ -57,7 +57,7 @@ The review used accessible author pages, repository metadata, article abstracts,
 | subsequent_tasks | 0 |
 | access_type | 7 |
 | licence | 8 |
-| dataset_name | 12 |
+| dataset_name | 13 |
 | representation | 15 |
 | supervision | 15 |
 | target_capabilities | 15 |
@@ -450,7 +450,7 @@ Follow each card for task denominators and the JSONL for source-specific gaps. B
 | [CPTAC-SAR](../dataset-cards/r-704135b7ac9e2642.md) | mixed collection | component_only | 0 | Archive lists CT and this location. Joint series coverage and subject counts remain unresolved. | [1](https://www.cancerimagingarchive.net/collection/cptac-sar/) |
 | [CMB-CRC](../dataset-cards/r-fbb7d88e92c2f7c5.md) | review queue | unresolved | 0 | Abdominal CT series coverage, edition or primary evidence pending. See the original record. |  |
 | [AHEP0731](../dataset-cards/r-7a2cf7c09b17d2f8.md) | mixed collection | component_only | 0 | Hepatic response assessment and chest CT have different roles. Abdominal CT count unresolved. | [1](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=80969909) |
-| [Pancreatic-CT-CBCT-SEG](../dataset-cards/r-86a91275107f2d93.md) | multiple modalities | partial | 11 | Deformable registration | [1](https://www.cancerimagingarchive.net/collection/pancreatic-ct-cbct-seg/) |
+| [Pancreatic-CT-CBCT-SEG](../dataset-cards/r-86a91275107f2d93.md) | multiple modalities | partial | 12 | Deformable registration | [1](https://www.cancerimagingarchive.net/collection/pancreatic-ct-cbct-seg/) |
 | [Pelvic-Reference-Data](../dataset-cards/r-20a4ee931932fdaa.md) | mixed collection | component_only | 0 | Archive lists CT and this location. Joint series coverage and subject counts remain unresolved. | [1](https://www.cancerimagingarchive.net/collection/pelvic-reference-data/) |
 | [CholecT50](../dataset-cards/r-cec623fed2d14156.md) | excluded | excluded | 0 | Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities. |  |
 | [CholecTriplet 2021](../dataset-cards/r-144e662f40a21850.md) | excluded | excluded | 0 | Imported modality, anatomical target or phantom setting outside clinical abdominal CT. Parent archives can include other modalities. |  |

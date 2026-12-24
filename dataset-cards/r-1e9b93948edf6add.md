@@ -67,6 +67,10 @@ Latest verified release field: 2026-12-22
 
 - Attribute recognition · Infrared eye photography image + reflection size · release task · ev-e11660ff07541d6f
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Ophthalmology screening
 
 Adjacent · partial · [1](https://mrl.cs.vsb.cz/eyedataset.html)

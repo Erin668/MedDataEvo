@@ -68,6 +68,10 @@ Latest verified release field: 2026-12-22
 - Colon transfer evaluation · Task output is not isolated in the verified claim · release task · ev-ccb0be456048ce67
 - Pancreatic tumor cellularity estimation · Task output is not isolated in the verified claim · release task · ev-ccb0be456048ce67
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Abdominal CT screening
 
 Excluded · Source not established

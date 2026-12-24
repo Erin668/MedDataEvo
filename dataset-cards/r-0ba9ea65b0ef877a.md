@@ -69,6 +69,10 @@ Latest verified release field: 2026-12-23
 
 - Gross tumour volume segmentation · Radiotherapy planning CT + Gross tumour volume contours · 50 shared training patients, 10 test patients per task · ev-6dfaa21fb5273c7a
 
+## Global screening
+
+CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Chest CT screening
 
 Thoracic Ct · partial · [1](https://structseg2019.grand-challenge.org/)

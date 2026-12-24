@@ -75,6 +75,10 @@ Latest verified release field: 2026-12-22
 
 - Finding classification · Frames + Finding labels · release task · ev-cb3acac657e04799
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Endoscopy screening
 
 Endoscopy · partial · [1](https://cvlab.eti.pg.gda.pl/en/publications/endoscopy-dataset)

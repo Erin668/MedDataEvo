@@ -67,6 +67,10 @@ Latest verified release field: 2026-12-22
 
 - Mitochondrial segmentation · Electron microscopy image + instance masks · release task · ev-311f8802a2b4f30a
 
+## Global screening
+
+Other imaging · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Brain MRI screening
 
 Excluded · Source not established

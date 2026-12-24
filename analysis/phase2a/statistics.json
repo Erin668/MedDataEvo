@@ -3,42 +3,42 @@
     [
       "access_type",
       149,
-      164
+      358
     ],
     [
       "dataset_name",
       1,
-      91
+      496
     ],
     [
       "homepage_url",
       171,
-      229
+      544
     ],
     [
       "input_structure",
       452,
-      517
+      633
     ],
     [
       "licence",
       135,
-      148
+      370
     ],
     [
       "original_tasks",
       420,
-      470
+      584
     ],
     [
       "output_structure",
       418,
-      447
+      545
     ],
     [
       "release_year",
       131,
-      149
+      393
     ],
     [
       "representation",
@@ -48,27 +48,27 @@
     [
       "sample_representation",
       21,
-      45
+      144
     ],
     [
       "supervision",
       28,
-      61
+      129
     ],
     [
       "target_capabilities",
       29,
-      61
+      144
     ],
     [
       "Outstanding review issues",
       919,
-      893
+      856
     ],
     [
       "Derived sample releases",
       0,
-      334
+      332
     ],
     [
       "Fully verified",
@@ -78,7 +78,7 @@
     [
       "Analysis ready",
       1,
-      38
+      155
     ],
     [
       "Verified families",
@@ -88,7 +88,7 @@
     [
       "Unresolved identity",
       1142,
-      1052
+      647
     ],
     [
       "Missing direct core fields",
@@ -102,20 +102,20 @@
     ]
   ],
   "samples": {
-    "eligible": 405,
+    "eligible": 404,
     "direct": 4,
     "direct_with_pending": 1,
-    "complete": 324,
+    "complete": 322,
     "mixed": 10,
-    "manual_only": 67,
-    "derived_tasks": 418
+    "manual_only": 68,
+    "derived_tasks": 416
   },
   "analyses": {
-    "representation": 30,
-    "supervision": 23,
-    "objective": 20,
-    "scale": 23,
-    "reuse": 25
+    "representation": 60,
+    "supervision": 34,
+    "objective": 32,
+    "scale": 120,
+    "reuse": 43
   },
   "six_unique": 843,
   "six_screenings": 1034,

@@ -68,6 +68,10 @@ Latest verified release field: 2026-12-23
 - Diagnosis · Task output is not isolated in the verified claim · release task · ev-6e03eac769002864
 - Prognosis · Task output is not isolated in the verified claim · release task · ev-6e03eac769002864
 
+## Global screening
+
+CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Chest CT screening
 
 Specialized Ct · partial · [1](https://som-shahlab.github.io/inspect-website/)

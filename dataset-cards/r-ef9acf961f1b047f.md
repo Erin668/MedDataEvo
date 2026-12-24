@@ -67,6 +67,10 @@ Latest verified release field: 2026-12-22
 
 - Nerve tortuosity grading · In vivo confocal microscopy image + image grade · release task · ev-67f455409339395a
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Pathology screening
 
 Excluded · [1](https://pubmed.ncbi.nlm.nih.gov/21775658/)

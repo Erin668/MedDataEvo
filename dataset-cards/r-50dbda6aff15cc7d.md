@@ -25,28 +25,28 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
-| Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Input structure | Thyroid ultrasound image | verified_present |
+| Output structure | Benign or malignant class and nodule outline | verified_present |
+| Sample representation | Thyroid ultrasound image + Benign or malignant class and nodule outline | verified_present |
+| Annotation type | Benign or malignant class and nodule outline | verified_present |
+| Annotation granularity | Image and pixel | verified_present |
 | Reported label | True | reported |
 | Reported task | Seg | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Classification, Segmentation | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | registration | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
-| Review notes | Incomplete axis coverage; Shared name; Check identity, dates, units, task scope and rights | inferred |
+| Verification status | partial | inferred |
+| Review notes | Shared name; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
 
 - Two-dimensional medical images (inferred)
-- Other or unknown supervision (inferred)
-- Segmentation (inferred)
+- Image-level or sample-level labels, Pixel-level or voxel-level masks (verified_present)
+- Classification and recognition, Segmentation (verified_present)
 
 ## Lineage
 
@@ -54,9 +54,19 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[Home - Thyroid Nodule Segmentation and Classification - Grand Challenge](https://tn-scui2020.grand-challenge.org/Home/) — Nodule classification and contour delineation share source images.
+
 - [src-8b8d1d30ad9ab84f](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L5618)
 - [src-471c399af645ddf6](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L606)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: none.
+
+Identity evidence: [TN-SCUI2020](https://tn-scui2020.grand-challenge.org/Home/).
+
+## Global screening
+
+Ultrasound · field evidence. Nodule classification and contour delineation share source images. [Methods](../docs/phase2_verification.md)

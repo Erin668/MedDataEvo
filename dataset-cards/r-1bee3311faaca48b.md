@@ -76,6 +76,10 @@ Latest verified release field: 2026-12-23
 
 - Multi-label classification · Frontal radiograph + Report-mined disease indicators · release task · ev-be3ab4e5e9d48d3d
 
+## Global screening
+
+CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Chest X-ray screening
 
 Chest Radiography · partial · [1](https://www.kaggle.com/nih-chest-xrays/data) [2](https://github.com/Deepwise-AILab/ChestX-Det-Dataset) [3](https://arxiv.org/pdf/2010.14925) [4](https://data.mendeley.com/datasets/jctsfj2sfn/1) [5](https://node21.grand-challenge.org/Data/) [6](https://arxiv.org/pdf/2010.03975) [7](https://arxiv.org/abs/1711.05225) [8](https://www.nature.com/articles/s41597-021-01066-8) [9](https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest)

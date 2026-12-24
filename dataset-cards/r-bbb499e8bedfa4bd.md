@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-bbb499e8bedfa4bd | inferred |
 | Dataset family id | f-4de9c94706b39171 | inferred |
-| Release year | 2015 | inferred |
+| Release year | 2015 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -20,7 +20,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Reported modality | MR | reported |
 | Reported scale | 32 | reported |
 | Number of patients | Unknown | unknown |
-| Number of images | Unknown | unknown |
+| Number of images | 23487 | verified_present |
 | Number of volumes | Unknown | unknown |
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
@@ -36,10 +36,10 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
-| Access type | open | inferred |
-| Licence | Unknown | unknown |
+| Access type | TCIA download under stated file licence | verified_present |
+| Licence | CC BY 3.0 | verified_present |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,12 +54,32 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[MOUSE-MAMMARY - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/mouse-mammary/) — MOUSE-MAMMARY archive. Mouse. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities.
+
 - [src-89406743dfe2df6f](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L15202)
 - [src-ea4ffbeece366046](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1289)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: scale.
+
+Identity evidence: [Mouse-Mammary](https://www.cancerimagingarchive.net/collection/mouse-mammary/).
+
+## Global screening
+
+MRI · field evidence. MOUSE-MAMMARY archive. Mouse. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. [Methods](../docs/phase2_verification.md)
+
+- [MOUSE-MAMMARY archive total](https://www.cancerimagingarchive.net/collection/mouse-mammary/) — 32 Mouse subjects
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/mouse-mammary/) — 149 studies
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/mouse-mammary/) — 205 series
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/mouse-mammary/) — 23,487 images
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/mouse-mammary/) — 32 subjects
 
 ## Brain MRI screening
 

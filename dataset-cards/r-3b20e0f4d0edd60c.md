@@ -54,7 +54,7 @@ No verified edge recorded.
 
 ## Evidence
 
-Latest verified release field: 2026-12-22
+Latest verified release field: 2026-12-24
 
 [CPTAC-CM &#124; TCIA lists melanoma radiology and histology](https://www.cancerimagingarchive.net/collection/cptac-cm/) — TCIA lists melanoma radiology and histology. Imaging is not confined to skin. The data citation and update dates have different meanings.
 
@@ -62,12 +62,34 @@ Latest verified release field: 2026-12-22
 
 [CPTAC-CM &#124; Disease-free survival modelling from a 43-patient histology subset](https://pmc.ncbi.nlm.nih.gov/articles/PMC9701687/) — Disease-free survival modelling from a 43-patient histology subset
 
+[CPTAC-CM - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/cptac-cm/) — CPTAC-CM archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities.
+
 - [src-de5c5f9c102067a2](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L9442)
 - [src-a221713fc20faad9](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L916)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+Identity evidence: [CPTAC-CM](https://www.cancerimagingarchive.net/collection/cptac-cm/).
+
+## Global screening
+
+CT and X-ray · field evidence. CPTAC-CM archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. [Methods](../docs/phase2_verification.md)
+
+- [CPTAC-CM archive total](https://www.cancerimagingarchive.net/collection/cptac-cm/) — 182 Human subjects
+
+- [Radiological Images (component)](https://www.cancerimagingarchive.net/collection/cptac-cm/) — 24 studies
+
+- [Radiological Images (component)](https://www.cancerimagingarchive.net/collection/cptac-cm/) — 264 series
+
+- [Radiological Images (component)](https://www.cancerimagingarchive.net/collection/cptac-cm/) — 52,368 images
+
+- [Radiological Images (component)](https://www.cancerimagingarchive.net/collection/cptac-cm/) — 18 subjects
+
+- [Tissue Slide Images (component)](https://www.cancerimagingarchive.net/collection/cptac-cm/) — 777 images
+
+- [Tissue Slide Images (component)](https://www.cancerimagingarchive.net/collection/cptac-cm/) — 182 subjects
 
 ## Dermatology review
 

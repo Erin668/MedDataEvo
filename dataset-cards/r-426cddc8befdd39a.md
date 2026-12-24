@@ -69,6 +69,10 @@ Latest verified release field: 2026-12-22
 
 - Peripheral blood cell classification · Microscopy image + eight classes · release task · ev-69873b8084194173
 
+## Global screening
+
+Other imaging · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Pathology screening
 
 Pathology · partial · [1](https://api.datacite.org/dois/10.17632/snkd93bnjr.1) [2](https://doi.org/10.1016/j.dib.2020.105474)

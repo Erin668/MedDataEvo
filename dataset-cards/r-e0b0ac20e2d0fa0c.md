@@ -71,6 +71,10 @@ Latest verified release field: 2026-12-23
 
 - COVID-19 assessment · Alternative inputs or conditional labels · release task · ev-8e9639bcc644e975
 
+## Global screening
+
+CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Chest X-ray screening
 
 Chest Radiography · partial · [1](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70230281)

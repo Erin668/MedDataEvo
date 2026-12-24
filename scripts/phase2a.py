@@ -563,6 +563,9 @@ def build(t, export, table, inventory):
             if code
         ],
     )
+    import phase2
+
+    phase2.build(t, ledger, ready, cards, export, table)
     for n, data in [
         ("global_screening_ledger", ledger),
         ("analysis_readiness", ready),
@@ -635,7 +638,7 @@ def report(rows, b, before, ready, audit, ledger, t, table, inventory):
         analyses=n,
         six_unique=len(six),
         six_screenings=sum(x[k] != "not_screened" for x in six for k in SIX),
-        screened=sum(x["screened"] for x in ledger),
+        screened=sum(x.get("screened_in_eight", x["screened"]) for x in ledger),
     )
     write("analysis/phase2a/statistics.json", stats)
     names = [

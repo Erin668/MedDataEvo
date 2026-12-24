@@ -1,4 +1,4 @@
-# [AIBL](../dataset-cards/r-ada5ad9a3ed7beeb.md) [↗](https://www.aibl.csiro.au/adni/index.html)
+# [AIBL](../dataset-cards/r-ada5ad9a3ed7beeb.md) [↗](https://data.aibl.org.au/adni/)
 
 [Home](../README.md) · [Interpretation](../docs/methodology.md) · [Inventory](../browse/by-year/README.md)
 
@@ -39,7 +39,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Access type | Unknown | unknown |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Shared name; Shared url; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,12 +54,22 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[AIBL study or documentation](https://data.aibl.org.au/adni/) — ADNI infrastructure distributes a PET and MR imaging subset.
+
 - [src-c26825eab629c999](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L16386)
 - [src-abae46f72a37e61a](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1376)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+Identity evidence: [AIBL](https://data.aibl.org.au/adni/).
+
+## Global screening
+
+PET · field evidence. ADNI infrastructure distributes a PET and MR imaging subset. [Methods](../docs/phase2_verification.md)
 
 ## Brain MRI screening
 

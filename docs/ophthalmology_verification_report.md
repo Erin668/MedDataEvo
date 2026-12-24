@@ -56,11 +56,11 @@ Read counts at the stated level. A participant may contribute two eyes, repeated
 | subsequent_tasks | 6 |
 | access_type | 16 |
 | licence | 17 |
-| dataset_name | 0 |
+| dataset_name | 5 |
 | representation | 1 |
-| supervision | 0 |
-| target_capabilities | 0 |
-| sample_representation | 0 |
+| supervision | 1 |
+| target_capabilities | 1 |
+| sample_representation | 1 |
 
 ## Review register
 
@@ -118,7 +118,7 @@ Follow each card for task denominators and the JSONL for source-specific gaps. B
 | [GAMMA (Task1, CFP)](../dataset-cards/r-f0ed1f42177a7d79.md) | component | unresolved | 0 | Challenge scope only. 300 paired acquisitions from 276 patients across all modalities. Imported view may cover fewer samples. | [1](https://arxiv.org/pdf/2202.06511) |
 | [RIM-ONE](../dataset-cards/r-b22051abc7ce6881.md) | candidate | unresolved | 0 | Check legacy edition against DL repartition. | [1](https://github.com/miag-ull/rim-one-dl/blob/master/README.md) |
 | [APTOS 2019 Blindness Det.](../dataset-cards/r-69a2f7ebf8b2f539.md) | candidate | unresolved | 0 | Later analysis reports 3662 training and 1928 test samples. | [1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13103242/) |
-| [Glaucoma Detection](../dataset-cards/r-082eea23f581b088.md) | ophthalmology | partial | 6 | Glaucoma detection | [1](https://www.kaggle.com/api/v1/datasets/view/sshikamaru/glaucoma-detection) |
+| [Glaucoma Detection](../dataset-cards/r-082eea23f581b088.md) | ophthalmology | partial | 7 | Glaucoma detection | [1](https://www.kaggle.com/api/v1/datasets/view/sshikamaru/glaucoma-detection) |
 | [ACRIMA](../dataset-cards/r-f3833e5e5430c1d8.md) | ophthalmology | partial | 12 | 396 glaucoma and 309 normal. | [1](https://link.springer.com/article/10.1186/s12938-019-0649-y) |
 | [AO-SLO Photoreceptor Seg.](../dataset-cards/r-4c2c1bbd14edbf87.md) | ophthalmology | partial | 10 | Cone segmentation | [1](https://people.duke.edu/~sf59/Chiu_BOE_2013_dataset.htm) [2](https://people.duke.edu/~sf59/software.html) |
 | [Arteriovenous Nicking](../dataset-cards/r-e2962ee398aee872.md) | candidate | unresolved | 0 | Paper located. Portal sample denominator unresolved. | [1](https://www.researchgate.net/publication/257602352_Automated_quantification_of_retinal_arteriovenous_nicking_from_colour_fundus_images) |
@@ -130,7 +130,7 @@ Follow each card for task denominators and the JSONL for source-specific gaps. B
 | [RetinaCheck (IOSTAR)](../dataset-cards/r-eaf9b7f468f2096b.md) | ophthalmology | partial | 10 | Contact maintainers for download. | [1](http://www.retinacheck.org/download-iostar-retinal-vessel-segmentation-dataset) |
 | [Ophthalmic Slit Lamp](../dataset-cards/r-249d7a16ba443f7c.md) | ophthalmology | partial | 5 | Temporal slit lamp sequence. | [1](https://api.figshare.com/v2/articles/6883823) |
 | [Miles Iris](../dataset-cards/r-32d1dc800dbf9271.md) | candidate | unresolved | 0 | Review reports 832 external iris photographs versus 833 imported. | [1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7618278/) |
-| [JSIEC](../dataset-cards/r-32f6cf67dc9a0291.md) | ophthalmology | partial | 10 | Classification | [1](https://www.kaggle.com/api/v1/datasets/view/linchundan/fundusimage1000) |
+| [JSIEC](../dataset-cards/r-32f6cf67dc9a0291.md) | ophthalmology | partial | 14 | Classification | [1](https://www.kaggle.com/api/v1/datasets/view/linchundan/fundusimage1000) |
 | [INSPIRE (Stereo)](../dataset-cards/r-89246e0cbd3d0ab5.md) | ophthalmology | partial | 8 | Depth estimation (30 stereo sets) | [1](https://eye.medicine.uiowa.edu/inspire-datasets) |
 | [INSPIRE (AVR)](../dataset-cards/r-fb7204ac4ec60d6b.md) | ophthalmology | partial | 10 | Arteriovenous ratio estimation | [1](https://eye.medicine.uiowa.edu/inspire-datasets) |
 | [HRF Quality Assessment](../dataset-cards/r-99e448f0c2a8f504.md) | ophthalmology | partial | 9 | 18 same-eye pairs from 18 subjects. | [1](https://www5.informatik.uni-erlangen.de/research/data/fundus-images/) |
@@ -155,13 +155,13 @@ Follow each card for task denominators and the JSONL for source-specific gaps. B
 | [HarvardGlaucoma](../dataset-cards/r-0ed4fc4bb870e9c1.md) | unresolved | unresolved | 0 | Dataverse DOI 2EVN4B unresolved. Other Harvard glaucoma releases are not interchangeable. |  |
 | [FUND](../dataset-cards/r-0deb8af0c94a09e1.md) | unresolved | unresolved | 0 | No homepage or distinctive collection name supplied. |  |
 | [LAG](../dataset-cards/r-7d7dfa06de8533ea.md) | ophthalmology | partial | 11 | Suspicion labels. Check availability of subsets separately. | [1](https://github.com/smilell/AG-CNN) |
-| [DHRF](../dataset-cards/r-398d0dc6141a0360.md) | ophthalmology | partial | 5 |  | [1](https://www.kaggle.com/api/v1/datasets/view/nikkich9/derbi-hackathon-retinal-fundus-image-dataset) |
+| [DHRF](../dataset-cards/r-398d0dc6141a0360.md) | ophthalmology | partial | 6 |  | [1](https://www.kaggle.com/api/v1/datasets/view/nikkich9/derbi-hackathon-retinal-fundus-image-dataset) |
 | [E-ophta](../dataset-cards/r-6400aff83b2a6ca6.md) | ophthalmology | partial | 10 | Exudate detection (47 positive and 35 negative images) · Microaneurysm detection (148 positive and 233 negative images) | [1](https://www.adcis.net/en/third-party/e-ophtha/) |
 | [FIVES](../dataset-cards/r-cc7d2ea7a537c89a.md) | ophthalmology | partial | 12 | Four groups of 200 including controls. | [1](https://www.nature.com/articles/s41597-022-01564-3) |
 | [OcularD](../dataset-cards/r-d447d6e83fd2ca5d.md) | candidate | unresolved | 0 | Linked study uses ODIR. No independent cohort established. | [1](https://www.nature.com/articles/s41598-024-84922-y) |
 | [PAPILA](../dataset-cards/r-8c6be91eb6a090e8.md) | ophthalmology | partial | 15 | Paired eyes with clinical tables. | [1](https://www.nature.com/articles/s41597-022-01388-1.pdf) [2](https://api.datacite.org/dois/10.6084/m9.figshare.14798004.v1) |
-| [Papilledema](../dataset-cards/r-1d47c6f0b60c961f.md) | ophthalmology | partial | 4 | Pseudopapilledema identification | [1](https://www.kaggle.com/api/v1/datasets/view/shashwatwork/identification-of-pseudopapilledema) |
-| [ROD](../dataset-cards/r-1a9dbdfa54b927b0.md) | ophthalmology | partial | 3 |  | [1](https://www.kaggle.com/api/v1/datasets/view/gracemariabinu/retinal-occlusion-dataset) |
+| [Papilledema](../dataset-cards/r-1d47c6f0b60c961f.md) | ophthalmology | partial | 5 | Pseudopapilledema identification | [1](https://www.kaggle.com/api/v1/datasets/view/shashwatwork/identification-of-pseudopapilledema) |
+| [ROD](../dataset-cards/r-1a9dbdfa54b927b0.md) | ophthalmology | partial | 4 |  | [1](https://www.kaggle.com/api/v1/datasets/view/gracemariabinu/retinal-occlusion-dataset) |
 | [ToxoFundus](../dataset-cards/r-e27cbb2c8f76a32d.md) | candidate | unresolved | 0 | Original Zenodo release has masks. Kaggle packaging unconfirmed. | [1](https://zenodo.org/records/13883485) |
 | [GAMMA (Task3, CFP)](../dataset-cards/r-03f5f4fa95538833.md) | component | unresolved | 0 | Challenge scope only. 300 paired acquisitions from 276 patients across all modalities. Imported view may cover fewer samples. | [1](https://arxiv.org/pdf/2202.06511) |
 | [iChallenge-GAMMA_2D-Fundus](../dataset-cards/r-6741918293108eb3.md) | component | unresolved | 0 | Challenge scope only. 300 paired acquisitions from 276 patients across all modalities. Imported view may cover fewer samples. | [1](https://arxiv.org/pdf/2202.06511) |

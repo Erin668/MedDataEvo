@@ -83,6 +83,10 @@ Latest verified release field: 2026-12-22
 - Multi-label classification · Alternative inputs or conditional labels · release task · skin-da00161158eeb927
 - Subfigure classification · Alternative inputs or conditional labels · release task · skin-da00161158eeb927
 
+## Global screening
+
+Ultrasound · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Dermatology review
 
 Medical track only. DVDM is a dermatology modality class, not a diagnosis. No skin-only count, rights or unambiguous mapping of the imported sample string to a subtask. Repeated mentions are not pooled.

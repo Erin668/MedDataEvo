@@ -19,34 +19,34 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Clinical procedure | Unknown | unknown |
 | Reported modality | CT | reported |
 | Reported scale | 32735 | reported |
-| Number of patients | Unknown | unknown |
+| Number of patients | 4427 | verified_present |
 | Number of images | Unknown | unknown |
 | Number of volumes | Unknown | unknown |
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
-| Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Input structure | CT slice | verified_present |
+| Output structure | Lesion measurements | verified_present |
+| Sample representation | CT slice + Lesion measurements | verified_present |
+| Annotation type | Lesion measurements | verified_present |
+| Annotation granularity | Lesion | verified_present |
 | Reported label | True | reported |
 | Reported task | Det | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Detection | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | Unknown | unknown |
 | Licence | Unknown | unknown |
-| Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Paper url | https://pubmed.ncbi.nlm.nih.gov/30035154/ | verified_present |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
 
 - Two-dimensional medical images, Three-dimensional medical volumes (inferred)
 - Other or unknown supervision (inferred)
-- Detection and localisation (inferred)
+- Detection and localisation (verified_present)
 
 ## Lineage
 
@@ -54,12 +54,26 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[DeepLesion study or documentation](https://pubmed.ncbi.nlm.nih.gov/30035154/) — Radiologist bookmarks mined from clinical archives.
+
 - [src-e09c019ff83e4d1d](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L7570)
 - [src-ea3f108b460425f0](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L799)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: none.
+
+Identity evidence: [DeepLesion](https://pubmed.ncbi.nlm.nih.gov/30035154/).
+
+## Global screening
+
+CT and X-ray · field evidence. Radiologist bookmarks mined from clinical archives. [Methods](../docs/phase2_verification.md)
+
+- [Original cohort](https://pubmed.ncbi.nlm.nih.gov/30035154/) — 32,735 lesions
+
+- [Original cohort](https://pubmed.ncbi.nlm.nih.gov/30035154/) — 32,120 slices
 
 ## Chest CT screening
 

@@ -69,6 +69,10 @@ Latest verified release field: 2026-12-22
 
 - Critical view of safety assessment · Videos + Binary safety criteria · release task · ev-0c349a0bb1d07fed
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Abdominal CT screening
 
 Excluded · Source not established

@@ -1,0 +1,301 @@
+release_id,dataset_name,phase,primary_category,all_categories,screened_in_eight
+r-0097bfec04454614,Brain Segmentation Testing Protocol,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-00db7d2d668c6e7d,OASIS-3,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-021a0de0b30a2d5d,PROSTATEx-Seg-Zones,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-03cf100ce362e419,Speech disfluencies: Neurophysiological aspect in normal population,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-05fc48d989be3528,LAScarQS 2022,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-0646ba6a9af7aebc,ISLES 2018,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-075a2b7776e95601,ISLES 2024,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-08b3d9696c3c3a1b,T1 Chronotype Sleep Study,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-0ee616ee4e1f8d21,braimMRI,MRI,MRI Datasets,"[""MRI Datasets""]",True
+r-0ef59055fb9c40a4,SIMON Dataset,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-109c007fd4a46ba9,PDMR-292921-168-R,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-10f8601c1ba13fe3,OASIS-2,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-16b9e1113d559c18,LGG-1p19qDeletion,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-16e978e1adc56942,Colin 3T/7T High-resolution Atlas,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-184ad65d75bb711e,RealNoiseMR 2021,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-188fdf4916abfb04,Human Voice Areas,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-1a1667f80d94d55b,FeTA 2022,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-1a7fa6d06e7406e9,NEATBrainS15,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-1b77cb8952b14905,MRBrainS13,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-1dd7654164f05f17,Atrial Segmentation Challenge,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-1e67a66b58401688,High Anisotropy MR,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-1e8de7c678f433f5,Cam-CAN,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-1f4349c745061f2b,ISPY1 (ACRIN 6657),MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-1f80cd8659bb0f5d,Brain-MRI,MRI,MRI Datasets,"[""MRI Datasets""]",True
+r-2032c93538e2656c,MPI-Leipzig Mind-Brain-Body,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-2140db96f80ab8c7,AOMIC-ID1000,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-2402bde25f45bbf1,IvyGAP-Radiomics,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-2402c29e3e05e0a6,MASiVar,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-2615d0a3415fedf1,AREN0534,MRI,MRI Datasets,"[""MRI Datasets"", ""Ultrasound""]",True
+r-27135cc79ffb41ab,FeTA 2021,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-27a8ccce7cc98ee7,Emotion Regulation Ageing Brain,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-286a29af3d9bf636,I-SPY2 Trial,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-2a37a293a3fe879d,Diffusion MR Data Harmonisation,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-2aa1f9fff1da7bbf,MSSEG 2016,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-2b87f046951ee2cf,SUDMEX CONN,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-2bda49b8992f6294,ISLES 2017,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-2e03fb9192277705,UCSF-PDGM,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-2fb8fb960de88dd1,Continuous Registration ISBR18,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-300862689d1754a6,AREN0532,MRI,MRI Datasets,"[""MRI Datasets""]",True
+r-307db4beb615358a,CSI15,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-312c9232c4432cca,ISMRM2015,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-320c5602722fcaf1,BraTS 2019,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-33b65991a1368e4a,PDMR-521955-158-R4,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-35f4d13d352886dd,ISLES 2015,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-364332e2efdba5ca,BraTS 2023,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-37412a8c01991b70,CAS2023,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-381f4160c1fc08ff,Heart Segmentation in MR Images,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-389325d568023d7b,BraTS 2021,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-3ace89f8f1057c4c,Lausanne TOF-MRA Aneurysm Cohort,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-3ae4e1e6fbd97d82,iSeg2017,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-3d42da86981facaa,Shifts Challenge 2022,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-3eb2c8907b071bfc,MGH Neonatal/Pediatric ADC Atlases,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-423c2da854ccfd4f,BraTS 2022,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-439a4eba793944d7,CMRxMotion,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-46381294a368564b,ABVIB,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-490b6f2468f2646d,Concrete Permuted Rule Operations,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-4a9bd27caabb3824,CAMR Rat Brain MR Data,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-4deb3d61db133e51,Generation R Pediatric MR Resources,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-50a180b4f762132f,QIN-BRAIN-DSC-MR,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-51271cf519f4dd14,BraTS 2018,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-525bce73f01d1aef,SKI10,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-530be8944a4160da,Individual Brain Charting (IBC),MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-55bfb7dbc36ba2d7,CuRIOUS2018-MR T1W,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-56ba621912180734,RIDER Phantom MR,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-5bbc88a1762b69a3,WHS++ 2024,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-5ca3df4ec0a62e82,CuRIOUS2019-MR-FLAIR,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-5d688721cddf3825,CuRIOUS2018-MR FLAIR,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-60a3d3d911ce92ab,CrossMoDA2022,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-611acc7203881020,PETfrog,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-61ddece64d9a0f4f,Cognitive Training,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-62dca8522006119d,MUDI2019,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-631302363fd4afa9,CROWN2023,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-63c7051904b8ae3d,ACDC,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-669b61bc57679ee5,Cortical Myelin T1w/T2w,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-66bb35ca2958bfc2,QuantConn,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-67545bd480fb4a89,Meningioma-SEG-CLASS,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-6a2d2a6dcdc9fee5,High-quality diffusion-weighted imaging of Parkinson,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-6af7514ecc462435,COSMOS 2022,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-6aff6aa4dc3c8cbf,MRNet,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-6c26baa8381ab00c,CuRIOUS2022,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-6d0e16727ad3de1e,BraTS 2012,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-6e1f7769149b77c5,Narratives,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-6eb63a0c48cb918d,ISLES 2022,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-6ebb2ba05edaa483,SpinalDisease2020,MRI,MRI Datasets,"[""MRI Datasets""]",True
+r-70bdbad50fb56cae,Learn2Reg Hippocampus MR,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-72e40299169ccae7,PDMR-BL0293-F563,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-743de744bac02da8,MSD01 BrainTumour,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-7571cb081046b26c,CuRIOUS2019-MR T1W,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-75c266ec852f1d9f,MUDI2019,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-7622242540ddf041,NARPS,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-76c4df31cc89651c,Children Adults Animated Film MR,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-78c5948db6fbc9ab,ACRIN 6698/I-SPY2 Breast DWI,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-78d98d2678b49af4,IronTract Challenge 2019,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-7a9fb981914f2b02,Brain Tumor Progression Prediction,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-7b8409c1a4a2640c,QIN-BREAST-02,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-7c7371c9c7b0746a,PROSTATEx-Seg-HiRes,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-7e0b814778641873,SPPIN2023,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-7e77052cd331d94b,STACOM 2011,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-80db79fc9a5cabbb,PROMISE09,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-813df8ecfefa7d84,BraTS 2016,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-830c0de7ea74920e,REMBRANDT,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-831023f2596dee8a,QIN GBM Treatment Response,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-838263c515b3336c,ADNI,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-875b0b54d63df928,ACRIN-Contralateral-Breast-MR,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-87f3d274c5811d97,ISLES 2016,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-89e25da7b35aff9f,cSeg-2022,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-89edee14609910df,BraTS 2017,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-8a346d177f5f4258,BONBID-HIE2023,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-8a3e76d9b614f1f8,ADAM2020,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-8c52ac3fde12a5c1,ACNS0332-Tumor-Annotations,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-8cf70a5707855b46,Prostate-MRI,MRI,MRI Datasets,"[""MRI Datasets""]",True
+r-8e74bb699fdc306d,RIDER Neuro MR,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-8efc717bc071052d,M&Ms-2,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-9015ab2c18f77521,Cue Induced Craving MR,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-9206217af854590e,Mouse-Astrocytoma,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-927a5f56ebf0fb7d,AIBL,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-937b0a9f38500af6,LLD-MMR2023,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-93e3fa1fb0f25ee0,MSSEG-2,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-9525468fbed74b25,MSD05 Prostate,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-95a903ea1303d03e,Prostate-3T,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-99c7e9ee666fa0f8,TotalSegmentator MRI,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-9c064673c852480a,OpenMind,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-9c19810f8663de18,Neurocognitive aging data release with behavioral,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-9cc1433e14ddc44d,Raider,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-9d0396870b66fe6c,VWS 2021,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-9e0dc3a1ac34744d,Learn2Reg OASIS,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-9ebd083fc3280f26,IVDM3Seg,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-a24dc1ce6c99b065,Dynamic Passive Threat,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-a33446f2a5bdcf48,CuRIOUS2019 US,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-a39d516caedef73a,Prostate MR Segmentation Dataset,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-a536097a687762c3,PDMR-997537-175-T,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-a7ac01e3859e2bcc,White matter deficits in cocaine use disorder V1.0,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-a9bbd09b75b09081,PI-CAI,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-ab0d8f8dae8c4484,MSD02 Heart,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-abd53472b965dcf9,AAPM-RT-MAC,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-ad8f561ef53d380a,Mouse rest multicentre,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-ae6386751e297b7e,iSeg-2019,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-aef3240b1e9e02b3,PROSTATEx,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-b07e854778dc7ff8,Mindboggle-101,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-b0a1aec386ed6147,IXI Dataset,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-b10775e547b0c154,BrainPTM 2021,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-b1a7bfa72c72cd70,UCLA Consortium for Neuropsychiatric Phenomics LA5c Study,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-b2e3f1f0b2699937,TADPOLE,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-b47078936e73a47b,CuRIOUS2019,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-b50a72b3dbb7d183,ExACT,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-b581e22c370a7d47,Brain Genomics Superstruct Project (GSP),MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-b597e9518fe3e2a0,MIRIAD dataset,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-b6996e280ea5a920,Prefrontal Cortex Development,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-b731f115f0059182,Brain-TR-GammaKnife,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-b82dd40e6209d4ed,RHUH-GBM,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-b8e8cadb8d798d95,ATLAS2023,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-b94babd602ee226a,Language Processing Children,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-b9d5dcff4b026cc9,Working memory in healthy and schizophrenic individuals,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-bb080ec13730ca35,OASIS-1,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-bb30825ca4329935,MOOD 2022-brain,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-bbb499e8bedfa4bd,Mouse-Mammary,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-bc5547f8d773437b,MRQy-Quality-Measures,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-bdb79f4b1df9d5ec,MyoPS++ 2024,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-be3bea66e40757ba,DICOM-Glioma-SEG,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-c111ba9e41d24dc9,MGH10,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-c13fbc83916b1cea,SMILE-UHURA2023,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-c2a7b7afd27bf03d,BrainMetShare,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-c2c1051367a37b8f,Connectivity Test-Retest MR,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-c2c74f5cf7f8e3f9,Longitudinal Multiple Sclerosis Lesion Segmentation,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-c3f323eedc97d73b,MSD04 Hippocampus,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-c47e0f523f37213e,ADNIDOD,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-c4cf32604b384dd0,RIDER Breast MR,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-c7d2e07549b40807,Pragmatic Language,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-c8103e360deb62f7,1000 Functional Connectomes Project,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-c87b1aa43278b041,ISPY1-Tumor-SEG-Radiomics,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-c8ef6efc138c055f,LPBA40,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-c9dd87a1b9fc4d07,Brain Correlates of Math Development,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-cc72e6743be03e77,QIN Breast DCE-MR,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-cc847a8e7008858b,Duke-Breast-Cancer-MR,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-ccce6d0387bfca90,QUBIQ2021_2D_MR,MRI,MRI Datasets,"[""MRI Datasets""]",True
+r-d05b05245254a2d9,Prostate-Diagnosis,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-d0dca17bf5fbfdb5,Multi-echo Cambridge,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-d1312f099f6f9c65,BOLD Verb Generation,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-d17fef1cb19de300,SLCN,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-d1b673d0d0e76733,MRBrainS18,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-d515edeab9da85d7,MSSEG 2008,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-d51a8261aba64800,CAUSE07,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-d5fb1099fd17d783,MyoPS2020,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-d6e27f3031fc7d0e,QIN-PROSTATE-Repeatability,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-d88ed9fe0dd748f4,BraTS 2014,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-da0be017731ac740,Breast-MR-NACT-Pilot,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-db256d4a2eb510f7,CMRxRecon,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-ddb18bf232b1cea3,DiSCo 2021,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-df4a906863a65695,PROMISE12,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-e068f224f354ea28,WBMR-NF,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-e0fc220b1672f277,Where is VALDO?,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-e282c4ea945773a5,MEMENTO,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-e3fb455325b0762d,HVSMR 2016,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-e4851526ccd2fea7,KNOAP2020,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-e5e86b2516abd378,Cross-Sectional Multidomain Lexical Processing,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-e60170cbdf0b6d84,CrossMoDA2021,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-e628ce91a3c6fadf,Caltech Conte Center,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-e80b6bede4e6a505,Serum Grey Matter Cortical Thickness,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-e86d3e2ca41ce006,CuRIOUS2018-US,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-e8925d8db98dda23,Learn2Reg LUMIR,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-ea5b462c7be02b73,HARDI Reconstruction Challenge Dataset,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-ec124541489bf37b,fastMR,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-ec396a371de5d929,Naturalistic Neuroimaging Database,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-ed109dbb871d2ebb,QUBIQ2020,MRI,MRI Datasets,"[""MRI Datasets""]",True
+r-ed2e99d3118b3725,PROSTATEx-2,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-ef7dfd65bd2f21ed,CrossMoDA2023,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-ef9e292d740b5d8c,EMIDEC,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-f02aefb5324e15c3,GBM-MR-NER-Outcomes,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-f05ea2bd34e9d5eb,rsfMR comorbidity SmokingandSchizophrenia,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-f1b957f17252bbbf,M&Ms,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-f53493f8a61f993b,LAScarQS++ 2024,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-f6c2b9bd91113fd3,Harm Avoidance Gray Matter,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-f892a99de7fdc0cd,$$-RegPro2023,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-f93cf6105591be38,BraTS 2015,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-fbb1163361c76c99,Resting State Bilinguals,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-fce90d488d7a76ec,WMH,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-fdee3eb64e35adb2,Stockholm Sleepy Brain Study,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-fdfcf8b1eb6de88e,3T Brain-Behavior MR,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-fe4311546ab147cb,Washington University 120,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-fea2f16efb577a13,Human Connectome Project (HCP),MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-fec89a5b5c2de718,BraTS 2013,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-fedd9e3d6ad88bd1,CUMC12,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-feee7d07a204cbf0,BraTS 2020,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-ffd4e714343c8ec8,QIN-SARCOMA,MRI,3D MR Datasets,"[""3D MR Datasets""]",True
+r-0496a7654a6587bd,CETUS2014,Ultrasound,3D Ultrasound Datasets,"[""3D Ultrasound Datasets""]",False
+r-0ea8712a00dde656,DDTI,Ultrasound,Ultrasound,"[""Ultrasound""]",False
+r-0ec51d368ad4d9c9,CAMUS,Ultrasound,Ultrasound,"[""Ultrasound""]",False
+r-155385df26a7611e,BUSI,Ultrasound,Ultrasound,"[""Ultrasound""]",False
+r-1c0708d351e86c8a,CuRIOUS2018-US,Ultrasound,3D Ultrasound Datasets,"[""3D Ultrasound Datasets""]",True
+r-1ee0def4eb1d47a1,CuRIOUS2019 US,Ultrasound,3D Ultrasound Datasets,"[""3D Ultrasound Datasets""]",True
+r-215fcf923c0f0602,CuRIOUS2019,Ultrasound,3D Ultrasound Datasets,"[""3D Ultrasound Datasets""]",True
+r-35548ceaf83b0db6,CuRIOUS2018-MR T1W,Ultrasound,3D Ultrasound Datasets,"[""3D Ultrasound Datasets""]",True
+r-507ddf0dc86c739f,AREN0534,Ultrasound,3D Ultrasound Datasets,"[""3D Ultrasound Datasets""]",True
+r-50dbda6aff15cc7d,TN-SCUI2020,Ultrasound,Ultrasound,"[""Ultrasound""]",False
+r-53ac4959e0dbf455,MVSeg-3DTEE2023,Ultrasound,3D Ultrasound Datasets,"[""3D Ultrasound Datasets""]",False
+r-5ac6d88fa2f4871f,STACOM 2011,Ultrasound,3D Ultrasound Datasets,"[""3D Ultrasound Datasets""]",True
+r-5b486f2c2a6a299f,AREN0532,Ultrasound,3D Ultrasound Datasets,"[""3D Ultrasound Datasets""]",True
+r-678d0a2b4de1afca,HC18,Ultrasound,Ultrasound,"[""Ultrasound""]",False
+r-6d2dc417cbc2ae15,AREN0533,Ultrasound,3D Ultrasound Datasets,"[""3D Ultrasound Datasets""]",True
+r-779458bdda32a45d,Learn2Reg LUMIR,Ultrasound,3D Ultrasound Datasets,"[""3D Ultrasound Datasets""]",True
+r-7b8fc4232b32dd1b,CuRIOUS2018-MR FLAIR,Ultrasound,3D Ultrasound Datasets,"[""3D Ultrasound Datasets""]",True
+r-825eefe3c2cf6d50,TDSC-ABUS2023,Ultrasound,3D Ultrasound Datasets,"[""3D Ultrasound Datasets""]",False
+r-95e25bdb47239e69,USenhance2023,Ultrasound,Ultrasound,"[""Ultrasound""]",False
+r-98a679bfa4622ca8,BreastMNIST,Ultrasound,Ultrasound,"[""Ultrasound""]",False
+r-9b0df03ee4a17d8c,Ultrasound Nerve Segmentation,Ultrasound,Ultrasound,"[""Ultrasound""]",False
+r-a3050ef01cf0ddb7,CuRIOUS2022,Ultrasound,3D Ultrasound Datasets,"[""3D Ultrasound Datasets""]",True
+r-a603ddb45a1da605,AREN0532,Ultrasound,Ultrasound,"[""Ultrasound""]",False
+r-a8dd5ec59a4c5db5,CLUST15,Ultrasound,Ultrasound,"[""Ultrasound""]",True
+r-aed45860d9003975,$$-RegPro2023,Ultrasound,3D Ultrasound Datasets,"[""3D Ultrasound Datasets""]",True
+r-b67042d87c54342a,TN3K,Ultrasound,Ultrasound,"[""Ultrasound""]",False
+r-c4d71ef6bcbd4a23,PSFHS,Ultrasound,Ultrasound,"[""Ultrasound""]",False
+r-d8724a34d9210ed9,CuRIOUS2019-MR T1W,Ultrasound,3D Ultrasound Datasets,"[""3D Ultrasound Datasets""]",True
+r-e2b8a096b1c48337,AREN0533-Tumor-Annotations,Ultrasound,3D Ultrasound Datasets,"[""3D Ultrasound Datasets""]",True
+r-e4c33b365085856f,CuRIOUS2019-MR-FLAIR,Ultrasound,3D Ultrasound Datasets,"[""3D Ultrasound Datasets""]",True
+r-0742df9e469ce473,QIN-HEADNECK,PET,3D PET Datasets,"[""3D PET Datasets""]",False
+r-097714cde08d39fc,ADNI,PET,3D PET Datasets,"[""3D PET Datasets""]",True
+r-0b4b91f503d243e3,CALGB50303-Tumor-Annotations,PET,3D PET Datasets,"[""3D PET Datasets""]",False
+r-23f8c143af497173,HECKTOR 2022,PET,3D PET Datasets,"[""3D PET Datasets""]",False
+r-31df55f4bc11c546,ADNIDOD,PET,3D PET Datasets,"[""3D PET Datasets""]",True
+r-32431dc5eaef6fce,QIN-Breast,PET,3D PET Datasets,"[""3D PET Datasets""]",True
+r-3cfb744002240b13,BREAST-DIAGNOSIS,PET,3D PET Datasets,"[""3D PET Datasets""]",True
+r-3d1419ffd8232988,HECKTOR 2020,PET,3D PET Datasets,"[""3D PET Datasets""]",False
+r-4800d2d8db1dbb97,Parkinson,PET,3D PET Datasets,"[""3D PET Datasets""]",True
+r-55aa9279342d16bc,OASIS-3,PET,3D PET Datasets,"[""3D PET Datasets""]",True
+r-6035e7139b596643,ACRIN-FMISO-Brain (ACRIN 6684),PET,3D PET Datasets,"[""3D PET Datasets""]",True
+r-6427ffeef3bce57c,CC-Tumor Heterogeneity,PET,3D PET Datasets,"[""3D PET Datasets""]",True
+r-8bdde0e60372372e,Head-Neck Cetuximab (RTOG 0522),PET,3D PET Datasets,"[""3D PET Datasets""]",False
+r-9d33c03e4783d1eb,TADPOLE,PET,3D PET Datasets,"[""3D PET Datasets""]",True
+r-a1b4de780e456816,AREN0534,PET,3D PET Datasets,"[""3D PET Datasets""]",True
+r-a255d44a07358af5,AREN0534,PET,PET,"[""PET""]",True
+r-ada5ad9a3ed7beeb,AIBL,PET,3D PET Datasets,"[""3D PET Datasets""]",True
+r-aebdc1e6f0a25578,ACRIN-FLT-Breast (ACRIN 6688),PET,3D PET Datasets,"[""3D PET Datasets""]",False
+r-b824cb9041acc03d,Seg Soft Tissue,PET,3D PET Datasets,"[""3D PET Datasets""]",True
+r-b8925d557da6d1a9,Soft-tissue-Sarcoma,PET,3D PET Datasets,"[""3D PET Datasets""]",True
+r-bb3dc8ed16b08ec5,Head-Neck-Radiomics-HN1,PET,3D PET Datasets,"[""3D PET Datasets""]",False
+r-bf56d5a00219cc29,NaF PROSTATE,PET,3D PET Datasets,"[""3D PET Datasets""]",False
+r-cd3cec5451c2eb9c,AREN0532,PET,3D PET Datasets,"[""3D PET Datasets""]",True
+r-d0722d4839c2188a,HECKTOR 2021,PET,3D PET Datasets,"[""3D PET Datasets""]",False
+r-d407329c89bd263a,ARAR0331,PET,3D PET Datasets,"[""3D PET Datasets""]",True
+r-e4d601e30a270289,HNSCC,PET,3D PET Datasets,"[""3D PET Datasets""]",True
+r-effc6b20cec03a3a,QIN PET Phantom,PET,3D PET Datasets,"[""3D PET Datasets""]",False
+r-f5ee7e4b893717ae,AHOD0831-Tumor-Annotations,PET,3D PET Datasets,"[""3D PET Datasets""]",True
+r-f9eb7392a5eaff9f,PETfrog,PET,3D PET Datasets,"[""3D PET Datasets""]",True
+r-fdb38d31f434a80b,PDMR-833975-119-R,PET,3D PET Datasets,"[""3D PET Datasets""]",True
+r-20a4ee931932fdaa,Pelvic-Reference-Data,Other imaging,3D Other Datasets,"[""3D Other Datasets""]",True
+r-22ae267f33c5bef0,OralCancer,Other imaging,Others,"[""Others""]",False
+r-3ae4450854d44768,CADA,Other imaging,3D Other Datasets,"[""3D Other Datasets""]",True
+r-4e5f070dbde02dce,VinDr-Mammo,Other imaging,Others,"[""Others""]",False
+r-4f6b32b73d566ec6,Br35H,Other imaging,Others,"[""Others""]",True
+r-50e0d96e8e28fa2c,ISBI2023 challenge - SHINY-ICARUS,Other imaging,3D Other Datasets,"[""3D Other Datasets""]",False
+r-6021f5c489fbebc5,The Digital Mammography DREAM Challenge,Other imaging,Others,"[""Others""]",False
+r-71859d7434630942,CDD-CESM,Other imaging,Others,"[""Others""]",False
+r-7e58c60285f01493,ToothFairy2023,Other imaging,3D Other Datasets,"[""3D Other Datasets""]",False
+r-86a91275107f2d93,Pancreatic-CT-CBCT-SEG,Other imaging,3D Other Datasets,"[""3D Other Datasets""]",True
+r-8a81f4d25953f2c9,Human Activity Classification with Radar,Other imaging,Others,"[""Others""]",False
+r-c2a340d9cc1a2f41,Oral_Diseases,Other imaging,Others,"[""Others""]",False
+r-d6e38cf6e855bee7,CADA-RRE,Other imaging,3D Other Datasets,"[""3D Other Datasets""]",True
+r-de3cf9964318cf2c,ADDI ALZHEIMER'S DETECTION CHALLENGE,Other imaging,Others,"[""Others""]",True
+r-e00a868eff831b82,CMMD,Other imaging,Others,"[""Others""]",False
+r-ea7e6927926c3956,CADA-AS,Other imaging,3D Other Datasets,"[""3D Other Datasets""]",True

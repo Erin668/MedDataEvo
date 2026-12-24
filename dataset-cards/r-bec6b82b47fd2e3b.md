@@ -69,6 +69,10 @@ Latest verified release field: 2026-12-22
 
 - Barrett mucosa classification · Images + Mucosal classes · release task · ev-0ddca27c2405aaa6
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Abdominal CT screening
 
 Excluded · Source not established

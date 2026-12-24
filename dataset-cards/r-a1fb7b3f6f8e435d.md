@@ -71,6 +71,10 @@ Latest verified release field: 2026-12-23
 - Finding classification · Task output is not isolated in the verified claim · release task · ev-1564cf83f8dd1942
 - Normality assessment · Task output is not isolated in the verified claim · release task · ev-1564cf83f8dd1942
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Chest X-ray screening
 
 Linked Annotations · partial · [1](https://docs.cloud.google.com/healthcare-api/docs/resources/public-datasets/nih-chest)

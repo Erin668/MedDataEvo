@@ -68,6 +68,10 @@ Latest verified release field: 2026-12-22
 - Anatomy and instrument segmentation · Temporal sampling unit requires confirmation · 2256 frames from 30 videos · ev-611f163d8245118e
 - Phase recognition · Ophthalmic surgical video sequence + phase labels · 56 videos · ev-611f163d8245118e
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Endoscopy screening
 
 Excluded · [1](https://github.com/Negin-Ghamsarian/Cataract-1K) [2](https://github.com/Negin-Ghamsarian/Cataract-1K/blob/main/README.md)

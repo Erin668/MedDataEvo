@@ -61,6 +61,10 @@ No verified edge recorded.
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
 
+## Global screening
+
+MRI · unresolved. Numerical phantom. No participant count. [Methods](../docs/phase2_verification.md)
+
 ## Brain MRI screening
 
 Excluded · [1](https://pubmed.ncbi.nlm.nih.gov/34632021/)

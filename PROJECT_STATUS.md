@@ -1,5 +1,7 @@
 # Specialty reviews and engineering status
 
+[Global review](docs/phase2_verification.md) · [Screening ledger](data/exports/global_screening_ledger.csv) · [Verification backlog](data/exports/verification_backlog.csv)
+
 [Phase 2A audit](docs/phase2a_audit.md) · [Analysis readiness](docs/analysis_readiness.md) · [Eligible releases](browse/by-readiness/README.md)
 
 The existing inventory now supports scoped evidence, independent family membership, source registration, page ownership checks and per-field coverage. Review the [quality report](QUALITY_REPORT.md) and [verification workflow](docs/verification_workflow.md).
@@ -30,18 +32,18 @@ The existing inventory now supports scoped evidence, independent family membersh
 | documented corrections | 1 |
 | families | 1005 |
 | releases | 1143 |
-| task assertions | 2005 |
+| task assertions | 2141 |
 | subsets | 2 |
-| verified edges | 103 |
+| verified edges | 112 |
 | fully verified | 3 |
-| partially verified | 594 |
+| partially verified | 950 |
 | provisional matches | 0 |
-| unresolved | 893 |
+| unresolved | 856 |
 | manual review | 1140 |
-| inferred labels | 2590 |
+| inferred labels | 2491 |
 | releases with inference | 1088 |
 | provisional families | 1002 |
-| release status counts | {'partial': 594, 'requires_manual_review': 456, 'unverified': 90, 'verified': 3} |
+| release status counts | {'partial': 950, 'requires_manual_review': 142, 'unverified': 48, 'verified': 3} |
 
 
 The [Dataset Evolution Graph](docs/evolution/README.md) tracks documented reuse and uncertain overlaps independently of canonical release verification.

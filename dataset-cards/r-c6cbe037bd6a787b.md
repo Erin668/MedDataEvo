@@ -69,6 +69,10 @@ Latest verified release field: 2026-12-23
 
 - Segmentation · Liver CT volume + Liver segmentation mask · release task · ev-938ecee858382cb1
 
+## Global screening
+
+CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Chest CT screening
 
 Excluded · Source not established

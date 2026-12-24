@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-32f0f8fa6abd80d2 | inferred |
 | Dataset family id | f-e88939d23e2a356d | inferred |
-| Release year | 2023 | inferred |
+| Release year | 2023 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -20,7 +20,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Reported modality | CR/CT/DX | reported |
 | Reported scale | 8 | reported |
 | Number of patients | Unknown | unknown |
-| Number of images | Unknown | unknown |
+| Number of images | 20531 | verified_present |
 | Number of volumes | Unknown | unknown |
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
@@ -36,10 +36,10 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
-| Access type | open | inferred |
-| Licence | Unknown | unknown |
+| Access type | TCIA download under stated file licence | verified_present |
+| Licence | CC BY 4.0 | verified_present |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,12 +54,32 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[RIDER-PILOT - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/rider-pilot/) — RIDER-PILOT archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities.
+
 - [src-1d427ad2f0667263](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L11378)
 - [src-8b9b72eabe53e26a](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1037)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: scale.
+
+Identity evidence: [RIDER Pilot](https://www.cancerimagingarchive.net/collection/rider-pilot/).
+
+## Global screening
+
+CT and X-ray · field evidence. RIDER-PILOT archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. [Methods](../docs/phase2_verification.md)
+
+- [RIDER-PILOT archive total](https://www.cancerimagingarchive.net/collection/rider-pilot/) — 8 Human subjects
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/rider-pilot/) — 54 studies
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/rider-pilot/) — 194 series
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/rider-pilot/) — 20,531 images
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/rider-pilot/) — 8 subjects
 
 ## Chest X-ray screening
 

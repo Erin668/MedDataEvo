@@ -61,6 +61,10 @@ No verified edge recorded.
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
 
+## Global screening
+
+MRI · component only. Registration task documentation and identifier disagree on the apparent count. Recheck image manifest. [Methods](../docs/phase2_verification.md)
+
 ## Brain MRI screening
 
 Component · component_only · [1](https://continuousregistration.grand-challenge.org/data/)

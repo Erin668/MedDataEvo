@@ -25,21 +25,21 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
-| Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Input structure | Lateral cephalogram | verified_present |
+| Output structure | Cephalometric landmarks | verified_present |
+| Sample representation | Lateral cephalogram + Cephalometric landmarks | verified_present |
+| Annotation type | Cephalometric landmarks | verified_present |
+| Annotation granularity | Point | verified_present |
 | Reported label | True | reported |
 | Reported task | Det | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Landmark detection | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
 | Access type | registration | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,12 +54,22 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[Cl-Detection 2023 - CL-Detection 2023 - Grand Challenge](https://cl-detection2023.grand-challenge.org/) — Challenge definition and prediction target.
+
 - [src-e8c3652c39ecff1d](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L1874)
 - [src-83423a4ba406edaf](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L320)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: none.
+
+Identity evidence: [CL-Detection2023](https://cl-detection2023.grand-challenge.org/).
+
+## Global screening
+
+CT and X-ray · field evidence. Challenge definition and prediction target. [Methods](../docs/phase2_verification.md)
 
 ## Chest X-ray screening
 

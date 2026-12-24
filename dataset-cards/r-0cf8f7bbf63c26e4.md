@@ -67,6 +67,10 @@ Latest verified release field: 2026-12-22
 
 - Instrument type segmentation · Frames + Type masks, Instance IDs, Subtype masks · release task · ev-0a2ee67ed0fcad20
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Endoscopy screening
 
 Endoscopy · partial · [1](https://repo-prod.prod.sagebase.org/repo/v1/entity/syn47193563/wiki/621973)

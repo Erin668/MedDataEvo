@@ -1,4 +1,4 @@
-# [HC18](../dataset-cards/r-678d0a2b4de1afca.md) [↗](https://hc18.grand-challenge.org)
+# [HC18](../dataset-cards/r-678d0a2b4de1afca.md) [↗](https://hc18.grand-challenge.org/)
 
 [Home](../README.md) · [Interpretation](../docs/methodology.md) · [Inventory](../browse/by-year/README.md)
 
@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-678d0a2b4de1afca | inferred |
 | Dataset family id | f-43faaa7926ff3c63 | inferred |
-| Release year | 2018 | inferred |
+| Release year | 2018 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -25,21 +25,21 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Number of frames | Unknown | unknown |
 | Number of videos | Unknown | unknown |
 | Number of qa pairs | Unknown | unknown |
-| Input structure | Unknown | unknown |
-| Output structure | Unknown | unknown |
-| Sample representation | Unknown | unknown |
-| Annotation type | Unknown | unknown |
-| Annotation granularity | Unknown | unknown |
+| Input structure | 2D fetal ultrasound and pixel size | verified_present |
+| Output structure | Head circumference | verified_present |
+| Sample representation | 2D fetal ultrasound and pixel size + Head circumference | verified_present |
+| Annotation type | Head circumference | verified_present |
+| Annotation granularity | Image | verified_present |
 | Reported label | True | reported |
 | Reported task | Meas | reported |
-| Original tasks | Unknown | unknown |
+| Original tasks | Head circumference measurement | verified_present |
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
-| Access type | registration | inferred |
+| Access type | Open | verified_present |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,9 +54,21 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[HC18 study or documentation](https://zenodo.org/records/1327317) — Zenodo version 2 includes pixel size and head circumference in a training CSV.
+
+[HC18 study or documentation](https://hc18.grand-challenge.org/) — Challenge page specifies the head circumference measurement plane.
+
 - [src-e2cc74fef8f159fe](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L5442)
 - [src-4550497229844c93](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L595)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: direct. Eligible analyses: representation.
+
+Identity evidence: [HC18](https://zenodo.org/records/1327317).
+
+## Global screening
+
+Ultrasound · field evidence. Challenge page specifies the head circumference measurement plane. [Methods](../docs/phase2_verification.md)

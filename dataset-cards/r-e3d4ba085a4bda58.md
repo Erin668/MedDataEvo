@@ -1,4 +1,4 @@
-# [CMB-PCA](../dataset-cards/r-e3d4ba085a4bda58.md) [↗](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=95224082)
+# [CMB-PCA](../dataset-cards/r-e3d4ba085a4bda58.md) [↗](https://www.cancerimagingarchive.net/collection/cmb-pca/)
 
 [Home](../README.md) · [Interpretation](../docs/methodology.md) · [Inventory](../browse/by-year/README.md)
 
@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-e3d4ba085a4bda58 | inferred |
 | Dataset family id | f-d2562669204b3309 | inferred |
-| Release year | 2022 | inferred |
+| Release year | 2022 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -39,7 +39,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Access type | open | inferred |
 | Licence | Unknown | unknown |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Shared name; Shared url; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,12 +54,44 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[CMB-PCA - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/cmb-pca/) — CMB-PCA archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. Repeated inventory view. Do not pool.
+
 - [src-f9e3a24aa8fe1139](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L994)
 - [src-7c50bac9ee917352](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L252)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+Identity evidence: [CMB-PCA](https://www.cancerimagingarchive.net/collection/cmb-pca/).
+
+## Global screening
+
+CT and X-ray · field evidence. CMB-PCA archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. Repeated inventory view. Do not pool. [Methods](../docs/phase2_verification.md)
+
+- [CMB-PCA archive total](https://www.cancerimagingarchive.net/collection/cmb-pca/) — 76 Human subjects
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/cmb-pca/) — 73 studies
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/cmb-pca/) — 379 series
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/cmb-pca/) — 31,322 images
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/cmb-pca/) — 26 subjects
+
+- [Images of the head (see Restricted License) (component)](https://www.cancerimagingarchive.net/collection/cmb-pca/) — 14 studies
+
+- [Images of the head (see Restricted License) (component)](https://www.cancerimagingarchive.net/collection/cmb-pca/) — 73 series
+
+- [Images of the head (see Restricted License) (component)](https://www.cancerimagingarchive.net/collection/cmb-pca/) — 8,176 images
+
+- [Images of the head (see Restricted License) (component)](https://www.cancerimagingarchive.net/collection/cmb-pca/) — 7 subjects
+
+- [Tissue Slide Images, Pathology Metadata (component)](https://www.cancerimagingarchive.net/collection/cmb-pca/) — 93 images
+
+- [Tissue Slide Images, Pathology Metadata (component)](https://www.cancerimagingarchive.net/collection/cmb-pca/) — 76 subjects
 
 ## Chest CT screening
 

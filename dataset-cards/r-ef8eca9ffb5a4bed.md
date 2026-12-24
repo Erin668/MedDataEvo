@@ -73,6 +73,10 @@ Identity evidence: [AMOS22](https://arxiv.org/abs/2206.08023).
 
 - Segmentation · Alternative inputs or conditional labels · release task · ev-381b13c62e9a17bd
 
+## Global screening
+
+CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Chest CT screening
 
 Excluded · Source not established

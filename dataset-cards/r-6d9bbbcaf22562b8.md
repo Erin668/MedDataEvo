@@ -36,8 +36,8 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Ten LIDC scans in feature standardization | verified_present |
-| Access type | open | inferred |
-| Licence | Unknown | unknown |
+| Access type | TCIA download under stated file licence | verified_present |
+| Licence | CC BY 3.0 | verified_present |
 | Paper url | Unknown | unknown |
 | Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
@@ -57,7 +57,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 
 ## Evidence
 
-Latest verified release field: 2026-12-23
+Latest verified release field: 2026-12-24
 
 [Radiomic-Feature-Standards — www.cancerimagingarchive.net](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/) — Documented medical specialty = &#91;'Radiology'&#93;, imaging modality = &#91;'Chest CT', 'Computational phantom'&#93;, anatomical region = &#91;'Chest'&#93;, input structure = LIDC scans and digital reference objects, output structure = Cross-software feature measurements, annotation type = &#91;'Cross-software feature measurements'&#93;, annotation granularity = Volume of interest, original tasks = &#91;'Radiomic feature agreement'&#93;
 
@@ -69,14 +69,28 @@ Latest verified release field: 2026-12-23
 
 [Radiomic-Feature-Standards — www.cancerimagingarchive.net](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/) — Documented original data source = LIDC-IDRI via QIN and digital reference objects
 
+[RADIOMIC-FEATURE-STANDARDS - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/) — RADIOMIC-FEATURE-STANDARDS archive. Human, Computational Phantom. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities.
+
 - [src-71930d1e3145a215](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L11314)
 - [src-df1632d4b2ee9c09](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1033)
 
 ## Analysis readiness
 
-[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: none.
+[Criteria](../docs/analysis_readiness.md) · Sample evidence: derived_from_verified_fields. Eligible analyses: representation, reuse.
+
+Identity evidence: [Radiomic-Feature-Standards](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/).
 
 - Radiomic feature agreement · LIDC scans and digital reference objects + Cross-software feature measurements · release task · ev-26679be63bc0f906
+
+## Global screening
+
+CT and X-ray · field evidence. RADIOMIC-FEATURE-STANDARDS archive. Human, Computational Phantom. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. [Methods](../docs/phase2_verification.md)
+
+- [RADIOMIC-FEATURE-STANDARDS archive total](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/) — 13 Human, Computational Phantom entries
+
+- [Patient Dataset Results (component)](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/) — 10 subjects
+
+- [Harmonized GLCM Entropy Results (component)](https://www.cancerimagingarchive.net/analysis-result/radiomic-feature-standards/) — 10 subjects
 
 ## Chest CT screening
 

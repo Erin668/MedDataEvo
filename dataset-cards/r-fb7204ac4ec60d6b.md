@@ -67,6 +67,10 @@ Latest verified release field: 2026-12-22
 
 - Arteriovenous ratio estimation · Fundus photography image + image ratio · release task · ev-9c8cc189e4f70a0c
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Ophthalmology screening
 
 Ophthalmology · partial · [1](https://eye.medicine.uiowa.edu/inspire-datasets)

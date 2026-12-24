@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-2db0f233aaebeb6e | inferred |
 | Dataset family id | f-6fa4dcf7907d401e | inferred |
-| Release year | 2020 | inferred |
+| Release year | 2023 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -36,10 +36,10 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
-| Access type | open | inferred |
-| Licence | Unknown | unknown |
+| Access type | TCIA download under stated file licence | verified_present |
+| Licence | CC BY 4.0 | verified_present |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,12 +54,32 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[QIBA-VOLCT-1B - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/analysis-result/qiba-volct-1b/) — QIBA-VOLCT-1B archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities.
+
 - [src-edc7425a51fb3ecb](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L9858)
 - [src-d2d63c21928a7e2e](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L942)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+Identity evidence: [QIBA-VolCT-1B](https://www.cancerimagingarchive.net/analysis-result/qiba-volct-1b/).
+
+## Global screening
+
+CT and X-ray · field evidence. QIBA-VOLCT-1B archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. [Methods](../docs/phase2_verification.md)
+
+- [QIBA-VOLCT-1B archive total](https://www.cancerimagingarchive.net/analysis-result/qiba-volct-1b/) — 40 Human subjects
+
+- [Segmentations and Reports (component)](https://www.cancerimagingarchive.net/analysis-result/qiba-volct-1b/) — 323 studies
+
+- [Segmentations and Reports (component)](https://www.cancerimagingarchive.net/analysis-result/qiba-volct-1b/) — 1,508 series
+
+- [Segmentations and Reports (component)](https://www.cancerimagingarchive.net/analysis-result/qiba-volct-1b/) — 1,508 images
+
+- [Segmentations and Reports (component)](https://www.cancerimagingarchive.net/analysis-result/qiba-volct-1b/) — 40 subjects
 
 ## Chest CT screening
 

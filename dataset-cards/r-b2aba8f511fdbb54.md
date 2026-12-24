@@ -73,6 +73,10 @@ Latest verified release field: 2026-12-23
 
 - Image registration · Paired screening lung CT + Displacement field · release task · ev-d2482328fe11eea1
 
+## Global screening
+
+CT and X-ray · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Chest X-ray screening
 
 Excluded · Source not established

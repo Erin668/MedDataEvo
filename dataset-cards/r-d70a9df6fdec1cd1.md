@@ -67,6 +67,10 @@ Latest verified release field: 2026-12-22
 
 - Perineural invasion detection · Whole-slide image + invasion status · release task · ev-9f99f9e51314ada1
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Abdominal CT screening
 
 Excluded · Source not established

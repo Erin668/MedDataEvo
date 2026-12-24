@@ -71,6 +71,10 @@ Latest verified release field: 2026-12-22
 - Step recognition · Videos + Step labels · release task · ev-fe636c51ebb85663
 - Task recognition · Videos + Task labels · release task · ev-fe636c51ebb85663
 
+## Global screening
+
+Cross-specialty · field evidence. Prior field evidence retained. Remaining gaps require independent documentation. [Methods](../docs/phase2_verification.md)
+
 ## Abdominal CT screening
 
 Excluded · Source not established

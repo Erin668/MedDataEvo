@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-1ae1ebc12cda026b | inferred |
 | Dataset family id | f-6e8fe37f605e3380 | inferred |
-| Release year | 2018 | inferred |
+| Release year | 2018 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -36,10 +36,10 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 | Subsequent tasks | Unknown | unknown |
 | Potential applications | Unknown | unknown |
 | Newly added information | Unknown | unknown |
-| Access type | open | inferred |
-| Licence | Unknown | unknown |
+| Access type | TCIA download under stated file licence | verified_present |
+| Licence | CC BY 4.0 | verified_present |
 | Paper url | Unknown | unknown |
-| Verification status | requires_manual_review | inferred |
+| Verification status | partial | inferred |
 | Review notes | Incomplete axis coverage; Shared name; Shared url; Check identity, dates, units, task scope and rights | inferred |
 
 ## Research axes
@@ -54,12 +54,36 @@ No verified edge recorded.
 
 ## Evidence
 
+Latest verified release field: 2026-12-24
+
+[CPTAC-PDA - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/cptac-pda/) — CPTAC-PDA archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. Repeated inventory view. Do not pool.
+
 - [src-056fa40b04af36f9](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L16530)
 - [src-ae4df41a2eca7c19](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1398)
 
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+Identity evidence: [CPTAC-PDA](https://www.cancerimagingarchive.net/collection/cptac-pda/).
+
+## Global screening
+
+Ultrasound · field evidence. CPTAC-PDA archive. Human. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. Repeated inventory view. Do not pool. [Methods](../docs/phase2_verification.md)
+
+- [CPTAC-PDA archive total](https://www.cancerimagingarchive.net/collection/cptac-pda/) — 168 Human subjects
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/cptac-pda/) — 134 studies
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/cptac-pda/) — 1,133 series
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/cptac-pda/) — 132,852 images
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/cptac-pda/) — 110 subjects
+
+- [Tissue Slide Images (component)](https://www.cancerimagingarchive.net/collection/cptac-pda/) — 557 images
+
+- [Tissue Slide Images (component)](https://www.cancerimagingarchive.net/collection/cptac-pda/) — 168 subjects
 
 ## Brain MRI screening
 

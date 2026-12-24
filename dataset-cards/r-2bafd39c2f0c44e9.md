@@ -8,7 +8,7 @@ Inventory year is a proxy. Raw scale has no harmonized unit. Unknown values do n
 |---|---|---|
 | Release id | r-2bafd39c2f0c44e9 | inferred |
 | Dataset family id | f-dc3d9f6df3b9a981 | inferred |
-| Release year | 2021 | inferred |
+| Release year | 2020 | verified_present |
 | Version | Unknown | unknown |
 | Institution | Unknown | unknown |
 | Country | Unknown | unknown |
@@ -54,9 +54,11 @@ No verified edge recorded.
 
 ## Evidence
 
-Latest verified release field: 2026-12-22
+Latest verified release field: 2026-12-24
 
 [PDMR-425362-245-T &#124; TCIA describes abdominal MRI of a patient-derived melanoma model with pathologic assessment](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) — TCIA describes abdominal MRI of a patient-derived melanoma model with pathologic assessment.
+
+[PDMR-425362-245-T - The Cancer Imaging Archive (TCIA)](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) — PDMR-425362-245-T archive. Mouse. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities.
 
 - [src-3f52c1b70f0248ff](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/skills/project-imaging-x-discovery/datasets.json#L14674)
 - [src-9886ff90c7d055ad](https://github.com/uni-medical/Project-Imaging-X/blob/4931716290fa965e1a73dbfdf265d9c79676e248/README.md#L1256)
@@ -64,6 +66,22 @@ Latest verified release field: 2026-12-22
 ## Analysis readiness
 
 [Criteria](../docs/analysis_readiness.md) · Sample evidence: insufficient evidence. Eligible analyses: none.
+
+Identity evidence: [PDMR-425362-245-T](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/).
+
+## Global screening
+
+MRI · field evidence. PDMR-425362-245-T archive. Mouse. The version 1 date, where available, identifies the archive deposit. Counts apply to the displayed snapshot across modalities. [Methods](../docs/phase2_verification.md)
+
+- [PDMR-425362-245-T archive total](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) — 20 Mouse subjects
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) — 115 studies
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) — 210 series
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) — 3,509 images
+
+- [Images (component)](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) — 20 subjects
 
 ## Dermatology review
 
@@ -73,6 +91,7 @@ Metastatic melanoma xenograft imaging. Twenty mouse subjects are not twenty pati
 
 | Checked field | Value | Evidence |
 |---|---|---|
+| release year | 2020 | [1](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) |
 | access type | TCIA Data Retriever | [1](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) |
 | medical specialty | Preclinical oncology | [1](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) |
 | anatomical region | Abdomen | [1](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) |
@@ -80,6 +99,7 @@ Metastatic melanoma xenograft imaging. Twenty mouse subjects are not twenty pati
 | disease | Metastatic melanoma | [1](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) |
 | input structure | Mouse MRI with associated reports | [1](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) |
 | licence | CC BY 4.0 | [1](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) |
+| homepage url | https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/ | [1](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) |
 
 - [Source](https://www.cancerimagingarchive.net/collection/pdmr-425362-245-t/) TCIA describes abdominal MRI of a patient-derived melanoma model with pathologic assessment. {"animal_subjects": 20, "species": "Mouse", "data_citation_year": 2020, "updated": "2021-02-17"}
 
